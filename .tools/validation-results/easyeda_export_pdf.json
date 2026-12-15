@@ -1,0 +1,20 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"project_id\": \"c8f62e331c9741eca0f22495b865afb5\",\n  \"scope\": \"schematic\",\n  \"orientation\": \"landscape\",\n  \"exported\": false,\n  \"not_available\": true,\n  \"error\": \"Bridge did not return a valid PDF payload.\"\n}"
+      }
+    ],
+    "structuredContent": {
+      "project_id": "c8f62e331c9741eca0f22495b865afb5",
+      "scope": "schematic",
+      "orientation": "landscape",
+      "exported": false,
+      "not_available": true,
+      "error": "Bridge did not return a valid PDF payload."
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

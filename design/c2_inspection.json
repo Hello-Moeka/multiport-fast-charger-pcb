@@ -1,0 +1,149 @@
+{
+  "success": true,
+  "result": {
+    "wires": [],
+    "parts": [
+      {
+        "designator": "U201",
+        "name": "SW3566H"
+      },
+      {
+        "designator": "Q201",
+        "name": "CSD18540Q5B"
+      },
+      {
+        "designator": "Q202",
+        "name": "CSD18540Q5B"
+      },
+      {
+        "designator": "L201",
+        "name": "10uH"
+      },
+      {
+        "designator": "Q203",
+        "name": "CSD18540Q5B"
+      },
+      {
+        "designator": "Q204",
+        "name": "CSD18540Q5B"
+      },
+      {
+        "designator": "R201",
+        "name": "3mΩ 1%"
+      },
+      {
+        "designator": "R202",
+        "name": "3mΩ 1%"
+      },
+      {
+        "designator": "R203",
+        "name": "20kΩ 1%"
+      },
+      {
+        "designator": "R204",
+        "name": "510Ω 1%"
+      },
+      {
+        "designator": "R205",
+        "name": "510Ω 1%"
+      },
+      {
+        "designator": "C201",
+        "name": "220uF 50V"
+      },
+      {
+        "designator": "C202",
+        "name": "220uF 50V"
+      },
+      {
+        "designator": "C203",
+        "name": "10uF 50V X7R"
+      },
+      {
+        "designator": "C204",
+        "name": "10uF 50V X7R"
+      },
+      {
+        "designator": "C205",
+        "name": "100nF 50V"
+      },
+      {
+        "designator": "C206",
+        "name": "220uF 50V"
+      },
+      {
+        "designator": "C207",
+        "name": "10uF 50V X7R"
+      },
+      {
+        "designator": "C208",
+        "name": "10uF 50V X7R"
+      },
+      {
+        "designator": "C209",
+        "name": "100nF 50V"
+      },
+      {
+        "designator": "C210",
+        "name": "1uF 50V"
+      },
+      {
+        "designator": "C211",
+        "name": "10uF 10V"
+      },
+      {
+        "designator": "C212",
+        "name": "100nF 50V"
+      },
+      {
+        "designator": "C213",
+        "name": "10uF 10V"
+      },
+      {
+        "designator": "C214",
+        "name": "10uF 10V"
+      },
+      {
+        "designator": "C215",
+        "name": "2.2nF 50V"
+      },
+      {
+        "designator": "C216",
+        "name": "100pF 50V NP0"
+      },
+      {
+        "designator": "C217",
+        "name": "330pF 50V NP0"
+      },
+      {
+        "designator": "C218",
+        "name": "330pF 50V NP0"
+      },
+      {
+        "designator": "C219",
+        "name": "330pF 50V"
+      },
+      {
+        "designator": "C220",
+        "name": "330pF 50V"
+      },
+      {
+        "designator": "C221",
+        "name": "1uF 50V"
+      },
+      {
+        "designator": "C222",
+        "name": "1uF 50V"
+      },
+      {
+        "designator": "J201",
+        "name": "USB4145-03-0230-C"
+      },
+      {
+        "designator": "J202",
+        "name": "NTC接线端"
+      }
+    ]
+  },
+  "windowId": "f362189c-f45f-443c-bb9a-7a5e52642977"
+}

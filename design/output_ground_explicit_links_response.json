@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "result": {
+    "created": [
+      {
+        "port": "C1",
+        "id": "6e2a8bfaa7983266"
+      },
+      {
+        "port": "C1",
+        "id": "a60194f21515d495"
+      },
+      {
+        "port": "C2",
+        "id": "fc202cb5279d09b6"
+      },
+      {
+        "port": "C2",
+        "id": "36eaccd57b65a5e4"
+      },
+      {
+        "port": "C3",
+        "id": "56325c160e99613f"
+      },
+      {
+        "port": "C3",
+        "id": "e33b9d5595b36a1e"
+      },
+      {
+        "port": "C4",
+        "id": "7af1b1a5565f5d69"
+      },
+      {
+        "port": "C4",
+        "id": "2b624a25aed2c217"
+      },
+      {
+        "port": "A1",
+        "id": "b2988cecf88e46d5"
+      },
+      {
+        "port": "A1",
+        "id": "cd01918f02a30713"
+      },
+      {
+        "port": "A2",
+        "id": "32ef02237b04284f"
+      },
+      {
+        "port": "A2",
+        "id": "2442452352d94606"
+      }
+    ]
+  },
+  "windowId": "840fe6dd-dead-478c-b3e3-6246e034c230"
+}

@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "result": {
+    "created": [
+      {
+        "net": "GND",
+        "kind": "GND",
+        "id": "8f8c464dda6f1bdd",
+        "width": 0.2
+      }
+    ]
+  },
+  "windowId": "def9a17e-45a5-4c1c-884b-450009cb46a2"
+}

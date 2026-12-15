@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "result": {
+    "updated": [
+      "C506",
+      "F1201",
+      "Q501",
+      "Q502",
+      "C503"
+    ],
+    "status": "electrical_core_relayout_unrouted"
+  },
+  "windowId": "f5ee321a-4ee8-40ec-b5eb-4ea9ae11fdb7"
+}

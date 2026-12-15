@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "result": {
+    "port": "C3",
+    "created": [
+      "37b9929916475c17",
+      "091fae846ac0a0f4",
+      "8b34b36c0074988d",
+      "d39c3a0d08ecf453",
+      {
+        "id": "25a9c4e5bc4302d3",
+        "net": "GND"
+      },
+      {
+        "id": "2fa73738ec928028",
+        "net": "C3_VOUT"
+      }
+    ]
+  },
+  "windowId": "14c0869b-6092-4f77-b62e-21563854e13f"
+}

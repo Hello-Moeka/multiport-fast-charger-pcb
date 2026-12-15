@@ -1,0 +1,248 @@
+{
+  "success": true,
+  "result": {
+    "created": [
+      {
+        "kind": "line",
+        "net": "C1_VBUS",
+        "id": "af05ebc33a6ef3eb"
+      },
+      {
+        "kind": "line",
+        "net": "C1_VBUS",
+        "id": "0b1686f36a21e99c"
+      },
+      {
+        "kind": "line",
+        "net": "C1_VBUS",
+        "id": "8f1d643718f2777b"
+      },
+      {
+        "kind": "line",
+        "net": "C1_VBUS",
+        "id": "d85b305ced9a422f"
+      },
+      {
+        "kind": "line",
+        "net": "C1_VBUS",
+        "id": "10eb57ce5c1e8e25"
+      },
+      {
+        "kind": "fill",
+        "net": "C1_VBUS",
+        "id": "107925ce747aeaed"
+      },
+      {
+        "kind": "via",
+        "net": "C1_VBUS",
+        "id": "e2b852a60388d144"
+      },
+      {
+        "kind": "via",
+        "net": "C1_VBUS",
+        "id": "00326775665d10cb"
+      },
+      {
+        "kind": "via",
+        "net": "C1_VBUS",
+        "id": "d87f927ae307a0fa"
+      },
+      {
+        "kind": "via",
+        "net": "C1_VBUS",
+        "id": "1e245647bbff0ffa"
+      },
+      {
+        "kind": "via",
+        "net": "C1_VBUS",
+        "id": "d46bb05cb7cce939"
+      },
+      {
+        "kind": "via",
+        "net": "C1_VBUS",
+        "id": "9599516236171ef0"
+      },
+      {
+        "kind": "line",
+        "net": "C2_VBUS",
+        "id": "7567e634a844da1c"
+      },
+      {
+        "kind": "line",
+        "net": "C2_VBUS",
+        "id": "4caf658a32aba6b4"
+      },
+      {
+        "kind": "line",
+        "net": "C2_VBUS",
+        "id": "17110c50063e4552"
+      },
+      {
+        "kind": "line",
+        "net": "C2_VBUS",
+        "id": "cc165fb05e72d20b"
+      },
+      {
+        "kind": "line",
+        "net": "C2_VBUS",
+        "id": "569d97c4096d47fa"
+      },
+      {
+        "kind": "fill",
+        "net": "C2_VBUS",
+        "id": "a837dcc98da28066"
+      },
+      {
+        "kind": "via",
+        "net": "C2_VBUS",
+        "id": "9a6405852d6ca069"
+      },
+      {
+        "kind": "via",
+        "net": "C2_VBUS",
+        "id": "e4a838a7f1f1aa2a"
+      },
+      {
+        "kind": "via",
+        "net": "C2_VBUS",
+        "id": "1bcc06bb3d123553"
+      },
+      {
+        "kind": "via",
+        "net": "C2_VBUS",
+        "id": "44b344a8e0502d3d"
+      },
+      {
+        "kind": "via",
+        "net": "C2_VBUS",
+        "id": "70c4f5b1590f86fc"
+      },
+      {
+        "kind": "via",
+        "net": "C2_VBUS",
+        "id": "2e6a585f7c3d6dee"
+      },
+      {
+        "kind": "line",
+        "net": "C3_VBUS",
+        "id": "18c0a4cce0ebc6f2"
+      },
+      {
+        "kind": "line",
+        "net": "C3_VBUS",
+        "id": "f586d590c2b4c127"
+      },
+      {
+        "kind": "line",
+        "net": "C3_VBUS",
+        "id": "df6df0b0ebf1be1e"
+      },
+      {
+        "kind": "line",
+        "net": "C3_VBUS",
+        "id": "b73738f0daef67ad"
+      },
+      {
+        "kind": "line",
+        "net": "C3_VBUS",
+        "id": "cb7ca89351ff4c08"
+      },
+      {
+        "kind": "fill",
+        "net": "C3_VBUS",
+        "id": "31e775ab02c19b36"
+      },
+      {
+        "kind": "via",
+        "net": "C3_VBUS",
+        "id": "908a189831af6d9a"
+      },
+      {
+        "kind": "via",
+        "net": "C3_VBUS",
+        "id": "bc17615f2f56ed67"
+      },
+      {
+        "kind": "via",
+        "net": "C3_VBUS",
+        "id": "1c007167883b3961"
+      },
+      {
+        "kind": "via",
+        "net": "C3_VBUS",
+        "id": "ff920611195ae94f"
+      },
+      {
+        "kind": "via",
+        "net": "C3_VBUS",
+        "id": "68cbddd32232baf0"
+      },
+      {
+        "kind": "via",
+        "net": "C3_VBUS",
+        "id": "3928243eb8e51136"
+      },
+      {
+        "kind": "line",
+        "net": "C4_VBUS",
+        "id": "4a14588ec3281963"
+      },
+      {
+        "kind": "line",
+        "net": "C4_VBUS",
+        "id": "882a7772518d926d"
+      },
+      {
+        "kind": "line",
+        "net": "C4_VBUS",
+        "id": "ba75557494f0fb32"
+      },
+      {
+        "kind": "line",
+        "net": "C4_VBUS",
+        "id": "e1086cac6bd02770"
+      },
+      {
+        "kind": "line",
+        "net": "C4_VBUS",
+        "id": "69de97082a1dfa48"
+      },
+      {
+        "kind": "fill",
+        "net": "C4_VBUS",
+        "id": "0cce186073e2507c"
+      },
+      {
+        "kind": "via",
+        "net": "C4_VBUS",
+        "id": "74c226624aad29ef"
+      },
+      {
+        "kind": "via",
+        "net": "C4_VBUS",
+        "id": "b2bdab09e52a90a7"
+      },
+      {
+        "kind": "via",
+        "net": "C4_VBUS",
+        "id": "86fa9ac7734ebd17"
+      },
+      {
+        "kind": "via",
+        "net": "C4_VBUS",
+        "id": "14b297f9b282a099"
+      },
+      {
+        "kind": "via",
+        "net": "C4_VBUS",
+        "id": "1a252d6836e4ab59"
+      },
+      {
+        "kind": "via",
+        "net": "C4_VBUS",
+        "id": "af7b9090cf7e0e86"
+      }
+    ]
+  },
+  "windowId": "11a66ee6-651e-4b61-a706-1a2e761fe869"
+}

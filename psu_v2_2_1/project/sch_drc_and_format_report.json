@@ -1,0 +1,190 @@
+{
+  "drcResult": [
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "4682637d78de9378",
+          "sheet": "98aa56cb72331ffc",
+          "name": "RV101($1I89)"
+        },
+        {
+          "primitiveId": "aa15255c7cb5a232",
+          "sheet": "98aa56cb72331ffc",
+          "name": "BD101($1I108)"
+        },
+        {
+          "primitiveId": "889049df0e403785",
+          "sheet": "98aa56cb72331ffc",
+          "name": "C201($1I123)"
+        },
+        {
+          "primitiveId": "eda51dd052f6d2db",
+          "sheet": "98aa56cb72331ffc",
+          "name": "C202($1I124)"
+        },
+        {
+          "primitiveId": "dd995c39204212be",
+          "sheet": "98aa56cb72331ffc",
+          "name": "K101($1I167)"
+        },
+        {
+          "primitiveId": "b35611173954ef94",
+          "sheet": "98aa56cb72331ffc",
+          "name": "D202($1I168)"
+        },
+        {
+          "primitiveId": "16264baead2d9de5",
+          "sheet": "9423a8f11b5c4342",
+          "name": "ZD301($2I89)"
+        },
+        {
+          "primitiveId": "8b84aec927e48f9d",
+          "sheet": "68e64f5c8d73aaf3",
+          "name": "U501($3I170)"
+        },
+        {
+          "primitiveId": "a236708cef23ac09",
+          "sheet": "68e64f5c8d73aaf3",
+          "name": "U506($3I194)"
+        },
+        {
+          "primitiveId": "1eeaaa7bf80987d2",
+          "sheet": "68e64f5c8d73aaf3",
+          "name": "U503($3I219)"
+        },
+        {
+          "primitiveId": "b85de463dabb8649",
+          "sheet": "68e64f5c8d73aaf3",
+          "name": "Q403($3I231)"
+        },
+        {
+          "primitiveId": "2097749f2b5e2a14",
+          "sheet": "68e64f5c8d73aaf3",
+          "name": "Q404($3I232)"
+        },
+        {
+          "primitiveId": "1b67867732e12a56",
+          "sheet": "68e64f5c8d73aaf3",
+          "name": "Q401($3I233)"
+        },
+        {
+          "primitiveId": "1b0c28e2f471e8f7",
+          "sheet": "68e64f5c8d73aaf3",
+          "name": "Q402($3I234)"
+        },
+        {
+          "primitiveId": "8d7bdfc9c291a9ad",
+          "sheet": "68e64f5c8d73aaf3",
+          "name": "U502($3I245)"
+        },
+        {
+          "primitiveId": "4a0ed1c0bcfea34c",
+          "sheet": "68e64f5c8d73aaf3",
+          "name": "U504($3I246)"
+        },
+        {
+          "primitiveId": "9a2f7ca91c5f72c7",
+          "sheet": "68e64f5c8d73aaf3",
+          "name": "RT501($3I248)"
+        },
+        {
+          "primitiveId": "ba2b32af508ea341",
+          "sheet": "09f9e997a75aec3f",
+          "name": "U601($4I225)"
+        },
+        {
+          "primitiveId": "a2d760fe04a39a9a",
+          "sheet": "09f9e997a75aec3f",
+          "name": "R601($4I240)"
+        },
+        {
+          "primitiveId": "6a4e0d75e9de7cad",
+          "sheet": "09f9e997a75aec3f",
+          "name": "C704($4I277)"
+        },
+        {
+          "primitiveId": "f5c4dab2960739ac",
+          "sheet": "09f9e997a75aec3f",
+          "name": "C705($4I284)"
+        },
+        {
+          "primitiveId": "c85baf396c2f2af6",
+          "sheet": "09f9e997a75aec3f",
+          "name": "C601($4I298)"
+        },
+        {
+          "primitiveId": "cd8e73363405637f",
+          "sheet": "09f9e997a75aec3f",
+          "name": "RT701($4I299)"
+        },
+        {
+          "primitiveId": "c66130020708ade4",
+          "sheet": "09f9e997a75aec3f",
+          "name": "L701($4I300)"
+        }
+      ]
+    }
+  ],
+  "drcCount": 1,
+  "componentCount": 249,
+  "formatResults": [
+    {
+      "page": "P1_EMI_PFC",
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 5,
+        "info": 1,
+        "byCode": {
+          "SCHEMA_REQUIRED": 4,
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    },
+    {
+      "page": "P2_LLC_Power",
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 12,
+        "info": 1,
+        "byCode": {
+          "COMPANION_MISSING": 1,
+          "SCHEMA_REQUIRED": 11,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    },
+    {
+      "page": "P3_SR_Output_OVP",
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 5,
+        "info": 1,
+        "byCode": {
+          "SCHEMA_REQUIRED": 4,
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    },
+    {
+      "page": "P4_Aux_Fan_Ctrl",
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 9,
+        "info": 1,
+        "byCode": {
+          "SCHEMA_REQUIRED": 8,
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    }
+  ]
+}

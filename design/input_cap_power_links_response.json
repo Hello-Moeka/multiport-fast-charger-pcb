@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "result": {
+    "created": [
+      {
+        "id": "863319b8b1ff9a85",
+        "net": "C1_VIN",
+        "source": "C104"
+      },
+      {
+        "id": "5d7b6eefc445884b",
+        "net": "C2_VIN",
+        "source": "C204"
+      },
+      {
+        "id": "f102835238c11390",
+        "net": "C3_VIN",
+        "source": "C304"
+      },
+      {
+        "id": "75c3205c59e7ade2",
+        "net": "C4_VIN",
+        "source": "C404"
+      }
+    ]
+  },
+  "windowId": "f6d4b4ef-afcb-4cba-b5f6-95696b48cf15"
+}

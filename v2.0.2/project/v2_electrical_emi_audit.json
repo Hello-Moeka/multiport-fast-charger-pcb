@@ -1,0 +1,1506 @@
+{
+  "source_epcb2": "E:\\OpenCode\\多口快充模块pcb设计\\v2.0.2\\project\\六口快充模块_v2\\pcb\\PCB2.epcb2",
+  "overall_pass": false,
+  "checks_pass": {
+    "poured_records_present": true,
+    "bus_32v_resistance": true,
+    "xt60_corridor_area": false,
+    "thermal_spokes_ge_0.8mm": true,
+    "gnd_companion_vias": true,
+    "power_node_vias_ge_6": false,
+    "gate_drive_all_6ch": false,
+    "decoupling_caps_le_3.5mm": false,
+    "emi_isolation_ge_1.20mm": false,
+    "inductor_keepout_0mm": true,
+    "aux_fb_l1_le_5.5mm_0via": false
+  },
+  "pours_summary": {
+    "total_pours": 50,
+    "poured_matched": 50,
+    "pours_missing_poured": []
+  },
+  "current_carrying": {
+    "MAIN_IN_RAW_mOhm_1oz": 1.975,
+    "BUS_32V_FUSED_to_fuses": {
+      "C1": {
+        "fuse": "F801",
+        "R_mOhm_1oz": 2.955,
+        "limit_mOhm": 5.0,
+        "pass": true
+      },
+      "C2": {
+        "fuse": "F901",
+        "R_mOhm_1oz": 1.917,
+        "limit_mOhm": 5.0,
+        "pass": true
+      },
+      "C3": {
+        "fuse": "F1001",
+        "R_mOhm_1oz": 1.269,
+        "limit_mOhm": 5.0,
+        "pass": true
+      },
+      "C4": {
+        "fuse": "F1101",
+        "R_mOhm_1oz": 2.405,
+        "limit_mOhm": 5.0,
+        "pass": true
+      },
+      "A1": {
+        "fuse": "F1201",
+        "R_mOhm_1oz": 3.655,
+        "limit_mOhm": 5.0,
+        "pass": true
+      },
+      "A2": {
+        "fuse": "F1301",
+        "R_mOhm_1oz": 5.249,
+        "limit_mOhm": 6.0,
+        "pass": true
+      }
+    },
+    "xt60_corridor_y41_58": {
+      "y_range_mm": [
+        41.0,
+        58.0
+      ],
+      "min_cross_section_mm2": 0.219,
+      "limit_mm2": 0.22,
+      "bottleneck_y_mm": 48.25,
+      "widths_at_bottleneck_mm": {
+        "L3_PWR": 2.241,
+        "L1_TOP": 2.535,
+        "L4_OUT": 5.2
+      },
+      "pass": false
+    },
+    "thermal_spokes": {
+      "rule_checks": [
+        {
+          "rule": "copperRegion.sglPad",
+          "layerId": 1,
+          "connType": "DIRECT",
+          "spoWidth_mm": 0.85,
+          "pass": true
+        },
+        {
+          "rule": "copperRegion.mulPad",
+          "layerId": 1,
+          "connType": "DIVERGENCE",
+          "spoWidth_mm": 0.85,
+          "pass": true
+        },
+        {
+          "rule": "innerPlane.mulPad",
+          "layerId": 1,
+          "connType": "DIVERGENCE",
+          "spoWidth_mm": 0.85,
+          "pass": true
+        }
+      ],
+      "poured_power_spokes_lt_0.80mm_count": 0,
+      "poured_power_spokes_sample": [],
+      "pass": true
+    },
+    "gnd_companion_vias": {
+      "J1401.1": {
+        "gnd_vias_count": 17,
+        "min_required_vias": 12,
+        "search_radius_mm": 6.5,
+        "wide_copper_tracks_ge_0.8mm": 5,
+        "has_l1_wide_strap": true,
+        "poured_conn_layers": [
+          "L6_BOT",
+          "L2_GND",
+          "L5_GND"
+        ],
+        "pass": true
+      },
+      "J501.4": {
+        "gnd_vias_count": 9,
+        "min_required_vias": 6,
+        "search_radius_mm": 4.5,
+        "wide_copper_tracks_ge_0.8mm": 7,
+        "has_l1_wide_strap": true,
+        "poured_conn_layers": [
+          "L6_BOT",
+          "L2_GND",
+          "L5_GND"
+        ],
+        "pass": true
+      },
+      "J601.4": {
+        "gnd_vias_count": 9,
+        "min_required_vias": 6,
+        "search_radius_mm": 4.5,
+        "wide_copper_tracks_ge_0.8mm": 8,
+        "has_l1_wide_strap": true,
+        "poured_conn_layers": [
+          "L6_BOT",
+          "L2_GND",
+          "L5_GND"
+        ],
+        "pass": true
+      },
+      "C1404.2": {
+        "gnd_vias_count": 6,
+        "min_required_vias": 4,
+        "search_radius_mm": 3.5,
+        "wide_copper_tracks_ge_0.8mm": 8,
+        "has_l1_wide_strap": true,
+        "poured_conn_layers": [
+          "L6_BOT",
+          "L2_GND",
+          "L5_GND"
+        ],
+        "pass": true
+      },
+      "C1405.2": {
+        "gnd_vias_count": 6,
+        "min_required_vias": 4,
+        "search_radius_mm": 3.5,
+        "wide_copper_tracks_ge_0.8mm": 8,
+        "has_l1_wide_strap": true,
+        "poured_conn_layers": [
+          "L6_BOT",
+          "L2_GND",
+          "L5_GND"
+        ],
+        "pass": true
+      },
+      "C101.2": {
+        "gnd_vias_count": 6,
+        "min_required_vias": 4,
+        "search_radius_mm": 3.5,
+        "wide_copper_tracks_ge_0.8mm": 8,
+        "has_l1_wide_strap": true,
+        "poured_conn_layers": [
+          "L6_BOT",
+          "L2_GND",
+          "L5_GND"
+        ],
+        "pass": true
+      },
+      "C201.2": {
+        "gnd_vias_count": 6,
+        "min_required_vias": 4,
+        "search_radius_mm": 3.5,
+        "wide_copper_tracks_ge_0.8mm": 8,
+        "has_l1_wide_strap": true,
+        "poured_conn_layers": [
+          "L6_BOT",
+          "L2_GND",
+          "L5_GND"
+        ],
+        "pass": true
+      },
+      "C301.2": {
+        "gnd_vias_count": 6,
+        "min_required_vias": 4,
+        "search_radius_mm": 3.5,
+        "wide_copper_tracks_ge_0.8mm": 8,
+        "has_l1_wide_strap": true,
+        "poured_conn_layers": [
+          "L6_BOT",
+          "L2_GND",
+          "L5_GND"
+        ],
+        "pass": true
+      },
+      "C401.2": {
+        "gnd_vias_count": 6,
+        "min_required_vias": 4,
+        "search_radius_mm": 3.5,
+        "wide_copper_tracks_ge_0.8mm": 8,
+        "has_l1_wide_strap": true,
+        "poured_conn_layers": [
+          "L6_BOT",
+          "L2_GND",
+          "L5_GND"
+        ],
+        "pass": true
+      },
+      "C501.2": {
+        "gnd_vias_count": 7,
+        "min_required_vias": 4,
+        "search_radius_mm": 3.5,
+        "wide_copper_tracks_ge_0.8mm": 8,
+        "has_l1_wide_strap": true,
+        "poured_conn_layers": [
+          "L6_BOT",
+          "L2_GND",
+          "L5_GND"
+        ],
+        "pass": true
+      },
+      "C601.2": {
+        "gnd_vias_count": 6,
+        "min_required_vias": 4,
+        "search_radius_mm": 3.5,
+        "wide_copper_tracks_ge_0.8mm": 8,
+        "has_l1_wide_strap": true,
+        "poured_conn_layers": [
+          "L6_BOT",
+          "L2_GND",
+          "L5_GND"
+        ],
+        "pass": true
+      },
+      "C106.2": {
+        "gnd_vias_count": 6,
+        "min_required_vias": 4,
+        "search_radius_mm": 3.5,
+        "wide_copper_tracks_ge_0.8mm": 9,
+        "has_l1_wide_strap": true,
+        "poured_conn_layers": [
+          "L6_BOT",
+          "L2_GND",
+          "L5_GND"
+        ],
+        "pass": true
+      },
+      "C206.2": {
+        "gnd_vias_count": 6,
+        "min_required_vias": 4,
+        "search_radius_mm": 3.5,
+        "wide_copper_tracks_ge_0.8mm": 9,
+        "has_l1_wide_strap": true,
+        "poured_conn_layers": [
+          "L6_BOT",
+          "L2_GND",
+          "L5_GND"
+        ],
+        "pass": true
+      },
+      "C306.2": {
+        "gnd_vias_count": 6,
+        "min_required_vias": 4,
+        "search_radius_mm": 3.5,
+        "wide_copper_tracks_ge_0.8mm": 9,
+        "has_l1_wide_strap": true,
+        "poured_conn_layers": [
+          "L6_BOT",
+          "L2_GND",
+          "L5_GND"
+        ],
+        "pass": true
+      },
+      "C406.2": {
+        "gnd_vias_count": 6,
+        "min_required_vias": 4,
+        "search_radius_mm": 3.5,
+        "wide_copper_tracks_ge_0.8mm": 9,
+        "has_l1_wide_strap": true,
+        "poured_conn_layers": [
+          "L6_BOT",
+          "L2_GND",
+          "L5_GND"
+        ],
+        "pass": true
+      },
+      "C506.2": {
+        "gnd_vias_count": 6,
+        "min_required_vias": 4,
+        "search_radius_mm": 3.5,
+        "wide_copper_tracks_ge_0.8mm": 10,
+        "has_l1_wide_strap": true,
+        "poured_conn_layers": [
+          "L6_BOT",
+          "L2_GND",
+          "L5_GND"
+        ],
+        "pass": true
+      },
+      "C606.2": {
+        "gnd_vias_count": 6,
+        "min_required_vias": 4,
+        "search_radius_mm": 3.5,
+        "wide_copper_tracks_ge_0.8mm": 10,
+        "has_l1_wide_strap": true,
+        "poured_conn_layers": [
+          "L6_BOT",
+          "L2_GND",
+          "L5_GND"
+        ],
+        "pass": true
+      }
+    },
+    "power_node_vias": {
+      "MAIN_IN_RAW": {
+        "power_via_count": 46,
+        "min_required": 6,
+        "pass": true
+      },
+      "BUS_32V_FUSED@F1401.2": {
+        "via_count": 23,
+        "min_required": 6,
+        "pass": true
+      },
+      "BUS_32V_FUSED@F801.1(C1)": {
+        "via_count": 9,
+        "min_required": 6,
+        "pass": true
+      },
+      "BUS_32V_FUSED@F901.1(C2)": {
+        "via_count": 11,
+        "min_required": 6,
+        "pass": true
+      },
+      "BUS_32V_FUSED@F1001.1(C3)": {
+        "via_count": 16,
+        "min_required": 6,
+        "pass": true
+      },
+      "BUS_32V_FUSED@F1101.1(C4)": {
+        "via_count": 13,
+        "min_required": 6,
+        "pass": true
+      },
+      "BUS_32V_FUSED@F1201.1(A1)": {
+        "via_count": 12,
+        "min_required": 6,
+        "pass": true
+      },
+      "BUS_32V_FUSED@F1301.1(A2)": {
+        "via_count": 10,
+        "min_required": 6,
+        "pass": true
+      },
+      "C1_VIN": {
+        "transitions": 3,
+        "cluster_sizes": [
+          8,
+          5,
+          14
+        ],
+        "min_cluster_vias": 5,
+        "min_required": 6,
+        "R_5A_path_mOhm": 9.447,
+        "pass": false
+      },
+      "C1_SW": {
+        "transitions": 0,
+        "R_5A_path_mOhm": 62500660969.532,
+        "note": "single-layer L1 power copper",
+        "pass": false
+      },
+      "C1_VOUT": {
+        "transitions": 2,
+        "cluster_sizes": [
+          5,
+          10
+        ],
+        "min_cluster_vias": 5,
+        "min_required": 6,
+        "R_5A_path_mOhm": 3.151,
+        "pass": false
+      },
+      "C1_CSN": {
+        "transitions": 0,
+        "R_5A_path_mOhm": 1.001,
+        "note": "single-layer L1 power copper",
+        "pass": true
+      },
+      "C1_VBUS": {
+        "transitions": 2,
+        "cluster_sizes": [
+          2,
+          14
+        ],
+        "min_cluster_vias": 2,
+        "min_required": 6,
+        "R_5A_path_mOhm": 5.829,
+        "pass": false
+      },
+      "Q102_GND_source": {
+        "via_count": 10,
+        "min_required": 6,
+        "pass": true
+      },
+      "C2_VIN": {
+        "transitions": 3,
+        "cluster_sizes": [
+          7,
+          6,
+          16
+        ],
+        "min_cluster_vias": 6,
+        "min_required": 6,
+        "R_5A_path_mOhm": 6.978,
+        "pass": true
+      },
+      "C2_SW": {
+        "transitions": 0,
+        "R_5A_path_mOhm": 66653226708.05,
+        "note": "single-layer L1 power copper",
+        "pass": false
+      },
+      "C2_VOUT": {
+        "transitions": 2,
+        "cluster_sizes": [
+          5,
+          10
+        ],
+        "min_cluster_vias": 5,
+        "min_required": 6,
+        "R_5A_path_mOhm": 3.151,
+        "pass": false
+      },
+      "C2_CSN": {
+        "transitions": 0,
+        "R_5A_path_mOhm": 1.001,
+        "note": "single-layer L1 power copper",
+        "pass": true
+      },
+      "C2_VBUS": {
+        "transitions": 2,
+        "cluster_sizes": [
+          2,
+          12
+        ],
+        "min_cluster_vias": 2,
+        "min_required": 6,
+        "R_5A_path_mOhm": 3.912,
+        "pass": false
+      },
+      "Q202_GND_source": {
+        "via_count": 9,
+        "min_required": 6,
+        "pass": true
+      },
+      "C3_VIN": {
+        "transitions": 3,
+        "cluster_sizes": [
+          8,
+          6,
+          16
+        ],
+        "min_cluster_vias": 6,
+        "min_required": 6,
+        "R_5A_path_mOhm": 6.947,
+        "pass": true
+      },
+      "C3_SW": {
+        "transitions": 0,
+        "R_5A_path_mOhm": 62500660969.532,
+        "note": "single-layer L1 power copper",
+        "pass": false
+      },
+      "C3_VOUT": {
+        "transitions": 2,
+        "cluster_sizes": [
+          5,
+          10
+        ],
+        "min_cluster_vias": 5,
+        "min_required": 6,
+        "R_5A_path_mOhm": 3.153,
+        "pass": false
+      },
+      "C3_CSN": {
+        "transitions": 0,
+        "R_5A_path_mOhm": 1.001,
+        "note": "single-layer L1 power copper",
+        "pass": true
+      },
+      "C3_VBUS": {
+        "transitions": 2,
+        "cluster_sizes": [
+          3,
+          13
+        ],
+        "min_cluster_vias": 3,
+        "min_required": 6,
+        "R_5A_path_mOhm": 3.331,
+        "pass": false
+      },
+      "Q302_GND_source": {
+        "via_count": 10,
+        "min_required": 6,
+        "pass": true
+      },
+      "C4_VIN": {
+        "transitions": 3,
+        "cluster_sizes": [
+          13,
+          5,
+          14
+        ],
+        "min_cluster_vias": 5,
+        "min_required": 6,
+        "R_5A_path_mOhm": 6.836,
+        "pass": false
+      },
+      "C4_SW": {
+        "transitions": 0,
+        "R_5A_path_mOhm": 62500660969.532,
+        "note": "single-layer L1 power copper",
+        "pass": false
+      },
+      "C4_VOUT": {
+        "transitions": 2,
+        "cluster_sizes": [
+          5,
+          10
+        ],
+        "min_cluster_vias": 5,
+        "min_required": 6,
+        "R_5A_path_mOhm": 3.15,
+        "pass": false
+      },
+      "C4_CSN": {
+        "transitions": 0,
+        "R_5A_path_mOhm": 1.001,
+        "note": "single-layer L1 power copper",
+        "pass": true
+      },
+      "C4_VBUS": {
+        "transitions": 2,
+        "cluster_sizes": [
+          2,
+          12
+        ],
+        "min_cluster_vias": 2,
+        "min_required": 6,
+        "R_5A_path_mOhm": 3.73,
+        "pass": false
+      },
+      "Q402_GND_source": {
+        "via_count": 10,
+        "min_required": 6,
+        "pass": true
+      },
+      "A1_VIN": {
+        "transitions": 3,
+        "cluster_sizes": [
+          8,
+          6,
+          14
+        ],
+        "min_cluster_vias": 6,
+        "min_required": 6,
+        "R_5A_path_mOhm": 5.891,
+        "pass": true
+      },
+      "A1_SW": {
+        "transitions": 0,
+        "R_5A_path_mOhm": 2.548,
+        "note": "single-layer L1 power copper",
+        "pass": true
+      },
+      "A1_VOUT": {
+        "transitions": 2,
+        "cluster_sizes": [
+          10,
+          7
+        ],
+        "min_cluster_vias": 7,
+        "min_required": 6,
+        "R_5A_path_mOhm": 4.169,
+        "pass": true
+      },
+      "A1_CSNA": {
+        "transitions": 0,
+        "R_5A_path_mOhm": 1.687,
+        "note": "single-layer L1 power copper",
+        "pass": true
+      },
+      "A1_VBUS": {
+        "transitions": 1,
+        "cluster_sizes": [
+          15
+        ],
+        "min_cluster_vias": 15,
+        "min_required": 6,
+        "R_5A_path_mOhm": 2.285,
+        "pass": true
+      },
+      "Q502_GND_source": {
+        "via_count": 12,
+        "min_required": 6,
+        "pass": true
+      },
+      "A2_VIN": {
+        "transitions": 3,
+        "cluster_sizes": [
+          8,
+          6,
+          14
+        ],
+        "min_cluster_vias": 6,
+        "min_required": 6,
+        "R_5A_path_mOhm": 6.822,
+        "pass": true
+      },
+      "A2_SW": {
+        "transitions": 0,
+        "R_5A_path_mOhm": 2.598,
+        "note": "single-layer L1 power copper",
+        "pass": true
+      },
+      "A2_VOUT": {
+        "transitions": 2,
+        "cluster_sizes": [
+          10,
+          7
+        ],
+        "min_cluster_vias": 7,
+        "min_required": 6,
+        "R_5A_path_mOhm": 4.162,
+        "pass": true
+      },
+      "A2_CSNA": {
+        "transitions": 0,
+        "R_5A_path_mOhm": 1.686,
+        "note": "single-layer L1 power copper",
+        "pass": true
+      },
+      "A2_VBUS": {
+        "transitions": 1,
+        "cluster_sizes": [
+          15
+        ],
+        "min_cluster_vias": 15,
+        "min_required": 6,
+        "R_5A_path_mOhm": 2.257,
+        "pass": true
+      },
+      "Q602_GND_source": {
+        "via_count": 14,
+        "min_required": 6,
+        "pass": true
+      }
+    }
+  },
+  "gate_drive_and_sw_bst": {
+    "C1": {
+      "HG": {
+        "length_mm": 10.987,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.18,
+        "min_neck_width_le_0.85mm": 0.2,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.18,
+        "min_req_trunk_width_mm": 0.3,
+        "via_count": 0,
+        "max_allowed_vias": 0,
+        "all_l1_top": true,
+        "seg_count": 10,
+        "pass": false
+      },
+      "LG": {
+        "length_mm": 9.881,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.2,
+        "min_neck_width_le_0.85mm": 0.2,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.22,
+        "min_req_trunk_width_mm": 0.3,
+        "via_count": 2,
+        "max_allowed_vias": 2,
+        "all_l1_top": false,
+        "seg_count": 11,
+        "pass": false
+      },
+      "BST": {
+        "length_mm": 1.967,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.26,
+        "min_neck_width_le_0.85mm": null,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.26,
+        "min_req_trunk_width_mm": 0.2,
+        "via_count": 0,
+        "max_allowed_vias": 2,
+        "all_l1_top": true,
+        "seg_count": 2,
+        "pass": true
+      },
+      "SW_sig": {
+        "length_mm": 23.043,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.18,
+        "min_neck_width_le_0.85mm": null,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.18,
+        "min_req_trunk_width_mm": 0.25,
+        "via_count": 3,
+        "max_allowed_vias": 2,
+        "all_l1_top": false,
+        "seg_count": 24,
+        "pass": false
+      },
+      "HG_SW_same_layer_spacing": {
+        "max_edge_gap_mm": 0.624,
+        "max_center_dist_mm": 1.087,
+        "limit_mm": 0.8,
+        "pass": true
+      }
+    },
+    "C2": {
+      "HG": {
+        "length_mm": 10.987,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.18,
+        "min_neck_width_le_0.85mm": 0.2,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.18,
+        "min_req_trunk_width_mm": 0.3,
+        "via_count": 0,
+        "max_allowed_vias": 0,
+        "all_l1_top": true,
+        "seg_count": 10,
+        "pass": false
+      },
+      "LG": {
+        "length_mm": 9.957,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.2,
+        "min_neck_width_le_0.85mm": 0.2,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.22,
+        "min_req_trunk_width_mm": 0.3,
+        "via_count": 2,
+        "max_allowed_vias": 2,
+        "all_l1_top": false,
+        "seg_count": 12,
+        "pass": false
+      },
+      "BST": {
+        "length_mm": 1.967,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.26,
+        "min_neck_width_le_0.85mm": null,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.26,
+        "min_req_trunk_width_mm": 0.2,
+        "via_count": 0,
+        "max_allowed_vias": 2,
+        "all_l1_top": true,
+        "seg_count": 2,
+        "pass": true
+      },
+      "SW_sig": {
+        "length_mm": 22.625,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.18,
+        "min_neck_width_le_0.85mm": null,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.18,
+        "min_req_trunk_width_mm": 0.25,
+        "via_count": 3,
+        "max_allowed_vias": 2,
+        "all_l1_top": false,
+        "seg_count": 24,
+        "pass": false
+      },
+      "HG_SW_same_layer_spacing": {
+        "max_edge_gap_mm": 0.625,
+        "max_center_dist_mm": 1.087,
+        "limit_mm": 0.8,
+        "pass": true
+      }
+    },
+    "C3": {
+      "HG": {
+        "length_mm": 10.987,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.18,
+        "min_neck_width_le_0.85mm": 0.2,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.18,
+        "min_req_trunk_width_mm": 0.3,
+        "via_count": 0,
+        "max_allowed_vias": 0,
+        "all_l1_top": true,
+        "seg_count": 10,
+        "pass": false
+      },
+      "LG": {
+        "length_mm": 9.325,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.2,
+        "min_neck_width_le_0.85mm": 0.2,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.22,
+        "min_req_trunk_width_mm": 0.3,
+        "via_count": 2,
+        "max_allowed_vias": 2,
+        "all_l1_top": false,
+        "seg_count": 11,
+        "pass": false
+      },
+      "BST": {
+        "length_mm": 1.967,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.26,
+        "min_neck_width_le_0.85mm": null,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.26,
+        "min_req_trunk_width_mm": 0.2,
+        "via_count": 0,
+        "max_allowed_vias": 2,
+        "all_l1_top": true,
+        "seg_count": 2,
+        "pass": true
+      },
+      "SW_sig": {
+        "length_mm": 22.324,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.18,
+        "min_neck_width_le_0.85mm": null,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.18,
+        "min_req_trunk_width_mm": 0.25,
+        "via_count": 3,
+        "max_allowed_vias": 2,
+        "all_l1_top": false,
+        "seg_count": 25,
+        "pass": false
+      },
+      "HG_SW_same_layer_spacing": {
+        "max_edge_gap_mm": 0.624,
+        "max_center_dist_mm": 1.087,
+        "limit_mm": 0.8,
+        "pass": true
+      }
+    },
+    "C4": {
+      "HG": {
+        "length_mm": 10.987,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.18,
+        "min_neck_width_le_0.85mm": 0.2,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.18,
+        "min_req_trunk_width_mm": 0.3,
+        "via_count": 0,
+        "max_allowed_vias": 0,
+        "all_l1_top": true,
+        "seg_count": 10,
+        "pass": false
+      },
+      "LG": {
+        "length_mm": 9.325,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.2,
+        "min_neck_width_le_0.85mm": 0.2,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.22,
+        "min_req_trunk_width_mm": 0.3,
+        "via_count": 2,
+        "max_allowed_vias": 2,
+        "all_l1_top": false,
+        "seg_count": 12,
+        "pass": false
+      },
+      "BST": {
+        "length_mm": 1.967,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.26,
+        "min_neck_width_le_0.85mm": null,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.26,
+        "min_req_trunk_width_mm": 0.2,
+        "via_count": 0,
+        "max_allowed_vias": 2,
+        "all_l1_top": true,
+        "seg_count": 2,
+        "pass": true
+      },
+      "SW_sig": {
+        "length_mm": 22.324,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.18,
+        "min_neck_width_le_0.85mm": null,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.18,
+        "min_req_trunk_width_mm": 0.25,
+        "via_count": 3,
+        "max_allowed_vias": 2,
+        "all_l1_top": false,
+        "seg_count": 25,
+        "pass": false
+      },
+      "HG_SW_same_layer_spacing": {
+        "max_edge_gap_mm": 0.625,
+        "max_center_dist_mm": 1.087,
+        "limit_mm": 0.8,
+        "pass": true
+      }
+    },
+    "A1": {
+      "HG": {
+        "length_mm": 9.774,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.18,
+        "min_neck_width_le_0.85mm": 0.18,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.18,
+        "min_req_trunk_width_mm": 0.3,
+        "via_count": 0,
+        "max_allowed_vias": 0,
+        "all_l1_top": true,
+        "seg_count": 4,
+        "pass": false
+      },
+      "LG": {
+        "length_mm": 9.247,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.18,
+        "min_neck_width_le_0.85mm": 0.2,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.18,
+        "min_req_trunk_width_mm": 0.3,
+        "via_count": 2,
+        "max_allowed_vias": 2,
+        "all_l1_top": false,
+        "seg_count": 14,
+        "pass": false
+      },
+      "BST": {
+        "length_mm": 6.901,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.16,
+        "min_neck_width_le_0.85mm": null,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.16,
+        "min_req_trunk_width_mm": 0.16,
+        "via_count": 2,
+        "max_allowed_vias": 2,
+        "all_l1_top": false,
+        "seg_count": 8,
+        "pass": true
+      },
+      "SW_sig": {
+        "length_mm": 24.093,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.24,
+        "min_neck_width_le_0.85mm": null,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.24,
+        "min_req_trunk_width_mm": 0.25,
+        "via_count": 3,
+        "max_allowed_vias": 2,
+        "all_l1_top": false,
+        "seg_count": 12,
+        "pass": false
+      },
+      "HG_SW_same_layer_spacing": {
+        "max_edge_gap_mm": 0.789,
+        "max_center_dist_mm": 1.193,
+        "limit_mm": 0.8,
+        "pass": true
+      }
+    },
+    "A2": {
+      "HG": {
+        "length_mm": 9.774,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.18,
+        "min_neck_width_le_0.85mm": 0.18,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.18,
+        "min_req_trunk_width_mm": 0.3,
+        "via_count": 0,
+        "max_allowed_vias": 0,
+        "all_l1_top": true,
+        "seg_count": 4,
+        "pass": false
+      },
+      "LG": {
+        "length_mm": 9.317,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.18,
+        "min_neck_width_le_0.85mm": 0.2,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.18,
+        "min_req_trunk_width_mm": 0.3,
+        "via_count": 2,
+        "max_allowed_vias": 2,
+        "all_l1_top": false,
+        "seg_count": 16,
+        "pass": false
+      },
+      "BST": {
+        "length_mm": 8.973,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.16,
+        "min_neck_width_le_0.85mm": null,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.16,
+        "min_req_trunk_width_mm": 0.16,
+        "via_count": 2,
+        "max_allowed_vias": 2,
+        "all_l1_top": false,
+        "seg_count": 12,
+        "pass": true
+      },
+      "SW_sig": {
+        "length_mm": 27.846,
+        "max_length_mm": 12.5,
+        "min_width_all_mm": 0.24,
+        "min_neck_width_le_0.85mm": null,
+        "min_req_neck_width_mm": 0.2,
+        "min_trunk_width_gt_0.85mm": 0.24,
+        "min_req_trunk_width_mm": 0.25,
+        "via_count": 3,
+        "max_allowed_vias": 2,
+        "all_l1_top": false,
+        "seg_count": 13,
+        "pass": false
+      },
+      "HG_SW_same_layer_spacing": {
+        "max_edge_gap_mm": 0.789,
+        "max_center_dist_mm": 1.194,
+        "limit_mm": 0.8,
+        "pass": true
+      }
+    }
+  },
+  "decoupling_distances": {
+    "U101_VIN_cap": {
+      "cap_des": "C105",
+      "pad_to_pin_mm": 1.82,
+      "center_to_pin_mm": 2.369,
+      "limit_mm": 3.5,
+      "pass": true
+    },
+    "C113_to_U101_CSP_CSN": {
+      "csn_pad_dist_mm": 5.168,
+      "csp_pad_dist_mm": 3.565,
+      "max_dist_mm": 5.168,
+      "limit_mm": 3.5,
+      "pass": false
+    },
+    "U201_VIN_cap": {
+      "cap_des": "C205",
+      "pad_to_pin_mm": 1.82,
+      "center_to_pin_mm": 2.369,
+      "limit_mm": 3.5,
+      "pass": true
+    },
+    "C213_to_U201_CSP_CSN": {
+      "csn_pad_dist_mm": 5.168,
+      "csp_pad_dist_mm": 3.565,
+      "max_dist_mm": 5.168,
+      "limit_mm": 3.5,
+      "pass": false
+    },
+    "U301_VIN_cap": {
+      "cap_des": "C305",
+      "pad_to_pin_mm": 1.82,
+      "center_to_pin_mm": 2.369,
+      "limit_mm": 3.5,
+      "pass": true
+    },
+    "C313_to_U301_CSP_CSN": {
+      "csn_pad_dist_mm": 5.168,
+      "csp_pad_dist_mm": 3.565,
+      "max_dist_mm": 5.168,
+      "limit_mm": 3.5,
+      "pass": false
+    },
+    "U401_VIN_cap": {
+      "cap_des": "C405",
+      "pad_to_pin_mm": 1.82,
+      "center_to_pin_mm": 2.369,
+      "limit_mm": 3.5,
+      "pass": true
+    },
+    "C413_to_U401_CSP_CSN": {
+      "csn_pad_dist_mm": 5.168,
+      "csp_pad_dist_mm": 3.565,
+      "max_dist_mm": 5.168,
+      "limit_mm": 3.5,
+      "pass": false
+    },
+    "U501_VIN_cap": {
+      "cap_des": "C505",
+      "pad_to_pin_mm": 1.849,
+      "center_to_pin_mm": 2.474,
+      "limit_mm": 3.5,
+      "pass": true
+    },
+    "C513_to_U501_CSP_CSN": {
+      "csn_pad_dist_mm": 5.757,
+      "csp_pad_dist_mm": 2.824,
+      "max_dist_mm": 5.757,
+      "limit_mm": 3.5,
+      "pass": false
+    },
+    "U601_VIN_cap": {
+      "cap_des": "C605",
+      "pad_to_pin_mm": 1.849,
+      "center_to_pin_mm": 2.474,
+      "limit_mm": 3.5,
+      "pass": true
+    },
+    "C613_to_U601_CSP_CSN": {
+      "csn_pad_dist_mm": 5.757,
+      "csp_pad_dist_mm": 2.824,
+      "max_dist_mm": 5.757,
+      "limit_mm": 3.5,
+      "pass": false
+    },
+    "U701_VIN_cap": {
+      "cap_des": "C701",
+      "pad_to_pin_mm": 2.291,
+      "center_to_pin_mm": 3.808,
+      "limit_mm": 3.5,
+      "pass": true
+    }
+  },
+  "emi_isolation": {
+    "collar_radius_from_ic_center_mm": 2.2,
+    "min_required_spacing_mm": 1.2,
+    "same_layer_min_gap_mm": 0.105,
+    "same_layer_violations_count": 20,
+    "same_layer_violations_sample": [
+      {
+        "analog_net": "A2_VBUS_SENSE",
+        "noisy_net": "A2_BST",
+        "layer": "L4_OUT",
+        "gap_mm": 0.105,
+        "at_mm": [
+          41.14,
+          12.88
+        ]
+      },
+      {
+        "analog_net": "A1_VBUS_SENSE",
+        "noisy_net": "A1_BST",
+        "layer": "L4_OUT",
+        "gap_mm": 0.139,
+        "at_mm": [
+          41.02,
+          29.8
+        ]
+      },
+      {
+        "analog_net": "A1_NTC",
+        "noisy_net": "A1_SW",
+        "layer": "L3_PWR",
+        "gap_mm": 0.204,
+        "at_mm": [
+          49.98,
+          32.92
+        ]
+      },
+      {
+        "analog_net": "A1_VBUS_SENSE",
+        "noisy_net": "A1_LG",
+        "layer": "L4_OUT",
+        "gap_mm": 0.211,
+        "at_mm": [
+          41.02,
+          30.46
+        ]
+      },
+      {
+        "analog_net": "A2_NTC",
+        "noisy_net": "A2_BST",
+        "layer": "L3_PWR",
+        "gap_mm": 0.213,
+        "at_mm": [
+          41.08,
+          7.42
+        ]
+      },
+      {
+        "analog_net": "A2_VBUS_SENSE",
+        "noisy_net": "A2_LG",
+        "layer": "L4_OUT",
+        "gap_mm": 0.287,
+        "at_mm": [
+          41.1,
+          13.08
+        ]
+      },
+      {
+        "analog_net": "A2_VBUS_SENSE",
+        "noisy_net": "A2_SW",
+        "layer": "L4_OUT",
+        "gap_mm": 0.29,
+        "at_mm": [
+          42.21,
+          11.88
+        ]
+      },
+      {
+        "analog_net": "C3_NTC",
+        "noisy_net": "C3_SW",
+        "layer": "L1_TOP",
+        "gap_mm": 0.55,
+        "at_mm": [
+          54.75,
+          54.58
+        ]
+      },
+      {
+        "analog_net": "C2_NTC",
+        "noisy_net": "C2_SW",
+        "layer": "L1_TOP",
+        "gap_mm": 0.619,
+        "at_mm": [
+          54.75,
+          67.61
+        ]
+      },
+      {
+        "analog_net": "C1_NTC",
+        "noisy_net": "C1_SW",
+        "layer": "L1_TOP",
+        "gap_mm": 0.624,
+        "at_mm": [
+          54.75,
+          80.7
+        ]
+      },
+      {
+        "analog_net": "A1_CSNA",
+        "noisy_net": "A1_BST",
+        "layer": "L3_PWR",
+        "gap_mm": 0.832,
+        "at_mm": [
+          42.2,
+          25.16
+        ]
+      },
+      {
+        "analog_net": "C1_NTC",
+        "noisy_net": "C2_SW",
+        "layer": "L1_TOP",
+        "gap_mm": 0.983,
+        "at_mm": [
+          50.5,
+          80.59
+        ]
+      },
+      {
+        "analog_net": "C2_NTC",
+        "noisy_net": "C3_SW",
+        "layer": "L1_TOP",
+        "gap_mm": 0.989,
+        "at_mm": [
+          50.5,
+          67.5
+        ]
+      },
+      {
+        "analog_net": "A2_VBUS_SENSE",
+        "noisy_net": "A2_BST",
+        "layer": "L1_TOP",
+        "gap_mm": 1.015,
+        "at_mm": [
+          42.61,
+          9.02
+        ]
+      },
+      {
+        "analog_net": "C3_VBUS_SENSE",
+        "noisy_net": "C3_HG",
+        "layer": "L1_TOP",
+        "gap_mm": 1.042,
+        "at_mm": [
+          40.96,
+          62.34
+        ]
+      }
+    ],
+    "l3_l4_min_proj_gap_mm": 0.0,
+    "l3_l4_crossings_or_overlaps": 2,
+    "l3_l4_violations_count": 9,
+    "l3_l4_violations_sample": [
+      {
+        "analog_net": "A2_VBUS_SENSE",
+        "noisy_net": "A2_BST",
+        "layers": "L3_PWR<->L4_OUT",
+        "proj_gap_mm": 0.0,
+        "overlap": true,
+        "at_mm": [
+          41.58,
+          9.31
+        ]
+      },
+      {
+        "analog_net": "A1_NTC",
+        "noisy_net": "A1_SW",
+        "layers": "L3_PWR<->L4_OUT",
+        "proj_gap_mm": 0.0,
+        "overlap": true,
+        "at_mm": [
+          49.98,
+          32.75
+        ]
+      },
+      {
+        "analog_net": "A2_VBUS_SENSE",
+        "noisy_net": "A2_BST",
+        "layers": "L4_OUT<->L3_PWR",
+        "proj_gap_mm": 0.105,
+        "overlap": false,
+        "at_mm": [
+          41.14,
+          12.88
+        ]
+      },
+      {
+        "analog_net": "A1_VBUS_SENSE",
+        "noisy_net": "A1_BST",
+        "layers": "L4_OUT<->L3_PWR",
+        "proj_gap_mm": 0.139,
+        "overlap": false,
+        "at_mm": [
+          41.02,
+          29.8
+        ]
+      },
+      {
+        "analog_net": "A1_VBUS_SENSE",
+        "noisy_net": "A1_LG",
+        "layers": "L4_OUT<->L3_PWR",
+        "proj_gap_mm": 0.211,
+        "overlap": false,
+        "at_mm": [
+          41.02,
+          30.46
+        ]
+      },
+      {
+        "analog_net": "A2_NTC",
+        "noisy_net": "A2_BST",
+        "layers": "L3_PWR<->L4_OUT",
+        "proj_gap_mm": 0.213,
+        "overlap": false,
+        "at_mm": [
+          41.08,
+          7.42
+        ]
+      },
+      {
+        "analog_net": "A2_VBUS_SENSE",
+        "noisy_net": "A2_LG",
+        "layers": "L4_OUT<->L3_PWR",
+        "proj_gap_mm": 0.287,
+        "overlap": false,
+        "at_mm": [
+          41.1,
+          13.08
+        ]
+      },
+      {
+        "analog_net": "A2_VBUS_SENSE",
+        "noisy_net": "A2_SW",
+        "layers": "L4_OUT<->L3_PWR",
+        "proj_gap_mm": 0.29,
+        "overlap": false,
+        "at_mm": [
+          42.21,
+          11.88
+        ]
+      },
+      {
+        "analog_net": "A1_CSNA",
+        "noisy_net": "A1_BST",
+        "layers": "L3_PWR<->L4_OUT",
+        "proj_gap_mm": 0.832,
+        "overlap": false,
+        "at_mm": [
+          42.2,
+          25.16
+        ]
+      }
+    ],
+    "pass": false
+  },
+  "inductor_keepout": {
+    "L101": {
+      "body_bbox_mm": [
+        53.99,
+        81.23,
+        64.91,
+        93.17
+      ],
+      "forbidden_track_length_mm": 0.0,
+      "violations": [],
+      "pass": true
+    },
+    "L201": {
+      "body_bbox_mm": [
+        53.99,
+        68.13,
+        64.91,
+        80.07
+      ],
+      "forbidden_track_length_mm": 0.0,
+      "violations": [],
+      "pass": true
+    },
+    "L301": {
+      "body_bbox_mm": [
+        53.99,
+        55.03,
+        64.91,
+        66.97
+      ],
+      "forbidden_track_length_mm": 0.0,
+      "violations": [],
+      "pass": true
+    },
+    "L401": {
+      "body_bbox_mm": [
+        53.99,
+        41.93,
+        64.91,
+        53.87
+      ],
+      "forbidden_track_length_mm": 0.0,
+      "violations": [],
+      "pass": true
+    },
+    "L501": {
+      "body_bbox_mm": [
+        53.51,
+        26.2,
+        68.79,
+        39.0
+      ],
+      "forbidden_track_length_mm": 0.0,
+      "violations": [],
+      "pass": true
+    },
+    "L601": {
+      "body_bbox_mm": [
+        53.51,
+        9.2,
+        68.79,
+        22.0
+      ],
+      "forbidden_track_length_mm": 0.0,
+      "violations": [],
+      "pass": true
+    },
+    "L701": {
+      "body_bbox_mm": [
+        9.85,
+        7.8,
+        17.55,
+        14.2
+      ],
+      "forbidden_track_length_mm": 0.0,
+      "violations": [],
+      "pass": true
+    }
+  },
+  "aux_fb": {
+    "layers": [
+      "L1_TOP"
+    ],
+    "all_l1_top": true,
+    "length_mm": 5.699,
+    "max_length_mm": 5.5,
+    "via_count": 0,
+    "pass": false
+  }
+}

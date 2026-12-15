@@ -1,0 +1,193 @@
+{
+  "success": true,
+  "result": [
+    {
+      "query": "XT60PW-M.G.Y",
+      "matches": []
+    },
+    {
+      "query": "XT60PB-M.G.Y",
+      "matches": [
+        {
+          "uuid": "c5a10216dca94c4782870e0bdbdb4f82",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [
+            "工控电气",
+            "电源连接器/插接器"
+          ],
+          "ordinal": 0,
+          "name": "XT60PB-M.G.Y",
+          "symbolName": "XT60PB-M.G.Y",
+          "symbolUuid": "b58e5558ea934b5082b1aedf21de572b",
+          "footprintName": "CONN-TH_XT60PB-M",
+          "footprintUuid": "0a4cf39362e34451be420e432310fcaf",
+          "model3DName": "CONN-TH_XT60PB-M",
+          "model3DUuid": "c4c5e22dc09643cc9d2346cb05dc9304",
+          "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20240318/DF6D3E7CD1959CF9BA26ADAFFE74A496.jpg",
+          "description": "",
+          "manufacturer": "AMASS(艾迈斯)",
+          "manufacturerId": "XT60PB-M.G.Y",
+          "supplier": "LCSC",
+          "supplierId": "C19268037",
+          "otherProperty": {
+            "LCSC Part Name": "AMASS(艾迈斯)插头锂电池电调航模 板立式注塑型 2PIN 接头20A双芯PCB直插金 黄 公头XT60PB-M.G.Y",
+            "Supplier Part": "C19268037",
+            "Manufacturer": "AMASS(艾迈斯)",
+            "Manufacturer Part": "XT60PB-M.G.Y",
+            "Supplier Footprint": "-",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/XT60PB-M.G.Y/20526048.html",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "b58e5558ea934b5082b1aedf21de572b",
+            "Designator": "U?",
+            "Footprint": "0a4cf39362e34451be420e432310fcaf",
+            "3D Model": "c4c5e22dc09643cc9d2346cb05dc9304",
+            "3D Model Title": "CONN-TH_XT60PB-M",
+            "3D Model Transform": "629.92,318.897,0,0,0,0,0,0,-157.48",
+            "Name": "={Manufacturer Part}",
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "query": "XT60H-M.G.Y",
+      "matches": []
+    },
+    {
+      "query": "XT60PW-M",
+      "matches": [
+        {
+          "uuid": "4f157162dfd948088abecf15d05d4f0c",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [
+            "工控电气",
+            "电源连接器/插接器"
+          ],
+          "ordinal": 0,
+          "name": "XT60PW-M",
+          "symbolName": "XT60PW-M",
+          "symbolUuid": "db8933282a7642259939791a9514adbe",
+          "footprintName": "CONN-TH_XT60PW-M",
+          "footprintUuid": "d5cbeaf3efa843628f4cfee981b06987",
+          "model3DName": "CONN-TH_XT60PW-M",
+          "model3DUuid": "37912d55e50045169535334d164bae93",
+          "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20231116/86158C10A1F4C66744BF785ED380125F.jpg",
+          "description": "模型锂电连接器",
+          "manufacturer": "AMASS(艾迈斯)",
+          "manufacturerId": "XT60PW-M",
+          "supplier": "LCSC",
+          "supplierId": "C98732",
+          "otherProperty": {
+            "LCSC Part Name": "AMASS(艾迈斯)航模插头xt60连接器150公母对接pw锂电池公头 接PCB板卧式 黄色 公头XT60PW-M.G.Y",
+            "Supplier Part": "C98732",
+            "Manufacturer": "AMASS(艾迈斯)",
+            "Manufacturer Part": "XT60PW-M",
+            "Supplier Footprint": "-",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/XT60PW-M/99942.html",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "db8933282a7642259939791a9514adbe",
+            "Designator": "CN?",
+            "Footprint": "d5cbeaf3efa843628f4cfee981b06987",
+            "3D Model": "37912d55e50045169535334d164bae93",
+            "3D Model Title": "CONN-TH_XT60PW-M",
+            "3D Model Transform": "712.597,610.235,0,0,0,0,-161.417,0,-118.11",
+            "colour": "黄色",
+            "Connector type": "卧式插头",
+            "interface form": "公头",
+            "Name": "={Manufacturer Part}",
+            "Description": "模型锂电连接器"
+          }
+        },
+        {
+          "uuid": "234705db45cc4e93b74850521d2da4c2",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [],
+          "ordinal": 1,
+          "name": "XT60PW-M30.G.Y",
+          "symbolName": "XT60PW-M30.G.Y",
+          "symbolUuid": "8e466016e12c4775a856f84c28a2398c",
+          "footprintName": "CONN-TH_XT60PW-M",
+          "footprintUuid": "d5cbeaf3efa843628f4cfee981b06987",
+          "model3DName": "CONN-TH_XT60PW-M",
+          "model3DUuid": "37912d55e50045169535334d164bae93",
+          "description": "",
+          "manufacturer": "",
+          "manufacturerId": "XT60PW-M30.G.Y",
+          "supplier": "LCSC",
+          "supplierId": "C7204007",
+          "otherProperty": {
+            "LCSC Part Name": "XT60PW-M30.G.Y",
+            "Supplier Part": "C7204007",
+            "Manufacturer": "",
+            "Manufacturer Part": "XT60PW-M30.G.Y",
+            "Supplier Footprint": "插件",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "8e466016e12c4775a856f84c28a2398c",
+            "Designator": "U?",
+            "Footprint": "d5cbeaf3efa843628f4cfee981b06987",
+            "3D Model": "37912d55e50045169535334d164bae93",
+            "3D Model Title": "CONN-TH_XT60PW-M",
+            "3D Model Transform": "712.597,610.235,0,0,0,0,-161.417,0,-118.11",
+            "Name": "={Manufacturer Part}",
+            "Description": ""
+          }
+        },
+        {
+          "uuid": "eb996df6101f424c921e52d8f0f2d34e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [
+            "连接器",
+            "硬盘连接器(SAS/SATA/M.2)"
+          ],
+          "ordinal": 2,
+          "name": "HYCW40A-05NGFF-320B",
+          "symbolName": "HYCW40A-05NGFF-320B",
+          "symbolUuid": "d20369fd0c1b4a0a850031cb0d9b18b0",
+          "footprintName": "CONN-SMD_HYCW40A-05NGFF-320B-1",
+          "footprintUuid": "db6d0178f93f45c88f39a01a8c646adc",
+          "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20241028/D32B13494CB46CEAF5304693068D20E3.jpg",
+          "description": "NGFF M.2 A KEY 3.2H 0.5PH",
+          "manufacturer": "HOAUC(华宇创)",
+          "manufacturerId": "HYCW40A-05NGFF-320B",
+          "supplier": "LCSC",
+          "supplierId": "C41430828",
+          "otherProperty": {
+            "LCSC Part Name": "NGFF M.2 A KEY 3.2H 0.5PH",
+            "Supplier Part": "C41430828",
+            "Manufacturer": "HOAUC(华宇创)",
+            "Manufacturer Part": "HYCW40A-05NGFF-320B",
+            "Supplier Footprint": "SMD",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/HYCW40A-05NGFF-320B/43287902.html",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "d20369fd0c1b4a0a850031cb0d9b18b0",
+            "Designator": "U?",
+            "Footprint": "db6d0178f93f45c88f39a01a8c646adc",
+            "Interface Form": "M.2-A Key",
+            "Connector Type": "母",
+            "Number of Pins": "67P",
+            "Mounting Type": "卧贴",
+            "Height Above Board": "3mm",
+            "Supplementary Features": "带柱",
+            "Operating Temperature": "-",
+            "Name": "={Manufacturer Part}",
+            "Description": "NGFF M.2 A KEY 3.2H 0.5PH"
+          }
+        }
+      ]
+    }
+  ],
+  "windowId": "f362189c-f45f-443c-bb9a-7a5e52642977"
+}

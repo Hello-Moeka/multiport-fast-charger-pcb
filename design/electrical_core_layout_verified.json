@@ -1,0 +1,172 @@
+{
+  "parts": 231,
+  "top_parts": 107,
+  "bottom_parts": 124,
+  "pad_entries": 885,
+  "schematic_pcb_nets_match": true,
+  "six_front_ntcs": true,
+  "provisional_outline_mm": [
+    98,
+    100
+  ],
+  "ports": [
+    {
+      "designator": "J101",
+      "center_mm": [
+        7.500000239999999,
+        5.00000016
+      ],
+      "assumed_plug_xy_mm": [
+        12,
+        8
+      ],
+      "nearest_tall_parts_mm": [
+        [
+          2.0,
+          "C101"
+        ],
+        [
+          2.0,
+          "C102"
+        ],
+        [
+          4.325,
+          "J201"
+        ]
+      ]
+    },
+    {
+      "designator": "J201",
+      "center_mm": [
+        22.50000072,
+        5.00000016
+      ],
+      "assumed_plug_xy_mm": [
+        12,
+        8
+      ],
+      "nearest_tall_parts_mm": [
+        [
+          2.0,
+          "C102"
+        ],
+        [
+          4.325,
+          "J101"
+        ],
+        [
+          4.325,
+          "J301"
+        ]
+      ]
+    },
+    {
+      "designator": "J301",
+      "center_mm": [
+        37.5000012,
+        5.00000016
+      ],
+      "assumed_plug_xy_mm": [
+        12,
+        8
+      ],
+      "nearest_tall_parts_mm": [
+        [
+          2.0,
+          "C201"
+        ],
+        [
+          2.022,
+          "C202"
+        ],
+        [
+          4.325,
+          "J201"
+        ]
+      ]
+    },
+    {
+      "designator": "J401",
+      "center_mm": [
+        52.49999913999999,
+        5.00000016
+      ],
+      "assumed_plug_xy_mm": [
+        12,
+        8
+      ],
+      "nearest_tall_parts_mm": [
+        [
+          2.0,
+          "C202"
+        ],
+        [
+          3.45,
+          "J501"
+        ],
+        [
+          3.774,
+          "C201"
+        ]
+      ]
+    },
+    {
+      "designator": "J501",
+      "center_mm": [
+        68.99999916,
+        5.00000016
+      ],
+      "assumed_plug_xy_mm": [
+        18,
+        10
+      ],
+      "nearest_tall_parts_mm": [
+        [
+          1.0,
+          "C501"
+        ],
+        [
+          2.825,
+          "J401"
+        ],
+        [
+          3.95,
+          "J601"
+        ]
+      ]
+    },
+    {
+      "designator": "J601",
+      "center_mm": [
+        88.9999998,
+        5.00000016
+      ],
+      "assumed_plug_xy_mm": [
+        18,
+        10
+      ],
+      "nearest_tall_parts_mm": [
+        [
+          3.95,
+          "J501"
+        ],
+        [
+          4.512,
+          "C501"
+        ],
+        [
+          11.4,
+          "L501"
+        ]
+      ]
+    }
+  ],
+  "failures": [],
+  "status": "electrical_core_placement_unrouted",
+  "limitations": [
+    "No final ERC/electrical DRC or thermal signoff",
+    "Cable boot XY envelopes are provisional; actual cable samples and enclosure CAD needed",
+    "Vertical C and A ports differ in height; rear capacitor roof cannot be used as a flush port panel",
+    "Default firmware external NTC curve and OTP behavior need confirmation"
+  ]
+}

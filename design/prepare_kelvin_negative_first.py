@@ -1,0 +1,7 @@
+from pathlib import Path
+p=Path('design');s=(p/'build_apply_kelvin_first_routes.py').read_text(encoding='utf-8')
+s=s.replace('six_kelvin_routes_proposal.json','kelvin_remaining_routes_proposal.json').replace('assert len(rows)==6','assert len(rows)==2').replace('copper_six_output_gates_connected.json','copper_kelvin_first_cleaned.json')
+s=s.replace("if o['net']==item['net'] or not any(l in o['layers'] for l in item['layers']):continue", "if o['net']==item['net'] or not any(l in o['layers'] for l in item['layers']) or (o['des']=='fill' and o['net'] in ('GND',item['net'].split('_')[0]+'_SW')):continue")
+s=s.replace("cuts=[n['shape'].buffer(.275,quad_segs=4).difference(n['pad']['shape'].buffer(.01)) for n in new if old['layers'][0] in n['layers'] and old['net']==n['net'] and n['shape'].distance(old['shape'])<.275]", "cuts=[n['shape'].buffer(.275,quad_segs=4).difference(n['pad']['shape'].buffer(.01)) if old['net']==n['net'] else n['shape'].buffer(.275,quad_segs=4) for n in new if old['layers'][0] in n['layers'] and old['net'] in (n['net'],'GND',n['net'].split('_')[0]+'_SW') and n['shape'].distance(old['shape'])<.275]")
+for a,b in [('kelvin_first_fill_repairs.json','kelvin_c12_negative_fill_repairs.json'),('kelvin_first_routes_applied_plan.json','kelvin_c12_negative_applied_plan.json'),('apply_kelvin_first_routes.js','apply_kelvin_c12_negative.js')]:s=s.replace(a,b)
+(p/'build_apply_kelvin_c12_negative.py').write_text(s,encoding='utf-8')

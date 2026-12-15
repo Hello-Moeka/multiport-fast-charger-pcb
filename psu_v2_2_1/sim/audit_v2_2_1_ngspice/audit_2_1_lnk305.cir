@@ -1,0 +1,15 @@
+* Independent Audit 2.1 (v2.1): LNK305DN Buck Startup -> VCC_PRI_15V (15.0V)
+.options reltol=1e-3 abstol=1e-8 vntol=1e-4 method=gear
+* LNK305DN 内部 5.8V BP 旁路电容充电与 66kHz 降压等效能量源 (I_out_max=175mA, Vo_reg=15.0V)
+B_bp 0 bp I = (v(bp) < 5.8) ? 2.0m : 0
+C_bp bp 0 1.000000e-07 IC=0
+B_buck 0 vcc I = (v(bp) > 4.9) ? (0.175 * max(0.0, min(1.0, (15.15 - v(vcc)) / 0.30))) : 0
+C_vcc vcc 0 1.203000e-04 IC=0
+R_otp1 vcc 0 101600.0
+R_otp2 vcc 0 101600.0
+R_rel_div vcc 0 90000.0
+B_u301 vcc 0 I = (v(vcc) < 10.7) ? (200u * min(1, v(vcc)/5)) : 5.0m
+B_u201 vcc 0 I = (v(vcc) < 11.5) ? (75u * min(1, v(vcc)/5)) : 4.5m
+B_k101 vcc 0 I = (time > 0.25 && v(vcc) > 11.0) ? 34m : 0
+.tran 500u 0.5 UIC
+.end

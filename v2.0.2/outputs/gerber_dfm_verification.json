@@ -1,0 +1,74 @@
+{
+  "gerber_files_count": 19,
+  "missing_required_files": [],
+  "via_count_drl": 1314,
+  "pth_count_drl": 1370,
+  "npth_count_drl": 8,
+  "min_drill_mm": 0.2,
+  "min_trace_by_layer_mm": {
+    "Gerber_TopLayer.GTL": 0.1039,
+    "Gerber_InnerLayer1.G1": 0.2032,
+    "Gerber_InnerLayer2.G2": 0.1039,
+    "Gerber_InnerLayer3.G3": 0.1039,
+    "Gerber_InnerLayer4.G4": 0.2032,
+    "Gerber_BottomLayer.GBL": 0.112
+  },
+  "min_trace_mm": 0.1039,
+  "min_trace_mil": 4.091,
+  "standalone_via_openings_gts": 0,
+  "standalone_via_openings_gbs": 0,
+  "solder_mask_bridge_lt_010_gts_count": 0,
+  "solder_mask_bridge_lt_010_gts": [],
+  "solder_mask_bridge_lt_010_gbs_count": 0,
+  "gbs_drill_to_mask_lt_035_count": 0,
+  "gbs_drill_to_mask_lt_035": [],
+  "gts_diff_net_lt_035_count": 0,
+  "gts_diff_net_lt_035": [],
+  "gts_hr_same_net_lt_035_count": 0,
+  "gts_hr_same_net_lt_035": [],
+  "gts_tht_same_net_lt_035_count": 0,
+  "gts_tht_same_net_lt_035": [],
+  "gts_passive_vip_lt_035_count": 553,
+  "L101_L401_gtl_pads_count": 8,
+  "L101_L401_gtl_pads_sample": [
+    [
+      54.85,
+      47.9,
+      3.8,
+      4.6
+    ],
+    [
+      54.85,
+      61.0,
+      3.8,
+      4.6
+    ],
+    [
+      54.85,
+      74.1,
+      3.8,
+      4.6
+    ],
+    [
+      54.85,
+      87.2,
+      3.8,
+      4.6
+    ]
+  ],
+  "Q101_Q602_drain_gtl_pads_count": 12,
+  "Q101_Q602_drain_sg_gaps_mm": [
+    1.115,
+    1.115,
+    1.115,
+    1.115,
+    1.115,
+    1.115,
+    1.115,
+    1.115,
+    1.115,
+    1.115,
+    1.115,
+    1.115
+  ]
+}

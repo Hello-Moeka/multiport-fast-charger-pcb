@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "result": {
+    "created": [
+      {
+        "id": "55dd95b8f2319126",
+        "net": "C1_COMP_RC"
+      },
+      {
+        "id": "f3c702ef5e9580cd",
+        "net": "C2_COMP_RC"
+      },
+      {
+        "id": "f4bcc139c3eee9ad",
+        "net": "C3_COMP_RC"
+      },
+      {
+        "id": "b90294eb91fba558",
+        "net": "C4_COMP_RC"
+      },
+      {
+        "id": "52635734ac091324",
+        "net": "MAIN_BLEED_MID"
+      }
+    ]
+  },
+  "windowId": "54fa4a25-77b5-4dc1-bc24-1b4595e8a5a9"
+}

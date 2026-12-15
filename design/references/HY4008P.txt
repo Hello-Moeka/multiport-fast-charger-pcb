@@ -1,0 +1,1446 @@
+PM: TO-3PM-3S
+ 
+ 
+ 
+ 
+  
+ 
+ 
+      
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+HY4008P/M/B/PS/PM
+N-Channel Enhancement Mode MOSFET
+PM
+PS
+B
+M
+HY4008
+Pin Description
+Ordering and Marking Information
+A
+P
+1
+YYXXXJWW G
+HY4008
+YYXXXJWW G
+HY4008
+YYXXXJWW G
+HY4008
+YYXXXJWW G
+HY4008
+YYXXXJWW G
+F
+•
+•
+•
+•
+2.9
+eatures
+80V/200A
+RDS(ON)=
+m(typ.) @ VGS=10V
+Reliable and Rugged
+Lead Free and GreenDevicesAvailable
+(RoHS Compliant)
+100% avalanche tested
+pplications
+
+Power Management for Inverter Systems.
+
+Switching application
+    G : Lead Free Device
+ Date Code
+Package Code
+Assembly Material
+YYXXX WW
+B: TO-263-2L
+M : TO-220FB-3S 
+PS: TO-3PS-3L
+P : TO-220FB-3L
+N-Channel MOSFET
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+HUAYI
+HUAYI defines 
+ation finish;which are fully compliant with RoHS. HUAYI lead
+Note: HUAYI lead -free products contain molding compounds/die attach materials and 100% matte tin plate 
+Termin
+-free products meet or exceed the lead-
+Free requirements of IPC/JEDEC J-STD-020 for MSL classification at lead-free peak reflow temperature. 
+“Green” to mean lead-free (RoHS compliant) and halogen free (Br or Cl does not exceed 
+900ppm by weight in homogeneous material and total of Br and Cl does not exceed 1500ppm by weight).
+reserves the right to make changes, corrections, enhancements, modifications, and improvements to
+this pr-oduct and/or to this document at any time without notice. 
+www.hymexa.com
+V1.0
+-3S
+TO-263-2L
+TO-220FB-3S
+TO-220FB-3L
+TO-3PM
+TO-3PS-3L
+TO-3PS-3L
+TO-220MF-3L
+TO-220MF-3L
+G D S
+G DS
+G D S
+G D S
+G D S
+G D S
+2.9
+1496***
+790**
+80
+HY4008
+2
+ 
+ 
+ 
+ 
+  
+ 
+Absolute Maximum Ratings
+Symbol 
+Parameter 
+Rating 
+Unit 
+Common Ratings (TC=25°C Unless Otherwise Noted) 
+VDSS 
+Drain-Source Voltage 
+80 
+VGSS 
+Gate-Source Voltage 
+±25 
+V 
+TJ 
+Maximum Junction Temperature 
+175 
+°C 
+TSTG 
+Storage Temperature Range 
+-55 to 175 
+°C 
+IS 
+Diode Continuous Forward Current  
+TC=25°C 
+200 
+A 
+Mounted on Large Heat Sink 
+IDM 
+ 
+TC=25°C 
+ 
+A 
+TC=25°C 
+200 
+ID 
+Continuous Drain Current 
+TC=100°C 
+144 
+A 
+TC=25°C 
+345 
+PD 
+Maximum Power Dissipation 
+TC=100°C 
+173 
+W 
+RJC 
+Thermal Resistance-Junction to Case 
+0.43 
+RJA 
+Thermal Resistance-Junction to Ambient 
+62.5 
+°C/W 
+Avalanche Ratings 
+EAS 
+Avalanche Energy, Single Pulsed 
+L=0.5mH 
+ 
+mJ 
+Note：
+ 
+ 
+Electrical Characteristics   (TC = 25C Unless Otherwise Noted)
+ 
+Symbol 
+Parameter 
+Test Conditions 
+Min. 
+Typ. 
+Max. 
+Unit 
+Static Characteristics 
+BVDSS 
+Drain-Source Breakdown Voltage 
+VGS=0V, IDS=250A 
+ 
+- 
+- 
+V 
+VDS=80V, VGS=0V 
+- 
+- 
+1 
+IDSS 
+Zero Gate Voltage Drain Current 
+ 
+TJ=85°C 
+- 
+- 
+10 
+A 
+VGS(th) 
+Gate Threshold Voltage 
+VDS=VGS, IDS=250A 
+2.0 
+3.0 
+4.0 
+V 
+IGSS 
+Gate Leakage Current 
+VGS=±25V, VDS=0V 
+- 
+- 
+±100 
+nA 
+RDS(ON) Drain-Source On-state Resistance VGS=10V, IDS=100A 
+- 
+ 
+3.5 
+m 
+Diode Characteristics 
+VSD 
+Diode Forward Voltage 
+ISD=100A, VGS=0V 
+- 
+0.8 
+1.2 
+V 
+trr 
+Reverse Recovery Time 
+- 
+30 
+- 
+ns 
+Qrr 
+Reverse Recovery Charge 
+ISD=100A, dlSD/dt=100A/s 
+- 
+52 
+- 
+nC 
+ 
+Note：
+**  Drain current is limited by junction temperature
+*** VD=64V
+*    Repetitive rating ; pulse width limiited by junction temperature 
+Pulsed Drain Current *
+*
+*
+HY4008P/M/B/PS/PM
+www.hymexa.com
+V1.0
+-
+18
+3
+ 
+ 
+ 
+ 
+  
+ 
+Electrical Characteristics (Cont.)  (TC = 25C Unless Otherwise Noted)
+ 
+Symbol 
+Parameter 
+Test Conditions 
+Min. 
+Typ. 
+Max. 
+Unit 
+Dynamic Characteristics 
+RG 
+Gate Resistance 
+VGS=0V,VDS=0V,F=1MHz 
+- 
+3.2 
+- 
+ 
+Ciss 
+Input Capacitance 
+- 
+8154 
+- 
+Coss 
+Output Capacitance 
+- 
+1029 
+- 
+Crss 
+Reverse Transfer Capacitance 
+VGS=0V, 
+VDS=25V, 
+Frequency=1.0MHz 
+- 
+650 
+- 
+pF 
+td(ON) 
+Turn-on Delay Time 
+- 
+28 
+- 
+Tr 
+Turn-on Rise Time 
+- 
+ 
+ 
+td(OFF) 
+Turn-off Delay Time 
+- 
+42 
+- 
+Tf 
+Turn-off Fall Time 
+VDD=40V, RG=6 , 
+I DS =100A, VGS=10V, 
+ 
+ 
+- 
+54 
+- 
+ns 
+Gate Charge Characteristics 
+Qg 
+Total Gate Charge 
+- 
+197
+ 
+ 
+Qgs 
+Gate-Source Charge 
+- 
+31 
+- 
+Qgd 
+Gate-Drain Charge 
+VDS=64V, VGS=10V, 
+IDS=100A 
+- 
+75 
+- 
+nC 
+ 
+ 
+ 
+ 
+Note * : Pulse test ; pulse width 300s, duty cycle2%.
+-
+HY4008
+HY4008P/M/B/PS/PM
+www.hymexa.com
+V1.0
+4
+ 
+ 
+ 
+ 
+  
+ 
+Typical Operating Characteristics
+ 
+  
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Safe Operation Area
+ VDS - Drain - Source Voltage (V)
+ID -Drain Current (A)
+0.01
+0.1
+1
+10
+100 300
+0.1
+1
+10
+100
+1000
+10ms
+100us
+1ms
+DC
+Rds(on) Limit
+TC=25oC
+ID - Drain Current (A)
+Drain Current
+0
+20
+40
+60
+80 100 120 140 160 180 200
+0
+25
+50
+75
+100
+125
+150
+175
+200
+TC=25
+oC,VG=10V
+limited by package
+Power Dissipation
+Ptot - Power (W)
+0
+20
+40
+60
+80 100 120 140 160 180 200
+0
+50
+100
+150
+200
+250
+300
+350
+TC=25
+oC
+225
+Tc-
+Temperature (°C)
+Tc-Case Temperature (°C)
+Case
+HY4008P/M/B/PS/PM
+0.0001
+0.001
+0.01
+0.1
+1
+10
+0.0001
+0.001
+0.01
+0.1
+Thermal Transient Impedance
+Square Wave Pulse Duration (sec)
+Normalized Effective Transient
+1
+0.01
+0.02
+0.05
+0.1
+0.2
+Duty = 0.5
+Mounted on minimum pad
+RJA :  62.5
+oC/W
+Single
+www.hymexa.com
+V1.0
+200
+5
+ 
+ 
+ 
+ 
+  
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+  
+  
+ 
+ 
+  
+ 
+ 
+ 
+ 
+Typical Operating Characteristics (Cont.)
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ VDS - Drain - Source Voltage (V)
+ID -Drain Current (A)
+Output Characteristics
+Tj - Junction Temperature (°C)
+Gate Threshold Voltage
+Normalized Threshold Voltage
+VGS - Gate - Source Voltage (V)
+RDS(ON) - On - Resistance (mΩ)
+Drain-Source On Resistance
+ID -Drain Current (A)
+RDS(ON) - On - Resistance (mΩ)
+Gate-Source On Resistance
+0.0
+1.0
+2.0
+3.0
+4.0
+5.0
+6.0
+0
+40
+80
+4V
+5V
+4.5V
+VGS= 5.5,6,7,8,9,10V
+0
+50
+100
+150
+200
+250
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+1.5
+VGS=10V
+3
+4
+5
+6
+7
+8
+9
+10
+0
+2
+4
+6
+8
+10
+12
+14
+IDS=100A
+120
+160
+240
+280
+320
+HY4008P/M/B/PS/PM
+-50 -25
+0
+25
+50
+75 100 125 150 175
+0.2
+0.4
+0.6
+0.8
+1.0
+1.2
+1.4
+1.6
+IDS =250A
+www.hymexa.com
+V1.0
+ce
+40
+6
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+  
+  
+ 
+ 
+  
+ 
+ 
+ 
+ 
+  
+  
+ 
+ 
+ 
+  
+ 
+ 
+Typical Operating Characteristics (Cont.)
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+VSD - Source - Drain Voltage (V)
+Source-Drain Diode Forward
+IS - Source Current (A)
+Drain-Source On Resistan
+Normalized On Resistance
+ Tj - Junction Temperature (°C)
+Gate Charge
+QG -Gate Charge (nC)
+VGS - Gate-source Voltage (V)
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+1.2
+1.4
+0.1
+1
+10
+100
+200
+Tj=175
+oC
+Tj=25
+oC
+0
+80
+120
+160
+200
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+VDS= 64V
+ IDS= 100A
+6000
+VDS - Drain - Source Voltage (V)
+C - Capacitance (pF)
+Capacitance
+0
+8
+16
+24
+32
+40
+0
+1500
+3000
+4500
+7500
+9000
+10500
+Frequency=1MHz
+Crss
+Coss
+Ciss
+12000
+HY4008P/M/B/PS/PM
+-50 -25
+0
+25
+50
+75 100 125 150 175
+0.2
+0.4
+0.6
+0.8
+1.0
+1.2
+1.4
+1.6
+1.8
+2.0
+2.2
+2.4
+RON@Tj=25
+oC: 2.9m
+VGS = 10V 
+ IDS = 100A
+www.hymexa.com
+V1.0
+7
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+HY4008P/M/B/PS/PM
+Avalanche Test Circuit 
+Switching Time Test Circuit 
+Gate Charge Test Circuit 
+www.hymexa.com
+V1.0
+ 
+ 
+ 
+ 
+  
+ 
+ 
+HY4008P/M/B/PS/PM
+8
+'HYLFH3HU8QLW
+3DFNDJH7\SH
+8QLW
+4XDQWLW\
+72)%/
+7XEH
+
+3DFNDJH,QIRUPDWLRQ
+72)%/
+&20021',0(16,216
+6<0%2/
+PP
+0,1
+120
+0$;
+$
+
+
+
+$
+
+
+
+$
+
+
+
+E
+
+
+
+E
+
+
+
+F
+
+
+
+'
+
+
+
+'
+
+
+
+'
+
+
+
+(
+
+
+
+(
+
+
+
+H
+%6&
+H
+%6&
++
+
+
+
+/
+
+
+
+/
+
+
+
+ĭ3
+
+
+
+4
+
+
+
+www.hymexa.com
+V1.0
+HY4008P/M/B/PS/PM
+9
+'HYLFH3HU8QLW
+3DFNDJH7\SH
+8QLW
+4XDQWLW\
+72)%6
+7XEH
+
+3DFNDJH,QIRUPDWLRQ
+72)%6
+&20021',0(16,216
+6<0%2/
+PP
+0,1
+120
+0$;
+$
+
+
+
+$
+
+
+
+$
+
+
+
+E
+
+
+
+E
+
+
+
+F
+
+
+
+'
+
+
+
+'
+
+
+
+'
+
+
+
+(
+
+
+
+(
+
+
+
+H
+%6&
+H
+%6&
++
+
+
+
+/
+
+
+
+/
+
+
+
+ĭ3
+
+
+
+4
+
+
+
+www.hymexa.com
+V1.0
+ 
+ 
+ 
+ 
+  
+ 
+ 
+HY4008P/M/B/PS/PM
+10
+'HYLFH3HU8QLW
+3DFNDJH7\SH
+8QLW
+4XDQWLW\
+72/
+5HHO
+
+3DFNDJH,QIRUPDWLRQ
+72/
+&20021',0(16,216
+6<0%2/
+PP
+0,1
+120
+0$;
+$
+
+
+
+$
+
+
+
+$
+
+
+
+$
+
+
+
+E
+
+
+
+E
+
+
+
+F
+
+
+
+'
+
+
+
+'
+
+
+
+(
+
+
+
+(
+
+
+
+H
+%6&
++
+
+
+
++
+
+
+
+/
+
+
+
+/
+
+
+
+/
+%6&
+ș
+
+
+
+www.hymexa.com
+V1.0
+HY4008P/M/B/PS/PM
+11
+'HYLFH3HU8QLW
+3DFNDJH7\SH
+8QLW
+4XDQWLW\
+7236/
+7XEH
+
+3DFNDJH,QIRUPDWLRQ
+7236/
+&20021',0(16,216
+6<0%2/
+PP
+0,1
+120
+0$;
+$
+
+
+
+$
+
+
+
+$
+
+
+
+E
+
+
+
+E
+
+
+
+F
+
+
+
+'
+
+
+
+'
+
+
+
+(
+
+
+
+H
+
+%6&
+/
+
+
+
+/
+
+
+
+ĭ3
+  5()
+4
+
+
+
+www.hymexa.com
+V1.0
+HY4008P/M/B/PS/PM
+12
+'HYLFH3HU8QLW
+3DFNDJH7\SH
+8QLW
+4XDQWLW\
+72306
+7XEH
+
+3DFNDJH,QIRUPDWLRQ
+72306
+www.hymexa.com
+V1.0
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+HY4008P/M/B/PS/PM
+13
+Classification Profile
+Profile Feature
+Sn-Pb Eutectic Assembly
+Pb-Free Assembly
+Preheat & Soak
+Temperature min (Tsmin)
+Temperature max (Tsmax)
+Time (Tsmin to Tsmax) (ts)
+100 C
+150 C
+60-120 seconds
+150 C
+200 C
+60-120 seconds
+Average ramp-up rate
+(Tsmax to TP)
+3 C/second max.
+3C/second max.
+Liquidous temperature (TL)
+Time at liquidous (tL)
+183 C
+60-150 seconds
+217 C
+60-150 seconds
+Peak package body Temperature
+(Tp)*
+See Classification Temp in table 1
+See Classification Temp in table 2
+Time (tP)** within 5C of the specified
+classification temperature (Tc)
+20** seconds
+30** seconds
+Average ramp-down rate (Tp to Tsmax)
+6 C/second max.
+6 C/second max.
+Time 25C to peak temperature
+6 minutes max.
+8 minutes max.
+* Tolerance for peak profile Temperature (Tp) is defined as a supplier minimum and a user maximum.
+** Tolerance for time at peak profile temperature (tp) is defined as a supplier minimum and a user maximum.
+Classification Reflow Profiles
+www.hymexa.com
+V1.0
+14
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Table 2. Pb-free Process –
+ 
+Classification Temperatures (Tc)
+ 
+Package
+ 
+Thickness
+ 
+Volume mm3
+ 
+<350
+ 
+Volume mm3
+ 
+350-2000
+ 
+Volume mm3
+ 
+>2000
+ 
+<1.6 mm
+ 
+260
+ 
+C
+ 
+260
+ 
+C
+ 
+260
+ 
+C
+ 
+1.6 mm – 2.5 mm
+ 
+260
+ 
+C
+ 
+250
+ 
+C
+ 
+245
+ 
+C
+ 
+2.5 mm
+ 
+250
+ 
+C
+ 
+245
+ 
+C
+ 
+245
+ 
+C
+ 
+ 
+Table 1. SnPb Eutectic Process –
+ 
+Classification Temperatures (Tc)
+ 
+Package
+ 
+Thickness
+ 
+Volume mm3
+ 
+<350
+ 
+Volume mm3
+ 
+≥350
+ 
+<2.5 mm
+ 
+235
+ 
+C
+ 
+220 C
+ 
+2.5 mm
+ 
+220 C
+ 
+220
+ 
+C
+ 
+ 
+Reliability
+ 
+Test
+ 
+Program
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+HY4008P/M/B/PS/PM
+96 Hrs, 100
+55
+168 Hrs/500 Hrs/1000 Hrs, Bias @ 125
+HTRB
+Test item
+Method
+Description
+SOLDERABILITY
+JESD-22, B102
+5 Sec, 245C
+JESD-22, A108
+C
+PCT
+JESD-22, A102
+RH, 2atm, 121C
+TCT
+JESD-22, A104
+500 Cycles, -
+C~150C
+&XVWRPHU6HUYLFH
+:RUOGZLGH6DOHVDQG6HUYLFHVDOHV#K\PH[DFRP
+7HFKQLFDO6XSSRUW7HFKQRORJ\#K\PH[DFRP
+;L
+DQ+XD\L0LFURHOHFWURQLFV&R/WG
+1R6KDQJML5RDG(FRQRPLFDQG7HFKQRORJLFDO'HYHORSPHQW=RQH;L
+DQ&KLQD
+7(/
+)$;
+(PDLOVDOHV#K\PH[DFRP
+:HEQHWZZZK\PH[DFRP
+www.hymexa.com
+V1.0

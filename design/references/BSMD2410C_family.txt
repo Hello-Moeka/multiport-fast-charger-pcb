@@ -1,0 +1,432 @@
+BHFUSE
+佰宏保险丝
+BSMD2410CT Time-Lag SERIES FUSE
+Specifications are subject to change without notice
+Surface Mount Device
+1 / 5
+Revision 2025
+TEL：86-755-85259917
+E-MAIL：sales@bhfuse.com
+www.bhfuse.com
+Description
+BSMD2410CT series are the TIME-LAG fuses set the
+industry standard for performance，reliability and quality.
+Provide board level primary and secondary circuit
+protection in a wide variety of applications. With excellent
+inrush current withstanding capability，excellent reliability
+for thermal and mechanic shock，also have a high reliability
+and stable solder ability，end caps are available in
+gold/silver/nickel plated.
+Features
+
+Time-Lag
+
+RoHS compliant
+
+Conflict free metals
+
+Small size （0.24*0.10 inch/ 6.1*2.5mm）
+
+Wide range of current rating available
+
+Wide operating temperature range
+
+Low temperature de-rating
+Applications
+Agency Approvals
+AGENCY
+AGENCY FILE NUMBER
+UL
+E544319
+Electrical Characteristics
+% of Ampere Rating
+Opening Time
+100%
+4 hours min.
+200%
+60 sec max.
+1000%
+10 ms min.
+
+LED lighting
+
+LCD backlight inverter
+
+PC server
+
+Wireless base station
+
+Portable Devices
+
+Cooling fan system
+
+White goods
+
+Industrial equipment
+
+Battery devices
+
+Power supply
+
+Storage system
+
+Game console
+
+Medical equipment
+
+Networking devices
+
+Telecom system
+
+Office equipment
+
+BHFUSE
+佰宏保险丝
+BSMD2410CT Time-Lag SERIES FUSE
+Specifications are subject to change without notice
+Surface Mount Device
+2 / 5
+Revision 2025
+TEL：86-755-85259917
+E-MAIL：sales@bhfuse.com
+www.bhfuse.com
+Part Number System
+B SMD 2410 C - 1200 T
+Electrical Specifications
+Part Number
+Rated
+Current
+（A）
+Rated
+Voltage
+（V）
+Interrupting
+Rating
+Typical Cold.
+Resistance
+（mΩ）
+Typical
+Melting
+I²t（A²sec）
+Marking
+BSMD2410C-0250T
+0.250
+250V
+100A@250V AC
+1450
+0.036
+250mA
+BSMD2410C-0500T
+0.500
+350
+0.063
+500mA
+BSMD2410C-0630T
+0.630
+280
+0.71
+630mA
+BSMD2410C-0750T
+0.750
+210
+1.80
+750mA
+BSMD2410C-1100T
+1.000
+170
+3.30
+1A
+BSMD2410C-1125T
+1.250
+64
+5.46
+1.25A
+BSMD2410C-1150T
+1.500
+45
+7.50
+1.5A
+BSMD2410C-1200T
+2.000
+40
+10.0
+2A
+BSMD2410C-1250T
+2.500
+25
+19.3
+2.5A
+BSMD2410C-1300T
+3.000
+17
+19.8
+3A
+BSMD2410C-1315T
+3.150
+16
+34.7
+3.15A
+BSMD2410C-1400T
+4.000
+15
+36.8
+4A
+BSMD2410C-1500T
+5.000
+10
+72.5
+5A
+BSMD2410C-1630T
+6.300
+9
+127
+6.3A
+BSMD2410C-1700T
+7.000
+7.5
+158
+7A
+BSMD2410C-1800T
+8.000
+6.9
+192
+8A
+BSMD2410C-2100T
+10.00
+4.2
+240
+10A
+BSMD2410C-2120T
+12.00
+3.9
+281
+12A
+BSMD2410C-2150T
+15.00
+3
+562
+15A
+BSMD2410C-2160T
+16.00
+2.8
+583
+16A
+BSMD2410C-2200T
+20.00
+2
+760
+20A
+BSMD2410C-2250T
+25.00
+1.8
+1187
+25A
+BSMD2410C-2300T
+30.00
+1.6
+1620
+30A
+BSMD2410C-2400T
+40.00
+1.3
+3000
+40A
+T=Time-Lag
+AMP Code：1200=2A
+C=Ceramic
+Dimensions：2410
+SMD=Surface Mounted Devices
+B=BHFUSE
+
+BHFUSE
+佰宏保险丝
+BSMD2410CT Time-Lag SERIES FUSE
+Specifications are subject to change without notice
+Surface Mount Device
+3 / 5
+Revision 2025
+TEL：86-755-85259917
+E-MAIL：sales@bhfuse.com
+www.bhfuse.com
+Dimensions
+Outline Drawing and dimensions (unit:mm)
+Material Details
+NO.
+Part Name
+Material
+1
+End Cap
+Silver plated brass
+2
+Ceramic tube
+Ceramic
+3
+Fuse element
+Alloy
+4
+Solder
+Solder wire（Sn5% Pb95%）
+Product Characteristics
+No.
+Item
+Contain
+Reference Standard
+1
+Operating Temperature
+-55°C to + 125°C
+IEC60068-2-1/2
+2
+Solderability
+T=240°C±5°C，t=5+0/-0.5s,
+Cover≥95%
+MIL-STD-202G，Method 208H
+3
+Resistance to Soldering Heat
+10 sec at 260°C
+MIL-STD-202G，Method 210F，Test Condition B
+4
+Insulating Resistance
+(after Opening)
+10,000 ohms min.
+MIL-STD-202，Method 302，Test Condition A
+5
+Thermal Shock
+5 cycles，-65°C to +125°C，
+15minutes at each extreme
+MIL-STD-202G，Method 107G，Test Condition B
+6
+Mechanical Shock
+100G‘s peak for 6ms，3cycles
+MIL-STD-202G，Method 213B，Test Condition I
+7
+Vibration
+0.03” amplitude，10-55 Hz in
+1 min. 2hrs each XYZ=6hrs
+MIL-STD-202G，Method 201A
+8
+Moisture Resistance
+10 cycles
+MIL-STD-202G，Method 106G
+9
+Salt Spray
+5% salt solution，48hrs
+MIL-STD-202G，Method 101E Test Condition B
+
+BHFUSE
+佰宏保险丝
+BSMD2410CT Time-Lag SERIES FUSE
+Specifications are subject to change without notice
+Surface Mount Device
+4 / 5
+Revision 2025
+TEL：86-755-85259917
+E-MAIL：sales@bhfuse.com
+www.bhfuse.com
+Environmental Characteristic
+Soldering Parameters
+Profile Feature
+Pb-Free
+Assembly
+Average Ramp-Up Rate
+(Ts(max)to Tp)
+5℃/sec max.
+Preheat
+-Temperature
+Min(Ts(min))
+150℃
+-Temperature
+Max(Ts(max))
+200℃
+-Time(T(smin) to
+T(smax))
+60~120 sec
+Reflow
+-Temperature(TL)
+220℃
+-Time(tL)
+60 sec
+Peak Temperature (Tp)
+260℃
+Ramp-Down Rate
+5℃/sec max.
+Time 25℃to Peak Temperature
+8 min max.
+Soldering Method
+Parameter
+Reflow
+Solder
+Solder Paste Process
+Solder Pot Temperature
+260℃max.
+Solder Dwell Time
+5 sec max.
+Hand
+Solder
+Solder Iron Temperature
+300±5℃max.
+Heating Time
+1-2 sec max.
+Temperature Derating Curve
+Average Time-Current Curve
+
+BHFUSE
+佰宏保险丝
+BSMD2410CT Time-Lag SERIES FUSE
+Specifications are subject to change without notice
+Surface Mount Device
+5 / 5
+Revision 2025
+TEL：86-755-85259917
+E-MAIL：sales@bhfuse.com
+www.bhfuse.com
+Tape And Reel Specifications (mm)
+Packing
+Part Number
+Quantity & Packaging Code
+BSMD2410CT Series
+1500 pcs/reel
+12mm tape-and-reel on a 7 inch (178mm) reel per EIA Standard 481
+Others
+1. If in use beyond the requirements of the specifications, must pass through the
+mutual confirmation !
+2. If the specification is not appropriate, must through consultation between the two
+sides and by the company to modify.
+3. It could be in conformance with another file which made by our company.
+A0
+2.70±0.10
+E
+1.70±0.10
+B0
+6.40±0.10
+F
+5.50±0.50
+K0
+2.70±0.10
+D0
+Φ1.65±0.10
+P0
+4.00±0.10
+D1
+1.50±0.25
+P1
+4.00±0.10
+W
+12.0±0.30
+P2
+2.00±0.10
+T
+0.25±0.05
+M
+Φ178.0±0.10
+W
+12.5±0.20
+T
+14.5±0.20
+A
+2.2±0.20
+B
+Φ13.0±0.20
+C
+φ21.0±0.20
+D
+Φ60.0±0.50

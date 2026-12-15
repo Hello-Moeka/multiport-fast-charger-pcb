@@ -1,0 +1,54 @@
+{
+  "success": true,
+  "result": [
+    {
+      "des": "RT101",
+      "uid": "gge153",
+      "name": "100k NTC 0805 / curve pending firmware",
+      "channel": "$4I37"
+    },
+    {
+      "des": "RT201",
+      "uid": "gge376",
+      "name": "100k NTC 0805 / curve pending firmware",
+      "channel": "$5I37"
+    },
+    {
+      "des": "RT301",
+      "uid": "gge411",
+      "name": "100k NTC 0805 / curve pending firmware",
+      "channel": "$6I37"
+    },
+    {
+      "des": "RT401",
+      "uid": "gge446",
+      "name": "100k NTC 0805 / curve pending firmware",
+      "channel": "$7I37"
+    },
+    {
+      "des": "RT501",
+      "uid": "gge456",
+      "name": "10k NTC 0805 B25/85=3435",
+      "channel": "$8I34"
+    },
+    {
+      "des": "L501",
+      "uid": "gge450",
+      "name": "22uH FCH1365-220M",
+      "channel": "$8I35"
+    },
+    {
+      "des": "RT601",
+      "uid": "gge300",
+      "name": "10k NTC 0805 B25/85=3435",
+      "channel": "$9I34"
+    },
+    {
+      "des": "L601",
+      "uid": "gge294",
+      "name": "22uH FCH1365-220M",
+      "channel": "$9I35"
+    }
+  ],
+  "windowId": "f5ee321a-4ee8-40ec-b5eb-4ea9ae11fdb7"
+}

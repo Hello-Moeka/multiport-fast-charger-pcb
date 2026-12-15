@@ -1,0 +1,16 @@
+* Current V2.2 LLC resonant tank fragment; rated_850W_380V_88kHz; Lm=133uH
+V_hb hb_sw 0 PULSE(0 380.0 0 40n 40n 5.6418182e-06 1.1363636e-05)
+L_r hb_sw res_n 22u
+L_m res_n cr_ret 133.0u
+R_ac res_n cr_ret 37.94
+C_r cr_ret 0 99n IC=190.0
+C_311 cr_ret isen_raw 1n IC=190.0
+D_304 0 isen_raw D_4148
+D_305 isen_raw isen_sense D_4148
+R_316 isen_sense 0 6.8
+R_319 isen_sense isen_pin 100
+C_312 isen_pin 0 1n
+.model D_4148 D(Is=2.52n Rs=0.568 N=1.752)
+.options method=gear reltol=0.004 trtol=7
+.tran 20n 4.5454545e-04 3.6363636e-04 uic
+.end

@@ -1,0 +1,39 @@
+{
+  "status": "offline proposal; not applied; native clearance/connection DRC mandatory",
+  "clearance_mm": 0.18,
+  "exact_geometry_minimum_clearance_mm": Infinity,
+  "exact_geometry_clearance_failures": [],
+  "replaces_existing_C_HG": false,
+  "plans": [],
+  "failures": [
+    {
+      "net": "C1_GATE",
+      "kind": "GATE",
+      "reason": "no local top/bottom path"
+    },
+    {
+      "net": "C2_GATE",
+      "kind": "GATE",
+      "reason": "no local top/bottom path"
+    },
+    {
+      "net": "C3_GATE",
+      "kind": "GATE",
+      "reason": "no local top/bottom path"
+    },
+    {
+      "net": "C4_GATE",
+      "kind": "GATE",
+      "reason": "no local top/bottom path"
+    }
+  ],
+  "limitations": [
+    "Conservative rectangular pad envelopes",
+    "Local two-face routing only; no power planes or return vias included",
+    "Fine QFN escape manufacture requires final factory rule confirmation"
+  ],
+  "joint_order": [
+    "GATE"
+  ],
+  "layout": "rotated_usb_98x96"
+}

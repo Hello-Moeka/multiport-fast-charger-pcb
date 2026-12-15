@@ -1,0 +1,27 @@
+* sim2_16v_5a_worst_ripple
+.options reltol=1e-3 abstol=1e-9 vntol=1e-5 method=gear
+Vin vin_n 0 31.5
+Vhs g_hs sw PULSE(0 5 0 10n 10n 3.204126984e-06 6.250000000e-06)
+Vls g_ls 0 PULSE(0 5 3.234126984e-06 10n 10n 2.985873016e-06 6.250000000e-06)
+S_hs vin_n sw g_hs sw SW_NMOS
+S_ls sw 0 g_ls 0 SW_NMOS
+D_body 0 sw D_BODY
+.model SW_NMOS SW(Ron=4.35m Roff=1e6 Vt=2.0 Vh=0.2)
+.model D_BODY D(Vfwd=0.75 Ron=20m)
+
+L1 sw n_ind 8.0u IC=5.0
+Rl n_ind vout_node 23.5m
+
+* Output JIERR PA50V220M10x12 220uF (18m) + 2x 5uF DC-derated 1210 MLCC (2m net)
+Csol vout_node csol_g 220u IC=16.0
+Rsol csol_g 0 18m
+Cmlcc vout_node cml_g 10u IC=16.0
+Rmlcc cml_g 0 2m
+
+* 3mOhm shunt + 4.35mOhm BSC0702LS-MS output switch + USB4145 contact 25mOhm -> 32.35mOhm
+Rpath vout_node vbus_port 32.35m
+Cusb vbus_port 0 1u IC=16.0
+Rload vbus_port 0 3.2000
+
+.tran 20n 1.2m 0.8m UIC
+.end

@@ -1,0 +1,34 @@
+
+* Sim5b Secondary OCP Loop Stability at 31.4A Limit (R525=10k + C509=10nF)
+V_aux aux12 0 DC 12.0
+V_vref ocp_vref 0 DC 2.495
+R_519 ocp_vref ocp_pos 158000
+R_520 ocp_pos 0 1000
+C_out vout 0 2100u IC=31.5
+S_step vout load_m ctrl_s 0 SW_LOAD
+V_ctrl ctrl_s 0 PULSE(0 5 5m 10u 10u 25m 50m)
+.model SW_LOAD SW(Ron=0.01 Roff=1e6 Vt=2.5)
+R_base vout ret_neg 1.575
+R_ovl load_m ret_neg 1.432
+R_shunt ret_neg 0 0.0005
+R_518 ret_neg ocp_neg 1000
+C_507 ocp_neg 0 100n IC=0.010
+* U505 Ch.A (RS8652XK open-loop gain ~ 120dB -> 50000*tanh, rail-to-rail 0.05..11.95V) + R525=10k + C509=10nF
+B_oa oa_raw 0 V = 0.05 + 11.90 * 0.5 * (1.0 + tanh((V(ocp_pos) - V(ocp_neg)) * 50000.0))
+R_oa oa_raw ocp_out 20
+C_oa ocp_out 0 20n IC=11.9
+R_525 ocp_out rc_m 10000
+C_509 rc_m ocp_neg 10n
+R_521 ocp_out ocp_drv 330
+D_502 fb_comp ocp_drv D_4148
+B_tl431 tl_k 0 V = max(0.5, 10.0 - 80.0 * (V(vout) - 31.5))
+D_tl fb_comp tl_k D_4148
+R_opto_pull aux12 fb_comp 2400
+.model D_4148 D(Is=2.52n Rs=0.568 N=1.752)
+* Optocoupler lag (~50us pole)
+R_opto fb_comp fb_lag 1000
+C_opto fb_lag 0 50n IC=3.0
+B_llc 0 vout I = min(45.0, max(0.0, (V(fb_lag) - 1.5) * 16.0))
+.options reltol=0.003 trtol=7 method=gear
+.tran 20u 25m 0 uic
+.end

@@ -1,0 +1,75 @@
+–40°C ≤ TA = TJ ≤ +125°C, 4.5 V < V(IN_SYS) = V(IN) < 60 V, V(SHDN) = 2 V, R(ILIM) = 30 kΩ, IMON = PGOOD = FLT = OPEN, 
+C(OUT) = 1 μF, C(dVdT) = OPEN. (All voltages referenced to GND, (unless otherwise noted))
+PARAMETER TEST CONDITIONS MIN TYP MAX UNIT
+2 A ≤ I(OUT) ≤ 6 A 26.22 27.9 29.58 µA/A
+FAULT FLAG (FLT): ACTIVE LOW
+R(FLT) FLT Pull-down resistance 36 70 130 Ω
+I(FLT) FLT Input leakage current 0 V ≤ V(FLT) ≤ 60 V –150 6 150 nA
+POWER GOOD (PGOOD)
+R(PGOOD) PGOOD Pull-down resistance 36 70 130 Ω
+I(PGOOD) PGOOD Input leakage current 0 V ≤ V(PGOOD) ≤ 60 V –150 150 nA
+POSITIVE INPUT FOR POWER GOOD COMPARATOR (PGTH)
+V(PGTHR) PGTH threshold voltage, rising 1.176 1.2 1.224 V
+V(PGTHF) PGTH threshold voltage, falling 1.09 1.123 1.15 V
+I(PGOOD) PGTH input leakage current 0 V ≤ V(PGTH) ≤ 60 V –150 150 nA
+THERMAL PROTECTION
+T(J_REG) Thermal regulation set point 136 145 154 ºC
+T(TSD)
+Thermal shutdown (TSD) threshold, 
+rising 165 ºC
+T(TSDhyst) TSD hysteresis 11 ºC
+MODE
+MODE_SEL Mode selection
+MODE = Open Latch
+MODE = Short to GND Auto – 
+Retry
+(1) Parameter guaranteed by design and characterization, not tested in production
+6.6 Timing Requirements
+–40°C ≤ TA = TJ ≤ +125°C, 4.5 V < V(IN_SYS) = V(IN) < 60 V, V(SHDN) = 2 V, R(ILIM) = 30 kΩ, IMON = PGOOD = FLT = OPEN, 
+C(OUT) = 1 μF, C(dVdT) = OPEN. (All voltages referenced to GND, (unless otherwise noted))
+PARAMETER TEST CONDITIONS MIN NOM MAX UNIT
+UVLO INPUT (UVLO)
+UVLO_ton(dly) UVLO switch turnon delay
+UVLO↑ (100 mV above V(UVLOR)) to 
+V(OUT) = 100 mV with V(PGTH  < 
+V(PGTHF), C(dVdT) ≥ 10 nF,  [C(dVdT) in 
+nF]
+742 + 
+49.5 x 
+C(dVdT)
+µs
+UVLO_ton(fast_dly) UVLO switch turnon delay (fast) UVLO↑  (100 mV above V(UVLOR)) to 
+FET ON with V(PGTH) > V(PGTHF)
+70 150 251 µs
+UVLO_toff(dly) UVLO switch turnoff delay UVLO↓(20 mV below V(UVLOF)) to FLT↓ 9 11 16 µs
+tUVLO_FLTdly) UVLO to fault de-assertion delay UVLO↑  to FLT ↑ delay 500 617 700 µs
+OVER VOLTAGE PROTECTION INPUT (OVP)
+OVP_tOFF(dly) OVP switch turnoff delay OVP↑ (20 mV above V(OVPR)) to FLT↓ 8.5 11 14 µs
+OVP_ton(fast_dly) OVP switch turnon delay (fast) OVP↓ (100 mV below V(OVPF)) to FET 
+ON with V(PGTH ) > V(PGTHF)
+58 129 225 µs
+OVP_ton(dly) OVP switch disable delay
+OVP↓ (100 mV below V(OVPF)) to FET 
+ON with V(PGTH ) < V(PGTHF), C(dVdT) ≥ 
+10 nF,  [C(dVdT) in nF]
+150 + 
+49.5 x 
+C(dVdT)
+µs
+tOVC(dly)
+Maximum duration in over voltage 
+clamp operation
+TPS26632, TPS26633,TPS26635 and 
+TPS26636 Only 162 ms
+OVC_tFLT(dly)
+FLT assertion delay in over voltage 
+clamp operation
+TPS26632, TPS26633,TPS26635 and 
+TPS26636 Only 617 µs
+SHUTDOWN CONTROL INPUT (SHDN)
+tSD(dly) SHUTDOWN entry delay SHDN↓ (below V(SHUTF)) to FET OFF 0.8 1 1.5 µs
+TPS2663
+SLVSE94G – SEPTEMBER 2018 – REVISED JUNE 2024
+ www.ti.com
+8 Submit Document Feedback Copyright © 2024 Texas Instruments Incorporated
+Product Folder Links: TPS2663

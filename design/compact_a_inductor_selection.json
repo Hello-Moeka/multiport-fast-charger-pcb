@@ -1,0 +1,28 @@
+{
+  "selected_part": "C20415555",
+  "stock_observed": 1673,
+  "price_1_RMB": 2.97,
+  "minimum_order": 1,
+  "vendor_pdf": "https://atta.szlcsc.com/upload/public/pdf/source/20240103/3CA526AF9C9EA27CDB3ABCA223075033.pdf",
+  "calculation": {
+    "vin_max_V": 32,
+    "fsw_min_Hz": 110000,
+    "L_nominal_H": 2.2e-05,
+    "L_tolerance_min_factor": 0.8,
+    "L_bias_screening_factor": 0.7,
+    "max_continuous_A": 5,
+    "dc_resistance_max_ohm": 0.045,
+    "rated_rms_A_typical_40K_rise": 6.5,
+    "saturation_A_typical_30pct_drop": 10,
+    "screened_L_H": 1.232e-05,
+    "worst_buck_delta_I_pp_A": 5.90318772136954,
+    "peak_at_5A_A": 7.9515938606847705,
+    "rms_at_5A_A": 5.282420730385897,
+    "copper_loss_at_5A_max_25C_W": 1.2556785947764804,
+    "limitations": [
+      "30 percent bias drop is a screening assumption, not a guaranteed curve at operating temperature",
+      "Rated currents are typical at 25C; final thermal and fault-current validation remains",
+      "5A continuous output design budget; no Type-A 100W protocol promise"
+    ]
+  }
+}

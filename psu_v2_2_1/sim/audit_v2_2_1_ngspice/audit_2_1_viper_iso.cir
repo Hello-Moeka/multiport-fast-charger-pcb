@@ -1,0 +1,21 @@
+* Independent Audit 2.1: VIPER22A Startup with Dual-Diode Isolation (D602A/D602B + R615)
+.options reltol=1e-3 abstol=1e-8 vntol=1e-4 method=gear
+C_run run 0 1n IC=0
+B_run 0 run I = ((v(vdd) >= 14.5) || ((v(run) > 0.5) && (v(vdd) > 8.0))) ? ((1.0 - v(run))/100) : (-v(run)/100)
+B_ich 0 vdd I = (v(run) < 0.5) ? 1.0m : 0
+B_iviper vdd 0 I = (v(run) > 0.5) ? 3.0m : (50u * min(1, v(vdd)/5))
+C_vdd vdd 0 5.401022e-04 IC=0
+B_aux aux_src 0 V = (v(run) > 0.5) ? 15.8 : 0
+R_aux_int aux_src aux_w 3.5
+D602A aux_w vdd D_FR
+D602B aux_w vcc_in D_FR
+R615 vcc_in vcc 10.000
+.model D_FR D(IS=5e-8 N=1.5 RS=0.35 BV=200)
+C_vcc vcc 0 1.203000e-04 IC=0
+R_otp vcc 0 101600.0
+R_rel_div vcc 0 90000.0
+B_u301 vcc 0 I = (v(vcc) < 10.7) ? (200u * min(1, v(vcc)/5)) : 5.0m
+B_u201 vcc 0 I = (v(vcc) < 11.5) ? (75u * min(1, v(vcc)/5)) : 4.5m
+B_k101 vcc 0 I = (time > 0.40 && v(vcc) > 11.0) ? 34m : 0
+.tran 500u 0.8 UIC
+.end

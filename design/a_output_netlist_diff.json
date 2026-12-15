@@ -1,0 +1,3280 @@
+[
+  {
+    "des": "F1401",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a80bda360561b625",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C1402",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "dd92d98b77b6bc52",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "D1401",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "3af82252a19e1277",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C1403",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "dd92d98b77b6bc52",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C1404",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "d80a4a6f5c108eb7",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C1405",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "d80a4a6f5c108eb7",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R1401",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "42861ae8a77140b3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R1402",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "42861ae8a77140b3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "J1401",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a1c40fccf63ebcdc",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "F801",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "c0116ef2977281e7",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "F901",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "c0116ef2977281e7",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "F1001",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "c0116ef2977281e7",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "F1101",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "c0116ef2977281e7",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "F1201",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "c0116ef2977281e7",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "F1301",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "c0116ef2977281e7",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "U101",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "824f5010a4e72fcf",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q101",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q102",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "L101",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "c3bba75b8a0b73fc",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q103",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q104",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R101",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "f19b0eeb6c7d89cf",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R102",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "f19b0eeb6c7d89cf",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R103",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "dd9680a9d4a42e0b",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R104",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "02d2ff8afc9ff79b",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R105",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "02d2ff8afc9ff79b",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C101",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "ae09bed30c2fb6ed",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C102",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "ae09bed30c2fb6ed",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C103",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C104",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C105",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C106",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "ae09bed30c2fb6ed",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C107",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C108",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C109",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C110",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "ed09b34b268c3d05",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C111",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "86f748f145c2926f",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C112",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C113",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "86f748f145c2926f",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C114",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "86f748f145c2926f",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C115",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "cc7960ef98d19eb5",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C116",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "11a3ebfc0fd86d16",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C117",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "09f2f692743120ad",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C118",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "09f2f692743120ad",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C119",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "09f2f692743120ad",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C120",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "09f2f692743120ad",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C121",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "ed09b34b268c3d05",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C122",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "ed09b34b268c3d05",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "J101",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "efc8c4a2e0078e75",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "RT101",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "203f7c745e1db508",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "U201",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "824f5010a4e72fcf",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q201",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q202",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "L201",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "c3bba75b8a0b73fc",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q203",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q204",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R201",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "f19b0eeb6c7d89cf",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R202",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "f19b0eeb6c7d89cf",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R203",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "dd9680a9d4a42e0b",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R204",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "02d2ff8afc9ff79b",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R205",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "02d2ff8afc9ff79b",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C201",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "ae09bed30c2fb6ed",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C202",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "ae09bed30c2fb6ed",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C203",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C204",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C205",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C206",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "ae09bed30c2fb6ed",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C207",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C208",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C209",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C210",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "ed09b34b268c3d05",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C211",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "86f748f145c2926f",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C212",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C213",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "86f748f145c2926f",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C214",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "86f748f145c2926f",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C215",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "cc7960ef98d19eb5",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C216",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "11a3ebfc0fd86d16",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C217",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "09f2f692743120ad",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C218",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "09f2f692743120ad",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C219",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "09f2f692743120ad",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C220",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "09f2f692743120ad",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C221",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "ed09b34b268c3d05",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C222",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "ed09b34b268c3d05",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "J201",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "efc8c4a2e0078e75",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "RT201",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "203f7c745e1db508",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "U301",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "824f5010a4e72fcf",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q301",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q302",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "L301",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "c3bba75b8a0b73fc",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q303",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q304",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R301",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "f19b0eeb6c7d89cf",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R302",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "f19b0eeb6c7d89cf",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R303",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "dd9680a9d4a42e0b",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R304",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "02d2ff8afc9ff79b",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R305",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "02d2ff8afc9ff79b",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C301",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "ae09bed30c2fb6ed",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C302",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "ae09bed30c2fb6ed",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C303",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C304",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C305",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C306",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "ae09bed30c2fb6ed",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C307",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C308",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C309",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C310",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "ed09b34b268c3d05",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C311",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "86f748f145c2926f",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C312",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C313",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "86f748f145c2926f",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C314",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "86f748f145c2926f",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C315",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "cc7960ef98d19eb5",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C316",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "11a3ebfc0fd86d16",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C317",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "09f2f692743120ad",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C318",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "09f2f692743120ad",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C319",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "09f2f692743120ad",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C320",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "09f2f692743120ad",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C321",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "ed09b34b268c3d05",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C322",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "ed09b34b268c3d05",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "J301",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "efc8c4a2e0078e75",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "RT301",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "203f7c745e1db508",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "U401",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "824f5010a4e72fcf",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q401",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q402",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "L401",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "c3bba75b8a0b73fc",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q403",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q404",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R401",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "f19b0eeb6c7d89cf",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R402",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "f19b0eeb6c7d89cf",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R403",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "dd9680a9d4a42e0b",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R404",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "02d2ff8afc9ff79b",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R405",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "02d2ff8afc9ff79b",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C401",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "ae09bed30c2fb6ed",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C402",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "ae09bed30c2fb6ed",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C403",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C404",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C405",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C406",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "ae09bed30c2fb6ed",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C407",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C408",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C409",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C410",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "ed09b34b268c3d05",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C411",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "86f748f145c2926f",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C412",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C413",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "86f748f145c2926f",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C414",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "86f748f145c2926f",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C415",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "cc7960ef98d19eb5",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C416",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "11a3ebfc0fd86d16",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C417",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "09f2f692743120ad",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C418",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "09f2f692743120ad",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C419",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "09f2f692743120ad",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C420",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "09f2f692743120ad",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C421",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "ed09b34b268c3d05",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C422",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "ed09b34b268c3d05",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "J401",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "efc8c4a2e0078e75",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "RT401",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "203f7c745e1db508",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "U501",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "fa9aaee0cd9e3eea",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q501",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q502",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q503",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R501",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "64b84fbd3d0f6772",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R502",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "64b84fbd3d0f6772",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R503",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "dd9680a9d4a42e0b",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R504",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "7078e02f04b82342",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C501",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "ae09bed30c2fb6ed",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C503",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C504",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C505",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C506",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "ae09bed30c2fb6ed",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C507",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C508",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C509",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C510",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "ed09b34b268c3d05",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C511",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "ed09b34b268c3d05",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C512",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C513",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C514",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C515",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "cc7960ef98d19eb5",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C516",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "11a3ebfc0fd86d16",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C517",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "09f2f692743120ad",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C518",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "09f2f692743120ad",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C519",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C520",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C521",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "J501",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "31302b0ed4e5ce86",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "RT501",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "6f68ed6f71fe7725",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "L501",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "b82cc5295f255aed",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q504",
+    "properties": {
+      "Name": [
+        "CSD18540Q5B / A口输出开关",
+        "CSD18540Q5B"
+      ],
+      "Channel ID": [
+        "$8I36",
+        ""
+      ],
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C522",
+    "properties": {
+      "Name": [
+        "10uF 50V / A口采样负端旁路",
+        "10uF"
+      ],
+      "Channel ID": [
+        "$8I37",
+        ""
+      ],
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "U601",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "fa9aaee0cd9e3eea",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q601",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q602",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "Q603",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "a45f07c7a8c68c37",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R601",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "64b84fbd3d0f6772",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R602",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "64b84fbd3d0f6772",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R603",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "dd9680a9d4a42e0b",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R604",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "7078e02f04b82342",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C601",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "ae09bed30c2fb6ed",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C603",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C604",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C605",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C606",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "ae09bed30c2fb6ed",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C607",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C608",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C609",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C610",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "ed09b34b268c3d05",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C611",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "ed09b34b268c3d05",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C612",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C613",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C614",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "1fb420b64fb7d027",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C615",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "cc7960ef98d19eb5",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C616",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "11a3ebfc0fd86d16",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C617",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "09f2f692743120ad",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C618",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "09f2f692743120ad",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C619",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C620",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C621",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "4b100d87c987b0e3",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "J601",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "31302b0ed4e5ce86",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "RT601",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "6f68ed6f71fe7725",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "L601",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "b82cc5295f255aed",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "U701",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "14800e4b4099f21f",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "L701",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "03fed6efb8f9810f",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C701",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "dd92d98b77b6bc52",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C702",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "dd92d98b77b6bc52",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C703",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "77b0fd4d24ee3c9f",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C704",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "77b0fd4d24ee3c9f",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C705",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "cc7960ef98d19eb5",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C706",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "a714c5f2036f0aa5",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "C707",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "24dffbc55200cd4b",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R701",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "3d737e92e459d0cb",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R702",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "a4b5a564e923cdfa",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R703",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "030da774b25b5e2b",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "R704",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "BottomLayer"
+      ],
+      "Symbol": [
+        "f2e63ffe794a44b4",
+        null
+      ]
+    },
+    "nets": {}
+  },
+  {
+    "des": "J701",
+    "properties": {
+      "PCB Layer": [
+        "Default",
+        "TopLayer"
+      ],
+      "Symbol": [
+        "bfe25136a55f98c9",
+        null
+      ]
+    },
+    "nets": {}
+  }
+]

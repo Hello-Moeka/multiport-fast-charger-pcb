@@ -1,0 +1,1 @@
+return {current:await eda.dmt_Project.getCurrentProjectInfo(),page:await eda.dmt_Schematic.getSchematicPageInfo('bc7077736ad0e819'),pages:(await eda.dmt_Schematic.getAllSchematicPagesInfo()).map(p=>({uuid:p.uuid,name:p.name}))};

@@ -1,0 +1,12 @@
+{
+  "status": "geometric_exploration_only",
+  "candidate_count": 0,
+  "best": null,
+  "limitations": [
+    "Not a PCB placement plan; no power-loop, gate-driver, Kelvin-sense, routing or thermal constraints in packing",
+    "Large capacitor spacing and QFN tool clearance included as geometric margins only",
+    "Mounting holes and mandatory inlet/outlet airflow space are not reserved",
+    "Input connector mating direction and USB keepouts must be enforced in the real PCB layout",
+    "Do not shrink native outline or manufacture based only on this exploration"
+  ]
+}

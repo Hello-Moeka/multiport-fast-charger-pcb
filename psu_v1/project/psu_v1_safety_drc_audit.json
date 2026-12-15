@@ -1,0 +1,1530 @@
+{
+  "overall_pass": false,
+  "checks_pass": {
+    "board_outline_150x100": true,
+    "strict_4_layer_stackup": true,
+    "epcb2_anti_bloat_gate": false,
+    "m3_four_corners_exact": true,
+    "m3_keepout_ge_4.0mm_all_4_layers": true,
+    "assembly_top_tht_bot_smd": true,
+    "slots_copper_clearance_all_4_layers": true,
+    "barrier_components_have_slots": true,
+    "iec62368_pri_sec_4layer_reinforced": true,
+    "hv_primary_pe_4layer_clearances": true,
+    "high_current_27a_solder_mask_open": true,
+    "h_groove_dual_sided_heatsinks_3d": true,
+    "topology_partition_sanity": true,
+    "top_tht_3d_spacing_ge_0.80mm": true,
+    "board_edge_inset_ge_1.20mm_zero_overhang": true,
+    "zero_bot_and_tht_pad_collisions": true,
+    "clean_3d_step_models": true,
+    "hand_solderability_friendly": true,
+    "wire_solder_pads_j101_j401": true,
+    "power_net_ampacity_width_4layer": true
+  },
+  "board_and_stackup": {
+    "bounds_mm": [
+      0.0,
+      0.0,
+      150.0,
+      100.0
+    ],
+    "width_mm": 150.0,
+    "height_mm": 100.0,
+    "required_copper_layers": [
+      1,
+      15,
+      16,
+      2
+    ],
+    "layer_copper_areas_mm2": {
+      "L1_TOP": 7311.85,
+      "L2_BOT": 4128.78,
+      "L15_INNER1": 10244.76,
+      "L16_INNER2": 6835.1
+    },
+    "unused_inner_tracks": 0,
+    "unused_inner_pours": 0,
+    "unpoured_pours_count": 0,
+    "anti_bloat": {
+      "raw_file_size_mb": 21.563,
+      "non_tombstone_size_mb": 15.695,
+      "active_records_size_mb": 15.695,
+      "max_active_size_mb": 6.0,
+      "tombstone_line_count": 103313,
+      "active_copper_track_segments": 2006,
+      "max_track_segments": 2500,
+      "total_active_pcb_line_records": 2006,
+      "pass": false
+    }
+  },
+  "m3_holes": {
+    "matches": [
+      {
+        "name": "M3_BL",
+        "target": [
+          4.5,
+          4.5
+        ],
+        "found": [
+          4.5,
+          4.5
+        ],
+        "drill_mm": 3.2,
+        "dx_mm": -0.0,
+        "dy_mm": -0.0,
+        "src": "PAD:M3_BL",
+        "pass": true
+      },
+      {
+        "name": "M3_BR",
+        "target": [
+          145.5,
+          4.5
+        ],
+        "found": [
+          145.5,
+          4.5
+        ],
+        "drill_mm": 3.2,
+        "dx_mm": -0.0,
+        "dy_mm": -0.0,
+        "src": "PAD:M3_BR",
+        "pass": true
+      },
+      {
+        "name": "M3_TL",
+        "target": [
+          4.5,
+          95.5
+        ],
+        "found": [
+          4.5,
+          95.5
+        ],
+        "drill_mm": 3.2,
+        "dx_mm": -0.0,
+        "dy_mm": 0.0,
+        "src": "PAD:M3_TL",
+        "pass": true
+      },
+      {
+        "name": "M3_TR",
+        "target": [
+          145.5,
+          95.5
+        ],
+        "found": [
+          145.5,
+          95.5
+        ],
+        "drill_mm": 3.2,
+        "dx_mm": -0.0,
+        "dy_mm": 0.0,
+        "src": "PAD:M3_TR",
+        "pass": true
+      }
+    ],
+    "min_clearance_mm": 4.194,
+    "keepout_violations_count": 0,
+    "keepout_violations_sample": []
+  },
+  "assembly_discipline": {
+    "total_components": 233,
+    "expected_total_components": 233,
+    "top_tht_count": 47,
+    "expected_top_tht_count": 47,
+    "bot_smd_count": 186,
+    "expected_bot_smd_count": 186,
+    "tht_on_bot_violations": [],
+    "smd_on_top_violations": [],
+    "bot_smd_footprints": {
+      "C0805": 41,
+      "C1206": 5,
+      "C1210": 7,
+      "SMB_L4.3-W3.6-LS5.3-RD": 1,
+      "SOD-123_L2.8-W1.8-LS3.7-RD": 14,
+      "SMA_L4.4-W2.6-LS5.4-RD": 2,
+      "SMA_L4.4-W2.6-LS5.0-RD": 1,
+      "SMA_L4.3-W2.6-LS5.2-RD": 1,
+      "LED0805-R-RD": 1,
+      "LED0805-RD_RED": 1,
+      "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR": 2,
+      "SOT-23_L2.9-W1.3-P1.90-LS2.4-BR": 3,
+      "SOT-223-3_L6.7-W3.7-P2.30-LS7.0-BR": 1,
+      "R1206": 16,
+      "R0805": 72,
+      "RES-SMD_L6.3-W3.2_R2512": 5,
+      "SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL": 1,
+      "SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL": 1,
+      "SOIC-8_L5.0-W4.0-P1.27-LS6.1-BL": 1,
+      "SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR": 3,
+      "SOP-4_L7.5-W3.8-P2.54-LS10.2-TL": 3,
+      "SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL": 3,
+      "SOD-123_L2.7-W1.6-LS3.7-RD": 1
+    }
+  },
+  "milling_slots": {
+    "total_slots": 6,
+    "effective_slots_ge_1mm": 6,
+    "slots_detail": [
+      {
+        "id": "slot_1",
+        "source": "OUTLINE_CUTOUT",
+        "width_mm": 2.0,
+        "length_mm": 30.7
+      },
+      {
+        "id": "slot_2",
+        "source": "OUTLINE_CUTOUT",
+        "width_mm": 2.0,
+        "length_mm": 17.0
+      },
+      {
+        "id": "slot_3",
+        "source": "OUTLINE_CUTOUT",
+        "width_mm": 2.0,
+        "length_mm": 16.0
+      },
+      {
+        "id": "slot_4",
+        "source": "OUTLINE_CUTOUT",
+        "width_mm": 2.0,
+        "length_mm": 6.0
+      },
+      {
+        "id": "slot_5",
+        "source": "OUTLINE_CUTOUT",
+        "width_mm": 1.2,
+        "length_mm": 4.2
+      },
+      {
+        "id": "slot_6",
+        "source": "OUTLINE_CUTOUT",
+        "width_mm": 1.2,
+        "length_mm": 4.2
+      }
+    ],
+    "slot_copper_violations": [],
+    "barrier_comp_slots": {
+      "T301": {
+        "present": true,
+        "has_effective_slot": true,
+        "pass": true
+      },
+      "T601": {
+        "present": true,
+        "has_effective_slot": true,
+        "pass": true
+      },
+      "U502": {
+        "present": true,
+        "has_effective_slot": true,
+        "pass": true
+      },
+      "U504": {
+        "present": true,
+        "has_effective_slot": true,
+        "pass": true
+      },
+      "U603": {
+        "present": true,
+        "has_effective_slot": true,
+        "pass": true
+      },
+      "CY301": {
+        "present": true,
+        "has_effective_slot": true,
+        "pass": true
+      }
+    }
+  },
+  "iec62368_pri_sec": {
+    "L1_TOP": {
+      "clearance_mm": 8.6,
+      "clearance_limit_mm": 6.4,
+      "clearance_target_mm": 8.0,
+      "clearance_endpoints_mm": [
+        [
+          102.7,
+          26.45
+        ],
+        [
+          111.3,
+          26.45
+        ]
+      ],
+      "creepage_mm": 8.75,
+      "creepage_limit_mm": 8.0,
+      "creepage_target_mm": 8.0,
+      "creepage_detail": {
+        "creepage_mm": 8.75,
+        "clearance_direct_mm": 8.6,
+        "method": "geodesic_grid_0.25mm",
+        "hit_dst_mm": [
+          111.38,
+          26.62
+        ],
+        "direct_endpoints_mm": [
+          [
+            102.7,
+            26.45
+          ],
+          [
+            111.3,
+            26.45
+          ]
+        ]
+      },
+      "pass": true
+    },
+    "L15_INNER1": {
+      "clearance_mm": 8.502,
+      "clearance_limit_mm": 6.4,
+      "clearance_target_mm": 8.0,
+      "clearance_endpoints_mm": [
+        [
+          102.5,
+          53.01
+        ],
+        [
+          111.0,
+          53.01
+        ]
+      ],
+      "creepage_mm": 8.75,
+      "creepage_limit_mm": 8.0,
+      "creepage_target_mm": 8.0,
+      "creepage_detail": {
+        "creepage_mm": 8.75,
+        "clearance_direct_mm": 8.502,
+        "method": "geodesic_grid_0.25mm",
+        "hit_dst_mm": [
+          111.38,
+          26.62
+        ],
+        "direct_endpoints_mm": [
+          [
+            102.5,
+            53.01
+          ],
+          [
+            111.0,
+            53.01
+          ]
+        ]
+      },
+      "pass": true
+    },
+    "L16_INNER2": {
+      "clearance_mm": 8.436,
+      "clearance_limit_mm": 6.4,
+      "clearance_target_mm": 8.0,
+      "clearance_endpoints_mm": [
+        [
+          102.4,
+          41.83
+        ],
+        [
+          110.84,
+          41.83
+        ]
+      ],
+      "creepage_mm": 8.75,
+      "creepage_limit_mm": 8.0,
+      "creepage_target_mm": 8.0,
+      "creepage_detail": {
+        "creepage_mm": 8.75,
+        "clearance_direct_mm": 8.436,
+        "method": "geodesic_grid_0.25mm",
+        "hit_dst_mm": [
+          111.38,
+          26.62
+        ],
+        "direct_endpoints_mm": [
+          [
+            102.4,
+            41.83
+          ],
+          [
+            110.84,
+            41.83
+          ]
+        ]
+      },
+      "pass": true
+    },
+    "L2_BOT": {
+      "clearance_mm": 8.037,
+      "clearance_limit_mm": 6.4,
+      "clearance_target_mm": 8.0,
+      "clearance_endpoints_mm": [
+        [
+          102.95,
+          43.89
+        ],
+        [
+          110.98,
+          44.3
+        ]
+      ],
+      "creepage_mm": 8.561,
+      "creepage_limit_mm": 8.0,
+      "creepage_target_mm": 8.0,
+      "creepage_detail": {
+        "creepage_mm": 8.561,
+        "clearance_direct_mm": 8.037,
+        "method": "geodesic_grid_0.25mm",
+        "hit_dst_mm": [
+          111.12,
+          44.62
+        ],
+        "direct_endpoints_mm": [
+          [
+            102.95,
+            43.89
+          ],
+          [
+            110.98,
+            44.3
+          ]
+        ]
+      },
+      "pass": true
+    },
+    "ALL_4L_UNION": {
+      "clearance_mm": 7.886,
+      "clearance_limit_mm": 6.4,
+      "clearance_target_mm": 8.0,
+      "clearance_endpoints_mm": [
+        [
+          102.95,
+          43.89
+        ],
+        [
+          110.84,
+          43.89
+        ]
+      ],
+      "creepage_mm": 8.311,
+      "creepage_limit_mm": 8.0,
+      "creepage_target_mm": 8.0,
+      "creepage_detail": {
+        "creepage_mm": 8.311,
+        "clearance_direct_mm": 7.886,
+        "method": "geodesic_grid_0.25mm",
+        "hit_dst_mm": [
+          110.88,
+          44.62
+        ],
+        "direct_endpoints_mm": [
+          [
+            102.95,
+            43.89
+          ],
+          [
+            110.84,
+            43.89
+          ]
+        ]
+      },
+      "pass": true
+    }
+  },
+  "hv_primary_pe_clearances": {
+    "PRI_AC_L_to_PRI_AC_N": {
+      "min_gap_mm": 2.055,
+      "limit_mm": 2.0,
+      "worst": {
+        "layer": "L1_TOP",
+        "at_mm": [
+          [
+            20.24,
+            80.02
+          ],
+          [
+            18.46,
+            81.05
+          ]
+        ]
+      },
+      "pass": true
+    },
+    "PRI_HV_BUS_to_PRI_GND": {
+      "min_gap_mm": 1.999,
+      "limit_mm": 2.0,
+      "worst": {
+        "layer": "L1_TOP",
+        "at_mm": [
+          [
+            80.87,
+            26.71
+          ],
+          [
+            82.46,
+            25.49
+          ]
+        ]
+      },
+      "pass": true
+    },
+    "PRI_ALL_to_PE": {
+      "min_gap_mm": 2.658,
+      "limit_mm": 2.5,
+      "worst": {
+        "layer": "L2_BOT",
+        "at_mm": [
+          [
+            12.04,
+            40.54
+          ],
+          [
+            11.34,
+            37.97
+          ]
+        ]
+      },
+      "pass": true
+    },
+    "SEC_to_PE": {
+      "min_gap_mm": 82.415,
+      "limit_mm": 1.5,
+      "worst": {
+        "layer": "L2_BOT",
+        "at_mm": [
+          [
+            110.98,
+            50.71
+          ],
+          [
+            28.58,
+            52.26
+          ]
+        ]
+      },
+      "pass": true
+    },
+    "inner_plane_hv_tht_antipad": {
+      "min_gap_mm": 2.233,
+      "violations_count": 0,
+      "violations_sample": [],
+      "pass": true
+    }
+  },
+  "high_current_27a_bus": {
+    "VOUT_27A_POS": {
+      "matched_nets": [
+        "VOUT_31V5"
+      ],
+      "total_copper_area_mm2": 1208.96,
+      "total_exposed_bare_copper_mm2": 78.49,
+      "min_required_exposed_area_mm2": 35.0,
+      "max_exposed_strip_width_mm": 3.0,
+      "min_required_strip_width_mm": 2.0,
+      "solder_bridge_risks": [],
+      "per_layer": {
+        "L1_TOP": {
+          "copper_area_mm2": 806.26,
+          "exposed_bare_copper_mm2": 45.68,
+          "max_exposed_strip_width_mm": 3.0
+        },
+        "L2_BOT": {
+          "copper_area_mm2": 402.7,
+          "exposed_bare_copper_mm2": 32.81,
+          "max_exposed_strip_width_mm": 2.3
+        }
+      },
+      "pass": true
+    },
+    "SGND_27A_RET": {
+      "matched_nets": [
+        "SGND",
+        "VOUT_RET_NEG"
+      ],
+      "total_copper_area_mm2": 1708.94,
+      "total_exposed_bare_copper_mm2": 77.31,
+      "min_required_exposed_area_mm2": 35.0,
+      "max_exposed_strip_width_mm": 3.0,
+      "min_required_strip_width_mm": 2.0,
+      "solder_bridge_risks": [],
+      "per_layer": {
+        "L1_TOP": {
+          "copper_area_mm2": 1009.76,
+          "exposed_bare_copper_mm2": 44.06,
+          "max_exposed_strip_width_mm": 3.0
+        },
+        "L2_BOT": {
+          "copper_area_mm2": 699.18,
+          "exposed_bare_copper_mm2": 33.26,
+          "max_exposed_strip_width_mm": 2.3
+        }
+      },
+      "pass": true
+    }
+  },
+  "heatsinks_3d": {
+    "expected_footprint": "SINK-TH_L60.5-W11.0-P56.60-D1.4",
+    "mounting_mode": "H_GROOVE_DUAL_SIDED_53PT_NONCONVEX",
+    "per_heatsink": {
+      "HS1": {
+        "fp_title": "SINK-TH_L60.5-W11.0-P56.60-D1.4",
+        "rot_deg": 0.0,
+        "xy_mm": [
+          43.5,
+          88.25
+        ],
+        "nonconvex_poly_area_mm2": 197.02,
+        "bound_devices": {
+          "BD101": {
+            "slot": "-Y",
+            "rot_deg": 0.0,
+            "expected_rot_deg": 0.0,
+            "rot_match": true,
+            "in_correct_groove_side": true,
+            "wing_fin_gap_mm": 1.877,
+            "wing_fin_ok": true,
+            "overlap_53pt_hs_mm2": 0.0,
+            "web_normal_gap_mm": 0.353,
+            "nonconvex_poly_gap_mm": 0.353,
+            "screw_channel_blockers": [],
+            "pass": true
+          },
+          "Q201": {
+            "slot": "+Y",
+            "rot_deg": 180.0,
+            "expected_rot_deg": 180.0,
+            "rot_match": true,
+            "in_correct_groove_side": true,
+            "wing_fin_gap_mm": 2.173,
+            "wing_fin_ok": true,
+            "overlap_53pt_hs_mm2": 0.0,
+            "web_normal_gap_mm": 0.353,
+            "nonconvex_poly_gap_mm": 0.353,
+            "screw_channel_blockers": [],
+            "pass": true
+          }
+        },
+        "pass": true
+      },
+      "HS2": {
+        "fp_title": "SINK-TH_L60.5-W11.0-P56.60-D1.4",
+        "rot_deg": 180.0,
+        "xy_mm": [
+          59.5,
+          11.75
+        ],
+        "nonconvex_poly_area_mm2": 197.02,
+        "bound_devices": {
+          "Q301": {
+            "slot": "-Y",
+            "rot_deg": 180.0,
+            "expected_rot_deg": 180.0,
+            "rot_match": true,
+            "in_correct_groove_side": true,
+            "wing_fin_gap_mm": 4.723,
+            "wing_fin_ok": true,
+            "overlap_53pt_hs_mm2": 0.0,
+            "web_normal_gap_mm": 0.353,
+            "nonconvex_poly_gap_mm": 0.353,
+            "screw_channel_blockers": [],
+            "pass": true
+          },
+          "Q302": {
+            "slot": "-Y",
+            "rot_deg": 180.0,
+            "expected_rot_deg": 180.0,
+            "rot_match": true,
+            "in_correct_groove_side": true,
+            "wing_fin_gap_mm": 4.557,
+            "wing_fin_ok": true,
+            "overlap_53pt_hs_mm2": 0.0,
+            "web_normal_gap_mm": 0.353,
+            "nonconvex_poly_gap_mm": 0.353,
+            "screw_channel_blockers": [],
+            "pass": true
+          },
+          "D201": {
+            "slot": "+Y",
+            "rot_deg": 0.0,
+            "expected_rot_deg": 0.0,
+            "rot_match": true,
+            "in_correct_groove_side": true,
+            "wing_fin_gap_mm": 12.523,
+            "wing_fin_ok": true,
+            "overlap_53pt_hs_mm2": 0.0,
+            "web_normal_gap_mm": 0.353,
+            "nonconvex_poly_gap_mm": 0.353,
+            "screw_channel_blockers": [],
+            "pass": true
+          }
+        },
+        "pass": true
+      },
+      "HS3": {
+        "fp_title": "SINK-TH_L60.5-W11.0-P56.60-D1.4",
+        "rot_deg": 270.0,
+        "xy_mm": [
+          135.5,
+          66.5
+        ],
+        "nonconvex_poly_area_mm2": 197.02,
+        "bound_devices": {
+          "Q401": {
+            "slot": "-Y",
+            "rot_deg": 270.0,
+            "expected_rot_deg": 270.0,
+            "rot_match": true,
+            "in_correct_groove_side": true,
+            "wing_fin_gap_mm": 2.622,
+            "wing_fin_ok": true,
+            "overlap_53pt_hs_mm2": 0.0,
+            "web_normal_gap_mm": 0.349,
+            "nonconvex_poly_gap_mm": 0.349,
+            "screw_channel_blockers": [],
+            "pass": true
+          },
+          "Q402": {
+            "slot": "-Y",
+            "rot_deg": 270.0,
+            "expected_rot_deg": 270.0,
+            "rot_match": true,
+            "in_correct_groove_side": true,
+            "wing_fin_gap_mm": 12.622,
+            "wing_fin_ok": true,
+            "overlap_53pt_hs_mm2": 0.0,
+            "web_normal_gap_mm": 0.349,
+            "nonconvex_poly_gap_mm": 0.349,
+            "screw_channel_blockers": [],
+            "pass": true
+          },
+          "Q403": {
+            "slot": "+Y",
+            "rot_deg": 90.0,
+            "expected_rot_deg": 90.0,
+            "rot_match": true,
+            "in_correct_groove_side": true,
+            "wing_fin_gap_mm": 7.822,
+            "wing_fin_ok": true,
+            "overlap_53pt_hs_mm2": 0.0,
+            "web_normal_gap_mm": 0.349,
+            "nonconvex_poly_gap_mm": 0.349,
+            "screw_channel_blockers": [],
+            "pass": true
+          },
+          "Q404": {
+            "slot": "+Y",
+            "rot_deg": 90.0,
+            "expected_rot_deg": 90.0,
+            "rot_match": true,
+            "in_correct_groove_side": true,
+            "wing_fin_gap_mm": 1.322,
+            "wing_fin_ok": true,
+            "overlap_53pt_hs_mm2": 0.0,
+            "web_normal_gap_mm": 0.349,
+            "nonconvex_poly_gap_mm": 0.349,
+            "screw_channel_blockers": [],
+            "pass": true
+          }
+        },
+        "pass": true
+      }
+    },
+    "violations": [],
+    "pass": true
+  },
+  "topology_partition_sanity": {
+    "checks": [
+      {
+        "type": "PAIR_DIST",
+        "target": "RT101<->K101",
+        "dist_mm": 12.966,
+        "max_allowed_mm": 28.0,
+        "desc": "AC 浪涌 NTC RT101 必须紧邻并联继电器 K101",
+        "pass": true
+      },
+      {
+        "type": "PAIR_DIST",
+        "target": "C101<->BD101",
+        "dist_mm": 9.248,
+        "max_allowed_mm": 32.0,
+        "desc": "整流桥输出薄膜电容 C101 必须紧邻 BD101",
+        "pass": true
+      },
+      {
+        "type": "PAIR_DIST",
+        "target": "C201<->C202",
+        "dist_mm": 26.5,
+        "max_allowed_mm": 36.0,
+        "desc": "两颗 Ø25.4mm PFC 主电解 C201/C202 必须成对紧凑布置",
+        "pass": true
+      },
+      {
+        "type": "CLUSTER_SPAN",
+        "target": "C301+C302+C303",
+        "worst_pair": "C301<->C303",
+        "max_span_mm": 17.5,
+        "max_allowed_mm": 32.0,
+        "desc": "三颗并联 LLC 谐振电容 C301..C303 必须紧凑并排成簇",
+        "pass": true
+      }
+    ],
+    "violations": [],
+    "pass": true
+  },
+  "collisions_and_3d_spacing": {
+    "min_non_paired_top_tht_3d_gap_mm": 0.949,
+    "req_top_tht_3d_gap_mm": 0.8,
+    "top_tht_3d_spacing_violations": [],
+    "top_tht_3d_spacing_violations_count": 0,
+    "min_board_edge_inset_mm": 1.5,
+    "req_board_edge_inset_mm": 1.2,
+    "board_edge_inset_violations": [],
+    "bot_smd_collisions": [],
+    "tht_bot_smd_conflicts": []
+  },
+  "step_3d_model_hygiene": {
+    "violations_count": 0,
+    "violations": [],
+    "pass": true
+  },
+  "hand_solderability": {
+    "forbidden_hard_solder_pkgs": [],
+    "fine_pitch_ics_lt_1.2mm": [],
+    "min_tht_smd_pad_gap_mm": 0.725,
+    "tht_smd_pad_gap_lt_0.5mm_hard_viols": [],
+    "tht_smd_pad_gap_0.5_to_1.0mm_notice": [
+      {
+        "bot_smd": "R409",
+        "top_tht_pad": "T301.12",
+        "gap_mm": 0.725
+      },
+      {
+        "bot_smd": "U505",
+        "top_tht_pad": "C404.2",
+        "gap_mm": 0.761
+      },
+      {
+        "bot_smd": "R521",
+        "top_tht_pad": "C402.1",
+        "gap_mm": 0.762
+      },
+      {
+        "bot_smd": "R312",
+        "top_tht_pad": "Q302.1",
+        "gap_mm": 0.771
+      },
+      {
+        "bot_smd": "R605",
+        "top_tht_pad": "C403.1",
+        "gap_mm": 0.772
+      },
+      {
+        "bot_smd": "C611",
+        "top_tht_pad": "K101.7",
+        "gap_mm": 0.775
+      },
+      {
+        "bot_smd": "U401",
+        "top_tht_pad": "T301.10",
+        "gap_mm": 0.781
+      },
+      {
+        "bot_smd": "R508",
+        "top_tht_pad": "Q404.1",
+        "gap_mm": 0.796
+      },
+      {
+        "bot_smd": "R703",
+        "top_tht_pad": "Q404.2",
+        "gap_mm": 0.796
+      },
+      {
+        "bot_smd": "R703",
+        "top_tht_pad": "Q404.1",
+        "gap_mm": 0.796
+      },
+      {
+        "bot_smd": "R604",
+        "top_tht_pad": "RT701.1",
+        "gap_mm": 0.811
+      },
+      {
+        "bot_smd": "R318",
+        "top_tht_pad": "RT301.2",
+        "gap_mm": 0.812
+      },
+      {
+        "bot_smd": "D504",
+        "top_tht_pad": "T301.10",
+        "gap_mm": 0.853
+      },
+      {
+        "bot_smd": "R318",
+        "top_tht_pad": "RT301.1",
+        "gap_mm": 0.853
+      },
+      {
+        "bot_smd": "D202",
+        "top_tht_pad": "C101.2",
+        "gap_mm": 0.855
+      },
+      {
+        "bot_smd": "R517",
+        "top_tht_pad": "J701.2",
+        "gap_mm": 0.858
+      },
+      {
+        "bot_smd": "LED702",
+        "top_tht_pad": "RV501.1",
+        "gap_mm": 0.863
+      },
+      {
+        "bot_smd": "R402",
+        "top_tht_pad": "Q402.2",
+        "gap_mm": 0.867
+      },
+      {
+        "bot_smd": "R706",
+        "top_tht_pad": "Q403.3",
+        "gap_mm": 0.871
+      },
+      {
+        "bot_smd": "R711",
+        "top_tht_pad": "Q404.3",
+        "gap_mm": 0.871
+      },
+      {
+        "bot_smd": "U701",
+        "top_tht_pad": "Q401.1",
+        "gap_mm": 0.88
+      },
+      {
+        "bot_smd": "LED702",
+        "top_tht_pad": "RV501.2",
+        "gap_mm": 0.882
+      },
+      {
+        "bot_smd": "R104",
+        "top_tht_pad": "RV101.2",
+        "gap_mm": 0.903
+      },
+      {
+        "bot_smd": "U201",
+        "top_tht_pad": "BD101.2",
+        "gap_mm": 0.905
+      },
+      {
+        "bot_smd": "U201",
+        "top_tht_pad": "BD101.3",
+        "gap_mm": 0.905
+      }
+    ],
+    "tht_smd_pad_gap_0.5_to_1.0mm_count": 44,
+    "thermal_relief_mulpad_rules": [
+      {
+        "layerId": 1,
+        "connType": "DIRECT",
+        "spoWidth_mm": 0.9
+      }
+    ],
+    "poured_spokes_count": 0,
+    "poured_spoke_widths_mm": [],
+    "bot_silk_strings_count": 3,
+    "bot_silk_strings_sample": [
+      "CU BUSBAR SGND 27A",
+      "PRI HV HOT SIDE 400V",
+      "SEC SELV 31.5V SAFE"
+    ],
+    "has_busbar_silk_annotation": true,
+    "pass": true
+  },
+  "wire_solder_pads": {
+    "J101": {
+      "pad_count": 3,
+      "expected_count": 3,
+      "drills_mm": [
+        2.2,
+        2.2,
+        2.2
+      ],
+      "expected_drill_mm": 2.2,
+      "pad_diameters_mm": [
+        4.8,
+        4.8,
+        4.8
+      ],
+      "min_diff_net_edge_gap_mm": 3.6,
+      "min_req_diff_net_gap_mm": 3.5,
+      "min_same_net_edge_gap_mm": null,
+      "min_req_same_net_gap_mm": 3.5,
+      "pass": true
+    },
+    "J401": {
+      "pad_count": 4,
+      "expected_count": 4,
+      "drills_mm": [
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "expected_drill_mm": 3.0,
+      "pad_diameters_mm": [
+        5.6,
+        5.6,
+        5.6,
+        5.6
+      ],
+      "min_diff_net_edge_gap_mm": 1.8,
+      "min_req_diff_net_gap_mm": 1.5,
+      "min_same_net_edge_gap_mm": 0.6,
+      "min_req_same_net_gap_mm": 0.5,
+      "pass": true
+    }
+  },
+  "power_net_ampacity_width": {
+    "violations_count": 0,
+    "violations": [],
+    "per_net": {
+      "AC_L_IN": {
+        "req_min_width_mm": 2.3,
+        "allow_dual_layer": true,
+        "worst_eff_width_mm": 5.506,
+        "min_raw_track_width_mm": null,
+        "pairs": [
+          {
+            "pair": "J101->F101",
+            "w_top_mm": 2.711,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 2.795,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 5.506,
+            "w_1oz_weighted_mm": 4.108,
+            "req_min_mm": 2.3,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      "AC_L_FUSED": {
+        "req_min_width_mm": 2.3,
+        "allow_dual_layer": true,
+        "worst_eff_width_mm": 2.88,
+        "min_raw_track_width_mm": 0.38,
+        "pairs": [
+          {
+            "pair": "F101->LF101",
+            "w_top_mm": 2.88,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 0.0,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 2.88,
+            "w_1oz_weighted_mm": 2.88,
+            "req_min_mm": 2.3,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      "AC_L_FILT": {
+        "req_min_width_mm": 2.3,
+        "allow_dual_layer": true,
+        "worst_eff_width_mm": 5.873,
+        "min_raw_track_width_mm": 0.34,
+        "pairs": [
+          {
+            "pair": "LF101->RT101",
+            "w_top_mm": 3.6,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 0.0,
+            "w_bot_mm": 2.273,
+            "w_eff_sum_mm": 5.873,
+            "w_1oz_weighted_mm": 5.873,
+            "req_min_mm": 2.3,
+            "pass": true
+          },
+          {
+            "pair": "LF101->K101",
+            "w_top_mm": 3.6,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 0.0,
+            "w_bot_mm": 2.273,
+            "w_eff_sum_mm": 5.873,
+            "w_1oz_weighted_mm": 5.873,
+            "req_min_mm": 2.3,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      "AC_L_NTC": {
+        "req_min_width_mm": 2.3,
+        "allow_dual_layer": true,
+        "worst_eff_width_mm": 4.044,
+        "min_raw_track_width_mm": null,
+        "pairs": [
+          {
+            "pair": "K101->BD101",
+            "w_top_mm": 0.0,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 4.044,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 4.044,
+            "w_1oz_weighted_mm": 2.022,
+            "req_min_mm": 2.3,
+            "pass": true
+          },
+          {
+            "pair": "RT101->BD101",
+            "w_top_mm": 0.0,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 4.148,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 4.148,
+            "w_1oz_weighted_mm": 2.074,
+            "req_min_mm": 2.3,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      "AC_N_IN": {
+        "req_min_width_mm": 2.3,
+        "allow_dual_layer": true,
+        "worst_eff_width_mm": 4.32,
+        "min_raw_track_width_mm": 0.38,
+        "pairs": [
+          {
+            "pair": "J101->LF101",
+            "w_top_mm": 0.0,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 0.0,
+            "w_bot_mm": 4.32,
+            "w_eff_sum_mm": 4.32,
+            "w_1oz_weighted_mm": 4.32,
+            "req_min_mm": 2.3,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      "AC_N_FILT": {
+        "req_min_width_mm": 2.3,
+        "allow_dual_layer": true,
+        "worst_eff_width_mm": 3.169,
+        "min_raw_track_width_mm": 0.38,
+        "pairs": [
+          {
+            "pair": "LF101->BD101",
+            "w_top_mm": 3.169,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 0.0,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 3.169,
+            "w_1oz_weighted_mm": 3.169,
+            "req_min_mm": 2.3,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      "HV_RECT_POS": {
+        "req_min_width_mm": 2.3,
+        "allow_dual_layer": true,
+        "worst_eff_width_mm": 3.54,
+        "min_raw_track_width_mm": 0.24,
+        "pairs": [
+          {
+            "pair": "BD101->L201",
+            "w_top_mm": 0.918,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 2.622,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 3.54,
+            "w_1oz_weighted_mm": 2.229,
+            "req_min_mm": 2.3,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      "HV_RECT_RET": {
+        "req_min_width_mm": 2.3,
+        "allow_dual_layer": true,
+        "worst_eff_width_mm": 5.534,
+        "min_raw_track_width_mm": 0.22,
+        "pairs": [
+          {
+            "pair": "BD101->R210+R211+R212",
+            "w_top_mm": 3.162,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 0.0,
+            "w_bot_mm": 2.372,
+            "w_eff_sum_mm": 5.534,
+            "w_1oz_weighted_mm": 5.534,
+            "req_min_mm": 2.3,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      "PFC_SW": {
+        "req_min_width_mm": 2.3,
+        "allow_dual_layer": false,
+        "worst_eff_width_mm": 2.427,
+        "min_raw_track_width_mm": null,
+        "pairs": [
+          {
+            "pair": "L201->Q201",
+            "w_top_mm": 4.011,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 0.0,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 4.011,
+            "w_1oz_weighted_mm": 4.011,
+            "req_min_mm": 2.3,
+            "pass": true
+          },
+          {
+            "pair": "L201->D201",
+            "w_top_mm": 2.427,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 0.0,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 2.427,
+            "w_1oz_weighted_mm": 2.427,
+            "req_min_mm": 2.3,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      "V_PFC_400V": {
+        "req_min_width_mm": 1.8,
+        "allow_dual_layer": true,
+        "worst_eff_width_mm": 3.389,
+        "min_raw_track_width_mm": 0.24,
+        "pairs": [
+          {
+            "pair": "D201->C201+C202",
+            "w_top_mm": 0.0,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 3.389,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 3.389,
+            "w_1oz_weighted_mm": 1.694,
+            "req_min_mm": 1.8,
+            "pass": true
+          },
+          {
+            "pair": "C201+C202->Q301",
+            "w_top_mm": 0.0,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 3.661,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 3.661,
+            "w_1oz_weighted_mm": 1.831,
+            "req_min_mm": 1.8,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      "PGND": {
+        "req_min_width_mm": 2.6,
+        "allow_dual_layer": true,
+        "worst_eff_width_mm": 6.056,
+        "min_raw_track_width_mm": 0.16,
+        "pairs": [
+          {
+            "pair": "Q201->C201+C202",
+            "w_top_mm": 0.0,
+            "w_inner1_mm": 9.411,
+            "w_inner2_mm": 0.0,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 9.411,
+            "w_1oz_weighted_mm": 4.705,
+            "req_min_mm": 2.6,
+            "pass": true
+          },
+          {
+            "pair": "Q302->C201+C202",
+            "w_top_mm": 0.0,
+            "w_inner1_mm": 6.056,
+            "w_inner2_mm": 0.0,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 6.056,
+            "w_1oz_weighted_mm": 3.028,
+            "req_min_mm": 2.6,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      "LLC_HB_SW": {
+        "req_min_width_mm": 2.25,
+        "allow_dual_layer": false,
+        "worst_eff_width_mm": 2.33,
+        "min_raw_track_width_mm": 0.2,
+        "pairs": [
+          {
+            "pair": "Q301->L301",
+            "w_top_mm": 3.116,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 0.0,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 3.116,
+            "w_1oz_weighted_mm": 3.116,
+            "req_min_mm": 2.25,
+            "pass": true
+          },
+          {
+            "pair": "Q302->L301",
+            "w_top_mm": 2.33,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 0.0,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 2.33,
+            "w_1oz_weighted_mm": 2.33,
+            "req_min_mm": 2.25,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      "LLC_RES_NODE": {
+        "req_min_width_mm": 2.25,
+        "allow_dual_layer": true,
+        "worst_eff_width_mm": 5.76,
+        "min_raw_track_width_mm": null,
+        "pairs": [
+          {
+            "pair": "L301->T301",
+            "w_top_mm": 5.76,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 0.0,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 5.76,
+            "w_1oz_weighted_mm": 5.76,
+            "req_min_mm": 2.25,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      "LLC_CR_RET": {
+        "req_min_width_mm": 2.25,
+        "allow_dual_layer": true,
+        "worst_eff_width_mm": 9.642,
+        "min_raw_track_width_mm": 0.22,
+        "pairs": [
+          {
+            "pair": "T301->C301+C302+C303",
+            "w_top_mm": 3.628,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 6.014,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 9.642,
+            "w_1oz_weighted_mm": 6.635,
+            "req_min_mm": 2.25,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      "SR_DRAIN_A": {
+        "req_min_width_mm": 8.0,
+        "allow_dual_layer": true,
+        "worst_eff_width_mm": 4.623,
+        "min_raw_track_width_mm": 0.22,
+        "pairs": [
+          {
+            "pair": "T301->Q401+Q402",
+            "w_top_mm": 5.576,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 4.624,
+            "w_bot_mm": 0.576,
+            "w_eff_sum_mm": 10.776,
+            "w_1oz_weighted_mm": 8.464,
+            "req_min_mm": 8.0,
+            "pass": true
+          },
+          {
+            "pair": "T301->Q401",
+            "w_top_mm": 2.788,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 2.788,
+            "w_bot_mm": 0.576,
+            "w_eff_sum_mm": 6.152,
+            "w_1oz_weighted_mm": 4.758,
+            "req_min_mm": 4.0,
+            "pass": true
+          },
+          {
+            "pair": "T301->Q402",
+            "w_top_mm": 2.788,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 1.835,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 4.623,
+            "w_1oz_weighted_mm": 3.705,
+            "req_min_mm": 4.0,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      "SR_DRAIN_B": {
+        "req_min_width_mm": 8.0,
+        "allow_dual_layer": true,
+        "worst_eff_width_mm": 6.989,
+        "min_raw_track_width_mm": 0.166,
+        "pairs": [
+          {
+            "pair": "T301->Q403+Q404",
+            "w_top_mm": 4.864,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 4.201,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 9.065,
+            "w_1oz_weighted_mm": 6.964,
+            "req_min_mm": 8.0,
+            "pass": true
+          },
+          {
+            "pair": "T301->Q403",
+            "w_top_mm": 2.788,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 4.201,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 6.989,
+            "w_1oz_weighted_mm": 4.888,
+            "req_min_mm": 4.0,
+            "pass": true
+          },
+          {
+            "pair": "T301->Q404",
+            "w_top_mm": 2.788,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 4.201,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 6.989,
+            "w_1oz_weighted_mm": 4.888,
+            "req_min_mm": 4.0,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      "VOUT_31V5": {
+        "req_min_width_mm": 10.0,
+        "allow_dual_layer": true,
+        "worst_eff_width_mm": 10.579,
+        "min_raw_track_width_mm": 0.166,
+        "pairs": [
+          {
+            "pair": "T301->C401+C402+C403+C404+C405",
+            "w_top_mm": 4.805,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 5.774,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 10.579,
+            "w_1oz_weighted_mm": 7.692,
+            "req_min_mm": 10.0,
+            "pass": true
+          },
+          {
+            "pair": "C401+C402+C403+C404+C405->J401",
+            "w_top_mm": 9.851,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 11.669,
+            "w_bot_mm": 5.901,
+            "w_eff_sum_mm": 27.421,
+            "w_1oz_weighted_mm": 21.587,
+            "req_min_mm": 10.0,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      "VOUT_RET_NEG": {
+        "req_min_width_mm": 6.0,
+        "allow_dual_layer": true,
+        "worst_eff_width_mm": 10.038,
+        "min_raw_track_width_mm": null,
+        "pairs": [
+          {
+            "pair": "J401->R410+R411",
+            "w_top_mm": 2.16,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 5.718,
+            "w_bot_mm": 2.16,
+            "w_eff_sum_mm": 10.038,
+            "w_1oz_weighted_mm": 7.179,
+            "req_min_mm": 6.0,
+            "pass": true
+          },
+          {
+            "pair": "J401->R410",
+            "w_top_mm": 2.16,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 5.718,
+            "w_bot_mm": 2.16,
+            "w_eff_sum_mm": 10.038,
+            "w_1oz_weighted_mm": 7.179,
+            "req_min_mm": 3.0,
+            "pass": true
+          },
+          {
+            "pair": "J401->R411",
+            "w_top_mm": 2.16,
+            "w_inner1_mm": 0.0,
+            "w_inner2_mm": 5.718,
+            "w_bot_mm": 2.16,
+            "w_eff_sum_mm": 10.038,
+            "w_1oz_weighted_mm": 7.179,
+            "req_min_mm": 3.0,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      "SGND": {
+        "req_min_width_mm": 10.0,
+        "allow_dual_layer": true,
+        "worst_eff_width_mm": 13.439,
+        "min_raw_track_width_mm": 0.16,
+        "pairs": [
+          {
+            "pair": "Q401+Q402+Q403+Q404->C401+C402+C403+C404+C405",
+            "w_top_mm": 0.0,
+            "w_inner1_mm": 13.439,
+            "w_inner2_mm": 0.0,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 13.439,
+            "w_1oz_weighted_mm": 6.72,
+            "req_min_mm": 10.0,
+            "pass": true
+          },
+          {
+            "pair": "C401+C402+C403+C404+C405->R410+R411",
+            "w_top_mm": 0.0,
+            "w_inner1_mm": 13.902,
+            "w_inner2_mm": 0.0,
+            "w_bot_mm": 0.0,
+            "w_eff_sum_mm": 13.902,
+            "w_1oz_weighted_mm": 6.951,
+            "req_min_mm": 6.0,
+            "pass": true
+          }
+        ],
+        "pass": true
+      }
+    },
+    "pass": true
+  },
+  "failures": [
+    ".epcb2 体积超标：活跃非墓碑记录=15.695 MB (上限 6.0 MB)，原始文件=21.563 MB (上限 15.0 MB)"
+  ],
+  "source_epcb2": "e:\\OpenCode\\多口快充模块pcb设计\\psu_v1\\project\\高压功率板_850W_v1\\pcb\\PCB2.epcb2"
+}

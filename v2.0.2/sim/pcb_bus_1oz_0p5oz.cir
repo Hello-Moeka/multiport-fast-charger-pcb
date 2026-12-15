@@ -1,0 +1,55 @@
+* pcb_bus_coupled_1oz_0p5oz
+.options reltol=5e-4 abstol=1e-9 vntol=1e-5 method=gear
+Vin_src vin_ext 0 31.5
+Rcab vin_ext n_cab 10m
+Lcab n_cab n_in 0.5u IC=26.5
+R_main n_in bus_fused 0.00587
+R_bulk1 bus_fused b1 27m
+C_bulk1 b1 0 470u IC=31.35
+R_bulk2 bus_fused b2 27m
+C_bulk2 b2 0 470u IC=31.35
+R_aux bus_fused 0 175
+Rbr_c1 bus_fused br_c1 0.01730
+Csol_c1 br_c1 cs_c1 220u IC=31.3
+Rsol_c1 cs_c1 0 13m
+Cml_c1 br_c1 cm_c1 10u IC=31.3
+Rml_c1 cm_c1 0 3m
+Vdrv_c1 drv_c1 0 PULSE(0 1 0 15n 15n 4.95u 5.555u)
+Bsw_c1 br_c1 0 I = v(drv_c1) * 5.1
+Rbr_c2 bus_fused br_c2 0.01516
+Csol_c2 br_c2 cs_c2 220u IC=31.3
+Rsol_c2 cs_c2 0 13m
+Cml_c2 br_c2 cm_c2 10u IC=31.3
+Rml_c2 cm_c2 0 3m
+Vdrv_c2 drv_c2 0 PULSE(0 1 0 15n 15n 4.95u 5.555u)
+Bsw_c2 br_c2 0 I = v(drv_c2) * 5.1
+Rbr_c3 bus_fused br_c3 0.01369
+Csol_c3 br_c3 cs_c3 220u IC=31.3
+Rsol_c3 cs_c3 0 13m
+Cml_c3 br_c3 cm_c3 10u IC=31.3
+Rml_c3 cm_c3 0 3m
+Vdrv_c3 drv_c3 0 PULSE(0 1 0 15n 15n 4.95u 5.555u)
+Bsw_c3 br_c3 0 I = v(drv_c3) * 5.1
+Rbr_c4 bus_fused br_c4 0.01680
+Csol_c4 br_c4 cs_c4 220u IC=31.3
+Rsol_c4 cs_c4 0 13m
+Cml_c4 br_c4 cm_c4 10u IC=31.3
+Rml_c4 cm_c4 0 3m
+Vdrv_c4 drv_c4 0 PULSE(0 1 0 15n 15n 4.95u 5.555u)
+Bsw_c4 br_c4 0 I = v(drv_c4) * 5.1
+Rbr_a1 bus_fused br_a1 0.01943
+Csol_a1 br_a1 cs_a1 220u IC=31.3
+Rsol_a1 cs_a1 0 13m
+Cml_a1 br_a1 cm_a1 10u IC=31.3
+Rml_a1 cm_a1 0 3m
+Vdrv_a1 drv_a1 0 PULSE(0 1 0 15n 15n 5.10u 8.000u)
+Bsw_a1 br_a1 0 I = v(drv_a1) * 5.0
+Rbr_a2 bus_fused br_a2 0.02177
+Csol_a2 br_a2 cs_a2 220u IC=31.3
+Rsol_a2 cs_a2 0 13m
+Cml_a2 br_a2 cm_a2 10u IC=31.3
+Rml_a2 cm_a2 0 3m
+Vdrv_a2 drv_a2 0 PULSE(0 1 0 15n 15n 5.10u 8.000u)
+Bsw_a2 br_a2 0 I = v(drv_a2) * 5.0
+.tran 20n 600u 500u UIC
+.end

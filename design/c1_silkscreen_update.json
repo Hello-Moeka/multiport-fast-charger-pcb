@@ -1,0 +1,112 @@
+{
+  "success": true,
+  "result": {
+    "changes": [
+      {
+        "des": "C101",
+        "id": "8705e8f4a68d048be14",
+        "x_mm": 6,
+        "y_mm": 11.7,
+        "rotation": 0,
+        "fontSize_mil": 32
+      },
+      {
+        "des": "C102",
+        "id": "c67e7f4d7e61e717e14",
+        "x_mm": 17,
+        "y_mm": 11.7,
+        "rotation": 0,
+        "fontSize_mil": 32
+      },
+      {
+        "des": "C106",
+        "id": "242fcfba3c946ca6e14",
+        "x_mm": 28,
+        "y_mm": 11.7,
+        "rotation": 0,
+        "fontSize_mil": 32
+      },
+      {
+        "des": "Q101",
+        "id": "57154a390dec8fe5e31",
+        "x_mm": 7.5,
+        "y_mm": 13.45,
+        "rotation": 0,
+        "fontSize_mil": 32
+      },
+      {
+        "des": "Q102",
+        "id": "4d6347437f8fcb57e31",
+        "x_mm": 13.5,
+        "y_mm": 13.4,
+        "rotation": 0,
+        "fontSize_mil": 32
+      },
+      {
+        "des": "L101",
+        "id": "e16f78976c921c64e14",
+        "x_mm": 22.2,
+        "y_mm": 12.15,
+        "rotation": 0,
+        "fontSize_mil": 32
+      },
+      {
+        "des": "C103",
+        "id": "2f40193c621b0e5ae20",
+        "x_mm": 4.9,
+        "y_mm": 23.4,
+        "rotation": 90,
+        "fontSize_mil": 32
+      },
+      {
+        "des": "C104",
+        "id": "488e1c400f39ef63e20",
+        "x_mm": 16.72,
+        "y_mm": 23.4,
+        "rotation": 90,
+        "fontSize_mil": 26
+      },
+      {
+        "des": "C105",
+        "id": "1be63896bda6342de20",
+        "x_mm": 3.8,
+        "y_mm": 26.8,
+        "rotation": 90,
+        "fontSize_mil": 32
+      },
+      {
+        "des": "C112",
+        "id": "7304731c9dca0267e20",
+        "x_mm": 19,
+        "y_mm": 25.725,
+        "rotation": 0,
+        "fontSize_mil": 32
+      },
+      {
+        "des": "U101",
+        "id": "0c0ab85f6976b713e115",
+        "x_mm": 11.5,
+        "y_mm": 32.4,
+        "rotation": 0,
+        "fontSize_mil": 32
+      },
+      {
+        "des": "C107",
+        "id": "d325ba82392f633ce20",
+        "x_mm": 32,
+        "y_mm": 26,
+        "rotation": 90,
+        "fontSize_mil": 32
+      },
+      {
+        "des": "C108",
+        "id": "b5e277a7edb4fb67e20",
+        "x_mm": 32,
+        "y_mm": 29.5,
+        "rotation": 90,
+        "fontSize_mil": 32
+      }
+    ]
+  },
+  "windowId": "f52226be-82ab-4c84-abab-9474c4c83537"
+}

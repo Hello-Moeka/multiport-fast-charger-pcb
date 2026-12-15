@@ -1,0 +1,238 @@
+{
+  "success": true,
+  "result": [
+    {
+      "query": "C136390",
+      "matches": [
+        {
+          "uuid": "5c028ed21bc04d35a71e291f90c75fd9",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [
+            "TVS/保险丝/板级保护",
+            "一次性保险丝"
+          ],
+          "ordinal": 0,
+          "name": "JFC2410-1800TS",
+          "symbolName": "JFC2410-1800TS",
+          "symbolUuid": "3d22481368614f2e9fb7c8cd3a958036",
+          "footprintName": "F2410",
+          "footprintUuid": "6e605db12c4e4998809ed27f8e307e93",
+          "model3DName": "F2410_L6.2-W2.7-H2.7",
+          "model3DUuid": "4b807f7eb78c43a7a50847b7dee74d38",
+          "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230109/AB5818EB2A0D615DB914D119EC6D72F0.jpg",
+          "description": "类型:贴片式保险丝;额定电流:8A;额定电压:125V;分断能力:50A;",
+          "manufacturer": "JDTfuse(集电通)",
+          "manufacturerId": "JFC2410-1800TS",
+          "supplier": "LCSC",
+          "supplierId": "C136390",
+          "otherProperty": {
+            "LCSC Part Name": "贴片式保险丝 慢断",
+            "Supplier Part": "C136390",
+            "Manufacturer": "JDTfuse(集电通)",
+            "Manufacturer Part": "JFC2410-1800TS",
+            "Supplier Footprint": "2410",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/JFC2410-1800TS/147705.html",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "3d22481368614f2e9fb7c8cd3a958036",
+            "Designator": "F?",
+            "Footprint": "6e605db12c4e4998809ed27f8e307e93",
+            "3D Model": "4b807f7eb78c43a7a50847b7dee74d38",
+            "3D Model Title": "F2410_L6.2-W2.7-H2.7",
+            "3D Model Transform": "244.094,106.299,0,0,0,0,0,0,0",
+            "Type": "贴片式保险丝",
+            "Current Rating": "8A",
+            "Voltage Rating (DC)": "125V",
+            "Operating Temperature": "-55℃~+125℃",
+            "Melting I2t": "119.625",
+            "Interrupt Rating": "50A",
+            "Length": "6.1mm",
+            "Width": "2.5mm",
+            "Height": "2.5mm",
+            "Name": "={Manufacturer Part}",
+            "Description": "类型:贴片式保险丝;额定电流:8A;额定电压:125V;分断能力:50A;"
+          }
+        }
+      ]
+    },
+    {
+      "query": "C49305064",
+      "matches": [
+        {
+          "uuid": "84472d11577546f6ad497f4204c93039",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [
+            "TVS/保险丝/板级保护",
+            "一次性保险丝"
+          ],
+          "ordinal": 0,
+          "name": "BSMD2410C-1800T",
+          "symbolName": "BSMD2410C-1800T",
+          "symbolUuid": "ce3e0ababf884ea4b7fba4dda6c9c394",
+          "footprintName": "F2410",
+          "footprintUuid": "6e605db12c4e4998809ed27f8e307e93",
+          "model3DName": "F2410_L6.2-W2.7-H2.7",
+          "model3DUuid": "4b807f7eb78c43a7a50847b7dee74d38",
+          "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20250712/54CE73B76678240A172623A8DAD04AB8.jpg",
+          "description": "类型:贴片式保险丝;额定电流:8A;额定电压:250V;分断能力:100A@350VAC;",
+          "manufacturer": "BHFUSE(佰宏)",
+          "manufacturerId": "BSMD2410C-1800T",
+          "supplier": "LCSC",
+          "supplierId": "C49305064",
+          "otherProperty": {
+            "LCSC Part Name": "2410 8A 250V 一次性 慢速熔断",
+            "Supplier Part": "C49305064",
+            "Manufacturer": "BHFUSE(佰宏)",
+            "Manufacturer Part": "BSMD2410C-1800T",
+            "Supplier Footprint": "2410",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/BSMD2410C-1800T/51767261.html",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "ce3e0ababf884ea4b7fba4dda6c9c394",
+            "Designator": "F?",
+            "Footprint": "6e605db12c4e4998809ed27f8e307e93",
+            "3D Model": "4b807f7eb78c43a7a50847b7dee74d38",
+            "3D Model Title": "F2410_L6.2-W2.7-H2.7",
+            "3D Model Transform": "244.094,106.299,0,0,0,0,0,0,0",
+            "Type": "贴片式保险丝",
+            "Current Rating": "8A",
+            "Voltage Rating (DC)": "250V",
+            "Operating Temperature": "-55℃~+125℃",
+            "Melting I2t": "192",
+            "Interrupt Rating": "100A@350VAC",
+            "Diameter (φD)": "-",
+            "Length": "6.1mm",
+            "Width": "2.6mm",
+            "Height": "2.6mm",
+            "Pitch": "-",
+            "Name": "={Manufacturer Part}",
+            "Description": "类型:贴片式保险丝;额定电流:8A;额定电压:250V;分断能力:100A@350VAC;"
+          }
+        }
+      ]
+    },
+    {
+      "query": "JFC2410-1500TS",
+      "matches": [
+        {
+          "uuid": "bce1a5f6e68a43c7b02bb990cf19709e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [
+            "TVS/保险丝/板级保护",
+            "一次性保险丝"
+          ],
+          "ordinal": 0,
+          "name": "JFC2410-1500TS",
+          "symbolName": "JFC2410-1500TS",
+          "symbolUuid": "80ea754b7a74438499f20c27b11ddec7",
+          "footprintName": "F2410",
+          "footprintUuid": "6e605db12c4e4998809ed27f8e307e93",
+          "model3DName": "F2410_L6.2-W2.7-H2.7",
+          "model3DUuid": "4b807f7eb78c43a7a50847b7dee74d38",
+          "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230109/97BA020FFF46D5C7A795FE29A7653530.jpg",
+          "description": "类型:贴片式保险丝;额定电流:5A;额定电压:250V;分断能力:50A;",
+          "manufacturer": "JDTfuse(集电通)",
+          "manufacturerId": "JFC2410-1500TS",
+          "supplier": "LCSC",
+          "supplierId": "C136387",
+          "otherProperty": {
+            "LCSC Part Name": "贴片式保险丝 慢断",
+            "Supplier Part": "C136387",
+            "Manufacturer": "JDTfuse(集电通)",
+            "Manufacturer Part": "JFC2410-1500TS",
+            "Supplier Footprint": "2410",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/JFC2410-1500TS/147702.html",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "80ea754b7a74438499f20c27b11ddec7",
+            "Designator": "F?",
+            "Footprint": "6e605db12c4e4998809ed27f8e307e93",
+            "3D Model": "4b807f7eb78c43a7a50847b7dee74d38",
+            "3D Model Title": "F2410_L6.2-W2.7-H2.7",
+            "3D Model Transform": "244.094,106.299,0,0,0,0,0,0,0",
+            "Type": "贴片式保险丝",
+            "Current Rating": "5A",
+            "Voltage Rating (DC)": "250V",
+            "Operating Temperature": "-55℃~+125℃",
+            "Melting I2t": "60.775",
+            "Interrupt Rating": "50A",
+            "Length": "6.1mm",
+            "Width": "2.5mm",
+            "Height": "2.5mm",
+            "Name": "={Manufacturer Part}",
+            "Description": "类型:贴片式保险丝;额定电流:5A;额定电压:250V;分断能力:50A;"
+          }
+        }
+      ]
+    },
+    {
+      "query": "JFC2410-2400TS",
+      "matches": []
+    },
+    {
+      "query": "0452008.MRL",
+      "matches": [
+        {
+          "uuid": "98f439d403484ddf9b205c83ecfc70b5",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [
+            "TVS/保险丝/板级保护",
+            "一次性保险丝"
+          ],
+          "ordinal": 0,
+          "name": "0452008.MRL",
+          "symbolName": "0452008.MRL",
+          "symbolUuid": "1198fee858734b6ba8df689abc46a4df",
+          "footprintName": "FUSE-SMD_L6.1-W2.7",
+          "footprintUuid": "1350122e05e84d619724a0707a7112af",
+          "model3DName": "FUSE-SMD_L6.1-W2.7-H2.7",
+          "model3DUuid": "ab98867368e34e88a7540bafa62641fb",
+          "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230110/8141DA2F50423A9A63410F734309A7D4.jpg",
+          "description": "类型:贴片式保险丝;额定电流:8A;额定电压:60V;分断能力:50A;",
+          "manufacturer": "Littelfuse(美国力特)",
+          "manufacturerId": "0452008.MRL",
+          "supplier": "LCSC",
+          "supplierId": "C151121",
+          "otherProperty": {
+            "LCSC Part Name": "72V贴片式保险丝",
+            "Supplier Part": "C151121",
+            "Manufacturer": "Littelfuse(美国力特)",
+            "Manufacturer Part": "0452008.MRL",
+            "Supplier Footprint": "2410",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/0452008.MRL/162461.html",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "1198fee858734b6ba8df689abc46a4df",
+            "Designator": "U?",
+            "Footprint": "1350122e05e84d619724a0707a7112af",
+            "3D Model": "ab98867368e34e88a7540bafa62641fb",
+            "3D Model Title": "FUSE-SMD_L6.1-W2.7-H2.7",
+            "3D Model Transform": "240.157,106.299,0,0,0,0,-0.0005,0.0005,0",
+            "Type": "贴片式保险丝",
+            "Current Rating": "8A",
+            "Voltage Rating (DC)": "60V",
+            "Operating Temperature": "-55℃~+125℃",
+            "Melting I2t": "137.34",
+            "Interrupt Rating": "50A",
+            "Diameter (φD)": "-",
+            "Length": "6.1mm",
+            "Width": "2.5mm",
+            "Height": "-",
+            "Pitch": "-",
+            "Name": "={Manufacturer Part}",
+            "Description": "类型:贴片式保险丝;额定电流:8A;额定电压:60V;分断能力:50A;"
+          }
+        }
+      ]
+    }
+  ],
+  "windowId": "915d7ffa-94e5-46d3-9918-cc2c1d140baa"
+}

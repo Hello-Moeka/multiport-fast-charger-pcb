@@ -1,0 +1,17 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"project_id\": \"c8f62e331c9741eca0f22495b865afb5\",\n  \"components\": [],\n  \"total\": 0\n}"
+      }
+    ],
+    "structuredContent": {
+      "project_id": "c8f62e331c9741eca0f22495b865afb5",
+      "components": [],
+      "total": 0
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

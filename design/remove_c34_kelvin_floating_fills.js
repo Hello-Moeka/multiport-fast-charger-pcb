@@ -1,0 +1,3 @@
+const tab=await eda.dmt_EditorControl.openDocument('fbf1394b3f9c5b81');await eda.dmt_EditorControl.activateDocument(tab);if((await eda.dmt_SelectControl.getCurrentDocumentInfo())?.uuid!=='fbf1394b3f9c5b81')throw Error('Wrong PCB');
+const rows=[['70d9ed108ab9a842','C3_VOUT'],['0218d4eb2df10694','C4_VOUT']];for(const [id,net] of rows){const f=await eda.pcb_PrimitiveFill.get(id);if(!f||f.getState_Net()!==net)throw Error('Fill changed');}
+if(!await eda.pcb_PrimitiveFill.delete(rows.map(r=>r[0])))throw Error('Delete failed');for(const p of await eda.pcb_PrimitivePour.getAll())if(!await p.rebuildCopperRegion())throw Error('pour');await eda.pcb_Document.save();return {deleted:rows};

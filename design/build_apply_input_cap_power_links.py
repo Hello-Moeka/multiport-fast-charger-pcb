@@ -1,0 +1,6 @@
+import json
+from pathlib import Path
+p=Path('design');r=json.loads((p/'input_cap_power_links_proposal.json').read_text(encoding='utf-8'))['plans']
+assert len(r)==4 and all(x['width_mm']==1.2 and x['length_mm']<2.3 for x in r)
+code="""const tab=await eda.dmt_EditorControl.openDocument('fbf1394b3f9c5b81');await eda.dmt_EditorControl.activateDocument(tab);const d=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(d?.uuid!=='fbf1394b3f9c5b81'||d.parentProjectUuid!=='90cd93fd22eb4eec8737e57b1e9c960c')throw Error('Wrong PCB');if((await eda.pcb_PrimitiveLine.getAll()).length!==399)throw Error('Board changed; reread before applying');const rows="""+json.dumps(r)+""";const created=[];for(const r of rows){const l=await eda.pcb_PrimitiveLine.create(r.net,r.layer,r.a[0]/.0254,r.a[1]/.0254,r.b[0]/.0254,r.b[1]/.0254,r.width_mm/.0254,false);if(!l)throw Error('line create');created.push({id:l.getState_PrimitiveId(),net:r.net,source:r.des});}for(const p of await eda.pcb_PrimitivePour.getAll())if(!await p.rebuildCopperRegion())throw Error('pour rebuild');await eda.pcb_Document.save();return {created};"""
+(p/'apply_input_cap_power_links.js').write_text(code,encoding='utf-8');print('Prepared4 short input fuse-cap links, no vias/component moves')

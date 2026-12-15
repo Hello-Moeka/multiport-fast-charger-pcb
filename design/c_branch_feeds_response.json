@@ -1,0 +1,38 @@
+{
+  "success": true,
+  "result": {
+    "created": [
+      {
+        "id": "8f98d968008a6de9",
+        "net": "C1_VIN"
+      },
+      {
+        "id": "dce629f22fd7d8d0",
+        "net": "C2_VIN"
+      },
+      {
+        "id": "eacbde94d6b1c9ee",
+        "net": "C3_VIN"
+      },
+      {
+        "id": "46c94266f60fcbd8",
+        "net": "C3_VIN"
+      },
+      {
+        "id": "24050bc904936190",
+        "net": "C4_VIN"
+      },
+      {
+        "id": "cbeae4171f1ce1b0",
+        "net": "C4_VIN"
+      }
+    ],
+    "updatedFills": [
+      "3fc659fc52c17d74",
+      "683e7591e449db3b",
+      "9efec739e45b2186",
+      "709faef653c0261a"
+    ]
+  },
+  "windowId": "e1663374-1cc5-4655-b50e-d26350c4df26"
+}

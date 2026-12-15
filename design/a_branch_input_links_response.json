@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "result": {
+    "created": [
+      {
+        "id": "c92b23c3202642dd",
+        "net": "A1_VIN"
+      },
+      {
+        "id": "c8ba42eb992af31f",
+        "net": "A1_VIN"
+      },
+      {
+        "id": "10f4404428d99760",
+        "net": "A2_VIN"
+      },
+      {
+        "id": "4b9df52bc398d446",
+        "net": "A2_VIN"
+      }
+    ]
+  },
+  "windowId": "e1663374-1cc5-4655-b50e-d26350c4df26"
+}

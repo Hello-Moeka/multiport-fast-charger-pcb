@@ -1,0 +1,13 @@
+* sim4a_normal_step
+.options reltol=1e-3 abstol=1e-9 vntol=1e-5 method=gear
+Vsup vin_src 0 31.5
+Rcab vin_src n_cab 15m
+Lcab n_cab bus_fused 0.5u IC=14.0
+Rbulk bus_fused n_b1 25m
+Cbulk n_b1 0 940u IC=31.3
+Iother bus_fused 0 13.9
+Iport6 bus_fused 0 PWL(0 0 0.20m 0 0.30m 4.91)
+Cbr bus_fused br_g 1320u IC=31.3
+Rbr br_g 0 2.2m
+.tran 500n 2.0m UIC
+.end

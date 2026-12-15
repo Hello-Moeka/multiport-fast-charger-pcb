@@ -1,0 +1,17 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"project_id\": \"c8f62e331c9741eca0f22495b865afb5\",\n  \"saved_at\": \"2026-09-30T18:44:07.802Z\"\n}"
+      }
+    ],
+    "structuredContent": {
+      "success": true,
+      "project_id": "c8f62e331c9741eca0f22495b865afb5",
+      "saved_at": "2026-09-30T18:44:07.802Z"
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

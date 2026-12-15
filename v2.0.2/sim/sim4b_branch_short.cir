@@ -1,0 +1,22 @@
+* sim4b_branch_short
+.options reltol=1e-3 abstol=1e-9 vntol=1e-5 method=gear
+Vsup vin_src 0 31.5
+Bsup vin_src n_cab I = (v(vin_src)-v(n_cab) > 0.16) ? (32.0 + (v(vin_src)-v(n_cab)-0.16)*1.0) : ((v(vin_src)-v(n_cab))/5m)
+Lcab n_cab bus_fused 0.5u IC=13.9
+Rbulk bus_fused n_b1 25m
+Cbulk n_b1 0 940u IC=31.4
+* Other 5 branches: 3x C (220u each) + 2x A (220u each) = 1100u solid + MLCCs
+Cother bus_fused co_g 1100u IC=31.4
+Rother co_g 0 2.6m
+Iother bus_fused 0 13.9
+
+* Branch C1 (JFC2410-2100TS 7.3m + PCB trace 1.5m = 8.8m) + 220uF Rubycon ESR 13m, shorted with 10mOhm at t=0.1ms
+Rf801 bus_fused c1_vin 8.8m
+Cc1 c1_vin cc1_g 220u IC=31.4
+Rc1_esr cc1_g 0 13m
+Vctl ctl 0 PULSE(0 5 100u 1u 1u 5m 10m)
+S_fault c1_vin 0 ctl 0 SW_FLT
+.model SW_FLT SW(Ron=10m Roff=1e6 Vt=2.5 Vh=0.2)
+
+.tran 500n 2.5m UIC
+.end

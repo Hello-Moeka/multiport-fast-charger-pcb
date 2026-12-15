@@ -1,0 +1,9 @@
+
+* Sim5 LLC Time-Domain Tank @ L301=22uH, Llk=4uH, Lm=140uH, f=73.73kHz
+V_hb hb_sw 0 PULSE(0 390 0 50n 50n 6.68u 13.56u)
+L_res hb_sw pri_p 26u IC=-3.5
+C_cr pri_ret 0 99n IC=195
+L_m pri_p pri_ret 140u IC=-2.5
+R_ac_eq pri_p pri_ret 51.0
+.tran 20n 450u 400u uic
+.end

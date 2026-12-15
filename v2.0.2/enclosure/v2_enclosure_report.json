@@ -1,0 +1,365 @@
+{
+  "envelope_mm": {
+    "x": [
+      -2.8,
+      102.80000000000001
+    ],
+    "y": [
+      -2.8,
+      102.80000000000001
+    ],
+    "z": [
+      -14.1,
+      29.9
+    ],
+    "total_LxWxH": [
+      105.6,
+      105.6,
+      44.0
+    ]
+  },
+  "watertight_verification": {
+    "bottom_tray": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\v2\\enclosure\\v2_enclosure_bottom.stl",
+      "triangles": 15240,
+      "volume_cm3": 43.818,
+      "bbox_mm": {
+        "x": [
+          -2.8,
+          102.8
+        ],
+        "y": [
+          -2.8,
+          102.8
+        ],
+        "z": [
+          -14.1,
+          5.4
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "watertight": true
+    },
+    "top_canopy": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\v2\\enclosure\\v2_enclosure_top_canopy.stl",
+      "triangles": 7388,
+      "volume_cm3": 37.075,
+      "bbox_mm": {
+        "x": [
+          -2.8,
+          85.0
+        ],
+        "y": [
+          -2.8,
+          102.8
+        ],
+        "z": [
+          0.2,
+          29.9
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "watertight": true
+    },
+    "usb_bezel": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\v2\\enclosure\\v2_enclosure_usb_bezel.stl",
+      "triangles": 2628,
+      "volume_cm3": 3.791,
+      "bbox_mm": {
+        "x": [
+          85.0,
+          102.8
+        ],
+        "y": [
+          -2.8,
+          102.8
+        ],
+        "z": [
+          5.4,
+          9.9
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "watertight": true
+    }
+  },
+  "component_clearance_checks": [
+    {
+      "component": "C1404_Electrolytic",
+      "bbox": [
+        [
+          4.949999999999999,
+          74.75,
+          0.0
+        ],
+        [
+          17.45,
+          87.25,
+          26.0
+        ]
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "component": "C1405_Electrolytic",
+      "bbox": [
+        [
+          4.949999999999999,
+          28.25,
+          0.0
+        ],
+        [
+          17.45,
+          40.75,
+          26.0
+        ]
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "component": "C101_SolidCap",
+      "bbox": [
+        [
+          22.4,
+          82.2,
+          0.0
+        ],
+        [
+          32.4,
+          92.2,
+          13.0
+        ]
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "component": "C606_SolidCap",
+      "bbox": [
+        [
+          62.599999999999994,
+          10.6,
+          0.0
+        ],
+        [
+          72.6,
+          20.6,
+          12.5
+        ]
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "component": "L101_Inductor",
+      "bbox": [
+        [
+          44.2,
+          81.7,
+          0.0
+        ],
+        [
+          56.2,
+          92.7,
+          10.0
+        ]
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "component": "L501_Inductor",
+      "bbox": [
+        [
+          47.1,
+          26.200000000000003,
+          0.0
+        ],
+        [
+          60.9,
+          39.0,
+          6.5
+        ]
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "component": "J1401_XT60PW-F",
+      "bbox": [
+        [
+          0.0,
+          42.25,
+          -3.4
+        ],
+        [
+          17.15,
+          57.75,
+          8.4
+        ]
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "component": "J101_USB-C_1",
+      "bbox": [
+        [
+          89.83,
+          85.62,
+          0.0
+        ],
+        [
+          98.77,
+          88.78,
+          7.46
+        ]
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "component": "J401_USB-C_4",
+      "bbox": [
+        [
+          89.83,
+          46.32,
+          0.0
+        ],
+        [
+          98.77,
+          49.48,
+          7.46
+        ]
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "component": "J501_USB-A_1",
+      "bbox": [
+        [
+          90.5,
+          26.05,
+          -2.5
+        ],
+        [
+          97.9,
+          39.15,
+          10.0
+        ]
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "component": "J601_USB-A_2",
+      "bbox": [
+        [
+          90.5,
+          9.05,
+          -2.5
+        ],
+        [
+          97.9,
+          22.15,
+          10.0
+        ]
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "component": "J701_PH2.0_Plug",
+      "bbox": [
+        [
+          8.8,
+          2.2,
+          -3.0
+        ],
+        [
+          14.8,
+          6.8,
+          11.5
+        ]
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "component": "C519_1210_UnderBzl",
+      "bbox": [
+        [
+          87.8,
+          27.0,
+          0.0
+        ],
+        [
+          91.0,
+          29.6,
+          2.8
+        ]
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "component": "Fan_6010_Internal",
+      "bbox": [
+        [
+          22.0,
+          22.0,
+          17.5
+        ],
+        [
+          82.0,
+          82.0,
+          27.5
+        ]
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "component": "ThermalPad_70x80x3.5",
+      "bbox": [
+        [
+          18.2,
+          10.0,
+          -5.1
+        ],
+        [
+          90.0,
+          90.0,
+          -1.6
+        ]
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "component": "Heatsink_80x80x7_Body",
+      "bbox": [
+        [
+          12.0,
+          10.0,
+          -12.1
+        ],
+        [
+          92.0,
+          90.0,
+          -5.1
+        ]
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    }
+  ],
+  "all_watertight": true,
+  "zero_collisions": true
+}

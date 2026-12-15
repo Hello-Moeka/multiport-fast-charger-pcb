@@ -1,0 +1,438 @@
+{
+  "success": true,
+  "result": {
+    "updated": [
+      {
+        "des": "C601",
+        "before": {
+          "x": 199.35499999999996,
+          "y": -9163.55,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 72,
+          "y": 55.3,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "C602",
+        "before": {
+          "x": 199.35499999999996,
+          "y": -9717.25,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 82.5,
+          "y": 55.3,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "C606",
+        "before": {
+          "x": 199.35499999999996,
+          "y": -10270.95,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 93,
+          "y": 55.3,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "F1301",
+        "before": {
+          "x": 2334.747,
+          "y": -22760.725,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 72.5,
+          "y": 62.15,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "Q601",
+        "before": {
+          "x": 5387.7954,
+          "y": -8913.59,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 74,
+          "y": 67.8,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "Q602",
+        "before": {
+          "x": 5387.7954,
+          "y": -9346.875,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 80,
+          "y": 67.8,
+          "rotation": 180
+        }
+      },
+      {
+        "des": "C603",
+        "before": {
+          "x": 605.129,
+          "y": -6894.85,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 74,
+          "y": 73.19999999999999,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "C604",
+        "before": {
+          "x": 605.129,
+          "y": -7175.15,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 80,
+          "y": 73.19999999999999,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "U601",
+        "before": {
+          "x": 7132.8439,
+          "y": -896.79,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 78,
+          "y": 78.9,
+          "rotation": 180
+        }
+      },
+      {
+        "des": "C605",
+        "before": {
+          "x": 889.365,
+          "y": -16495.875,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 72.2,
+          "y": 76.6,
+          "rotation": 90
+        }
+      },
+      {
+        "des": "L601",
+        "before": {
+          "x": 4277.2884,
+          "y": -2027.5,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 91.2,
+          "y": 71.8,
+          "rotation": 180
+        }
+      },
+      {
+        "des": "C607",
+        "before": {
+          "x": 605.129,
+          "y": -7455.45,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 88.4,
+          "y": 81.8,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "C608",
+        "before": {
+          "x": 605.129,
+          "y": -7735.75,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 94.1,
+          "y": 81.8,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "R601",
+        "before": {
+          "x": 5989.743399999999,
+          "y": -3593.213,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 88.6,
+          "y": 85.8,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "R602",
+        "before": {
+          "x": 5989.743399999999,
+          "y": -3903.2749999999996,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 88.6,
+          "y": 89.9,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "Q603",
+        "before": {
+          "x": 5387.7954,
+          "y": -9780.16,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 95.2,
+          "y": 94.4,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "J601",
+        "before": {
+          "x": 2550.4924,
+          "y": -1126.618,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 76,
+          "y": 93.8,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "C619",
+        "before": {
+          "x": 605.129,
+          "y": -8016.05,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 73,
+          "y": 80.05,
+          "rotation": 180
+        }
+      },
+      {
+        "des": "C620",
+        "before": {
+          "x": 605.129,
+          "y": -8296.35,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 77.25,
+          "y": 84.05,
+          "rotation": 90
+        }
+      },
+      {
+        "des": "C621",
+        "before": {
+          "x": 605.129,
+          "y": -8576.65,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 94.5,
+          "y": 88.05,
+          "rotation": 270
+        }
+      },
+      {
+        "des": "RT601",
+        "before": {
+          "x": 6573.8774,
+          "y": -663.72,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 68.75,
+          "y": 65.3,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "C609",
+        "before": {
+          "x": 889.365,
+          "y": -16723.025,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 83.75,
+          "y": 86.8,
+          "rotation": 90
+        }
+      },
+      {
+        "des": "C610",
+        "before": {
+          "x": 889.365,
+          "y": -16950.175,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 74.75,
+          "y": 83.55,
+          "rotation": 90
+        }
+      },
+      {
+        "des": "C611",
+        "before": {
+          "x": 889.365,
+          "y": -17177.325,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 81.5,
+          "y": 78.8,
+          "rotation": 90
+        }
+      },
+      {
+        "des": "C612",
+        "before": {
+          "x": 889.365,
+          "y": -17404.475,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 80.75,
+          "y": 82.3,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "C613",
+        "before": {
+          "x": 889.365,
+          "y": -17631.625,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 82.75,
+          "y": 89.8,
+          "rotation": 180
+        }
+      },
+      {
+        "des": "C614",
+        "before": {
+          "x": 889.365,
+          "y": -17858.775,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 81,
+          "y": 84.05,
+          "rotation": 180
+        }
+      },
+      {
+        "des": "C615",
+        "before": {
+          "x": 889.365,
+          "y": -18085.925,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 83.75,
+          "y": 82.05,
+          "rotation": 90
+        }
+      },
+      {
+        "des": "C616",
+        "before": {
+          "x": 889.365,
+          "y": -18313.075,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 81,
+          "y": 85.8,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "C617",
+        "before": {
+          "x": 889.365,
+          "y": -18540.225,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 73,
+          "y": 83.55,
+          "rotation": 90
+        }
+      },
+      {
+        "des": "C618",
+        "before": {
+          "x": 889.365,
+          "y": -18767.375,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 80.25,
+          "y": 87.55,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "R603",
+        "before": {
+          "x": 6320.0454,
+          "y": -3564.786,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 79,
+          "y": 89.3,
+          "rotation": 180
+        }
+      },
+      {
+        "des": "R604",
+        "before": {
+          "x": 6320.0454,
+          "y": -3792.998,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 70.25,
+          "y": 68.55,
+          "rotation": 90
+        }
+      }
+    ],
+    "status": "initial_top_side_placement_unrouted_silkscreen_deferred"
+  },
+  "windowId": "f52226be-82ab-4c84-abab-9474c4c83537"
+}

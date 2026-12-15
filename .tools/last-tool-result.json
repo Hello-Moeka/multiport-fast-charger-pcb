@@ -1,0 +1,58 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"component\": {\n    \"async\": true,\n    \"primitiveType\": \"Component\",\n    \"primitiveId\": \"bcee3bfae8117bb5\",\n    \"componentType\": \"part\",\n    \"x\": 500,\n    \"y\": 500,\n    \"subPartName\": \"NE555.1\",\n    \"rotation\": 0,\n    \"mirror\": false,\n    \"addIntoBom\": true,\n    \"addIntoPcb\": true,\n    \"component\": {\n      \"uuid\": \"1bd41188b6dd8f13\",\n      \"name\": \"NE555\",\n      \"libraryUuid\": \"0819f05c4eef4c71ace90d822a990e87\"\n    },\n    \"symbol\": {\n      \"uuid\": \"ad1df76eb804e583\",\n      \"libraryUuid\": \"0819f05c4eef4c71ace90d822a990e87\",\n      \"name\": \"NE555\"\n    },\n    \"footprint\": {\n      \"uuid\": \"da27aa11885697c8\",\n      \"libraryUuid\": \"0819f05c4eef4c71ace90d822a990e87\",\n      \"name\": \"SOP-8_L5.0-W4.0-P1.27-LS6.0-BL\"\n    },\n    \"designator\": \"U1\",\n    \"name\": \"={Manufacturer Part}\",\n    \"uniqueId\": \"\",\n    \"manufacturer\": \"\",\n    \"manufacturerId\": \"NE555\",\n    \"supplier\": \"LCSC\",\n    \"supplierId\": \"C504549\",\n    \"otherProperty\": {\n      \"PCB Layer\": \"Default\",\n      \"LCSC Part Name\": \"NE555\",\n      \"Supplier Footprint\": \"SOP-8-4.0mm\",\n      \"JLCPCB Part Class\": \"Extended Part\",\n      \"Datasheet\": \"\",\n      \"Description\": \"\"\n    }\n  }\n}"
+      }
+    ],
+    "structuredContent": {
+      "success": true,
+      "component": {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "bcee3bfae8117bb5",
+        "componentType": "part",
+        "x": 500,
+        "y": 500,
+        "subPartName": "NE555.1",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "uuid": "1bd41188b6dd8f13",
+          "name": "NE555",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        },
+        "symbol": {
+          "uuid": "ad1df76eb804e583",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "NE555"
+        },
+        "footprint": {
+          "uuid": "da27aa11885697c8",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SOP-8_L5.0-W4.0-P1.27-LS6.0-BL"
+        },
+        "designator": "U1",
+        "name": "={Manufacturer Part}",
+        "uniqueId": "",
+        "manufacturer": "",
+        "manufacturerId": "NE555",
+        "supplier": "LCSC",
+        "supplierId": "C504549",
+        "otherProperty": {
+          "PCB Layer": "Default",
+          "LCSC Part Name": "NE555",
+          "Supplier Footprint": "SOP-8-4.0mm",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Description": ""
+        }
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

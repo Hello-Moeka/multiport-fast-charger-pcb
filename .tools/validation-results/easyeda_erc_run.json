@@ -1,0 +1,68 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"project_id\": \"c8f62e331c9741eca0f22495b865afb5\",\n  \"violations\": [\n    {\n      \"description\": \"2 warning(s) reported by EasyEDA's native design/electrical rule check. Per-violation detail is only shown in EasyEDA Pro when the API returns aggregate counts.\",\n      \"severity\": \"warning\"\n    }\n  ],\n  \"total_violations\": 2,\n  \"error_count\": 0,\n  \"warning_count\": 2,\n  \"passed\": true,\n  \"inferred_floating_pins\": [\n    {\n      \"primitiveId\": \"bcee3bfae8117bb5\",\n      \"designator\": \"U1\",\n      \"pinNumber\": \"8\"\n    },\n    {\n      \"primitiveId\": \"bcee3bfae8117bb5\",\n      \"designator\": \"U1\",\n      \"pinNumber\": \"7\"\n    },\n    {\n      \"primitiveId\": \"bcee3bfae8117bb5\",\n      \"designator\": \"U1\",\n      \"pinNumber\": \"6\"\n    },\n    {\n      \"primitiveId\": \"bcee3bfae8117bb5\",\n      \"designator\": \"U1\",\n      \"pinNumber\": \"5\"\n    },\n    {\n      \"primitiveId\": \"bcee3bfae8117bb5\",\n      \"designator\": \"U1\",\n      \"pinNumber\": \"4\"\n    },\n    {\n      \"primitiveId\": \"bcee3bfae8117bb5\",\n      \"designator\": \"U1\",\n      \"pinNumber\": \"3\"\n    },\n    {\n      \"primitiveId\": \"bcee3bfae8117bb5\",\n      \"designator\": \"U1\",\n      \"pinNumber\": \"2\"\n    },\n    {\n      \"primitiveId\": \"bcee3bfae8117bb5\",\n      \"designator\": \"U1\",\n      \"pinNumber\": \"1\"\n    }\n  ],\n  \"detail_source\": \"inferred_partial\"\n}"
+      }
+    ],
+    "structuredContent": {
+      "project_id": "c8f62e331c9741eca0f22495b865afb5",
+      "violations": [
+        {
+          "description": "2 warning(s) reported by EasyEDA's native design/electrical rule check. Per-violation detail is only shown in EasyEDA Pro when the API returns aggregate counts.",
+          "severity": "warning"
+        }
+      ],
+      "total_violations": 2,
+      "error_count": 0,
+      "warning_count": 2,
+      "passed": true,
+      "inferred_floating_pins": [
+        {
+          "primitiveId": "bcee3bfae8117bb5",
+          "designator": "U1",
+          "pinNumber": "8"
+        },
+        {
+          "primitiveId": "bcee3bfae8117bb5",
+          "designator": "U1",
+          "pinNumber": "7"
+        },
+        {
+          "primitiveId": "bcee3bfae8117bb5",
+          "designator": "U1",
+          "pinNumber": "6"
+        },
+        {
+          "primitiveId": "bcee3bfae8117bb5",
+          "designator": "U1",
+          "pinNumber": "5"
+        },
+        {
+          "primitiveId": "bcee3bfae8117bb5",
+          "designator": "U1",
+          "pinNumber": "4"
+        },
+        {
+          "primitiveId": "bcee3bfae8117bb5",
+          "designator": "U1",
+          "pinNumber": "3"
+        },
+        {
+          "primitiveId": "bcee3bfae8117bb5",
+          "designator": "U1",
+          "pinNumber": "2"
+        },
+        {
+          "primitiveId": "bcee3bfae8117bb5",
+          "designator": "U1",
+          "pinNumber": "1"
+        }
+      ],
+      "detail_source": "inferred_partial"
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

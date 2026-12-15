@@ -1,0 +1,59 @@
+{
+  "success": true,
+  "result": {
+    "changes": [
+      {
+        "des": "J101",
+        "before": {
+          "x": 314.96062992125985,
+          "y": 1492.1259842519685,
+          "rotation": 0
+        },
+        "x_mm": 8,
+        "y_mm": 36.8
+      },
+      {
+        "des": "J201",
+        "before": {
+          "x": 1614.1732283464569,
+          "y": 1492.1259842519703,
+          "rotation": 0
+        },
+        "x_mm": 41,
+        "y_mm": 36.8
+      },
+      {
+        "des": "J301",
+        "before": {
+          "x": 314.96062992125985,
+          "y": 3078.7401574803152,
+          "rotation": 0
+        },
+        "x_mm": 8,
+        "y_mm": 77.1
+      },
+      {
+        "des": "J401",
+        "before": {
+          "x": 1614.1732283464567,
+          "y": 3078.7401574803152,
+          "rotation": 0
+        },
+        "x_mm": 41,
+        "y_mm": 77.1
+      },
+      {
+        "des": "J1401",
+        "before": {
+          "x": 334.64566929133866,
+          "y": 3389.7637795275614,
+          "rotation": 0
+        },
+        "x_mm": 8.5,
+        "y_mm": 86.5
+      }
+    ],
+    "reason": "Reserve provisional vertical USB plug clearance to tall neighboring capacitors and XT60; physical cable-fit confirmation remains"
+  },
+  "windowId": "f52226be-82ab-4c84-abab-9474c4c83537"
+}

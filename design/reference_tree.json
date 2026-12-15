@@ -1,0 +1,414 @@
+{
+  "success": true,
+  "result": {
+    "project": {
+      "uuid": "9738253053884a1583b39f06d1abb31a",
+      "friendlyName": "4路PD3.1桌面快充 300W 内置300W适配器",
+      "data": [
+        {
+          "itemType": "Board",
+          "name": "主板",
+          "schematic": {
+            "itemType": "Schematic",
+            "uuid": "d1c4a4e210456421",
+            "name": "Schematic1",
+            "page": [
+              {
+                "itemType": "Schematic Page",
+                "uuid": "723282c7eb247d06",
+                "name": "P1",
+                "parentSchematicUuid": "d1c4a4e210456421",
+                "showTitleBlock": true,
+                "titleBlockData": {
+                  "Symbol": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "Drawing-Symbol_A4"
+                  },
+                  "Company": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "嘉立创EDA"
+                  },
+                  "Drawed": {
+                    "showTitle": false,
+                    "showValue": true,
+                    "value": ""
+                  },
+                  "Reviewed": {
+                    "showTitle": false,
+                    "showValue": true,
+                    "value": ""
+                  },
+                  "Part Number": {
+                    "showTitle": false,
+                    "showValue": true,
+                    "value": ""
+                  },
+                  "Version": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "V1.0"
+                  },
+                  "Page Size": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "A4"
+                  },
+                  "@Project Name": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "4路PD3.1桌面快充 300W 内置300W适配器"
+                  },
+                  "@Update Date": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "2026-04-21"
+                  },
+                  "@Create Date": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "2026-04-11"
+                  },
+                  "Device": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "Drawing-Symbol_A4"
+                  },
+                  "@Board Name": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "主板"
+                  },
+                  "@Page Name": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "P1"
+                  },
+                  "@Create Time": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "18:28:56"
+                  },
+                  "@Page Count": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 1
+                  },
+                  "@Page No": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 1
+                  },
+                  "@Schematic Name": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "Schematic1"
+                  },
+                  "@Update Time": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "09:26:54"
+                  },
+                  "@Assembly Variant": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "Basic"
+                  },
+                  "Border": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "1"
+                  },
+                  "Title Block Position": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "3"
+                  },
+                  "Size": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "A4"
+                  },
+                  "Width": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 2338
+                  },
+                  "Height": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 1652
+                  },
+                  "Region Start": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "1"
+                  },
+                  "X Region Count": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 6
+                  },
+                  "Y Region Count": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 4
+                  },
+                  "Blade Width": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 10
+                  },
+                  "Color": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": ""
+                  },
+                  "Title Block": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "1"
+                  },
+                  "Name": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": ""
+                  },
+                  "Description": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": ""
+                  },
+                  "ID": {}
+                }
+              }
+            ],
+            "parentProjectUuid": "9738253053884a1583b39f06d1abb31a",
+            "parentBoardName": "主板"
+          },
+          "pcb": {
+            "itemType": "PCB",
+            "name": "PCB1",
+            "uuid": "9f8a5d44097ebc4b",
+            "parentBoardName": "主板",
+            "parentProjectUuid": "9738253053884a1583b39f06d1abb31a"
+          },
+          "parentProjectUuid": "9738253053884a1583b39f06d1abb31a"
+        },
+        {
+          "itemType": "Board",
+          "name": "屏幕板",
+          "schematic": {
+            "itemType": "Schematic",
+            "uuid": "ea9ad623b49e203c",
+            "name": "Schematic2",
+            "page": [
+              {
+                "itemType": "Schematic Page",
+                "uuid": "6c9beecb8a789c0f",
+                "name": "P1",
+                "parentSchematicUuid": "ea9ad623b49e203c",
+                "showTitleBlock": true,
+                "titleBlockData": {
+                  "Symbol": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "Drawing-Symbol_A4"
+                  },
+                  "Company": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "嘉立创EDA"
+                  },
+                  "Drawed": {
+                    "showTitle": false,
+                    "showValue": true,
+                    "value": ""
+                  },
+                  "Reviewed": {
+                    "showTitle": false,
+                    "showValue": true,
+                    "value": ""
+                  },
+                  "Part Number": {
+                    "showTitle": false,
+                    "showValue": true,
+                    "value": ""
+                  },
+                  "Version": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "V1.0"
+                  },
+                  "Page Size": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "A4"
+                  },
+                  "@Project Name": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "4路PD3.1桌面快充 300W 内置300W适配器"
+                  },
+                  "@Update Date": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "2026-04-12"
+                  },
+                  "@Create Date": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "2026-04-12"
+                  },
+                  "Device": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "Drawing-Symbol_A4"
+                  },
+                  "@Board Name": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "屏幕板"
+                  },
+                  "@Page Name": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "P1"
+                  },
+                  "@Create Time": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "20:25:05"
+                  },
+                  "@Page Count": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 1
+                  },
+                  "@Page No": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 1
+                  },
+                  "@Schematic Name": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "Schematic2"
+                  },
+                  "@Update Time": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "21:14:07"
+                  },
+                  "@Assembly Variant": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "Basic"
+                  },
+                  "Border": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "1"
+                  },
+                  "Title Block Position": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "3"
+                  },
+                  "Size": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "A4"
+                  },
+                  "Width": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 1170
+                  },
+                  "Height": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 825
+                  },
+                  "Region Start": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "1"
+                  },
+                  "X Region Count": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 6
+                  },
+                  "Y Region Count": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 4
+                  },
+                  "Blade Width": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 10
+                  },
+                  "Color": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": ""
+                  },
+                  "Title Block": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "1"
+                  },
+                  "Name": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": ""
+                  },
+                  "Description": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": ""
+                  },
+                  "ID": {}
+                }
+              }
+            ],
+            "parentProjectUuid": "9738253053884a1583b39f06d1abb31a",
+            "parentBoardName": "屏幕板"
+          },
+          "pcb": {
+            "itemType": "PCB",
+            "name": "PCB2",
+            "uuid": "7eedcc4eb2da0186",
+            "parentBoardName": "屏幕板",
+            "parentProjectUuid": "9738253053884a1583b39f06d1abb31a"
+          },
+          "parentProjectUuid": "9738253053884a1583b39f06d1abb31a"
+        },
+        {
+          "itemType": "PCB",
+          "name": "中框",
+          "uuid": "5d087197be3b710b",
+          "parentBoardName": "",
+          "parentProjectUuid": "9738253053884a1583b39f06d1abb31a"
+        },
+        {
+          "itemType": "PCB",
+          "name": "后盖",
+          "uuid": "2674759312f2f4b8",
+          "parentBoardName": "",
+          "parentProjectUuid": "9738253053884a1583b39f06d1abb31a"
+        },
+        {
+          "itemType": "Panel",
+          "uuid": "166413b25e74c191",
+          "name": "面板",
+          "parentProjectUuid": "9738253053884a1583b39f06d1abb31a"
+        }
+      ]
+    }
+  },
+  "windowId": "26ef6ea4-248f-4c65-b56e-5228ec124409"
+}

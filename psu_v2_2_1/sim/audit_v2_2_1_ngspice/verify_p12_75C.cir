@@ -1,0 +1,36 @@
+* P1-2 75C
+Vaux aux12 0 DC 12.0
+V_vout vout31 0 DC 31.5
+R701 aux12 ntc 10k
+Rntc ntc 0 1491.682246331595
+R702 aux12 vopen 4.7k
+R717 vopen 0 10k
+B_u701b open_raw 0 V = 0.05 + 10.55 * 0.5 * (1.0 + tanh((V(ntc) - V(vopen)) * 100.0))
+R_u701b open_raw open_out 1k
+C_u701b open_out 0 10n IC=0
+R708 open_out q_b 10k
+Q703 fs_pull q_b 0 QN3904
+.model QN3904 NPN(Is=1e-14 Bf=200 Vaf=100)
+R703 aux12 vth_ref 22k
+R704 vth_ref 0 10k
+R705 ntc sch_p 10k
+R706 sch_out sch_p 330k
+B_u701a sch_raw 0 V = 0.05 + 10.55 * 0.5 * (1.0 + tanh((V(sch_p) - V(vth_ref)) * 200.0))
+R_u701a sch_raw sch_out 1k
+C_u701a sch_out 0 10n IC=10.60
+R711 sch_out buck_en 33k
+D702 buck_en fs_pull D1N4148W
+D704 buck_en vout31 D1N4148W
+R715 ntc fb 47k
+R710 fb 0 10k
+D703 fb_pull fs_pull D1N4148W
+.model D1N4148W D(Is=3e-6 Rs=0.35 N=1.08 BV=40)
+R716 fb fb_pull 3.24k
+R709 vfan fb 68k
+B_ea ea_s 0 V = (V(vout31) > 4.5 && V(buck_en) < 1.3) ? max(0.0, min(12.0, 1.23 + 400.0 * (1.23 - V(fb)))) : 0.0
+R_ea ea_s vfan 0.5
+C_ea vfan 0 1u IC=0.0
+R_fan vfan 0 34.3
+.options reltol=0.003 method=gear
+.tran 20u 10m uic
+.end

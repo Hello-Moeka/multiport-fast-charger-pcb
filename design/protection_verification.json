@@ -1,0 +1,37 @@
+{
+  "status": "native_net_connectivity_and_component_check_only",
+  "protection_components": 90,
+  "whole_project_components": 104,
+  "connected_pins_checked": 312,
+  "intentionally_NC_pins": 24,
+  "cross_branch_shared_nets_allowed": [
+    "GND",
+    "BUS_32V_PROTECTED"
+  ],
+  "UVLO_rising": {
+    "nominal_V": 29.004878048780487,
+    "min_V": 28.322837369947127,
+    "max_V": 29.689254339705553,
+    "includes": "2% reference, 0.1% resistors and +/-100nA leakage"
+  },
+  "OVP_rising": {
+    "nominal_V": 34.810859728506784,
+    "min_V": 33.98693106034237,
+    "max_V": 35.637611711711706,
+    "includes": "2% reference, 0.1% resistors and +/-100nA leakage"
+  },
+  "drc_raw_summary": [
+    {
+      "type": "warn",
+      "count": 349
+    }
+  ],
+  "failures": [],
+  "limitations": [
+    "DRC warning details are not exposed by the current API result; ERC is not signed off",
+    "No completed USB power channels or main input circuit",
+    "No actual six-layer PCB placement or routing",
+    "No bench verification of faults, supply transients or thermal performance",
+    "100uF bulk capacitor and MLCC are preliminary; buck-specific input filtering remains to be designed"
+  ]
+}

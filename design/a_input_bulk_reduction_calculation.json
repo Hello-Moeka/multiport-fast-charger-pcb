@@ -1,0 +1,15 @@
+{
+  "change": "Each Type-A input bulk 2x220uF to 1x220uF; retain both 10uF/50V MLCCs and IC bypass",
+  "reference_input_bulk_uF": 100,
+  "retained_nominal_uF": 220,
+  "retained_minus20pct_uF": 176,
+  "capacitor_ripple_rating_A_105C_100kHz": 3.5,
+  "worst_buck_cap_rms_screen_A": 2.77524492367887,
+  "method": "sqrt(Iout^2*D*(1-D)+D*deltaIpp^2/12), conservatively screened with D=0.5 and maximum deltaIpp",
+  "limitations": [
+    "Switching edge current belongs to local ceramics, not long bulk leads",
+    "Source wiring/input startup droop and ripple require prototype measurement",
+    "Actual ripple sharing depends on ESR, ESL and layout; ratings alone do not verify transient response",
+    "No output bank capacitance removed"
+  ]
+}

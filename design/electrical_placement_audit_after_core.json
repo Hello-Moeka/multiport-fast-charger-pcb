@@ -1,0 +1,1605 @@
+{
+  "stage": "screening_not_signoff",
+  "components_screened": 231,
+  "checks": [
+    {
+      "group": "C1",
+      "item": "gate_HG",
+      "straight_line_mm": 2.486,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "High-frequency gate drive and its source return must stay short and coupled"
+    },
+    {
+      "group": "C1",
+      "item": "gate_LG",
+      "straight_line_mm": 3.339,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "High-frequency gate drive and its source return must stay short and coupled"
+    },
+    {
+      "group": "C1",
+      "item": "C105_to_C1_VIN",
+      "straight_line_mm": 2.483,
+      "review_target_mm": 2,
+      "needs_review": true,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C1",
+      "item": "C110_to_C1_VDD3V3",
+      "straight_line_mm": 1.741,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C1",
+      "item": "C111_to_C1_VDD5",
+      "straight_line_mm": 1.285,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C1",
+      "item": "C112_to_C1_SW",
+      "straight_line_mm": 1.432,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C1",
+      "item": "C112_to_C1_BST",
+      "straight_line_mm": 0.67,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C1",
+      "item": "C103_VIN_to_high_FET",
+      "straight_line_mm": 1.851,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "Input high-frequency hot loop; positive and ground legs must be evaluated together"
+    },
+    {
+      "group": "C1",
+      "item": "C103_GND_to_low_FET",
+      "straight_line_mm": 2.866,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "Input high-frequency hot-loop return"
+    },
+    {
+      "group": "C1",
+      "item": "C104_VIN_to_high_FET",
+      "straight_line_mm": 8.464,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot loop; positive and ground legs must be evaluated together"
+    },
+    {
+      "group": "C1",
+      "item": "C104_GND_to_low_FET",
+      "straight_line_mm": 8.494,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot-loop return"
+    },
+    {
+      "group": "C1",
+      "item": "C106_to_inductor_VOUT",
+      "straight_line_mm": 4.676,
+      "review_target_mm": 6,
+      "needs_review": false,
+      "reason": "Converter output bank belongs at inductor return, distinct from post-switch connector bypass"
+    },
+    {
+      "group": "C1",
+      "item": "C107_to_inductor_VOUT",
+      "straight_line_mm": 1.543,
+      "review_target_mm": 6,
+      "needs_review": false,
+      "reason": "Converter output bank belongs at inductor return, distinct from post-switch connector bypass"
+    },
+    {
+      "group": "C1",
+      "item": "C108_to_inductor_VOUT",
+      "straight_line_mm": 3.207,
+      "review_target_mm": 6,
+      "needs_review": false,
+      "reason": "Converter output bank belongs at inductor return, distinct from post-switch connector bypass"
+    },
+    {
+      "group": "C1",
+      "item": "shunt_VOUT_to_IC",
+      "straight_line_mm": 8.884,
+      "review_target_mm": 8,
+      "needs_review": true,
+      "reason": "Dedicated Kelvin sense pair; do not share the load-current voltage drop"
+    },
+    {
+      "group": "C1",
+      "item": "shunt_CSN_to_IC",
+      "straight_line_mm": 5.82,
+      "review_target_mm": 8,
+      "needs_review": false,
+      "reason": "Dedicated Kelvin sense pair; do not share the load-current voltage drop"
+    },
+    {
+      "group": "C1",
+      "item": "output_path_to_connector",
+      "straight_line_mm": 26.21,
+      "review_target_mm": 20,
+      "needs_review": true,
+      "reason": "Long high-current output run requires wide planes, connector-end bypass and separate voltage sensing"
+    },
+    {
+      "group": "C1",
+      "item": "connector_post_switch_bypass",
+      "capacitor": "C121",
+      "straight_line_mm": 2.532,
+      "review_target_mm": 5,
+      "needs_review": false,
+      "reason": "Post-switch VBUS must have a capacitor close to the socket; pre-switch VOUT bank is not a substitute"
+    },
+    {
+      "group": "C1",
+      "item": "C115_sensitive_COMP",
+      "straight_line_mm": 3.766,
+      "review_target_mm": 4,
+      "needs_review": false,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C1",
+      "item": "C116_sensitive_COMP",
+      "straight_line_mm": 4.464,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C1",
+      "item": "C117_sensitive_CC1",
+      "straight_line_mm": 3.981,
+      "review_target_mm": 4,
+      "needs_review": false,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C1",
+      "item": "C118_sensitive_CC2",
+      "straight_line_mm": 5.101,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C1",
+      "item": "R104_sensitive_VBUS_SENSE",
+      "straight_line_mm": 1.921,
+      "review_target_mm": 4,
+      "needs_review": false,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C1",
+      "item": "RT101_sensitive_NTC",
+      "straight_line_mm": 13.203,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C2",
+      "item": "gate_HG",
+      "straight_line_mm": 2.488,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "High-frequency gate drive and its source return must stay short and coupled"
+    },
+    {
+      "group": "C2",
+      "item": "gate_LG",
+      "straight_line_mm": 3.339,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "High-frequency gate drive and its source return must stay short and coupled"
+    },
+    {
+      "group": "C2",
+      "item": "C205_to_C2_VIN",
+      "straight_line_mm": 2.483,
+      "review_target_mm": 2,
+      "needs_review": true,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C2",
+      "item": "C210_to_C2_VDD3V3",
+      "straight_line_mm": 1.741,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C2",
+      "item": "C211_to_C2_VDD5",
+      "straight_line_mm": 1.285,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C2",
+      "item": "C212_to_C2_SW",
+      "straight_line_mm": 1.433,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C2",
+      "item": "C212_to_C2_BST",
+      "straight_line_mm": 0.672,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C2",
+      "item": "C203_VIN_to_high_FET",
+      "straight_line_mm": 1.851,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "Input high-frequency hot loop; positive and ground legs must be evaluated together"
+    },
+    {
+      "group": "C2",
+      "item": "C203_GND_to_low_FET",
+      "straight_line_mm": 2.868,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "Input high-frequency hot-loop return"
+    },
+    {
+      "group": "C2",
+      "item": "C204_VIN_to_high_FET",
+      "straight_line_mm": 8.464,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot loop; positive and ground legs must be evaluated together"
+    },
+    {
+      "group": "C2",
+      "item": "C204_GND_to_low_FET",
+      "straight_line_mm": 8.494,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot-loop return"
+    },
+    {
+      "group": "C2",
+      "item": "C206_to_inductor_VOUT",
+      "straight_line_mm": 4.674,
+      "review_target_mm": 6,
+      "needs_review": false,
+      "reason": "Converter output bank belongs at inductor return, distinct from post-switch connector bypass"
+    },
+    {
+      "group": "C2",
+      "item": "C207_to_inductor_VOUT",
+      "straight_line_mm": 1.543,
+      "review_target_mm": 6,
+      "needs_review": false,
+      "reason": "Converter output bank belongs at inductor return, distinct from post-switch connector bypass"
+    },
+    {
+      "group": "C2",
+      "item": "C208_to_inductor_VOUT",
+      "straight_line_mm": 3.209,
+      "review_target_mm": 6,
+      "needs_review": false,
+      "reason": "Converter output bank belongs at inductor return, distinct from post-switch connector bypass"
+    },
+    {
+      "group": "C2",
+      "item": "shunt_VOUT_to_IC",
+      "straight_line_mm": 8.882,
+      "review_target_mm": 8,
+      "needs_review": true,
+      "reason": "Dedicated Kelvin sense pair; do not share the load-current voltage drop"
+    },
+    {
+      "group": "C2",
+      "item": "shunt_CSN_to_IC",
+      "straight_line_mm": 5.82,
+      "review_target_mm": 8,
+      "needs_review": false,
+      "reason": "Dedicated Kelvin sense pair; do not share the load-current voltage drop"
+    },
+    {
+      "group": "C2",
+      "item": "output_path_to_connector",
+      "straight_line_mm": 40.391,
+      "review_target_mm": 20,
+      "needs_review": true,
+      "reason": "Long high-current output run requires wide planes, connector-end bypass and separate voltage sensing"
+    },
+    {
+      "group": "C2",
+      "item": "connector_post_switch_bypass",
+      "capacitor": "C221",
+      "straight_line_mm": 2.532,
+      "review_target_mm": 5,
+      "needs_review": false,
+      "reason": "Post-switch VBUS must have a capacitor close to the socket; pre-switch VOUT bank is not a substitute"
+    },
+    {
+      "group": "C2",
+      "item": "C215_sensitive_COMP",
+      "straight_line_mm": 3.767,
+      "review_target_mm": 4,
+      "needs_review": false,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C2",
+      "item": "C216_sensitive_COMP",
+      "straight_line_mm": 4.464,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C2",
+      "item": "C217_sensitive_CC1",
+      "straight_line_mm": 3.981,
+      "review_target_mm": 4,
+      "needs_review": false,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C2",
+      "item": "C218_sensitive_CC2",
+      "straight_line_mm": 5.101,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C2",
+      "item": "R204_sensitive_VBUS_SENSE",
+      "straight_line_mm": 1.923,
+      "review_target_mm": 4,
+      "needs_review": false,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C2",
+      "item": "RT201_sensitive_NTC",
+      "straight_line_mm": 13.203,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C3",
+      "item": "gate_HG",
+      "straight_line_mm": 2.485,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "High-frequency gate drive and its source return must stay short and coupled"
+    },
+    {
+      "group": "C3",
+      "item": "gate_LG",
+      "straight_line_mm": 3.342,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "High-frequency gate drive and its source return must stay short and coupled"
+    },
+    {
+      "group": "C3",
+      "item": "C305_to_C3_VIN",
+      "straight_line_mm": 2.481,
+      "review_target_mm": 2,
+      "needs_review": true,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C3",
+      "item": "C310_to_C3_VDD3V3",
+      "straight_line_mm": 1.738,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C3",
+      "item": "C311_to_C3_VDD5",
+      "straight_line_mm": 1.285,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C3",
+      "item": "C312_to_C3_BST",
+      "straight_line_mm": 0.67,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C3",
+      "item": "C312_to_C3_SW",
+      "straight_line_mm": 1.43,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C3",
+      "item": "C303_VIN_to_high_FET",
+      "straight_line_mm": 1.849,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "Input high-frequency hot loop; positive and ground legs must be evaluated together"
+    },
+    {
+      "group": "C3",
+      "item": "C303_GND_to_low_FET",
+      "straight_line_mm": 2.864,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "Input high-frequency hot-loop return"
+    },
+    {
+      "group": "C3",
+      "item": "C304_VIN_to_high_FET",
+      "straight_line_mm": 8.464,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot loop; positive and ground legs must be evaluated together"
+    },
+    {
+      "group": "C3",
+      "item": "C304_GND_to_low_FET",
+      "straight_line_mm": 8.496,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot-loop return"
+    },
+    {
+      "group": "C3",
+      "item": "C306_to_inductor_VOUT",
+      "straight_line_mm": 4.676,
+      "review_target_mm": 6,
+      "needs_review": false,
+      "reason": "Converter output bank belongs at inductor return, distinct from post-switch connector bypass"
+    },
+    {
+      "group": "C3",
+      "item": "C307_to_inductor_VOUT",
+      "straight_line_mm": 1.541,
+      "review_target_mm": 6,
+      "needs_review": false,
+      "reason": "Converter output bank belongs at inductor return, distinct from post-switch connector bypass"
+    },
+    {
+      "group": "C3",
+      "item": "C308_to_inductor_VOUT",
+      "straight_line_mm": 3.206,
+      "review_target_mm": 6,
+      "needs_review": false,
+      "reason": "Converter output bank belongs at inductor return, distinct from post-switch connector bypass"
+    },
+    {
+      "group": "C3",
+      "item": "shunt_VOUT_to_IC",
+      "straight_line_mm": 8.884,
+      "review_target_mm": 8,
+      "needs_review": true,
+      "reason": "Dedicated Kelvin sense pair; do not share the load-current voltage drop"
+    },
+    {
+      "group": "C3",
+      "item": "shunt_CSN_to_IC",
+      "straight_line_mm": 5.821,
+      "review_target_mm": 8,
+      "needs_review": false,
+      "reason": "Dedicated Kelvin sense pair; do not share the load-current voltage drop"
+    },
+    {
+      "group": "C3",
+      "item": "output_path_to_connector",
+      "straight_line_mm": 53.793,
+      "review_target_mm": 20,
+      "needs_review": true,
+      "reason": "Long high-current output run requires wide planes, connector-end bypass and separate voltage sensing"
+    },
+    {
+      "group": "C3",
+      "item": "connector_post_switch_bypass",
+      "capacitor": "C321",
+      "straight_line_mm": 2.532,
+      "review_target_mm": 5,
+      "needs_review": false,
+      "reason": "Post-switch VBUS must have a capacitor close to the socket; pre-switch VOUT bank is not a substitute"
+    },
+    {
+      "group": "C3",
+      "item": "C315_sensitive_COMP",
+      "straight_line_mm": 3.764,
+      "review_target_mm": 4,
+      "needs_review": false,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C3",
+      "item": "C316_sensitive_COMP",
+      "straight_line_mm": 4.466,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C3",
+      "item": "C317_sensitive_CC1",
+      "straight_line_mm": 3.983,
+      "review_target_mm": 4,
+      "needs_review": false,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C3",
+      "item": "C318_sensitive_CC2",
+      "straight_line_mm": 5.101,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C3",
+      "item": "R304_sensitive_VBUS_SENSE",
+      "straight_line_mm": 1.919,
+      "review_target_mm": 4,
+      "needs_review": false,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C3",
+      "item": "RT301_sensitive_NTC",
+      "straight_line_mm": 13.203,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C4",
+      "item": "gate_HG",
+      "straight_line_mm": 2.487,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "High-frequency gate drive and its source return must stay short and coupled"
+    },
+    {
+      "group": "C4",
+      "item": "gate_LG",
+      "straight_line_mm": 3.342,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "High-frequency gate drive and its source return must stay short and coupled"
+    },
+    {
+      "group": "C4",
+      "item": "C405_to_C4_VIN",
+      "straight_line_mm": 2.481,
+      "review_target_mm": 2,
+      "needs_review": true,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C4",
+      "item": "C410_to_C4_VDD3V3",
+      "straight_line_mm": 1.738,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C4",
+      "item": "C411_to_C4_VDD5",
+      "straight_line_mm": 1.285,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C4",
+      "item": "C412_to_C4_SW",
+      "straight_line_mm": 1.431,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C4",
+      "item": "C412_to_C4_BST",
+      "straight_line_mm": 0.672,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C4",
+      "item": "C403_VIN_to_high_FET",
+      "straight_line_mm": 1.849,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "Input high-frequency hot loop; positive and ground legs must be evaluated together"
+    },
+    {
+      "group": "C4",
+      "item": "C403_GND_to_low_FET",
+      "straight_line_mm": 2.866,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "Input high-frequency hot-loop return"
+    },
+    {
+      "group": "C4",
+      "item": "C404_VIN_to_high_FET",
+      "straight_line_mm": 8.464,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot loop; positive and ground legs must be evaluated together"
+    },
+    {
+      "group": "C4",
+      "item": "C404_GND_to_low_FET",
+      "straight_line_mm": 8.496,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot-loop return"
+    },
+    {
+      "group": "C4",
+      "item": "C406_to_inductor_VOUT",
+      "straight_line_mm": 4.674,
+      "review_target_mm": 6,
+      "needs_review": false,
+      "reason": "Converter output bank belongs at inductor return, distinct from post-switch connector bypass"
+    },
+    {
+      "group": "C4",
+      "item": "C407_to_inductor_VOUT",
+      "straight_line_mm": 1.541,
+      "review_target_mm": 6,
+      "needs_review": false,
+      "reason": "Converter output bank belongs at inductor return, distinct from post-switch connector bypass"
+    },
+    {
+      "group": "C4",
+      "item": "C408_to_inductor_VOUT",
+      "straight_line_mm": 3.208,
+      "review_target_mm": 6,
+      "needs_review": false,
+      "reason": "Converter output bank belongs at inductor return, distinct from post-switch connector bypass"
+    },
+    {
+      "group": "C4",
+      "item": "shunt_VOUT_to_IC",
+      "straight_line_mm": 8.882,
+      "review_target_mm": 8,
+      "needs_review": true,
+      "reason": "Dedicated Kelvin sense pair; do not share the load-current voltage drop"
+    },
+    {
+      "group": "C4",
+      "item": "shunt_CSN_to_IC",
+      "straight_line_mm": 5.821,
+      "review_target_mm": 8,
+      "needs_review": false,
+      "reason": "Dedicated Kelvin sense pair; do not share the load-current voltage drop"
+    },
+    {
+      "group": "C4",
+      "item": "output_path_to_connector",
+      "straight_line_mm": 53.751,
+      "review_target_mm": 20,
+      "needs_review": true,
+      "reason": "Long high-current output run requires wide planes, connector-end bypass and separate voltage sensing"
+    },
+    {
+      "group": "C4",
+      "item": "connector_post_switch_bypass",
+      "capacitor": "C421",
+      "straight_line_mm": 2.532,
+      "review_target_mm": 5,
+      "needs_review": false,
+      "reason": "Post-switch VBUS must have a capacitor close to the socket; pre-switch VOUT bank is not a substitute"
+    },
+    {
+      "group": "C4",
+      "item": "C415_sensitive_COMP",
+      "straight_line_mm": 3.764,
+      "review_target_mm": 4,
+      "needs_review": false,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C4",
+      "item": "C416_sensitive_COMP",
+      "straight_line_mm": 4.466,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C4",
+      "item": "C417_sensitive_CC1",
+      "straight_line_mm": 3.983,
+      "review_target_mm": 4,
+      "needs_review": false,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C4",
+      "item": "C418_sensitive_CC2",
+      "straight_line_mm": 5.101,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C4",
+      "item": "R404_sensitive_VBUS_SENSE",
+      "straight_line_mm": 1.921,
+      "review_target_mm": 4,
+      "needs_review": false,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C4",
+      "item": "RT401_sensitive_NTC",
+      "straight_line_mm": 13.203,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "A1",
+      "item": "gate_HG",
+      "straight_line_mm": 2.201,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "High-frequency gate drive and its source return must stay short and coupled"
+    },
+    {
+      "group": "A1",
+      "item": "gate_LG",
+      "straight_line_mm": 2.685,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "High-frequency gate drive and its source return must stay short and coupled"
+    },
+    {
+      "group": "A1",
+      "item": "C505_to_A1_VIN",
+      "straight_line_mm": 2.611,
+      "review_target_mm": 2,
+      "needs_review": true,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "A1",
+      "item": "C510_to_A1_VDD",
+      "straight_line_mm": 2.478,
+      "review_target_mm": 2,
+      "needs_review": true,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "A1",
+      "item": "C511_to_A1_VDRV",
+      "straight_line_mm": 1.479,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "A1",
+      "item": "C512_to_A1_BST",
+      "straight_line_mm": 0.8,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "A1",
+      "item": "C512_to_A1_SW",
+      "straight_line_mm": 1.327,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "A1",
+      "item": "C503_VIN_to_high_FET",
+      "straight_line_mm": 1.851,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "Input high-frequency hot loop; positive and ground legs must be evaluated together"
+    },
+    {
+      "group": "A1",
+      "item": "C503_GND_to_low_FET",
+      "straight_line_mm": 2.866,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "Input high-frequency hot-loop return"
+    },
+    {
+      "group": "A1",
+      "item": "C504_VIN_to_high_FET",
+      "straight_line_mm": 6.418,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot loop; positive and ground legs must be evaluated together"
+    },
+    {
+      "group": "A1",
+      "item": "C504_GND_to_low_FET",
+      "straight_line_mm": 9.709,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot-loop return"
+    },
+    {
+      "group": "A1",
+      "item": "C506_to_inductor_VOUT",
+      "straight_line_mm": 4.732,
+      "review_target_mm": 6,
+      "needs_review": false,
+      "reason": "Converter output bank belongs at inductor return, distinct from post-switch connector bypass"
+    },
+    {
+      "group": "A1",
+      "item": "C507_to_inductor_VOUT",
+      "straight_line_mm": 1.976,
+      "review_target_mm": 6,
+      "needs_review": false,
+      "reason": "Converter output bank belongs at inductor return, distinct from post-switch connector bypass"
+    },
+    {
+      "group": "A1",
+      "item": "C508_to_inductor_VOUT",
+      "straight_line_mm": 4.624,
+      "review_target_mm": 6,
+      "needs_review": false,
+      "reason": "Converter output bank belongs at inductor return, distinct from post-switch connector bypass"
+    },
+    {
+      "group": "A1",
+      "item": "shunt_VOUT_to_IC",
+      "straight_line_mm": 4.737,
+      "review_target_mm": 8,
+      "needs_review": false,
+      "reason": "Dedicated Kelvin sense pair; do not share the load-current voltage drop"
+    },
+    {
+      "group": "A1",
+      "item": "shunt_VBUS_to_IC",
+      "straight_line_mm": 4.579,
+      "review_target_mm": 8,
+      "needs_review": false,
+      "reason": "Dedicated Kelvin sense pair; do not share the load-current voltage drop"
+    },
+    {
+      "group": "A1",
+      "item": "output_path_to_connector",
+      "straight_line_mm": 36.689,
+      "review_target_mm": 20,
+      "needs_review": true,
+      "reason": "Long high-current output run requires wide planes, connector-end bypass and separate voltage sensing"
+    },
+    {
+      "group": "A1",
+      "item": "connector_post_switch_bypass",
+      "capacitor": "C519",
+      "straight_line_mm": 3.434,
+      "review_target_mm": 5,
+      "needs_review": false,
+      "reason": "Post-switch VBUS must have a capacitor close to the socket; pre-switch VOUT bank is not a substitute"
+    },
+    {
+      "group": "A1",
+      "item": "C515_sensitive_COMP",
+      "straight_line_mm": 2.795,
+      "review_target_mm": 4,
+      "needs_review": false,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "A1",
+      "item": "C516_sensitive_COMP",
+      "straight_line_mm": 3.24,
+      "review_target_mm": 4,
+      "needs_review": false,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "A1",
+      "item": "R504_sensitive_NTC",
+      "straight_line_mm": 7.148,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "A2",
+      "item": "gate_HG",
+      "straight_line_mm": 2.201,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "High-frequency gate drive and its source return must stay short and coupled"
+    },
+    {
+      "group": "A2",
+      "item": "gate_LG",
+      "straight_line_mm": 2.687,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "High-frequency gate drive and its source return must stay short and coupled"
+    },
+    {
+      "group": "A2",
+      "item": "C605_to_A2_VIN",
+      "straight_line_mm": 2.613,
+      "review_target_mm": 2,
+      "needs_review": true,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "A2",
+      "item": "C610_to_A2_VDD",
+      "straight_line_mm": 2.479,
+      "review_target_mm": 2,
+      "needs_review": true,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "A2",
+      "item": "C611_to_A2_VDRV",
+      "straight_line_mm": 1.482,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "A2",
+      "item": "C612_to_A2_BST",
+      "straight_line_mm": 0.8,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "A2",
+      "item": "C612_to_A2_SW",
+      "straight_line_mm": 1.327,
+      "review_target_mm": 2,
+      "needs_review": false,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "A2",
+      "item": "C603_VIN_to_high_FET",
+      "straight_line_mm": 1.851,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "Input high-frequency hot loop; positive and ground legs must be evaluated together"
+    },
+    {
+      "group": "A2",
+      "item": "C603_GND_to_low_FET",
+      "straight_line_mm": 2.864,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "Input high-frequency hot-loop return"
+    },
+    {
+      "group": "A2",
+      "item": "C604_VIN_to_high_FET",
+      "straight_line_mm": 6.418,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot loop; positive and ground legs must be evaluated together"
+    },
+    {
+      "group": "A2",
+      "item": "C604_GND_to_low_FET",
+      "straight_line_mm": 9.709,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot-loop return"
+    },
+    {
+      "group": "A2",
+      "item": "C606_to_inductor_VOUT",
+      "straight_line_mm": 4.732,
+      "review_target_mm": 6,
+      "needs_review": false,
+      "reason": "Converter output bank belongs at inductor return, distinct from post-switch connector bypass"
+    },
+    {
+      "group": "A2",
+      "item": "C607_to_inductor_VOUT",
+      "straight_line_mm": 1.976,
+      "review_target_mm": 6,
+      "needs_review": false,
+      "reason": "Converter output bank belongs at inductor return, distinct from post-switch connector bypass"
+    },
+    {
+      "group": "A2",
+      "item": "C608_to_inductor_VOUT",
+      "straight_line_mm": 4.624,
+      "review_target_mm": 6,
+      "needs_review": false,
+      "reason": "Converter output bank belongs at inductor return, distinct from post-switch connector bypass"
+    },
+    {
+      "group": "A2",
+      "item": "shunt_VOUT_to_IC",
+      "straight_line_mm": 4.738,
+      "review_target_mm": 8,
+      "needs_review": false,
+      "reason": "Dedicated Kelvin sense pair; do not share the load-current voltage drop"
+    },
+    {
+      "group": "A2",
+      "item": "shunt_VBUS_to_IC",
+      "straight_line_mm": 4.577,
+      "review_target_mm": 8,
+      "needs_review": false,
+      "reason": "Dedicated Kelvin sense pair; do not share the load-current voltage drop"
+    },
+    {
+      "group": "A2",
+      "item": "output_path_to_connector",
+      "straight_line_mm": 79.764,
+      "review_target_mm": 20,
+      "needs_review": true,
+      "reason": "Long high-current output run requires wide planes, connector-end bypass and separate voltage sensing"
+    },
+    {
+      "group": "A2",
+      "item": "connector_post_switch_bypass",
+      "capacitor": "C619",
+      "straight_line_mm": 3.434,
+      "review_target_mm": 5,
+      "needs_review": false,
+      "reason": "Post-switch VBUS must have a capacitor close to the socket; pre-switch VOUT bank is not a substitute"
+    },
+    {
+      "group": "A2",
+      "item": "C615_sensitive_COMP",
+      "straight_line_mm": 2.795,
+      "review_target_mm": 4,
+      "needs_review": false,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "A2",
+      "item": "C616_sensitive_COMP",
+      "straight_line_mm": 3.24,
+      "review_target_mm": 4,
+      "needs_review": false,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "A2",
+      "item": "R604_sensitive_NTC",
+      "straight_line_mm": 7.149,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "FAN",
+      "item": "C701_BUS_32V_FUSED",
+      "straight_line_mm": 2.889,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "LM5164 local input/bootstrap/feedback layout"
+    },
+    {
+      "group": "FAN",
+      "item": "C702_BUS_32V_FUSED",
+      "straight_line_mm": 11.949,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "LM5164 local input/bootstrap/feedback layout"
+    },
+    {
+      "group": "FAN",
+      "item": "C705_AUX_BST",
+      "straight_line_mm": 2.428,
+      "review_target_mm": 2,
+      "needs_review": true,
+      "reason": "LM5164 local input/bootstrap/feedback layout"
+    },
+    {
+      "group": "FAN",
+      "item": "R702_AUX_FB",
+      "straight_line_mm": 1.843,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "LM5164 local input/bootstrap/feedback layout"
+    },
+    {
+      "group": "FAN",
+      "item": "R703_AUX_FB",
+      "straight_line_mm": 2.058,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "LM5164 local input/bootstrap/feedback layout"
+    },
+    {
+      "group": "FAN",
+      "item": "R704_AUX_SW",
+      "straight_line_mm": 0.996,
+      "review_target_mm": 3,
+      "needs_review": false,
+      "reason": "LM5164 local input/bootstrap/feedback layout"
+    },
+    {
+      "group": "FAN",
+      "item": "output_cap_to_inductor",
+      "straight_line_mm": 0.704,
+      "review_target_mm": 6,
+      "needs_review": false,
+      "reason": "Output power loop and feedback pickoff"
+    },
+    {
+      "group": "INPUT",
+      "item": "C1404_to_XT60",
+      "straight_line_mm": 20.932,
+      "review_target_mm": 25,
+      "needs_review": false,
+      "reason": "Main supply decoupling distance; actual fuse/TVS/copper order is determined during routing"
+    },
+    {
+      "group": "INPUT",
+      "item": "C1405_to_XT60",
+      "straight_line_mm": 33.027,
+      "review_target_mm": 25,
+      "needs_review": true,
+      "reason": "Main supply decoupling distance; actual fuse/TVS/copper order is determined during routing"
+    }
+  ],
+  "review_items": 51,
+  "issues": [
+    {
+      "group": "C1",
+      "item": "gate_LG",
+      "straight_line_mm": 3.339,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "High-frequency gate drive and its source return must stay short and coupled"
+    },
+    {
+      "group": "C1",
+      "item": "C105_to_C1_VIN",
+      "straight_line_mm": 2.483,
+      "review_target_mm": 2,
+      "needs_review": true,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C1",
+      "item": "C104_VIN_to_high_FET",
+      "straight_line_mm": 8.464,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot loop; positive and ground legs must be evaluated together"
+    },
+    {
+      "group": "C1",
+      "item": "C104_GND_to_low_FET",
+      "straight_line_mm": 8.494,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot-loop return"
+    },
+    {
+      "group": "C1",
+      "item": "shunt_VOUT_to_IC",
+      "straight_line_mm": 8.884,
+      "review_target_mm": 8,
+      "needs_review": true,
+      "reason": "Dedicated Kelvin sense pair; do not share the load-current voltage drop"
+    },
+    {
+      "group": "C1",
+      "item": "output_path_to_connector",
+      "straight_line_mm": 26.21,
+      "review_target_mm": 20,
+      "needs_review": true,
+      "reason": "Long high-current output run requires wide planes, connector-end bypass and separate voltage sensing"
+    },
+    {
+      "group": "C1",
+      "item": "C116_sensitive_COMP",
+      "straight_line_mm": 4.464,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C1",
+      "item": "C118_sensitive_CC2",
+      "straight_line_mm": 5.101,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C1",
+      "item": "RT101_sensitive_NTC",
+      "straight_line_mm": 13.203,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C2",
+      "item": "gate_LG",
+      "straight_line_mm": 3.339,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "High-frequency gate drive and its source return must stay short and coupled"
+    },
+    {
+      "group": "C2",
+      "item": "C205_to_C2_VIN",
+      "straight_line_mm": 2.483,
+      "review_target_mm": 2,
+      "needs_review": true,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C2",
+      "item": "C204_VIN_to_high_FET",
+      "straight_line_mm": 8.464,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot loop; positive and ground legs must be evaluated together"
+    },
+    {
+      "group": "C2",
+      "item": "C204_GND_to_low_FET",
+      "straight_line_mm": 8.494,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot-loop return"
+    },
+    {
+      "group": "C2",
+      "item": "shunt_VOUT_to_IC",
+      "straight_line_mm": 8.882,
+      "review_target_mm": 8,
+      "needs_review": true,
+      "reason": "Dedicated Kelvin sense pair; do not share the load-current voltage drop"
+    },
+    {
+      "group": "C2",
+      "item": "output_path_to_connector",
+      "straight_line_mm": 40.391,
+      "review_target_mm": 20,
+      "needs_review": true,
+      "reason": "Long high-current output run requires wide planes, connector-end bypass and separate voltage sensing"
+    },
+    {
+      "group": "C2",
+      "item": "C216_sensitive_COMP",
+      "straight_line_mm": 4.464,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C2",
+      "item": "C218_sensitive_CC2",
+      "straight_line_mm": 5.101,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C2",
+      "item": "RT201_sensitive_NTC",
+      "straight_line_mm": 13.203,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C3",
+      "item": "gate_LG",
+      "straight_line_mm": 3.342,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "High-frequency gate drive and its source return must stay short and coupled"
+    },
+    {
+      "group": "C3",
+      "item": "C305_to_C3_VIN",
+      "straight_line_mm": 2.481,
+      "review_target_mm": 2,
+      "needs_review": true,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C3",
+      "item": "C304_VIN_to_high_FET",
+      "straight_line_mm": 8.464,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot loop; positive and ground legs must be evaluated together"
+    },
+    {
+      "group": "C3",
+      "item": "C304_GND_to_low_FET",
+      "straight_line_mm": 8.496,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot-loop return"
+    },
+    {
+      "group": "C3",
+      "item": "shunt_VOUT_to_IC",
+      "straight_line_mm": 8.884,
+      "review_target_mm": 8,
+      "needs_review": true,
+      "reason": "Dedicated Kelvin sense pair; do not share the load-current voltage drop"
+    },
+    {
+      "group": "C3",
+      "item": "output_path_to_connector",
+      "straight_line_mm": 53.793,
+      "review_target_mm": 20,
+      "needs_review": true,
+      "reason": "Long high-current output run requires wide planes, connector-end bypass and separate voltage sensing"
+    },
+    {
+      "group": "C3",
+      "item": "C316_sensitive_COMP",
+      "straight_line_mm": 4.466,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C3",
+      "item": "C318_sensitive_CC2",
+      "straight_line_mm": 5.101,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C3",
+      "item": "RT301_sensitive_NTC",
+      "straight_line_mm": 13.203,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C4",
+      "item": "gate_LG",
+      "straight_line_mm": 3.342,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "High-frequency gate drive and its source return must stay short and coupled"
+    },
+    {
+      "group": "C4",
+      "item": "C405_to_C4_VIN",
+      "straight_line_mm": 2.481,
+      "review_target_mm": 2,
+      "needs_review": true,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "C4",
+      "item": "C404_VIN_to_high_FET",
+      "straight_line_mm": 8.464,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot loop; positive and ground legs must be evaluated together"
+    },
+    {
+      "group": "C4",
+      "item": "C404_GND_to_low_FET",
+      "straight_line_mm": 8.496,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot-loop return"
+    },
+    {
+      "group": "C4",
+      "item": "shunt_VOUT_to_IC",
+      "straight_line_mm": 8.882,
+      "review_target_mm": 8,
+      "needs_review": true,
+      "reason": "Dedicated Kelvin sense pair; do not share the load-current voltage drop"
+    },
+    {
+      "group": "C4",
+      "item": "output_path_to_connector",
+      "straight_line_mm": 53.751,
+      "review_target_mm": 20,
+      "needs_review": true,
+      "reason": "Long high-current output run requires wide planes, connector-end bypass and separate voltage sensing"
+    },
+    {
+      "group": "C4",
+      "item": "C416_sensitive_COMP",
+      "straight_line_mm": 4.466,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C4",
+      "item": "C418_sensitive_CC2",
+      "straight_line_mm": 5.101,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "C4",
+      "item": "RT401_sensitive_NTC",
+      "straight_line_mm": 13.203,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "A1",
+      "item": "C505_to_A1_VIN",
+      "straight_line_mm": 2.611,
+      "review_target_mm": 2,
+      "needs_review": true,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "A1",
+      "item": "C510_to_A1_VDD",
+      "straight_line_mm": 2.478,
+      "review_target_mm": 2,
+      "needs_review": true,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "A1",
+      "item": "C504_VIN_to_high_FET",
+      "straight_line_mm": 6.418,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot loop; positive and ground legs must be evaluated together"
+    },
+    {
+      "group": "A1",
+      "item": "C504_GND_to_low_FET",
+      "straight_line_mm": 9.709,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot-loop return"
+    },
+    {
+      "group": "A1",
+      "item": "output_path_to_connector",
+      "straight_line_mm": 36.689,
+      "review_target_mm": 20,
+      "needs_review": true,
+      "reason": "Long high-current output run requires wide planes, connector-end bypass and separate voltage sensing"
+    },
+    {
+      "group": "A1",
+      "item": "R504_sensitive_NTC",
+      "straight_line_mm": 7.148,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "A2",
+      "item": "C605_to_A2_VIN",
+      "straight_line_mm": 2.613,
+      "review_target_mm": 2,
+      "needs_review": true,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "A2",
+      "item": "C610_to_A2_VDD",
+      "straight_line_mm": 2.479,
+      "review_target_mm": 2,
+      "needs_review": true,
+      "reason": "IC VIN/VDD/bootstrap local loop and ground return; package spacing must also be checked"
+    },
+    {
+      "group": "A2",
+      "item": "C604_VIN_to_high_FET",
+      "straight_line_mm": 6.418,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot loop; positive and ground legs must be evaluated together"
+    },
+    {
+      "group": "A2",
+      "item": "C604_GND_to_low_FET",
+      "straight_line_mm": 9.709,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "Input high-frequency hot-loop return"
+    },
+    {
+      "group": "A2",
+      "item": "output_path_to_connector",
+      "straight_line_mm": 79.764,
+      "review_target_mm": 20,
+      "needs_review": true,
+      "reason": "Long high-current output run requires wide planes, connector-end bypass and separate voltage sensing"
+    },
+    {
+      "group": "A2",
+      "item": "R604_sensitive_NTC",
+      "straight_line_mm": 7.149,
+      "review_target_mm": 4,
+      "needs_review": true,
+      "reason": "Keep sensitive filters/feedback close to their pins and away from SW copper and inductors"
+    },
+    {
+      "group": "FAN",
+      "item": "C702_BUS_32V_FUSED",
+      "straight_line_mm": 11.949,
+      "review_target_mm": 3,
+      "needs_review": true,
+      "reason": "LM5164 local input/bootstrap/feedback layout"
+    },
+    {
+      "group": "FAN",
+      "item": "C705_AUX_BST",
+      "straight_line_mm": 2.428,
+      "review_target_mm": 2,
+      "needs_review": true,
+      "reason": "LM5164 local input/bootstrap/feedback layout"
+    },
+    {
+      "group": "INPUT",
+      "item": "C1405_to_XT60",
+      "straight_line_mm": 33.027,
+      "review_target_mm": 25,
+      "needs_review": true,
+      "reason": "Main supply decoupling distance; actual fuse/TVS/copper order is determined during routing"
+    }
+  ],
+  "limitations": [
+    "Distances are lower bounds; ground loop inductance, coupling, impedance and vias require route-level review",
+    "No tracks/pours exist yet",
+    "Not every small part has a universal numerical distance limit",
+    "Six port end bypass and controller gate loop placement require correction before routing"
+  ]
+}

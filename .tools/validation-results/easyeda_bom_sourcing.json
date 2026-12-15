@@ -1,0 +1,25 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"project_id\": \"c8f62e331c9741eca0f22495b865afb5\",\n  \"parts\": [\n    {\n      \"reference\": \"U1\",\n      \"value\": \"NE555\",\n      \"lcsc\": \"C504549\",\n      \"sourcing\": []\n    }\n  ],\n  \"total_parts\": 1,\n  \"keyless_sourcing_enabled\": true\n}"
+      }
+    ],
+    "structuredContent": {
+      "project_id": "c8f62e331c9741eca0f22495b865afb5",
+      "parts": [
+        {
+          "reference": "U1",
+          "value": "NE555",
+          "lcsc": "C504549",
+          "sourcing": []
+        }
+      ],
+      "total_parts": 1,
+      "keyless_sourcing_enabled": true
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

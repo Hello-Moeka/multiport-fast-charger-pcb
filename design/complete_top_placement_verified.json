@@ -1,0 +1,239 @@
+{
+  "parts": 233,
+  "all_parts_top": true,
+  "pad_entries_unchanged": 889,
+  "identities_footprints_nets_unchanged": true,
+  "body_and_pad_envelope_overlaps": 0,
+  "nearest_envelope_pairs_mm": [
+    [
+      0.265,
+      "C701",
+      "U701"
+    ],
+    [
+      0.275,
+      "C701",
+      "C707"
+    ],
+    [
+      0.3,
+      "C103",
+      "C112"
+    ],
+    [
+      0.3,
+      "C104",
+      "C112"
+    ],
+    [
+      0.3,
+      "C107",
+      "L101"
+    ],
+    [
+      0.3,
+      "C112",
+      "U101"
+    ],
+    [
+      0.3,
+      "C203",
+      "C212"
+    ],
+    [
+      0.3,
+      "C204",
+      "C212"
+    ],
+    [
+      0.3,
+      "C207",
+      "L201"
+    ],
+    [
+      0.3,
+      "C212",
+      "U201"
+    ],
+    [
+      0.3,
+      "C303",
+      "C312"
+    ],
+    [
+      0.3,
+      "C304",
+      "C312"
+    ],
+    [
+      0.3,
+      "C307",
+      "L301"
+    ],
+    [
+      0.3,
+      "C312",
+      "U301"
+    ],
+    [
+      0.3,
+      "C403",
+      "C412"
+    ],
+    [
+      0.3,
+      "C404",
+      "C412"
+    ],
+    [
+      0.3,
+      "C407",
+      "L401"
+    ],
+    [
+      0.3,
+      "C412",
+      "U401"
+    ]
+  ],
+  "provisional_plug_checks": [
+    {
+      "port": "J101",
+      "assumed_plug_section_mm": [
+        12,
+        8
+      ],
+      "nearest_tall_parts": [
+        [
+          0.484,
+          "R103"
+        ],
+        [
+          0.5,
+          "C301"
+        ],
+        [
+          0.5,
+          "C302"
+        ]
+      ]
+    },
+    {
+      "port": "J201",
+      "assumed_plug_section_mm": [
+        12,
+        8
+      ],
+      "nearest_tall_parts": [
+        [
+          0.484,
+          "R203"
+        ],
+        [
+          0.5,
+          "C401"
+        ],
+        [
+          0.5,
+          "C402"
+        ]
+      ]
+    },
+    {
+      "port": "J301",
+      "assumed_plug_section_mm": [
+        12,
+        8
+      ],
+      "nearest_tall_parts": [
+        [
+          0.484,
+          "R303"
+        ],
+        [
+          0.5,
+          "J1401"
+        ],
+        [
+          0.53,
+          "J302"
+        ]
+      ]
+    },
+    {
+      "port": "J401",
+      "assumed_plug_section_mm": [
+        12,
+        8
+      ],
+      "nearest_tall_parts": [
+        [
+          0.0,
+          "R701"
+        ],
+        [
+          0.484,
+          "R403"
+        ],
+        [
+          0.53,
+          "J402"
+        ]
+      ]
+    },
+    {
+      "port": "J501",
+      "assumed_plug_section_mm": [
+        18,
+        10
+      ],
+      "nearest_tall_parts": [
+        [
+          0.0,
+          "R503"
+        ],
+        [
+          0.8,
+          "C601"
+        ],
+        [
+          0.8,
+          "C602"
+        ]
+      ]
+    },
+    {
+      "port": "J601",
+      "assumed_plug_section_mm": [
+        18,
+        10
+      ],
+      "nearest_tall_parts": [
+        [
+          0.0,
+          "R603"
+        ],
+        [
+          1.75,
+          "L701"
+        ],
+        [
+          8.9,
+          "L601"
+        ]
+      ]
+    }
+  ],
+  "failures": [
+    "Provisional plug housing overlaps tall part J401 R701",
+    "Provisional plug housing overlaps tall part J501 R503",
+    "Provisional plug housing overlaps tall part J601 R603"
+  ],
+  "status": "full_top_side_initial_placement_not_routed",
+  "limitations": [
+    "No completed routes/ERC/electrical DRC/thermal validation",
+    "Provisional plug section assumptions need actual cable housing verification",
+    "Envelopes omit hand tool access, production courtyards and full 3D stack",
+    "Board size still provisional 100x100 maximum; silk deferred by user"
+  ]
+}

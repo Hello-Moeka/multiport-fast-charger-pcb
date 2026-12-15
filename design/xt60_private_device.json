@@ -1,0 +1,80 @@
+{
+  "success": true,
+  "result": {
+    "uuid": "856a7b3aa7d046bc872360eb122f401f",
+    "library": "9d12505a4e644070825fc7292186f23f",
+    "linked": true,
+    "device": {
+      "libraryType": "3",
+      "uuid": "856a7b3aa7d046bc872360eb122f401f",
+      "libraryUuid": "9d12505a4e644070825fc7292186f23f",
+      "name": "XT60PW-F_手焊修订孔径",
+      "classification": [],
+      "association": {
+        "symbolType": 2,
+        "symbolUuid": "6c17e8dee88247c4b1cd85a0b845fd71",
+        "symbol": {
+          "type": 2,
+          "uuid": "6c17e8dee88247c4b1cd85a0b845fd71",
+          "libraryUuid": "9d12505a4e644070825fc7292186f23f"
+        },
+        "footprintUuid": "f0386f308a504260ada3efc968dc09f4",
+        "footprint": {
+          "uuid": "f0386f308a504260ada3efc968dc09f4",
+          "libraryUuid": "9d12505a4e644070825fc7292186f23f"
+        },
+        "images": [
+          ""
+        ]
+      },
+      "description": "",
+      "property": {
+        "name": "XT60PW-F_手焊修订孔径",
+        "designator": "U?",
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "manufacturer": "AMASS(艾迈斯)",
+        "manufacturerId": "XT60PW-F",
+        "supplier": "LCSC",
+        "supplierId": "C428722",
+        "otherProperty": {
+          "LCSC Part Name": "AMASS(艾迈斯)插头锂电池组充电接头 线到板连接器大电流30A连接器 航模电调卧式焊板 母头XT60PW-F.G.Y",
+          "Supplier Part": "C428722",
+          "Manufacturer": "AMASS(艾迈斯)",
+          "Manufacturer Part": "XT60PW-F",
+          "Supplier Footprint": "-",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/XT60PW-F/423834.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "6c17e8dee88247c4b1cd85a0b845fd71",
+          "Designator": "U?",
+          "Footprint": "f0386f308a504260ada3efc968dc09f4",
+          "3D Model": "fb7f1476572b4237b19d13abdfc4d8d7",
+          "3D Model Title": "TH_2P-XT60PW-F",
+          "3D Model Transform": "610.235,677.164,0,0,0,0,-2.4,150.43,-149.606",
+          "colour": "黄色",
+          "Connector type": "卧式插头",
+          "interface form": "母头",
+          "Name": "={Manufacturer Part}",
+          "Description": "",
+          "SymbolName": {
+            "name": "XT60PW-F_C428722",
+            "uuid": "6c17e8dee88247c4b1cd85a0b845fd71",
+            "source": ""
+          },
+          "FootprintName": {
+            "name": "XT60PW-F_2023V2_D2.9_SLOT1.9x0.8",
+            "uuid": "f0386f308a504260ada3efc968dc09f4",
+            "source": ""
+          }
+        }
+      },
+      "subPartNames": [
+        "XT60PW-F_C428722.1"
+      ]
+    }
+  },
+  "windowId": "c95c4a12-8cf5-42cc-98af-5db8a961968b"
+}

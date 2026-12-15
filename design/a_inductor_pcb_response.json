@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "result": [
+    {
+      "des": "L501",
+      "id": "602b134ce6f196c4",
+      "supplierId": "C20415555"
+    },
+    {
+      "des": "L601",
+      "id": "95645439b4fea5c4",
+      "supplierId": "C20415555"
+    }
+  ],
+  "windowId": "f5ee321a-4ee8-40ec-b5eb-4ea9ae11fdb7"
+}

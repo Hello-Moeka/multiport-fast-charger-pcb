@@ -1,0 +1,440 @@
+{
+  "counts": {
+    "lines": 431,
+    "vias": 582,
+    "fills": 143
+  },
+  "verified": [
+    {
+      "net": "MAIN_IN_RAW",
+      "verified_connected_pads": [
+        "J1401.3",
+        "F1401.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "BUS_32V_FUSED",
+      "verified_connected_pads": [
+        "F1401.2",
+        "C1402.1",
+        "C1403.1",
+        "C1404.1",
+        "C1405.1",
+        "D1401.2",
+        "R1401.1",
+        "F801.1",
+        "F901.1",
+        "F1001.1",
+        "F1101.1",
+        "F1201.1",
+        "F1301.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C1_VIN",
+      "verified_connected_pads": [
+        "F801.2",
+        "Q101.8",
+        "C101.1",
+        "C102.1",
+        "C103.1",
+        "C104.1",
+        "U101.22",
+        "C105.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C1_VBUS",
+      "verified_connected_pads": [
+        "Q103.1",
+        "Q103.2",
+        "Q103.3",
+        "J101.A4",
+        "J101.A9",
+        "J101.B4",
+        "J101.B9",
+        "C121.1",
+        "R104.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C1_GATE",
+      "verified_connected_pads": [
+        "U101.23",
+        "Q103.4"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C1_HG",
+      "verified_connected_pads": [
+        "U101.21",
+        "Q101.4"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C1_BST",
+      "verified_connected_pads": [
+        "U101.19",
+        "C112.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C1_SW",
+      "verified_connected_pads": [
+        "U101.20",
+        "Q101.1",
+        "Q102.8",
+        "L101.1",
+        "C112.2"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C2_VIN",
+      "verified_connected_pads": [
+        "F901.2",
+        "Q201.8",
+        "C201.1",
+        "C202.1",
+        "C203.1",
+        "C204.1",
+        "U201.22",
+        "C205.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C2_VBUS",
+      "verified_connected_pads": [
+        "Q203.1",
+        "Q203.2",
+        "Q203.3",
+        "J201.A4",
+        "J201.A9",
+        "J201.B4",
+        "J201.B9",
+        "C221.1",
+        "R204.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C2_GATE",
+      "verified_connected_pads": [
+        "U201.23",
+        "Q203.4"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C2_HG",
+      "verified_connected_pads": [
+        "U201.21",
+        "Q201.4"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C2_BST",
+      "verified_connected_pads": [
+        "U201.19",
+        "C212.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C2_SW",
+      "verified_connected_pads": [
+        "U201.20",
+        "Q201.1",
+        "Q202.8",
+        "L201.1",
+        "C212.2"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C3_VIN",
+      "verified_connected_pads": [
+        "F1001.2",
+        "Q301.8",
+        "C301.1",
+        "C302.1",
+        "C303.1",
+        "C304.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C3_VBUS",
+      "verified_connected_pads": [
+        "Q303.1",
+        "Q303.2",
+        "Q303.3",
+        "J301.A4",
+        "J301.A9",
+        "J301.B4",
+        "J301.B9",
+        "C321.1",
+        "R304.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C3_GATE",
+      "verified_connected_pads": [
+        "U301.23",
+        "Q303.4"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C3_HG",
+      "verified_connected_pads": [
+        "U301.21",
+        "Q301.4"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C3_BST",
+      "verified_connected_pads": [
+        "U301.19",
+        "C312.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C3_SW",
+      "verified_connected_pads": [
+        "U301.20",
+        "Q301.1",
+        "Q302.8",
+        "L301.1",
+        "C312.2"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C4_VIN",
+      "verified_connected_pads": [
+        "F1101.2",
+        "Q401.8",
+        "C401.1",
+        "C402.1",
+        "C403.1",
+        "C404.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C4_VBUS",
+      "verified_connected_pads": [
+        "Q403.1",
+        "Q403.2",
+        "Q403.3",
+        "J401.A4",
+        "J401.A9",
+        "J401.B4",
+        "J401.B9",
+        "C421.1",
+        "R404.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C4_GATE",
+      "verified_connected_pads": [
+        "U401.23",
+        "Q403.4"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C4_HG",
+      "verified_connected_pads": [
+        "U401.21",
+        "Q401.4"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C4_BST",
+      "verified_connected_pads": [
+        "U401.19",
+        "C412.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C4_SW",
+      "verified_connected_pads": [
+        "U401.20",
+        "Q401.1",
+        "Q402.8",
+        "L401.1",
+        "C412.2"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A1_VIN",
+      "verified_connected_pads": [
+        "F1201.2",
+        "Q501.8",
+        "C501.1",
+        "C503.1",
+        "C504.1",
+        "U501.19",
+        "C505.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A1_VBUS",
+      "verified_connected_pads": [
+        "Q504.1",
+        "Q504.2",
+        "Q504.3",
+        "J501.1",
+        "C519.1",
+        "U501.11"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A1_VDRV",
+      "verified_connected_pads": [
+        "U501.14",
+        "C511.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A1_HG",
+      "verified_connected_pads": [
+        "U501.17",
+        "Q501.4"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A1_BST",
+      "verified_connected_pads": [
+        "U501.15",
+        "C512.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A1_SW",
+      "verified_connected_pads": [
+        "U501.18",
+        "Q501.1",
+        "Q502.8",
+        "L501.1",
+        "C512.2"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A2_VIN",
+      "verified_connected_pads": [
+        "F1301.2",
+        "Q601.8",
+        "C601.1",
+        "C603.1",
+        "C604.1",
+        "U601.19",
+        "C605.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A2_VBUS",
+      "verified_connected_pads": [
+        "Q604.1",
+        "Q604.2",
+        "Q604.3",
+        "J601.1",
+        "C619.1",
+        "U601.11"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A2_VDRV",
+      "verified_connected_pads": [
+        "U601.14",
+        "C611.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A2_HG",
+      "verified_connected_pads": [
+        "U601.17",
+        "Q601.4"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A2_BST",
+      "verified_connected_pads": [
+        "U601.15",
+        "C612.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A2_SW",
+      "verified_connected_pads": [
+        "U601.18",
+        "Q601.1",
+        "Q602.8",
+        "L601.1",
+        "C612.2"
+      ],
+      "floating_power_fills": []
+    }
+  ],
+  "SW_all_layer_regions": [
+    {
+      "net": "C1_SW",
+      "all_layer_regions_connected": true
+    },
+    {
+      "net": "C2_SW",
+      "all_layer_regions_connected": true
+    },
+    {
+      "net": "C3_SW",
+      "all_layer_regions_connected": true
+    },
+    {
+      "net": "C4_SW",
+      "all_layer_regions_connected": true
+    },
+    {
+      "net": "A1_SW",
+      "all_layer_regions_connected": true
+    },
+    {
+      "net": "A2_SW",
+      "all_layer_regions_connected": true
+    }
+  ],
+  "connection_error_entries": 282,
+  "controller_C_VIN_connected": [
+    1,
+    2
+  ],
+  "overall_complete": false
+}

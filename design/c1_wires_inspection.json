@@ -1,0 +1,2300 @@
+{
+  "success": true,
+  "result": {
+    "wireCount": 129,
+    "wires": [
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          365,
+          660,
+          395,
+          660
+        ],
+        "net": "C1_DM",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "744051a9f1411432"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          365,
+          650,
+          395,
+          650
+        ],
+        "net": "C1_CC1",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "040e04fb19bd87f7"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          365,
+          640,
+          395,
+          640
+        ],
+        "net": "C1_CC2",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "7e5601c159cd70e4"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          365,
+          610,
+          395,
+          610
+        ],
+        "net": "C1_UNUSED_CC1",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "6b706ddd46b7d675"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          365,
+          600,
+          395,
+          600
+        ],
+        "net": "C1_UNUSED_CC2",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "062d44f2d79f9105"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          365,
+          590,
+          395,
+          590
+        ],
+        "net": "C1_COMP",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "7006babed65d06f9"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          365,
+          580,
+          395,
+          580
+        ],
+        "net": "C1_NTC",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "86f0ae034682c994"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          365,
+          520,
+          395,
+          520
+        ],
+        "net": "C1_VDD5",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "3384ffac0b23df38"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          365,
+          500,
+          395,
+          500
+        ],
+        "net": "C1_VDD3V3",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "65b8f00cc2d24e8c"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          535,
+          505,
+          505,
+          505
+        ],
+        "net": "C1_LG",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "a96c854bdbf143a9"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          535,
+          515,
+          505,
+          515
+        ],
+        "net": "C1_BST",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "ea4e8a7fa1f246c1"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          535,
+          525,
+          505,
+          525
+        ],
+        "net": "C1_SW",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "d28fbcdcc2508b8a"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          535,
+          535,
+          505,
+          535
+        ],
+        "net": "C1_HG",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "ef33f96a0f10e6c4"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          535,
+          545,
+          505,
+          545
+        ],
+        "net": "C1_VIN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "0fdc1d21fa45b935"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          535,
+          555,
+          505,
+          555
+        ],
+        "net": "C1_GATE",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "1ef4440d4f1b149d"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          535,
+          565,
+          505,
+          565
+        ],
+        "net": "C1_VBUS_SENSE",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "74513827b280041c"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          535,
+          575,
+          505,
+          575
+        ],
+        "net": "C1_CSN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "55c4ce2f46a7206f"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          535,
+          585,
+          505,
+          585
+        ],
+        "net": "C1_VOUT",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "b3ab1a76c46cac4f"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          535,
+          595,
+          505,
+          595
+        ],
+        "net": "C1_VOUT",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "3344670fbbecfd41"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          535,
+          605,
+          505,
+          605
+        ],
+        "net": "C1_VOUT",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "bc8c4790c21466cd"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          535,
+          615,
+          505,
+          615
+        ],
+        "net": "C1_UNUSED_CSN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "2c4be88b0d2e4c84"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          535,
+          625,
+          505,
+          625
+        ],
+        "net": "C1_UNUSED_GATE",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "94cb4866dc84590d"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          535,
+          635,
+          505,
+          635
+        ],
+        "net": "C1_UNUSED_VBUS_SENSE",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "bf5a2d137d34cacf"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          535,
+          645,
+          505,
+          645
+        ],
+        "net": "C1_DP",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "a6b3989161f86b98"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          535,
+          655,
+          505,
+          655
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "562c4c0f29cd8b75"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          790,
+          275,
+          820,
+          275
+        ],
+        "net": "C1_SW",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "0d99b74fc466dd41"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          790,
+          265,
+          820,
+          265
+        ],
+        "net": "C1_SW",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "ec91d07ca69505e2"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          790,
+          255,
+          820,
+          255
+        ],
+        "net": "C1_SW",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "40c34b6d9bade29d"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          790,
+          245,
+          820,
+          245
+        ],
+        "net": "C1_HG",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "3b64bb12570451df"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          910,
+          245,
+          880,
+          245
+        ],
+        "net": "C1_VIN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "a14f6368d197626e"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          910,
+          255,
+          880,
+          255
+        ],
+        "net": "C1_VIN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "1e9a6623f93caac1"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          910,
+          265,
+          880,
+          265
+        ],
+        "net": "C1_VIN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "574f4a7cb89e568f"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          910,
+          275,
+          880,
+          275
+        ],
+        "net": "C1_VIN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "9501ba3e33b35962"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          790,
+          505,
+          820,
+          505
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "0121c317c686981a"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          790,
+          495,
+          820,
+          495
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "97d2dff40539b336"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          790,
+          485,
+          820,
+          485
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "79f933be483eb1d0"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          790,
+          475,
+          820,
+          475
+        ],
+        "net": "C1_LG",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "9666d25ffbd9336c"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          910,
+          475,
+          880,
+          475
+        ],
+        "net": "C1_SW",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "7710b07022108278"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          910,
+          485,
+          880,
+          485
+        ],
+        "net": "C1_SW",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "cfc2d618b6e67ac9"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          910,
+          495,
+          880,
+          495
+        ],
+        "net": "C1_SW",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "e7150e19bd093d43"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          910,
+          505,
+          880,
+          505
+        ],
+        "net": "C1_SW",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "2adc15aa94e606b3"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1240,
+          390,
+          1210,
+          390
+        ],
+        "net": "C1_VOUT",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "69f2205e459b9e74"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1140,
+          390,
+          1170,
+          390
+        ],
+        "net": "C1_SW",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "77e47be2f55782ba"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1640,
+          475,
+          1670,
+          475
+        ],
+        "net": "C1_VBUS",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "e7147f64d44680a6"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1640,
+          465,
+          1670,
+          465
+        ],
+        "net": "C1_VBUS",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "1d988c5648bd6564"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1640,
+          455,
+          1670,
+          455
+        ],
+        "net": "C1_VBUS",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "c78b5c00b842cdfb"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1640,
+          445,
+          1670,
+          445
+        ],
+        "net": "C1_GATE",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "7133ed49522ea6bc"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1760,
+          445,
+          1730,
+          445
+        ],
+        "net": "C1_CSN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "79f4015a97d7c4af"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1760,
+          455,
+          1730,
+          455
+        ],
+        "net": "C1_CSN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "8e768ae50f36e493"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1760,
+          465,
+          1730,
+          465
+        ],
+        "net": "C1_CSN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "f2f6282b2ef43a90"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1760,
+          475,
+          1730,
+          475
+        ],
+        "net": "C1_CSN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "09e98aa0c70481c6"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1640,
+          815,
+          1670,
+          815
+        ],
+        "net": "C1_UNUSED_VBUS",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "9f1a87d5cc3ecf8d"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1640,
+          805,
+          1670,
+          805
+        ],
+        "net": "C1_UNUSED_VBUS",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "568444654b006e4a"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1640,
+          795,
+          1670,
+          795
+        ],
+        "net": "C1_UNUSED_VBUS",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "a3e2a4fe662538af"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1640,
+          785,
+          1670,
+          785
+        ],
+        "net": "C1_UNUSED_GATE",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "d9687bf3dfeec142"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1760,
+          785,
+          1730,
+          785
+        ],
+        "net": "C1_UNUSED_CSN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "c0b0a599d0e57abd"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1760,
+          795,
+          1730,
+          795
+        ],
+        "net": "C1_UNUSED_CSN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "7d34d967defd01c9"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1760,
+          805,
+          1730,
+          805
+        ],
+        "net": "C1_UNUSED_CSN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "578ede422294a14d"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1760,
+          815,
+          1730,
+          815
+        ],
+        "net": "C1_UNUSED_CSN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "c874039745febeea"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1510,
+          280,
+          1480,
+          280
+        ],
+        "net": "C1_CSN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "800d3ecb57206266"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1410,
+          280,
+          1440,
+          280
+        ],
+        "net": "C1_VOUT",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "833545a4257e5423"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1510,
+          680,
+          1480,
+          680
+        ],
+        "net": "C1_UNUSED_CSN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "7cff7b49865abb81"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1410,
+          680,
+          1420,
+          680.0000000000002,
+          1420,
+          680.0000000000002,
+          1420,
+          650.0000000000002,
+          1440,
+          680,
+          1420,
+          680.0000000000002
+        ],
+        "net": "C1_VOUT",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "31f48a438944592c"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          639.9999999999999,
+          1110,
+          639.9999999999999,
+          1080
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "8c308ab6df2d2a64"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          639.9999999999999,
+          1010,
+          639.9999999999999,
+          1040
+        ],
+        "net": "C1_COMP_RC",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "4dd8194ce2ac6389"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1860,
+          210,
+          1830,
+          210
+        ],
+        "net": "C1_VBUS_SENSE",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "cde8b9a25ea58cc9"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1760,
+          210,
+          1790,
+          210
+        ],
+        "net": "C1_VBUS",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "c02bc31fc1d24247"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1860,
+          1050,
+          1830,
+          1050
+        ],
+        "net": "C1_UNUSED_VBUS_SENSE",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "6428efe1248fccdd"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1760,
+          1050,
+          1790,
+          1050
+        ],
+        "net": "C1_UNUSED_VBUS",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "63485e2262f7c5ef"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          80,
+          130.00000000000003,
+          80,
+          160.00000000000003
+        ],
+        "net": "C1_VIN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "9f42d77bbe8842ec"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          80.00000000000001,
+          230.00000000000003,
+          80.00000000000001,
+          200.00000000000003
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "0a40b624af926349"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          199.99999999999997,
+          130.00000000000006,
+          199.99999999999997,
+          160.00000000000006
+        ],
+        "net": "C1_VIN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "c5ee133fac4ef1dd"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          199.99999999999997,
+          230.00000000000006,
+          199.99999999999997,
+          200.00000000000006
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "38109a42f311f6d7"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          320,
+          135.00000000000003,
+          320,
+          165.00000000000003
+        ],
+        "net": "C1_VIN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "deea5d69bec892ae"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          320,
+          225.00000000000003,
+          320,
+          195.00000000000003
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "25cbcc7b8c91b266"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          440,
+          135.00000000000006,
+          440,
+          165.00000000000006
+        ],
+        "net": "C1_VIN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "daa2ac697e7f1e2f"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          440,
+          225.00000000000006,
+          440,
+          195.00000000000006
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "1cb2e78521797c36"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          560,
+          230,
+          560,
+          200
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "120e24f698a7df5f"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          560,
+          130,
+          560,
+          160
+        ],
+        "net": "C1_VIN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "e2c88d9b69396ca5"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1060,
+          580.0000000000001,
+          1060,
+          610.0000000000001
+        ],
+        "net": "C1_VOUT",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "e1acc1c5893f4560"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1060,
+          680.0000000000001,
+          1060,
+          650.0000000000001
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "7774fc4038770737"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1180,
+          585.0000000000001,
+          1180,
+          615.0000000000001
+        ],
+        "net": "C1_VOUT",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "4137d9918352c174"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1180,
+          675.0000000000001,
+          1180,
+          645.0000000000001
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "fa8702f92e67d79f"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1300,
+          585.0000000000001,
+          1300,
+          615.0000000000001
+        ],
+        "net": "C1_VOUT",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "f890b449176e07f6"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1300,
+          675.0000000000001,
+          1300,
+          645.0000000000001
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "a1717ca39663f001"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1420,
+          580.0000000000002,
+          1420,
+          610.0000000000002
+        ],
+        "net": "C1_VOUT",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "597468a962201e70"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          100.00000000000001,
+          805,
+          100.00000000000001,
+          835
+        ],
+        "net": "C1_VDD3V3",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "9da398b9afd9a839"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          100.00000000000001,
+          895,
+          100.00000000000001,
+          865
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "df6e875244b4a63f"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          220,
+          804.9999999999999,
+          220,
+          834.9999999999999
+        ],
+        "net": "C1_VDD5",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "75b563b4c08d8843"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          220,
+          894.9999999999999,
+          220,
+          864.9999999999999
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "f82cbaa87ffcda7e"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          870,
+          80,
+          840,
+          80
+        ],
+        "net": "C1_SW",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "b9e9ed1724c5886a"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          770,
+          80,
+          800,
+          80
+        ],
+        "net": "C1_BST",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "0d8337ebc8f53f41"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1415,
+          140,
+          1445,
+          140
+        ],
+        "net": "C1_VOUT",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "7c45f39945fc7550"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1505,
+          140,
+          1475,
+          140
+        ],
+        "net": "C1_CSN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "33d31f380da183d8"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1415,
+          550,
+          1445,
+          550
+        ],
+        "net": "C1_VOUT",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "de80ec1b3cf3745c"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1505,
+          550,
+          1475,
+          550
+        ],
+        "net": "C1_UNUSED_CSN",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "dc92299c2cd45d89"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          639.9999999999999,
+          845.0000000000002,
+          639.9999999999999,
+          875.0000000000002
+        ],
+        "net": "C1_COMP",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "40380eda59b9573a"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          639.9999999999999,
+          935.0000000000002,
+          639.9999999999999,
+          905.0000000000002
+        ],
+        "net": "C1_COMP_RC",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "28d7551b660f65dd"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          789.9999999999999,
+          890.0000000000001,
+          789.9999999999999,
+          920.0000000000001
+        ],
+        "net": "C1_COMP",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "1497adb6814e8e72"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          789.9999999999999,
+          990.0000000000001,
+          789.9999999999999,
+          960.0000000000001
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "e634796d09e09a95"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          2010,
+          55.000000000000014,
+          2010,
+          85.00000000000001
+        ],
+        "net": "C1_CC1",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "c33bdc3f95513fe6"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          2010,
+          145,
+          2010,
+          115.00000000000001
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "bc1b97b5688a3386"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          2130,
+          55,
+          2130,
+          85
+        ],
+        "net": "C1_CC2",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "147f9c5c9cadc9a5"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          2130,
+          145,
+          2130,
+          115
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "14cf001e99fe7f5c"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          100,
+          1085,
+          100,
+          1115
+        ],
+        "net": "C1_UNUSED_CC1",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "89d74fb93bda31e2"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          100,
+          1175,
+          100,
+          1145
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "f23290e269f415c1"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          219.99999999999997,
+          1085,
+          219.99999999999997,
+          1115
+        ],
+        "net": "C1_UNUSED_CC2",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "5832dd088f7e071e"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          219.99999999999997,
+          1175,
+          219.99999999999997,
+          1145
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "7f6d30acd5b53dda"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          2060,
+          655,
+          2060,
+          685
+        ],
+        "net": "C1_VBUS",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "f23cc7f67da54149"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          2060,
+          745,
+          2060,
+          715
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "94201933dda1ebdb"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1939.9999999999998,
+          895.0000000000002,
+          1939.9999999999998,
+          925.0000000000002
+        ],
+        "net": "C1_UNUSED_VBUS",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "ce6124c786528c31"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          1940,
+          985.0000000000002,
+          1940,
+          955.0000000000002
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "831a421d8400a21d"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          2180,
+          510,
+          2180,
+          480
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "eac766600df2d99a"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          2280,
+          460,
+          2250,
+          460
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "591919769dde5b0d"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          2280,
+          430,
+          2250,
+          430
+        ],
+        "net": "C1_VBUS",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "6c7772ae34d07d6e"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          2280,
+          410,
+          2250,
+          410
+        ],
+        "net": "C1_DM",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "03baab611d106698"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          2280,
+          400,
+          2250,
+          400
+        ],
+        "net": "C1_DP",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "09cb1891ba0b6c85"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          2280,
+          390,
+          2250,
+          390
+        ],
+        "net": "C1_CC2",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "62f3798b1cd82d74"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          2280,
+          380,
+          2250,
+          380
+        ],
+        "net": "C1_VBUS",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "b79632b09e7e79bb"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          2280,
+          350,
+          2250,
+          350
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "8d92532275448f27"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          2080,
+          350,
+          2110,
+          350
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "139549938240a22c"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          2080,
+          380,
+          2110,
+          380
+        ],
+        "net": "C1_VBUS",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "3e62785ea9c495c1"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          2080,
+          400,
+          2110,
+          400
+        ],
+        "net": "C1_DM",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "1103dc79092e3aa4"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          2080,
+          410,
+          2110,
+          410
+        ],
+        "net": "C1_DP",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "af0c65a6e586d565"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          2080,
+          420,
+          2110,
+          420
+        ],
+        "net": "C1_CC1",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "ba355a6ab6c4f8c6"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          2080,
+          430,
+          2110,
+          430
+        ],
+        "net": "C1_VBUS",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "1b038320b1a6b127"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          2080,
+          460,
+          2110,
+          460
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "74654ecec1882d2f"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          390,
+          1065,
+          420,
+          1065
+        ],
+        "net": "C1_NTC",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "bedf7973d55cd871"
+      },
+      {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          390,
+          1055,
+          420,
+          1055
+        ],
+        "net": "GND",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "4e8955676065c3c9"
+      }
+    ],
+    "components": [
+      {
+        "des": "U101",
+        "x": 450,
+        "y": 580
+      },
+      {
+        "des": "Q101",
+        "x": 850,
+        "y": 260
+      },
+      {
+        "des": "Q102",
+        "x": 850,
+        "y": 490
+      },
+      {
+        "des": "L101",
+        "x": 1190,
+        "y": 390
+      },
+      {
+        "des": "Q103",
+        "x": 1700,
+        "y": 460
+      },
+      {
+        "des": "Q104",
+        "x": 1700,
+        "y": 800
+      },
+      {
+        "des": "R101",
+        "x": 1460,
+        "y": 280
+      },
+      {
+        "des": "R102",
+        "x": 1460,
+        "y": 680
+      },
+      {
+        "des": "R103",
+        "x": 640,
+        "y": 1060
+      },
+      {
+        "des": "R104",
+        "x": 1810,
+        "y": 210
+      },
+      {
+        "des": "R105",
+        "x": 1810,
+        "y": 1050
+      },
+      {
+        "des": "C101",
+        "x": 80,
+        "y": 180
+      },
+      {
+        "des": "C102",
+        "x": 200,
+        "y": 180
+      },
+      {
+        "des": "C103",
+        "x": 320,
+        "y": 180
+      },
+      {
+        "des": "C104",
+        "x": 440,
+        "y": 180
+      },
+      {
+        "des": "C105",
+        "x": 560,
+        "y": 180
+      },
+      {
+        "des": "C106",
+        "x": 1060,
+        "y": 630
+      },
+      {
+        "des": "C107",
+        "x": 1180,
+        "y": 630
+      },
+      {
+        "des": "C108",
+        "x": 1300,
+        "y": 630
+      },
+      {
+        "des": "C109",
+        "x": 1420,
+        "y": 630
+      },
+      {
+        "des": "C110",
+        "x": 100,
+        "y": 850
+      },
+      {
+        "des": "C111",
+        "x": 220,
+        "y": 850
+      },
+      {
+        "des": "C112",
+        "x": 820,
+        "y": 80
+      },
+      {
+        "des": "C113",
+        "x": 1460,
+        "y": 140
+      },
+      {
+        "des": "C114",
+        "x": 1460,
+        "y": 550
+      },
+      {
+        "des": "C115",
+        "x": 640,
+        "y": 890
+      },
+      {
+        "des": "C116",
+        "x": 790,
+        "y": 940
+      },
+      {
+        "des": "C117",
+        "x": 2010,
+        "y": 100
+      },
+      {
+        "des": "C118",
+        "x": 2130,
+        "y": 100
+      },
+      {
+        "des": "C119",
+        "x": 100,
+        "y": 1130
+      },
+      {
+        "des": "C120",
+        "x": 220,
+        "y": 1130
+      },
+      {
+        "des": "C121",
+        "x": 2060,
+        "y": 700
+      },
+      {
+        "des": "C122",
+        "x": 1940,
+        "y": 940
+      },
+      {
+        "des": "J101",
+        "x": 2180,
+        "y": 410
+      },
+      {
+        "des": "J102",
+        "x": 440,
+        "y": 1060
+      }
+    ],
+    "page": {
+      "itemType": "Schematic Page",
+      "uuid": "7a63fffd1e96f4ee",
+      "name": "01_C1_140W_功率级草稿",
+      "parentSchematicUuid": "af6e4dffceb39746",
+      "titleBlockData": {
+        "Symbol": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "Drawing-Symbol_A4"
+        },
+        "Company": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "嘉立创EDA"
+        },
+        "Drawed": {
+          "showTitle": false,
+          "showValue": true,
+          "value": ""
+        },
+        "Reviewed": {
+          "showTitle": false,
+          "showValue": true,
+          "value": ""
+        },
+        "Part Number": {
+          "showTitle": false,
+          "showValue": true,
+          "value": ""
+        },
+        "Version": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "V1.0"
+        },
+        "Page Size": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "A4"
+        },
+        "@Project Name": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "多口快充模块pcb设计"
+        },
+        "@Update Date": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "2026-10-04"
+        },
+        "@Create Date": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "2026-10-04"
+        },
+        "Device": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "Drawing-Symbol_A4"
+        },
+        "@Board Name": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "Board1"
+        },
+        "@Page Name": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "01_C1_140W_功率级草稿"
+        },
+        "@Create Time": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "05:50:56"
+        },
+        "@Page Count": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 4
+        },
+        "@Page No": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 4
+        },
+        "@Schematic Name": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "Schematic1"
+        },
+        "@Update Time": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "05:53:40"
+        },
+        "@Assembly Variant": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "Basic"
+        },
+        "Border": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "1"
+        },
+        "Title Block Position": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "3"
+        },
+        "Size": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "A4"
+        },
+        "Width": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 1170
+        },
+        "Height": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 825
+        },
+        "Region Start": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "1"
+        },
+        "X Region Count": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 6
+        },
+        "Y Region Count": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 4
+        },
+        "Blade Width": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 10
+        },
+        "Color": {
+          "showTitle": null,
+          "showValue": null,
+          "value": ""
+        },
+        "Title Block": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "0"
+        },
+        "Name": {
+          "showTitle": null,
+          "showValue": null,
+          "value": ""
+        },
+        "Description": {
+          "showTitle": null,
+          "showValue": null,
+          "value": ""
+        },
+        "ID": {}
+      },
+      "showTitleBlock": false
+    },
+    "sourcePrefix": "{\"type\":\"DOCHEAD\"}||{\"docType\":\"SCH_PAGE\",\"client\":\"12fd931a7733eee3\",\"uuid\":\"7a63fffd1e96f4ee\",\"updateTime\":1791064651263,\"version\":\"1791064651263\",\"editVersion\":\"4.1.60\"}|\n{\"type\":\"CANVAS\",\"ticket\":1,\"id\":\"CANVAS\"}||{\"originX\":0,\"originY\":0}|\n{\"type\":\"COMPONENT\",\"ticket\":2,\"id\":\"5c5ad9872b8a5476\"}||{\"partId\":\"pid8a0e77bacb214e\",\"x\":0,\"y\":0,\"rotation\":0,\"isMirror\":false,\"attrs\":{\"Footprints\":\"[]\",\"Devices\":\"[]\",\"DeviceName\":\"{\\\"uuid\\\":\\\"d5857a9a3cafd8ab\\\",\\\"name\\\":\\\"Drawing-Symbol_A4\\\",\\\"source\\\":\\\"\\\"}\"},\"zIndex\":0}|\n{\"type\":\"ATTR\",\"ticket\":3,\"id\":\"6ddb29a36a4b473e\"}||{\"x\":2547,\"y\":159,\"rotation\":0,\"color\":null,\"fontFamily\":null,\"fontSize\":20,\"fontWeight\":null,\"italic\":null,\"underline\":null,\"align\":\"CENTER_MIDDLE\",\"value\":\"d1ec029fc81428c0\",\"keyVisible\":null,\"valueVisible\":null,\"key\":\"Symbol\",\"fillColor\":null,\"parentId\":\"5c5ad9872b8a5476\",\"zIndex\":1,\"locked\":false}|\n{\"type\":\"ATTR\",\"ticket\":4,\"id\":\"76cfe9a4dc1cfc73\"}||{\"x\":null,\"y\":null,\"rotation\":null,\"color\":null,\"fontFamily\":null,\"fontSize\":null,\"fontWeight\":null,\"italic\":null,\"underline\":null,\"align\":null,\"value\":\"d5857a9a3cafd8ab\",\"keyVisible\":null,\"valueVisible\":null,\"key\":\"Device\",\"fillColor\":null,\"parentId\":\"5c5ad9872b8a5476\",\"zIndex\":73}|\n{\"type\":\"ATTR\",\"ticket\":5,\"id\":\"8dd64d9471f5fb07\"}||{\"x\":1039,\"y\":13,\"rotation\":0,\"color\":null,\"fontFamily\":null,\"fontSize\":20,\"fontWeight\":null,\"italic\":null,\"underline\":null,\"align\":\"CENTER_MIDDLE\",\"value\":\"嘉立创EDA\",\"keyVisible\":null,\"valueVisible\":null,\"key\":\"Company\",\"fillColor\":null,\"parentId\":\"5c5ad9872b8a5476\",\"zIndex\":2,\"locked\":false}|\n{\"type\":\"ATTR\",\"ticket\":6,\"id\":\"64137"
+  },
+  "windowId": "d23597e5-c0f8-44a1-a2c8-25f0b3a9ee9e"
+}

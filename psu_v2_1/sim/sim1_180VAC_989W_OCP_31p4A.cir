@@ -1,0 +1,18 @@
+
+* Sim1 PFC VSOC Peak Check: 180VAC_989W_OCP_31p4A
+V_in rec_p rec_n DC 254.558
+L_pfc rec_p sw 2.214968e-04 IC=5.8446
+R_lsw sw sw_r 0.030
+S_q sw_r 0 drv 0 SW_PFC
+V_drv drv 0 PULSE(0 12 0 10n 10n 4.2143627e-06 1.1764706e-05)
+D_sic sw_r bus_p D_SIC
+V_bus bus_p 0 DC 396.64
+R_210 rec_n 0 0.062
+R_211 rec_n 0 0.062
+R_212 rec_n 0 0.062
+R_205 rec_n isense 330
+C_206 isense 0 330p
+.model SW_PFC SW(Ron=0.085 Roff=1e7 Vt=4.0)
+.model D_SIC D(Is=1e-9 Rs=0.05 N=1.5 BV=650)
+.tran 20n 1.1764706e-05 0 uic
+.end

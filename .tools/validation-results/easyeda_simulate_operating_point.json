@@ -1,0 +1,17 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"available\": false,\n  \"not_available\": true,\n  \"error\": \"ngspice is not installed or not on PATH: spawn ngspice ENOENT\"\n}"
+      }
+    ],
+    "structuredContent": {
+      "available": false,
+      "not_available": true,
+      "error": "ngspice is not installed or not on PATH: spawn ngspice ENOENT"
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

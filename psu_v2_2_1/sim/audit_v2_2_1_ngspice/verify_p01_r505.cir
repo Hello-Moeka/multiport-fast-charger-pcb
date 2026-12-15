@@ -1,0 +1,18 @@
+* P0-1 Closed-Loop Check: R505.1 on AUX_SEC_12V reaches 31.50V
+Vaux aux12 0 DC 12.0
+* Controlled LLC output current driven by U502 LED current
+B_llc 0 vout I = max(0.0, 2.5 - 600.0 * max(0.0, (V(led_a) - V(comp) - 1.05)/1000.0))
+C_out vout 0 220u IC=0
+R_load vout 0 63
+R501 vout ref 36k
+R502 ref 0 3.095k
+C501 comp_rc comp 100n
+R504 ref comp_rc 10k
+B_tl431 comp 0 I = max(0.0, (V(ref) - 2.495) * 0.5)
+R505 aux12 led_a 2.4k
+R506 led_a comp 1.0k
+D_led led_a comp DLED
+.model DLED D(Is=1e-18 N=1.8 Rs=2)
+.options reltol=0.002 method=gear
+.tran 50u 40m uic
+.end

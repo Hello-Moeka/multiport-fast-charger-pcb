@@ -1,0 +1,14 @@
+{
+  "plans": [],
+  "failures": [
+    [
+      500,
+      "RC blocked after ground branch removal"
+    ],
+    [
+      600,
+      "RC blocked after ground branch removal"
+    ]
+  ],
+  "status": "OFFLINE_NOT_APPLIED"
+}

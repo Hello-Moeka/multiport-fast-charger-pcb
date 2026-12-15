@@ -1,0 +1,432 @@
+{
+  "date": "2026-10-04",
+  "configuration_policy": "Use autonomous vendor default configuration; no artificial 100W C or 22.5W A caps",
+  "ports": {
+    "C1": {
+      "controller": "SW3566H",
+      "configuration": "default_single_C",
+      "target_output_W": 140,
+      "hardware_budget_W": 140,
+      "input_fuse_A": 8
+    },
+    "C2": {
+      "controller": "SW3566H",
+      "configuration": "default_single_C",
+      "target_output_W": 140,
+      "hardware_budget_W": 140,
+      "input_fuse_A": 8
+    },
+    "C3": {
+      "controller": "SW3566H",
+      "configuration": "default_single_C",
+      "target_output_W": 140,
+      "hardware_budget_W": 140,
+      "input_fuse_A": 8
+    },
+    "C4": {
+      "controller": "SW3566H",
+      "configuration": "default_single_C",
+      "target_output_W": 140,
+      "hardware_budget_W": 140,
+      "input_fuse_A": 8
+    },
+    "A1": {
+      "controller": "SW3516H",
+      "configuration": "default_single_A",
+      "target_output_W": null,
+      "hardware_budget_W": 100,
+      "input_fuse_A": 8,
+      "note": "100W is conservative hardware allowance, not a guaranteed USB-A protocol rating"
+    },
+    "A2": {
+      "controller": "SW3516H",
+      "configuration": "default_single_A",
+      "target_output_W": null,
+      "hardware_budget_W": 100,
+      "input_fuse_A": 8,
+      "note": "100W is conservative hardware allowance, not a guaranteed USB-A protocol rating"
+    }
+  },
+  "input": {
+    "voltage_V": 31.5,
+    "min_V": 31,
+    "max_V": 32,
+    "provisional_current_A": 40,
+    "note": "400A interruption qualification of branch fuse is specified at 32VDC; regulator tolerance and fault waveform require validation"
+  },
+  "protection_policy": {
+    "branch": "one_disposable_input_fuse_per_port",
+    "branch_candidate_lcsc": "C142876",
+    "main": "one_disposable_input_fuse",
+    "main_candidate_A": 40,
+    "reverse_polarity": false,
+    "electronic_branch_isolation": false,
+    "fault_independence_guaranteed": false,
+    "normal_usb_hotplug_independence_target": true,
+    "selection_status": "draft_pending_inrush_thermal_fault_coordination"
+  },
+  "aux_input_budget_W": 12,
+  "mechanical": {
+    "max_length_mm": 100,
+    "max_width_mm": 100,
+    "thickness_mm": 1.6,
+    "max_layers": 6,
+    "usb_mating_direction": "perpendicular_to_PCB",
+    "fan_V": 12,
+    "shape_preference": "rectangle",
+    "size_policy": "minimize_after_real_footprint_routing_thermal_and_hand_solder_clearance_checks",
+    "current_outline_is_limit_not_final": true,
+    "smd_side_preference": "two_sided_for_compactness",
+    "qfn_and_power_devices_same_side": true,
+    "bottom_smd_fallback": "place_low_power_small_passives_on_bottom_by_default",
+    "assembly_method": "top_side_hotplate_reflow_before_through_hole_installation",
+    "assembly_sequence": [
+      "top_side_smd_hotplate_reflow",
+      "inspect_qfn_and_power_joints",
+      "bottom_0805_1206_passives_with_iron_or_local_hot_air",
+      "install_through_hole_capacitors_and_connectors"
+    ],
+    "ordinary_passive_min_preferred": "0805",
+    "hotplate_support_requirement": "bare_bottom_before_reflow; avoid protruding leads and preinstalled through-hole parts",
+    "bottom_thermal_contact": "pad_relief_or_height_compensation_required_for_bottom_passives",
+    "actual_outline_mm": [
+      96,
+      96
+    ],
+    "outline_status": "verified_native_unfrozen",
+    "usb_in_plane_rotation_deg": 90
+  },
+  "limitations": [
+    "Default firmware must be verified on samples",
+    "Exact default A capability is not confirmed",
+    "Native 96x96mm placement fits; routing, thermal and enclosure qualification remain unfinished"
+  ],
+  "thermal": {
+    "normal_use": "usually_below_simultaneous_full_load",
+    "design_margin_policy": "avoid_excessive_extra_margin; check actual component temperature limits and full-load capability separately",
+    "primary_path": "back_side_electrically_insulating_thermal_pad_to_metal_enclosure",
+    "secondary_path": "front_side_local_pads_over_low_profile_power_device_zones_away_from_tall_capacitors",
+    "fan_policy": "12V_connector_reserved; user_may_add_fan_as_needed",
+    "back_side_preference": "reserve_thermal_via_contact_zones_under_hot_top_devices; route_low_power_passives_around_them",
+    "through_hole_clearance": "trim_leads_and_relieve_pad_at_protruding_joints; do_not_load_solder_joints_with_enclosure_pressure",
+    "verification_status": "pad_material_thickness_contact_pressure_enclosure_area_and_airflow_not_finalized",
+    "electrical_port_ratings_unchanged": true,
+    "bottom_components": "do_not_press_small_passives_or_solder_joints_against_metal_case"
+  },
+  "actual_components": {
+    "count": 235,
+    "top": 106,
+    "bottom": 129,
+    "onboard_NTC": 6
+  },
+  "routing_policy": {
+    "native_auto_routing": false,
+    "method": "explicit primitive tracks/vias and independently read native DRC"
+  },
+  "routing_progress": {
+    "lines": 440,
+    "vias": 510,
+    "local_fills": 98,
+    "ground_pours": 4,
+    "six_sw_power_paths_native_connected": true,
+    "native_DRC_remaining_connection_entries": 344,
+    "native_DRC_nonconnection_errors": 0,
+    "latest_components": "pcb_after_c34_cap_escape.json",
+    "latest_pad_positions": "pads_after_c34_cap_escape.json",
+    "latest_copper": "copper_six_branch_bus_connected.json",
+    "latest_DRC": "drc_six_branch_bus_connected.json",
+    "status": "unfinished; current connection/clearance pass is not current thermal or manufacturing qualification",
+    "latest_checkpoint": "six_port_96x96_input_bus_connected.epro2",
+    "output_filter_ground_stage": {
+      "tracks": 173,
+      "vias": 328,
+      "fills": 58,
+      "ground_pours": 4,
+      "ground_connection_errors": 0,
+      "remaining_work": "CSN/CSNA output power copper, Kelvin sensing, MOS-to-USB VBUS, main input distribution, control/protocol/fan routes, compaction and final checks"
+    },
+    "current_ground_connection_errors": [],
+    "c_output_mos_stage": {
+      "shunt_negative_to_output_MOS_drain": "four_C_ports_applied",
+      "new_power_vias": 36,
+      "new_fills": 8,
+      "cap_placements": [
+        {
+          "des": "C113",
+          "id": "841d3124acf18993",
+          "x_mm": 22.5,
+          "y_mm": 31.199999999999996,
+          "rotation": 270,
+          "body_gap_mm": 0.20000000000000284,
+          "pads": [
+            {
+              "pad": "2",
+              "net": "C1_CSN",
+              "center": [
+                22.499159999999993,
+                30.19947999999999
+              ],
+              "foreign_clearance": 0.19922999999999294
+            },
+            {
+              "pad": "1",
+              "net": "C1_VOUT",
+              "center": [
+                22.49915999999999,
+                32.20099999999999
+              ],
+              "foreign_clearance": 0.1992299999999929
+            }
+          ]
+        },
+        {
+          "des": "C213",
+          "id": "3e0d1ac5ef48c855",
+          "x_mm": 54.8,
+          "y_mm": 31.199999999999996,
+          "rotation": 270,
+          "body_gap_mm": 0.19999999999971863,
+          "pads": [
+            {
+              "pad": "2",
+              "net": "C2_CSN",
+              "center": [
+                54.79915999999999,
+                30.20065999999982
+              ],
+              "foreign_clearance": 0.19804999999998785
+            },
+            {
+              "pad": "1",
+              "net": "C2_VOUT",
+              "center": [
+                54.79915999999999,
+                32.19963999999982
+              ],
+              "foreign_clearance": 0.19804999999998785
+            }
+          ]
+        },
+        {
+          "des": "C313",
+          "id": "be1594a4672cb81b",
+          "x_mm": 22.5,
+          "y_mm": 65.45,
+          "rotation": 270,
+          "body_gap_mm": 0.20000000000000284,
+          "pads": [
+            {
+              "pad": "2",
+              "net": "C3_CSN",
+              "center": [
+                22.499800000000036,
+                64.44948000000001
+              ],
+              "foreign_clearance": 0.19987000000003974
+            },
+            {
+              "pad": "1",
+              "net": "C3_VOUT",
+              "center": [
+                22.499800000000036,
+                66.45100000000001
+              ],
+              "foreign_clearance": 0.19987000000003974
+            }
+          ]
+        },
+        {
+          "des": "C413",
+          "id": "e4421d2a36e28d20",
+          "x_mm": 54.8,
+          "y_mm": 65.45,
+          "rotation": 270,
+          "body_gap_mm": 0.19999999999971863,
+          "pads": [
+            {
+              "pad": "2",
+              "net": "C4_CSN",
+              "center": [
+                54.799800000000026,
+                64.45065999999984
+              ],
+              "foreign_clearance": 0.19869000000003464
+            },
+            {
+              "pad": "1",
+              "net": "C4_VOUT",
+              "center": [
+                54.799800000000026,
+                66.44963999999983
+              ],
+              "foreign_clearance": 0.19869000000003464
+            }
+          ]
+        }
+      ],
+      "remaining": "8 ground reconnections; C sampling capacitor positive leads; two A CSNA power routes; Kelvin sensing; VBUS, input and remaining controls"
+    },
+    "six_output_MOS_stage": {
+      "tracks": 217,
+      "vias": 390,
+      "fills": 68,
+      "ground_pours": 4,
+      "shunt_negative_to_output_MOS_drain": "six_ports_applied; Kelvin/controller sense and VBUS still incomplete",
+      "C_sampling_cap_positive_leads": "four_connected",
+      "A_ground_next_action": "Separate ground exits for C517/C521 and C617/C621; single joined corridor interrupts power copper and was rejected; verify remaining C504/C604 ground clusters after opening exits"
+    },
+    "A_output_gate_stage": {
+      "tracks": 237,
+      "vias": 398,
+      "fills": 68,
+      "ground_pours": 4,
+      "A_gate_connections": "native DRC clear for A1_GATE and A2_GATE",
+      "ground_connections": "native DRC clear",
+      "C_gate_connections": "unrouted; local three-layer proposals found no path",
+      "next": "Wider C output gate escape; Kelvin sensing; MOS source to USB VBUS; main input distribution and remaining controls"
+    },
+    "six_output_gates_stage": {
+      "tracks": 299,
+      "vias": 406,
+      "fills": 71,
+      "ground_pours": 4,
+      "active_gate_HG_ground_errors": 0,
+      "verification": "six_output_gates_verified.json",
+      "next": "six Kelvin sense pairs; MOS-source-to-USB VBUS; main input and other controls; final compaction/checks/procurement"
+    },
+    "Kelvin_stage": {
+      "connected_pairs": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "A1",
+        "A2"
+      ],
+      "pending_pairs": [],
+      "controller_to_shunt_lines": 12,
+      "connectivity_audit": "six_kelvin_pair_connectivity_audit.json",
+      "quiet_pickup_audit": "six_kelvin_pair_pickup_audit.json",
+      "limits": "Other bypass/filter/redundant-pin connections remain; sense escape near SW, waveform/thermal and manufacturer rules remain to be checked."
+    },
+    "width_compaction_stage": {
+      "outline_mm": [
+        96,
+        96
+      ],
+      "verification": "width_compaction_verified.json",
+      "source_plan": "rigid_width_compaction_proposal.json",
+      "original_98x100_area_reduction_percent": 5.96,
+      "native_autorouter_used": false
+    },
+    "next": "Connect remaining local VIN/bypass/filter terminals, redundant VOUT pins, six output VBUS paths, main input/fuses, protocol/control/fan; final compaction/silkscreen/manufacturing and procurement checks.",
+    "local_bypass_stage": {
+      "connected": [
+        "U101.27-U101.28",
+        "U201.27-U201.28",
+        "U301.28-C309.1",
+        "U401.28-C409.1"
+      ],
+      "A_bypass": "C509/C609 already connected before this stage; redundant new tracks removed",
+      "VIN_control_escape": "no valid proposal yet; source escape constrained by gate/driver vias",
+      "C1_C2_bypass": "12mm candidates rejected; rigid nearby position survey found no valid direct connection",
+      "verification": "local_bypass_kelvin_connectivity_audit.json"
+    },
+    "input_cap_stage": {
+      "connections": [
+        {
+          "net": "C1_VIN",
+          "capacitor": "C104.1",
+          "fuse": "F801.2",
+          "top_layer_connected": true,
+          "trace_width_mm": 1.2,
+          "length_mm": 1.1459591000000007
+        },
+        {
+          "net": "C2_VIN",
+          "capacitor": "C204.1",
+          "fuse": "F901.2",
+          "top_layer_connected": true,
+          "trace_width_mm": 1.2,
+          "length_mm": 1.148499099999995
+        },
+        {
+          "net": "C3_VIN",
+          "capacitor": "C304.1",
+          "fuse": "F1001.2",
+          "top_layer_connected": true,
+          "trace_width_mm": 1.2,
+          "length_mm": 2.2127590999999995
+        },
+        {
+          "net": "C4_VIN",
+          "capacitor": "C404.1",
+          "fuse": "F1101.2",
+          "top_layer_connected": true,
+          "trace_width_mm": 1.2,
+          "length_mm": 2.2152990999999957
+        }
+      ],
+      "verification": "input_cap_power_links_verified.json",
+      "complete": false,
+      "note": "Fuse output to second ceramic only; not a completed input power loop or controller VIN supply"
+    },
+    "six_branch_input_stage": {
+      "verified": "six_branch_inputs_verified.json",
+      "connected": "all six fuse outputs to storage and high-side MOS input; four C second ceramics also connected",
+      "still_pending": "main input bus; six IC VIN and Cx05; A C504/C604 second input ceramics; other output/control/protocol/fan nets",
+      "kelvin_connectivity": "six_input_kelvin_connectivity_audit.json",
+      "kelvin_pickup": "six_input_kelvin_pickup_audit.json",
+      "complete": false
+    },
+    "main_bus_stage": {
+      "verification": "input_bus_connected_verified.json",
+      "raw": "XT60 positive to main fuse;6mm top power copper",
+      "fused_bus": "main fuse output -> capacitor/TVS bank ->36 root vias ->L16/L17 ->outside-pad9via tap per branch ->all six fuse inputs",
+      "hand_assembly": "No via in branch fuse SMD pads;54 tap vias bottom tented",
+      "DC_model": "six_branch_bus_dc_model_refined.json",
+      "model_max_inner_sheet_drop_V": 0.0824679875,
+      "model_inner_sheet_power_loss_W": 1.6901270753,
+      "model_boundary": "80C copper,31V,90pct efficiency;760W hardware allowance +12W aux; not a thermal test or A protocol power guarantee",
+      "kelvin": "bus_kelvin_connectivity_audit.json / bus_kelvin_pickup_audit.json",
+      "remaining": "IC VIN/bypass; A second input ceramics; output/control/protocol/fan; further compaction and manufacturing/procurement signoff",
+      "whole_design_complete": false
+    }
+  },
+  "a_output_reference_correction": {
+    "source": "SW3516H DS029 v1.7 page11",
+    "external_output_MOS": [
+      "Q504",
+      "Q604"
+    ],
+    "pre_MOS_bypass": [
+      "C522",
+      "C622"
+    ],
+    "path": "VOUT -> 5mohm -> CSNA -> drain/source external NMOS -> VBUSA",
+    "gate_control": "pin23 GATEA; pin8 CSNA and pin11 VBUSA are sense pins",
+    "verification": "a_output_reference_fix_verified.json",
+    "routing": "not_yet_completed"
+  },
+  "latest_routing_checkpoint": {
+    "stage": "A_filters_near_IC_and_quiet_branches_connected",
+    "native_components": "pcb_a_front_filter.json",
+    "native_pads": "pads_a_front_filter.json",
+    "native_copper": "copper_a_front_filter.json",
+    "native_drc": "drc_a_front_filter.json",
+    "verification": "a_front_filter_verified.json",
+    "main_current_verification": "a_front_filter_six_main_current_verified.json",
+    "quiet_pickups": "a_front_filter_native_quiet_star_audit.json",
+    "filter_branch_ids": "a_front_filter_apply.json",
+    "checkpoint": "six_port_96x96_a_front_filter.epro2",
+    "line_count": 427,
+    "via_count": 622,
+    "fill_count": 175,
+    "component_faces": {
+      "1": 108,
+      "2": 127
+    },
+    "connection_error_entries": 257,
+    "overall_complete": false
+  }
+}

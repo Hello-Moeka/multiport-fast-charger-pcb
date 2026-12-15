@@ -1,0 +1,31 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"text\": {\n    \"async\": true,\n    \"primitiveType\": \"Text\",\n    \"x\": 300,\n    \"y\": 700,\n    \"content\": \"MCP TEST ONLY\",\n    \"rotation\": 0,\n    \"textColor\": \"#000000\",\n    \"fontName\": \"Arial\",\n    \"fontSize\": 20,\n    \"bold\": false,\n    \"italic\": false,\n    \"underLine\": false,\n    \"alignMode\": 3,\n    \"primitiveId\": \"ccf929730941fd84\"\n  }\n}"
+      }
+    ],
+    "structuredContent": {
+      "success": true,
+      "text": {
+        "async": true,
+        "primitiveType": "Text",
+        "x": 300,
+        "y": 700,
+        "content": "MCP TEST ONLY",
+        "rotation": 0,
+        "textColor": "#000000",
+        "fontName": "Arial",
+        "fontSize": 20,
+        "bold": false,
+        "italic": false,
+        "underLine": false,
+        "alignMode": 3,
+        "primitiveId": "ccf929730941fd84"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

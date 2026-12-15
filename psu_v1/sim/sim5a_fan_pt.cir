@@ -1,0 +1,20 @@
+* Sim-5A Fan Control DC Point T=90C (R_NTC=933.6 Ohm)
+Vaux v12 0 12.20
+Rntc v12 n_ntc 933.58
+R701 n_ntc 0 1.80k
+R702 n_ntc 0 470k
+* U701B open-wire comparator (th=0.15V)
+B_cmp v_cmp 0 V = (v(n_ntc) < 0.15) ? 10.7 : 0.0
+* Floor clamp voltage 2.98V -> via Schottky D701 (~0.25V @ 0.6mA) = 2.73V -> 2x = 5.46V
+Vflr v_flr 0 2.86
+D701 v_flr cmd D_SCH
+D702 n_ntc cmd D_SCH
+D703 v_cmp cmd D_SCH
+.model D_SCH D(IS=2e-6 N=1.05 RS=1.0)
+Rcmd cmd 0 22k
+* Closed-loop 2x gain PNP regulator BCP53-16 (Vce_sat=0.15V -> Vmax=12.05V)
+B_fan v_fan 0 V = min(12.05, max(0.0, 2.0 * v(cmd)))
+* 12V / 0.22A fan load (R_fan = 54.5 Ohm)
+Rfan v_fan 0 54.5
+.tran 1u 10u
+.end

@@ -1,0 +1,38 @@
+* Sim-3A: 35ms Monotonic Soft-Start into 1940uF (PSU) + 2260uF (v2) = 4200uF Load
+.options reltol=1e-3 abstol=1e-8 vntol=1e-4 method=gear
+* Secondary ramp reference V_ref_ss(t): ramps 0 -> 2.495V smoothly over 35ms
+Vss_cmd v_ref_ss 0 PWL(0 0 1m 0.06 35m 2.495 55m 2.495)
+* Divider from VOUT_31V5 (ratio 2.495/31.5 = 0.0792063)
+B_fb v_fb 0 V = v(vout) * 0.0792063
+* Type-II error amplifier (TL431 + opto loop, anti-windup clamped)
+B_ea 0 v_comp I = min(3.5m, max(-3.5m, (v(v_ref_ss) - v(v_fb)) * 8.0m))
+R_ea v_comp n_rc 8k
+C_ea n_rc 0 47n IC=0
+C_hf v_comp 0 4.7n IC=0
+R_leak v_comp 0 1Meg
+B_clamp v_comp 0 I = (v(v_comp) > 5.0) ? (v(v_comp)-5.0)*0.2 : ((v(v_comp) < 0) ? v(v_comp)*0.2 : 0)
+
+* Equivalent LLC+SR transconductance power stage with 31.2A OCP ceiling and 10us slewing
+B_cmd cmd_raw 0 V = min(31.2, max(0.0, v(v_comp) * 9.0))
+R_bw cmd_raw cmd_filt 100
+C_bw cmd_filt 0 100n IC=0
+B_pwr 0 vout I = v(cmd_filt)
+
+* PSU internal output caps: 880uF solid (5m) + 1000uF elec (25m) + 60uF MLCC (1m)
+C_sol vout n_cs 880u IC=0
+R_sol n_cs 0 5m
+C_ele vout n_ce 1000u IC=0
+R_ele n_ce 0 25m
+C_mlc vout n_cm 60u IC=0
+R_mlc n_cm 0 1m
+
+* Cable + XT60 + v2 board 2260uF capacitive load (15mOhm cable + 0.5uH)
+R_cab vout n_v2l 15m
+L_cab n_v2l v2_bus 0.5u IC=0
+C_v2 v2_bus n_v2c 2260u IC=0
+R_v2e n_v2c 0 8m
+* v2 standby + progressive load after 20V UVLO up to ~25A full load
+R_pre v2_bus 0 10.0
+B_v2_load v2_bus 0 I = (v(v2_bus) > 22.0) ? min(22.0, (v(v2_bus)-22.0)*2.4) : 0
+.tran 50u 60m UIC
+.end

@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "result": {
+    "connected_inductor_to_shunt": [
+      "C4_VOUT"
+    ],
+    "added_vias": 4,
+    "added_fills": 3,
+    "preserved_ground_contacts": 8
+  },
+  "windowId": "9628f503-2f41-47b7-88ec-3f44682a81a4"
+}

@@ -1,0 +1,114 @@
+{
+  "drcResult": [
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "b2d8031415ae4f35",
+          "sheet": "98aa56cb72331ffc",
+          "name": "RV101($1I1242)"
+        },
+        {
+          "primitiveId": "8745c6b9acad860a",
+          "sheet": "98aa56cb72331ffc",
+          "name": "R210($1I1268)"
+        },
+        {
+          "primitiveId": "89d137f23bfe430f",
+          "sheet": "98aa56cb72331ffc",
+          "name": "R211($1I1269)"
+        },
+        {
+          "primitiveId": "477101d6267d8540",
+          "sheet": "98aa56cb72331ffc",
+          "name": "R212($1I1270)"
+        },
+        {
+          "primitiveId": "52cfbfd37c0f9ff4",
+          "sheet": "98aa56cb72331ffc",
+          "name": "C201($1I1279)"
+        },
+        {
+          "primitiveId": "e499855ebd6615d9",
+          "sheet": "98aa56cb72331ffc",
+          "name": "C202($1I1280)"
+        },
+        {
+          "primitiveId": "3b01df8efb75e6e2",
+          "sheet": "68e64f5c8d73aaf3",
+          "name": "U501($3I1482)"
+        },
+        {
+          "primitiveId": "f0356d00bc74e5c5",
+          "sheet": "68e64f5c8d73aaf3",
+          "name": "U503($3I1528)"
+        },
+        {
+          "primitiveId": "33c1a1719e975480",
+          "sheet": "09f9e997a75aec3f",
+          "name": "R601($4I1207)"
+        }
+      ]
+    }
+  ],
+  "drcCount": 1,
+  "componentCount": 239,
+  "formatResults": [
+    {
+      "page": "P1_EMI_PFC",
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 5,
+        "info": 1,
+        "byCode": {
+          "SCHEMA_REQUIRED": 4,
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    },
+    {
+      "page": "P2_LLC_Power",
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    },
+    {
+      "page": "P3_SR_Output_OVP",
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 5,
+        "info": 1,
+        "byCode": {
+          "SCHEMA_REQUIRED": 4,
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    },
+    {
+      "page": "P4_Aux_Fan_Ctrl",
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 9,
+        "info": 1,
+        "byCode": {
+          "SCHEMA_REQUIRED": 8,
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    }
+  ]
+}

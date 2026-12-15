@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "result": {
+    "created": [
+      {
+        "net": "A2_HG",
+        "id": "688312442d91eb25"
+      },
+      {
+        "net": "A2_HG",
+        "id": "bc6e2735e611bb88"
+      },
+      {
+        "net": "A2_LG",
+        "id": "d2b349e373ffc6ca"
+      },
+      {
+        "net": "A2_LG",
+        "id": "b8bdafe29be0c787"
+      },
+      {
+        "net": "A2_LG",
+        "id": "157682d4943b7a48"
+      }
+    ]
+  },
+  "windowId": "def9a17e-45a5-4c1c-884b-450009cb46a2"
+}

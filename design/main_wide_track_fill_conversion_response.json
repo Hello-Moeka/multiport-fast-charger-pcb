@@ -1,0 +1,25 @@
+{
+  "success": true,
+  "result": {
+    "created": [
+      {
+        "id": "7a35cee78fa50175",
+        "net": "MAIN_IN_RAW"
+      },
+      {
+        "id": "801c9628e026cfc8",
+        "net": "BUS_32V_FUSED"
+      },
+      {
+        "id": "78d0eb13b91440b7",
+        "net": "BUS_32V_FUSED"
+      }
+    ],
+    "removed": [
+      "504d13020b4f5c3f",
+      "ae550f5df661fbb0",
+      "6113dba4e585d8c9"
+    ]
+  },
+  "windowId": "753ffc1a-1460-4957-939e-703e06e7a381"
+}

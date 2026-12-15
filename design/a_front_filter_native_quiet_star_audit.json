@@ -1,0 +1,50 @@
+[
+  {
+    "net": "C1_VOUT",
+    "early_power_merge_mm2": 0.0
+  },
+  {
+    "net": "C2_VOUT",
+    "early_power_merge_mm2": 0.0
+  },
+  {
+    "net": "A1_VOUT",
+    "early_power_merge_mm2": 0.0
+  },
+  {
+    "net": "A1_CSNA",
+    "early_power_merge_mm2": 0.0
+  },
+  {
+    "net": "A2_VOUT",
+    "early_power_merge_mm2": 0.0
+  },
+  {
+    "net": "A2_CSNA",
+    "early_power_merge_mm2": 0.0
+  },
+  {
+    "net": "C1_CSN",
+    "early_power_merge_mm2": 0.0
+  },
+  {
+    "net": "C2_CSN",
+    "early_power_merge_mm2": 0.0
+  },
+  {
+    "net": "C3_VOUT",
+    "early_power_merge_mm2": 0.0
+  },
+  {
+    "net": "C3_CSN",
+    "early_power_merge_mm2": 0.0
+  },
+  {
+    "net": "C4_VOUT",
+    "early_power_merge_mm2": 0.0
+  },
+  {
+    "net": "C4_CSN",
+    "early_power_merge_mm2": 0.0
+  }
+]

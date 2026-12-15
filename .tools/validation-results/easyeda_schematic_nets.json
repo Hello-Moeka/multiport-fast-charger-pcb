@@ -1,0 +1,32 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"project_id\": \"c8f62e331c9741eca0f22495b865afb5\",\n  \"nets\": [\n    {\n      \"net_name\": \"TEST_NET\",\n      \"raw_net_name\": \"TEST_NET\",\n      \"canonical_net_name\": \"TEST_NET\",\n      \"net_kind\": \"signal\",\n      \"normalization_rules\": [],\n      \"imported_alias\": false,\n      \"node_count\": 0,\n      \"nodes\": []\n    }\n  ],\n  \"total\": 1,\n  \"read_consistency\": {\n    \"stable\": true,\n    \"attempts\": 2\n  }\n}"
+      }
+    ],
+    "structuredContent": {
+      "project_id": "c8f62e331c9741eca0f22495b865afb5",
+      "nets": [
+        {
+          "net_name": "TEST_NET",
+          "raw_net_name": "TEST_NET",
+          "canonical_net_name": "TEST_NET",
+          "net_kind": "signal",
+          "normalization_rules": [],
+          "imported_alias": false,
+          "node_count": 0,
+          "nodes": []
+        }
+      ],
+      "total": 1,
+      "read_consistency": {
+        "stable": true,
+        "attempts": 2
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

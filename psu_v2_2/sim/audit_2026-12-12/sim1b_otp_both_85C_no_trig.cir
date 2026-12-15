@@ -1,0 +1,13 @@
+
+* Sim1b Primary Dual OTP at Vpri=15.838V (R213=R318=1.6k)
+V_pri vcc 0 DC 15.838
+R_T201 vcc div1 10866.71
+R_213 div1 0 1600
+D_204 div1 dis_lat D_1N4148W
+R_T301 vcc div2 10866.71
+R_318 div2 0 1600
+D_306 div2 dis_lat D_1N4148W
+R_315 dis_lat 0 10000
+.model D_1N4148W D(Is=2.52n Rs=0.568 N=1.752)
+.op
+.end

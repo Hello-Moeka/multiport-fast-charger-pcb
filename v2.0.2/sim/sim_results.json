@@ -1,0 +1,131 @@
+{
+  "sim1": {
+    "sim1_nom_31p5v_0p5uH": {
+      "vin_V": 31.5,
+      "L_cable_uH": 0.5,
+      "rc_damping": false,
+      "v_bus_peak_V": 32.141,
+      "v_branch_c_peak_V": 32.134,
+      "i_inrush_peak_A": 960.28,
+      "main_fuse_TE60_I2t_A2s": 53.316,
+      "main_fuse_limit_A2s": 2887.0,
+      "c_branch_fuse_2100TS_I2t_A2s": 0.6075,
+      "c_branch_fuse_limit_A2s": 270.5
+    },
+    "sim1_worst_31p5v_1p5uH_nodamp": {
+      "vin_V": 31.5,
+      "L_cable_uH": 1.5,
+      "rc_damping": false,
+      "v_bus_peak_V": 38.177,
+      "v_branch_c_peak_V": 38.159,
+      "i_inrush_peak_A": 728.4,
+      "main_fuse_TE60_I2t_A2s": 52.9104,
+      "main_fuse_limit_A2s": 2887.0,
+      "c_branch_fuse_2100TS_I2t_A2s": 0.5667,
+      "c_branch_fuse_limit_A2s": 270.5
+    },
+    "sim1_ovp_34p8v_1p5uH_nodamp": {
+      "vin_V": 34.8,
+      "L_cable_uH": 1.5,
+      "rc_damping": false,
+      "v_bus_peak_V": 41.758,
+      "v_branch_c_peak_V": 41.738,
+      "i_inrush_peak_A": 804.71,
+      "main_fuse_TE60_I2t_A2s": 64.0665,
+      "main_fuse_limit_A2s": 2887.0,
+      "c_branch_fuse_2100TS_I2t_A2s": 0.6829,
+      "c_branch_fuse_limit_A2s": 270.5
+    },
+    "sim1_worst_31p5v_1p5uH_rcdamp": {
+      "vin_V": 31.5,
+      "L_cable_uH": 1.5,
+      "rc_damping": true,
+      "v_bus_peak_V": 38.153,
+      "v_branch_c_peak_V": 38.135,
+      "i_inrush_peak_A": 731.11,
+      "main_fuse_TE60_I2t_A2s": 53.5541,
+      "main_fuse_limit_A2s": 2887.0,
+      "c_branch_fuse_2100TS_I2t_A2s": 0.5626,
+      "c_branch_fuse_limit_A2s": 270.5
+    }
+  },
+  "sim2": {
+    "sim2_28v_5a": {
+      "vin_V": 31.5,
+      "vout_target_V": 28.0,
+      "vout_avg_V": 27.903,
+      "vout_pp_mV": 49.45,
+      "i_L_peak_A": 6.169,
+      "i_L_min_A": 3.793,
+      "i_L_rms_A": 5.039,
+      "yspi1050_Isat_A": 11.0,
+      "yspi1050_Irms_A": 6.0,
+      "i_solid_cap_rms_A": 0.603,
+      "p_inductor_dcr_hot_W": 0.597,
+      "p_shunt_plus_outsw_W": 0.184
+    },
+    "sim2_16v_5a_worst_ripple": {
+      "vin_V": 31.5,
+      "vout_target_V": 16.0,
+      "vout_avg_V": 15.904,
+      "vout_pp_mV": 121.14,
+      "i_L_peak_A": 8.118,
+      "i_L_min_A": 1.843,
+      "i_L_rms_A": 5.301,
+      "yspi1050_Isat_A": 11.0,
+      "yspi1050_Irms_A": 6.0,
+      "i_solid_cap_rms_A": 1.645,
+      "p_inductor_dcr_hot_W": 0.66,
+      "p_shunt_plus_outsw_W": 0.184
+    },
+    "sim2_5v_5a": {
+      "vin_V": 31.5,
+      "vout_target_V": 5.0,
+      "vout_avg_V": 4.909,
+      "vout_pp_mV": 53.76,
+      "i_L_peak_A": 6.623,
+      "i_L_min_A": 3.206,
+      "i_L_rms_A": 5.009,
+      "yspi1050_Isat_A": 11.0,
+      "yspi1050_Irms_A": 6.0,
+      "i_solid_cap_rms_A": 0.887,
+      "p_inductor_dcr_hot_W": 0.59,
+      "p_shunt_plus_outsw_W": 0.184
+    }
+  },
+  "sim3": {
+    "ic": "LM5163DDAR",
+    "inductor": "SMNR6028-330MT (33uH, DCR=240mOhm, Isat=1.35A)",
+    "vin_V": 31.5,
+    "fsw_design_kHz": 500.6,
+    "L_min_uH": 26.4,
+    "v12_avg_0p1A_V": 12.084,
+    "v12_avg_0p8A_V": 12.089,
+    "v12_ripple_0p8A_mVpp": 3.92,
+    "v12_step_min_V": 12.06,
+    "i_L_peak_0p8A_A": 0.945,
+    "i_L_rms_0p8A_A": 0.805,
+    "L701_Isat_limit_A": 1.35,
+    "p_dcr_0p8A_W": 0.155
+  },
+  "sim4": {
+    "normal_hotplug_4A": {
+      "v_bus_min_V": 31.21,
+      "v_bus_max_V": 31.3,
+      "dip_mV": 290.5
+    },
+    "branch_short_4B": {
+      "psu_model": "31.5V / 850W (~32A OCP clamp)",
+      "f801_part": "JFC2410-2100TS (10A slow-blow, R=7.3mOhm, I2t=270.5 A2s, breaking=50A)",
+      "f1401_part": "TLC(竞沃) TE60 (60A, 72VDC, 1kA@72VDC, R~1.0mOhm, I2t=2887 A2s)",
+      "v_bus_min_during_cap_surge_V": 0.912,
+      "f801_peak_cap_surge_A": 1154.7,
+      "f801_cap_surge_I2t_by_2p5ms_A2s": 47.66,
+      "f1401_I2t_by_2p5ms_A2s": 9.21,
+      "f801_est_melt_at_32A_CL_ms": 220.0,
+      "f1401_est_melt_at_32A_CL_ms": 2812.7,
+      "selectivity_ratio_I2t": 10.67,
+      "note": "Cap bank discharge causes transient bus sag (other ports UVLO/reset if PSU clamps at 32A); JFC2410-2100TS I2t=270.5 A2s << TE60 2887 A2s (10.67x margin), though 32A PSU hiccup/foldback may trip PSU OCP before 270.5 A2s melts."
+    }
+  }
+}

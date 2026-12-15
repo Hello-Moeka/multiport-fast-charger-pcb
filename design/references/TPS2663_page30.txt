@@ -1,0 +1,80 @@
+the PLC from possible negative voltages. At the same time, every PLC is tested for electrostatic discharge 
+(ESD) according to IEC 61000-4-2, burst pulses (EFT) according to IEC 61000- 4-4, energy single pulse 
+(surge) according to IEC 61000-4-5, voltage drops and interruptions. Figure 9-1 shows a system block diagram 
+of PLC controller unit along with the input protection socket. The TPS2663x devices offer a plug and play 
+input protection solution for such applications. For more information about this end equipment, refer to the TI 
+application site on Programmable Logic Controller (PLC), DCS & PAC: CPU (PLC Controller).
+CIN
+1 µF
+R1
+R2
+R3
+TPS26630/31
+CdVdT
+RILIM
+R4
+499 k
+R5
+56 k
+ON/OFF Control
+IN
+B_GATE
+DRV
+IN_SYS
+UVLO
+OVP
+MODE GND
+OUT
+PGTH
+PGOOD
+FLT
+SHDN
+IMON
+ILIM
+dVdT
+V(IN_SYS): 18 V ± 33 V
+RPGOOD
+24 k DC-DC
+Converter
+VIN
+EN
+Q1
+CSD19537Q3
+Q2
+BSS138
+D1
+SMCJ36CA
+887 k
+29.4 k
+34 k 100 nF
+9.09 k
+COUT
+1 mF
+Figure 9-2. 24-V, 2-A eFuse Input Protection Circuit for Industrial PLC, CNC CPU
+9.2.1 Design Requirements
+Table 9-1 shows the design requirements for TPS2663x.
+Table 9-1. Design Requirements
+DESIGN PARAMETER EXAMPLE VALUE
+V(IN) Typical input voltage 24 V
+V(UV) Undervoltage lockout set point 18 V
+V(OV) Overvoltage cutoff set point 33 V
+I(LIM) Overload current limit 2 A
+I(INRUSH) Inrush current limit 500 mA
+P(OUT) Output load 15 W (DC-DC) with 15-V VINminDC-DC
+T(FAIL_TR) Power interruption time 10 ms
+P(Surge) IEC61000-4-5 surge test level ± 500-V, 2-Ω generator impedance
+9.2.2 Detailed Design Procedure
+9.2.2.1 Programming the Current-Limit Threshold—R(ILIM) Selection
+The R(ILIM) resistor at the ILIM pin sets the overload current limit. Use Equation 8 to set the overload current limit
+    :ILIM
+OL
+18R 9k I
+(8)
+where
+• ILIM = 2 A
+Choose the closest standard 1% resistor value: R(ILIM) = 9.09 kΩ.
+TPS2663
+SLVSE94G – SEPTEMBER 2018 – REVISED JUNE 2024
+ www.ti.com
+30 Submit Document Feedback Copyright © 2024 Texas Instruments Incorporated
+Product Folder Links: TPS2663

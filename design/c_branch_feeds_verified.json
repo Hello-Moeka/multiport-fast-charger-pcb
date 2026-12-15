@@ -1,0 +1,27 @@
+{
+  "connections": [
+    {
+      "net": "C1_VIN",
+      "fuse_MOS_two_ceramics_top_connected": true
+    },
+    {
+      "net": "C2_VIN",
+      "fuse_MOS_two_ceramics_top_connected": true
+    },
+    {
+      "net": "C3_VIN",
+      "fuse_MOS_two_ceramics_top_connected": true
+    },
+    {
+      "net": "C4_VIN",
+      "fuse_MOS_two_ceramics_top_connected": true
+    }
+  ],
+  "counts": {
+    "lines": 409,
+    "vias": 420,
+    "fills": 75
+  },
+  "remaining_connection_entries": 376,
+  "native_other_errors": 0
+}

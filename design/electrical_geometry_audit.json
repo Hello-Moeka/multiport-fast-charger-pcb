@@ -1,0 +1,2443 @@
+{
+  "parts": 233,
+  "pad_entries_checked": 889,
+  "extra_ground_pad_entries": 0,
+  "all_components_top": false,
+  "failures": [],
+  "footprint_envelopes": {
+    "a3a09be7fa54b7b3": {
+      "name": "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+      "bounds_mm": [
+        -5.0001,
+        -5.0,
+        4.9999,
+        5.0
+      ],
+      "body_bounds_mm": [
+        -5.0001,
+        -5.0,
+        4.9999,
+        5.0
+      ],
+      "has_through_hole": true
+    },
+    "b525d74978469cce": {
+      "name": "C1210",
+      "bounds_mm": [
+        -2.3349,
+        -1.35,
+        2.3349,
+        1.35
+      ],
+      "body_bounds_mm": [
+        -1.6,
+        -1.25,
+        1.6,
+        1.25
+      ],
+      "has_through_hole": false
+    },
+    "79fbb29513a9eae8": {
+      "name": "C0805",
+      "bounds_mm": [
+        -1.705,
+        -0.675,
+        1.705,
+        0.675
+      ],
+      "body_bounds_mm": [
+        -1.0,
+        -0.625,
+        1.0,
+        0.625
+      ],
+      "has_through_hole": false
+    },
+    "43966c80b3f0b27b": {
+      "name": "USB-C-SMD_USB4145-03-0230-C",
+      "bounds_mm": [
+        -4.675,
+        -2.0549,
+        4.675,
+        2.0549
+      ],
+      "body_bounds_mm": [
+        -4.47,
+        -1.58,
+        4.47,
+        1.58
+      ],
+      "has_through_hole": true
+    },
+    "9f952a936ed55337": {
+      "name": "USB-A-TH_USB-125-W-CU-5A",
+      "bounds_mm": [
+        -7.0501,
+        -2.9499,
+        7.0501,
+        4.4501
+      ],
+      "body_bounds_mm": [
+        -6.55,
+        -2.9499,
+        6.55,
+        4.4501
+      ],
+      "has_through_hole": true
+    },
+    "1fa06ebe68c24b09": {
+      "name": "IND-SMD_L11.3-W10.0_XAL1010-332ME",
+      "bounds_mm": [
+        -5.0,
+        -5.65,
+        5.0,
+        5.65
+      ],
+      "body_bounds_mm": [
+        -5.0,
+        -5.65,
+        5.0,
+        5.65
+      ],
+      "has_through_hole": false
+    },
+    "a6a6fa4087866a87": {
+      "name": "VSON-CLIP-8_L5.0-W6.0-P1.27-BL",
+      "bounds_mm": [
+        -2.501,
+        -3.635,
+        2.499,
+        3.5
+      ],
+      "body_bounds_mm": [
+        -2.501,
+        -3.01,
+        2.499,
+        2.99
+      ],
+      "has_through_hole": false
+    },
+    "0dbdfafbe9148de9": {
+      "name": "R2512",
+      "bounds_mm": [
+        -3.7075,
+        -1.728,
+        3.7075,
+        1.728
+      ],
+      "body_bounds_mm": [
+        -3.15,
+        -1.6,
+        3.15,
+        1.6
+      ],
+      "has_through_hole": false
+    },
+    "d8f52fe6484601f4": {
+      "name": "R0805",
+      "bounds_mm": [
+        -1.5663,
+        -0.6885,
+        1.5663,
+        0.6885
+      ],
+      "body_bounds_mm": [
+        -1.0,
+        -0.6375,
+        1.0,
+        0.6375
+      ],
+      "has_through_hole": false
+    },
+    "449a3d2ef63d7f5d": {
+      "name": "QFN-32_L4.0-W4.0-P0.40-BL-EP2.8",
+      "bounds_mm": [
+        -2.4,
+        -2.4,
+        2.4,
+        2.4
+      ],
+      "body_bounds_mm": [
+        -2.0,
+        -2.0,
+        2.0,
+        2.0
+      ],
+      "has_through_hole": false
+    },
+    "5b0f5e1612304b18": {
+      "name": "QFN-28_L4.0-W4.0-P0.40-BL-EP",
+      "bounds_mm": [
+        -2.24,
+        -2.24,
+        2.24,
+        2.24
+      ],
+      "body_bounds_mm": [
+        -2.0,
+        -2.0,
+        2.0,
+        2.0
+      ],
+      "has_through_hole": false
+    },
+    "3f9224d5d15b43be": {
+      "name": "CAP-TH_BD12.5-P5.00-D0.6-FD",
+      "bounds_mm": [
+        -6.2501,
+        -6.25,
+        6.2499,
+        6.25
+      ],
+      "body_bounds_mm": [
+        -6.2501,
+        -6.25,
+        6.2499,
+        6.25
+      ],
+      "has_through_hole": true
+    },
+    "12f918334f1f3604": {
+      "name": "SMC_L7.1-W6.2-LS8.1-FD",
+      "bounds_mm": [
+        -4.9501,
+        -2.9525,
+        4.9501,
+        2.9525
+      ],
+      "body_bounds_mm": [
+        -3.4275,
+        -2.9525,
+        3.4275,
+        2.9525
+      ],
+      "has_through_hole": false
+    },
+    "42af30e2cd43835e": {
+      "name": "FUSE-SMD_L6.1-W2.7",
+      "bounds_mm": [
+        -3.7849,
+        -1.4526,
+        3.7849,
+        1.4526
+      ],
+      "body_bounds_mm": [
+        -3.05,
+        -1.345,
+        3.05,
+        1.345
+      ],
+      "has_through_hole": false
+    },
+    "a824d3bddf7d29e4": {
+      "name": "FUSE-SMD_L12.1-W4.5",
+      "bounds_mm": [
+        -7.75,
+        -2.8,
+        7.75,
+        2.8
+      ],
+      "body_bounds_mm": [
+        -6.05,
+        -2.25,
+        6.05,
+        2.25
+      ],
+      "has_through_hole": false
+    },
+    "b63111c50c77d196": {
+      "name": "HDR-TH_4P-P2.54-V-M",
+      "bounds_mm": [
+        -5.0799,
+        -1.25,
+        5.0801,
+        1.25
+      ],
+      "body_bounds_mm": [
+        -5.0799,
+        -1.25,
+        5.0801,
+        1.25
+      ],
+      "has_through_hole": true
+    },
+    "22d9dad8c140b81c": {
+      "name": "IND-SMD_L12.0-W12.0_MSS1246",
+      "bounds_mm": [
+        -6.25,
+        -6.0,
+        6.25,
+        6.0
+      ],
+      "body_bounds_mm": [
+        -6.0,
+        -6.0,
+        6.0,
+        6.0
+      ],
+      "has_through_hole": false
+    },
+    "a0847eb9c16fdd1a": {
+      "name": "SO-8_L4.9-W3.9-P1.27-LS6.0-BL-EP",
+      "bounds_mm": [
+        -2.4998,
+        -3.8,
+        2.5001,
+        3.8
+      ],
+      "body_bounds_mm": [
+        -2.4998,
+        -1.9705,
+        2.5001,
+        2.0295
+      ],
+      "has_through_hole": false
+    },
+    "0c6f857f567a66c3": {
+      "name": "XT60PW-F_2023V2_D2.9_SLOT1.9x0.8",
+      "bounds_mm": [
+        -7.7499,
+        -4.9,
+        7.75,
+        12.3999
+      ],
+      "body_bounds_mm": [
+        -7.7499,
+        -4.8001,
+        7.75,
+        12.3999
+      ],
+      "has_through_hole": true
+    },
+    "198c26619e228e8a": {
+      "name": "IND-SMD_L13.8-W12.8",
+      "bounds_mm": [
+        -7.6351,
+        -6.4,
+        7.6351,
+        6.4
+      ],
+      "body_bounds_mm": [
+        -6.9,
+        -6.4,
+        6.9,
+        6.4
+      ],
+      "has_through_hole": false
+    }
+  },
+  "parts_geometry": [
+    {
+      "designator": "C101",
+      "group": "C1",
+      "supplier": "C46550451",
+      "footprint_uuid": "a3a09be7fa54b7b3",
+      "width_mm": 10.0,
+      "height_mm": 10.0,
+      "body_and_pad_area_mm2": 100.0
+    },
+    {
+      "designator": "C102",
+      "group": "C1",
+      "supplier": "C46550451",
+      "footprint_uuid": "a3a09be7fa54b7b3",
+      "width_mm": 10.0,
+      "height_mm": 10.0,
+      "body_and_pad_area_mm2": 100.0
+    },
+    {
+      "designator": "C103",
+      "group": "C1",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C104",
+      "group": "C1",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C105",
+      "group": "C1",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C106",
+      "group": "C1",
+      "supplier": "C46550451",
+      "footprint_uuid": "a3a09be7fa54b7b3",
+      "width_mm": 10.0,
+      "height_mm": 10.0,
+      "body_and_pad_area_mm2": 100.0
+    },
+    {
+      "designator": "C107",
+      "group": "C1",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C108",
+      "group": "C1",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C109",
+      "group": "C1",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C110",
+      "group": "C1",
+      "supplier": "C28323",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C111",
+      "group": "C1",
+      "supplier": "C17024",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C112",
+      "group": "C1",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C113",
+      "group": "C1",
+      "supplier": "C17024",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C114",
+      "group": "C1",
+      "supplier": "C17024",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C115",
+      "group": "C1",
+      "supplier": "C107146",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C116",
+      "group": "C1",
+      "supplier": "C62768",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C117",
+      "group": "C1",
+      "supplier": "C107116",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C118",
+      "group": "C1",
+      "supplier": "C107116",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C119",
+      "group": "C1",
+      "supplier": "C107116",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C120",
+      "group": "C1",
+      "supplier": "C107116",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C121",
+      "group": "C1",
+      "supplier": "C28323",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C122",
+      "group": "C1",
+      "supplier": "C28323",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C601",
+      "group": "A2",
+      "supplier": "C46550451",
+      "footprint_uuid": "a3a09be7fa54b7b3",
+      "width_mm": 10.0,
+      "height_mm": 10.0,
+      "body_and_pad_area_mm2": 100.0
+    },
+    {
+      "designator": "C602",
+      "group": "A2",
+      "supplier": "C46550451",
+      "footprint_uuid": "a3a09be7fa54b7b3",
+      "width_mm": 10.0,
+      "height_mm": 10.0,
+      "body_and_pad_area_mm2": 100.0
+    },
+    {
+      "designator": "C603",
+      "group": "A2",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C604",
+      "group": "A2",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C605",
+      "group": "A2",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C606",
+      "group": "A2",
+      "supplier": "C46550451",
+      "footprint_uuid": "a3a09be7fa54b7b3",
+      "width_mm": 10.0,
+      "height_mm": 10.0,
+      "body_and_pad_area_mm2": 100.0
+    },
+    {
+      "designator": "C607",
+      "group": "A2",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C608",
+      "group": "A2",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C609",
+      "group": "A2",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C610",
+      "group": "A2",
+      "supplier": "C28323",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C611",
+      "group": "A2",
+      "supplier": "C28323",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C612",
+      "group": "A2",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C613",
+      "group": "A2",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C614",
+      "group": "A2",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C615",
+      "group": "A2",
+      "supplier": "C107146",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C616",
+      "group": "A2",
+      "supplier": "C62768",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C617",
+      "group": "A2",
+      "supplier": "C107116",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C618",
+      "group": "A2",
+      "supplier": "C107116",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C619",
+      "group": "A2",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C620",
+      "group": "A2",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C621",
+      "group": "A2",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "J101",
+      "group": "C1",
+      "supplier": "C5291559",
+      "footprint_uuid": "43966c80b3f0b27b",
+      "width_mm": 9.35,
+      "height_mm": 4.11,
+      "body_and_pad_area_mm2": 38.427
+    },
+    {
+      "designator": "J601",
+      "group": "A2",
+      "supplier": "C22394177",
+      "footprint_uuid": "9f952a936ed55337",
+      "width_mm": 14.1,
+      "height_mm": 7.4,
+      "body_and_pad_area_mm2": 104.341
+    },
+    {
+      "designator": "L101",
+      "group": "C1",
+      "supplier": "C6358489",
+      "footprint_uuid": "1fa06ebe68c24b09",
+      "width_mm": 10.0,
+      "height_mm": 11.3,
+      "body_and_pad_area_mm2": 113.0
+    },
+    {
+      "designator": "Q101",
+      "group": "C1",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "Q102",
+      "group": "C1",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "Q103",
+      "group": "C1",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "Q104",
+      "group": "C1",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "Q601",
+      "group": "A2",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "Q602",
+      "group": "A2",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "Q603",
+      "group": "A2",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "R101",
+      "group": "C1",
+      "supplier": "C323766",
+      "footprint_uuid": "0dbdfafbe9148de9",
+      "width_mm": 7.415,
+      "height_mm": 3.456,
+      "body_and_pad_area_mm2": 25.626
+    },
+    {
+      "designator": "R102",
+      "group": "C1",
+      "supplier": "C323766",
+      "footprint_uuid": "0dbdfafbe9148de9",
+      "width_mm": 7.415,
+      "height_mm": 3.456,
+      "body_and_pad_area_mm2": 25.626
+    },
+    {
+      "designator": "R103",
+      "group": "C1",
+      "supplier": "C114566",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "R104",
+      "group": "C1",
+      "supplier": "C114563",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "R105",
+      "group": "C1",
+      "supplier": "C114563",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "R601",
+      "group": "A2",
+      "supplier": "C323768",
+      "footprint_uuid": "0dbdfafbe9148de9",
+      "width_mm": 7.415,
+      "height_mm": 3.456,
+      "body_and_pad_area_mm2": 25.626
+    },
+    {
+      "designator": "R602",
+      "group": "A2",
+      "supplier": "C323768",
+      "footprint_uuid": "0dbdfafbe9148de9",
+      "width_mm": 7.415,
+      "height_mm": 3.456,
+      "body_and_pad_area_mm2": 25.626
+    },
+    {
+      "designator": "R603",
+      "group": "A2",
+      "supplier": "C114566",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "R604",
+      "group": "A2",
+      "supplier": "C114572",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "U101",
+      "group": "C1",
+      "supplier": "C5444674",
+      "footprint_uuid": "449a3d2ef63d7f5d",
+      "width_mm": 4.8,
+      "height_mm": 4.8,
+      "body_and_pad_area_mm2": 23.04
+    },
+    {
+      "designator": "U601",
+      "group": "A2",
+      "supplier": "C406808",
+      "footprint_uuid": "5b0f5e1612304b18",
+      "width_mm": 4.48,
+      "height_mm": 4.48,
+      "body_and_pad_area_mm2": 20.07
+    },
+    {
+      "designator": "C201",
+      "group": "C2",
+      "supplier": "C46550451",
+      "footprint_uuid": "a3a09be7fa54b7b3",
+      "width_mm": 10.0,
+      "height_mm": 10.0,
+      "body_and_pad_area_mm2": 100.0
+    },
+    {
+      "designator": "C202",
+      "group": "C2",
+      "supplier": "C46550451",
+      "footprint_uuid": "a3a09be7fa54b7b3",
+      "width_mm": 10.0,
+      "height_mm": 10.0,
+      "body_and_pad_area_mm2": 100.0
+    },
+    {
+      "designator": "C203",
+      "group": "C2",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C204",
+      "group": "C2",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C205",
+      "group": "C2",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C206",
+      "group": "C2",
+      "supplier": "C46550451",
+      "footprint_uuid": "a3a09be7fa54b7b3",
+      "width_mm": 10.0,
+      "height_mm": 10.0,
+      "body_and_pad_area_mm2": 100.0
+    },
+    {
+      "designator": "C207",
+      "group": "C2",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C208",
+      "group": "C2",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C209",
+      "group": "C2",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C210",
+      "group": "C2",
+      "supplier": "C28323",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C211",
+      "group": "C2",
+      "supplier": "C17024",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C212",
+      "group": "C2",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C213",
+      "group": "C2",
+      "supplier": "C17024",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C214",
+      "group": "C2",
+      "supplier": "C17024",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C215",
+      "group": "C2",
+      "supplier": "C107146",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C216",
+      "group": "C2",
+      "supplier": "C62768",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C217",
+      "group": "C2",
+      "supplier": "C107116",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C218",
+      "group": "C2",
+      "supplier": "C107116",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C219",
+      "group": "C2",
+      "supplier": "C107116",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C220",
+      "group": "C2",
+      "supplier": "C107116",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C221",
+      "group": "C2",
+      "supplier": "C28323",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C222",
+      "group": "C2",
+      "supplier": "C28323",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C301",
+      "group": "C3",
+      "supplier": "C46550451",
+      "footprint_uuid": "a3a09be7fa54b7b3",
+      "width_mm": 10.0,
+      "height_mm": 10.0,
+      "body_and_pad_area_mm2": 100.0
+    },
+    {
+      "designator": "C302",
+      "group": "C3",
+      "supplier": "C46550451",
+      "footprint_uuid": "a3a09be7fa54b7b3",
+      "width_mm": 10.0,
+      "height_mm": 10.0,
+      "body_and_pad_area_mm2": 100.0
+    },
+    {
+      "designator": "C303",
+      "group": "C3",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C304",
+      "group": "C3",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C305",
+      "group": "C3",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C306",
+      "group": "C3",
+      "supplier": "C46550451",
+      "footprint_uuid": "a3a09be7fa54b7b3",
+      "width_mm": 10.0,
+      "height_mm": 10.0,
+      "body_and_pad_area_mm2": 100.0
+    },
+    {
+      "designator": "C307",
+      "group": "C3",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C308",
+      "group": "C3",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C309",
+      "group": "C3",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C310",
+      "group": "C3",
+      "supplier": "C28323",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C311",
+      "group": "C3",
+      "supplier": "C17024",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C312",
+      "group": "C3",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C313",
+      "group": "C3",
+      "supplier": "C17024",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C314",
+      "group": "C3",
+      "supplier": "C17024",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C315",
+      "group": "C3",
+      "supplier": "C107146",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C316",
+      "group": "C3",
+      "supplier": "C62768",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C317",
+      "group": "C3",
+      "supplier": "C107116",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C318",
+      "group": "C3",
+      "supplier": "C107116",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C319",
+      "group": "C3",
+      "supplier": "C107116",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C320",
+      "group": "C3",
+      "supplier": "C107116",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C321",
+      "group": "C3",
+      "supplier": "C28323",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C322",
+      "group": "C3",
+      "supplier": "C28323",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C401",
+      "group": "C4",
+      "supplier": "C46550451",
+      "footprint_uuid": "a3a09be7fa54b7b3",
+      "width_mm": 10.0,
+      "height_mm": 10.0,
+      "body_and_pad_area_mm2": 100.0
+    },
+    {
+      "designator": "C402",
+      "group": "C4",
+      "supplier": "C46550451",
+      "footprint_uuid": "a3a09be7fa54b7b3",
+      "width_mm": 10.0,
+      "height_mm": 10.0,
+      "body_and_pad_area_mm2": 100.0
+    },
+    {
+      "designator": "C403",
+      "group": "C4",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C404",
+      "group": "C4",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C405",
+      "group": "C4",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C406",
+      "group": "C4",
+      "supplier": "C46550451",
+      "footprint_uuid": "a3a09be7fa54b7b3",
+      "width_mm": 10.0,
+      "height_mm": 10.0,
+      "body_and_pad_area_mm2": 100.0
+    },
+    {
+      "designator": "C407",
+      "group": "C4",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C408",
+      "group": "C4",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C409",
+      "group": "C4",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C410",
+      "group": "C4",
+      "supplier": "C28323",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C411",
+      "group": "C4",
+      "supplier": "C17024",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C412",
+      "group": "C4",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C413",
+      "group": "C4",
+      "supplier": "C17024",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C414",
+      "group": "C4",
+      "supplier": "C17024",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C415",
+      "group": "C4",
+      "supplier": "C107146",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C416",
+      "group": "C4",
+      "supplier": "C62768",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C417",
+      "group": "C4",
+      "supplier": "C107116",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C418",
+      "group": "C4",
+      "supplier": "C107116",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C419",
+      "group": "C4",
+      "supplier": "C107116",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C420",
+      "group": "C4",
+      "supplier": "C107116",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C421",
+      "group": "C4",
+      "supplier": "C28323",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C422",
+      "group": "C4",
+      "supplier": "C28323",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C501",
+      "group": "A1",
+      "supplier": "C46550451",
+      "footprint_uuid": "a3a09be7fa54b7b3",
+      "width_mm": 10.0,
+      "height_mm": 10.0,
+      "body_and_pad_area_mm2": 100.0
+    },
+    {
+      "designator": "C502",
+      "group": "A1",
+      "supplier": "C46550451",
+      "footprint_uuid": "a3a09be7fa54b7b3",
+      "width_mm": 10.0,
+      "height_mm": 10.0,
+      "body_and_pad_area_mm2": 100.0
+    },
+    {
+      "designator": "C503",
+      "group": "A1",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C504",
+      "group": "A1",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C505",
+      "group": "A1",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C506",
+      "group": "A1",
+      "supplier": "C46550451",
+      "footprint_uuid": "a3a09be7fa54b7b3",
+      "width_mm": 10.0,
+      "height_mm": 10.0,
+      "body_and_pad_area_mm2": 100.0
+    },
+    {
+      "designator": "C507",
+      "group": "A1",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C508",
+      "group": "A1",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C509",
+      "group": "A1",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C510",
+      "group": "A1",
+      "supplier": "C28323",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C511",
+      "group": "A1",
+      "supplier": "C28323",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C512",
+      "group": "A1",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C513",
+      "group": "A1",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C514",
+      "group": "A1",
+      "supplier": "C49678",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C515",
+      "group": "A1",
+      "supplier": "C107146",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C516",
+      "group": "A1",
+      "supplier": "C62768",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C517",
+      "group": "A1",
+      "supplier": "C107116",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C518",
+      "group": "A1",
+      "supplier": "C107116",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C519",
+      "group": "A1",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C520",
+      "group": "A1",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C521",
+      "group": "A1",
+      "supplier": "C77102",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C701",
+      "group": "FAN",
+      "supplier": "C6112656",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C702",
+      "group": "FAN",
+      "supplier": "C6112656",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C703",
+      "group": "FAN",
+      "supplier": "C2168048",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C704",
+      "group": "FAN",
+      "supplier": "C2168048",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C705",
+      "group": "FAN",
+      "supplier": "C107146",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C706",
+      "group": "FAN",
+      "supplier": "C107149",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C707",
+      "group": "FAN",
+      "supplier": "C113831",
+      "footprint_uuid": "79fbb29513a9eae8",
+      "width_mm": 3.41,
+      "height_mm": 1.35,
+      "body_and_pad_area_mm2": 4.604
+    },
+    {
+      "designator": "C1402",
+      "group": "INPUT",
+      "supplier": "C6112656",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C1403",
+      "group": "INPUT",
+      "supplier": "C6112656",
+      "footprint_uuid": "b525d74978469cce",
+      "width_mm": 4.67,
+      "height_mm": 2.7,
+      "body_and_pad_area_mm2": 12.608
+    },
+    {
+      "designator": "C1404",
+      "group": "INPUT",
+      "supplier": "C407954",
+      "footprint_uuid": "3f9224d5d15b43be",
+      "width_mm": 12.5,
+      "height_mm": 12.5,
+      "body_and_pad_area_mm2": 156.25
+    },
+    {
+      "designator": "C1405",
+      "group": "INPUT",
+      "supplier": "C407954",
+      "footprint_uuid": "3f9224d5d15b43be",
+      "width_mm": 12.5,
+      "height_mm": 12.5,
+      "body_and_pad_area_mm2": 156.25
+    },
+    {
+      "designator": "D1401",
+      "group": "INPUT",
+      "supplier": "C356786",
+      "footprint_uuid": "12f918334f1f3604",
+      "width_mm": 9.9,
+      "height_mm": 5.905,
+      "body_and_pad_area_mm2": 58.461
+    },
+    {
+      "designator": "F801",
+      "group": "C1",
+      "supplier": "C142876",
+      "footprint_uuid": "42af30e2cd43835e",
+      "width_mm": 7.57,
+      "height_mm": 2.905,
+      "body_and_pad_area_mm2": 21.992
+    },
+    {
+      "designator": "F901",
+      "group": "C2",
+      "supplier": "C142876",
+      "footprint_uuid": "42af30e2cd43835e",
+      "width_mm": 7.57,
+      "height_mm": 2.905,
+      "body_and_pad_area_mm2": 21.992
+    },
+    {
+      "designator": "F1001",
+      "group": "C3",
+      "supplier": "C142876",
+      "footprint_uuid": "42af30e2cd43835e",
+      "width_mm": 7.57,
+      "height_mm": 2.905,
+      "body_and_pad_area_mm2": 21.992
+    },
+    {
+      "designator": "F1101",
+      "group": "C4",
+      "supplier": "C142876",
+      "footprint_uuid": "42af30e2cd43835e",
+      "width_mm": 7.57,
+      "height_mm": 2.905,
+      "body_and_pad_area_mm2": 21.992
+    },
+    {
+      "designator": "F1201",
+      "group": "A1",
+      "supplier": "C142876",
+      "footprint_uuid": "42af30e2cd43835e",
+      "width_mm": 7.57,
+      "height_mm": 2.905,
+      "body_and_pad_area_mm2": 21.992
+    },
+    {
+      "designator": "F1301",
+      "group": "A2",
+      "supplier": "C142876",
+      "footprint_uuid": "42af30e2cd43835e",
+      "width_mm": 7.57,
+      "height_mm": 2.905,
+      "body_and_pad_area_mm2": 21.992
+    },
+    {
+      "designator": "F1401",
+      "group": "INPUT",
+      "supplier": "C720195",
+      "footprint_uuid": "a824d3bddf7d29e4",
+      "width_mm": 15.5,
+      "height_mm": 5.6,
+      "body_and_pad_area_mm2": 86.8
+    },
+    {
+      "designator": "J201",
+      "group": "C2",
+      "supplier": "C5291559",
+      "footprint_uuid": "43966c80b3f0b27b",
+      "width_mm": 9.35,
+      "height_mm": 4.11,
+      "body_and_pad_area_mm2": 38.427
+    },
+    {
+      "designator": "J301",
+      "group": "C3",
+      "supplier": "C5291559",
+      "footprint_uuid": "43966c80b3f0b27b",
+      "width_mm": 9.35,
+      "height_mm": 4.11,
+      "body_and_pad_area_mm2": 38.427
+    },
+    {
+      "designator": "J401",
+      "group": "C4",
+      "supplier": "C5291559",
+      "footprint_uuid": "43966c80b3f0b27b",
+      "width_mm": 9.35,
+      "height_mm": 4.11,
+      "body_and_pad_area_mm2": 38.427
+    },
+    {
+      "designator": "J501",
+      "group": "A1",
+      "supplier": "C22394177",
+      "footprint_uuid": "9f952a936ed55337",
+      "width_mm": 14.1,
+      "height_mm": 7.4,
+      "body_and_pad_area_mm2": 104.341
+    },
+    {
+      "designator": "J701",
+      "group": "FAN",
+      "supplier": "C492403",
+      "footprint_uuid": "b63111c50c77d196",
+      "width_mm": 10.16,
+      "height_mm": 2.5,
+      "body_and_pad_area_mm2": 25.4
+    },
+    {
+      "designator": "L201",
+      "group": "C2",
+      "supplier": "C6358489",
+      "footprint_uuid": "1fa06ebe68c24b09",
+      "width_mm": 10.0,
+      "height_mm": 11.3,
+      "body_and_pad_area_mm2": 113.0
+    },
+    {
+      "designator": "L301",
+      "group": "C3",
+      "supplier": "C6358489",
+      "footprint_uuid": "1fa06ebe68c24b09",
+      "width_mm": 10.0,
+      "height_mm": 11.3,
+      "body_and_pad_area_mm2": 113.0
+    },
+    {
+      "designator": "L401",
+      "group": "C4",
+      "supplier": "C6358489",
+      "footprint_uuid": "1fa06ebe68c24b09",
+      "width_mm": 10.0,
+      "height_mm": 11.3,
+      "body_and_pad_area_mm2": 113.0
+    },
+    {
+      "designator": "L701",
+      "group": "FAN",
+      "supplier": "C22398298",
+      "footprint_uuid": "22d9dad8c140b81c",
+      "width_mm": 12.5,
+      "height_mm": 12.0,
+      "body_and_pad_area_mm2": 150.0
+    },
+    {
+      "designator": "Q201",
+      "group": "C2",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "Q202",
+      "group": "C2",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "Q203",
+      "group": "C2",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "Q204",
+      "group": "C2",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "Q301",
+      "group": "C3",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "Q302",
+      "group": "C3",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "Q303",
+      "group": "C3",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "Q304",
+      "group": "C3",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "Q401",
+      "group": "C4",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "Q402",
+      "group": "C4",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "Q403",
+      "group": "C4",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "Q404",
+      "group": "C4",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "Q501",
+      "group": "A1",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "Q502",
+      "group": "A1",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "Q503",
+      "group": "A1",
+      "supplier": "C86513",
+      "footprint_uuid": "a6a6fa4087866a87",
+      "width_mm": 5.0,
+      "height_mm": 7.135,
+      "body_and_pad_area_mm2": 35.675
+    },
+    {
+      "designator": "R201",
+      "group": "C2",
+      "supplier": "C323766",
+      "footprint_uuid": "0dbdfafbe9148de9",
+      "width_mm": 7.415,
+      "height_mm": 3.456,
+      "body_and_pad_area_mm2": 25.626
+    },
+    {
+      "designator": "R202",
+      "group": "C2",
+      "supplier": "C323766",
+      "footprint_uuid": "0dbdfafbe9148de9",
+      "width_mm": 7.415,
+      "height_mm": 3.456,
+      "body_and_pad_area_mm2": 25.626
+    },
+    {
+      "designator": "R203",
+      "group": "C2",
+      "supplier": "C114566",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "R204",
+      "group": "C2",
+      "supplier": "C114563",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "R205",
+      "group": "C2",
+      "supplier": "C114563",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "R301",
+      "group": "C3",
+      "supplier": "C323766",
+      "footprint_uuid": "0dbdfafbe9148de9",
+      "width_mm": 7.415,
+      "height_mm": 3.456,
+      "body_and_pad_area_mm2": 25.626
+    },
+    {
+      "designator": "R302",
+      "group": "C3",
+      "supplier": "C323766",
+      "footprint_uuid": "0dbdfafbe9148de9",
+      "width_mm": 7.415,
+      "height_mm": 3.456,
+      "body_and_pad_area_mm2": 25.626
+    },
+    {
+      "designator": "R303",
+      "group": "C3",
+      "supplier": "C114566",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "R304",
+      "group": "C3",
+      "supplier": "C114563",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "R305",
+      "group": "C3",
+      "supplier": "C114563",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "R401",
+      "group": "C4",
+      "supplier": "C323766",
+      "footprint_uuid": "0dbdfafbe9148de9",
+      "width_mm": 7.415,
+      "height_mm": 3.456,
+      "body_and_pad_area_mm2": 25.626
+    },
+    {
+      "designator": "R402",
+      "group": "C4",
+      "supplier": "C323766",
+      "footprint_uuid": "0dbdfafbe9148de9",
+      "width_mm": 7.415,
+      "height_mm": 3.456,
+      "body_and_pad_area_mm2": 25.626
+    },
+    {
+      "designator": "R403",
+      "group": "C4",
+      "supplier": "C114566",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "R404",
+      "group": "C4",
+      "supplier": "C114563",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "R405",
+      "group": "C4",
+      "supplier": "C114563",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "R501",
+      "group": "A1",
+      "supplier": "C323768",
+      "footprint_uuid": "0dbdfafbe9148de9",
+      "width_mm": 7.415,
+      "height_mm": 3.456,
+      "body_and_pad_area_mm2": 25.626
+    },
+    {
+      "designator": "R502",
+      "group": "A1",
+      "supplier": "C323768",
+      "footprint_uuid": "0dbdfafbe9148de9",
+      "width_mm": 7.415,
+      "height_mm": 3.456,
+      "body_and_pad_area_mm2": 25.626
+    },
+    {
+      "designator": "R503",
+      "group": "A1",
+      "supplier": "C114566",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "R504",
+      "group": "A1",
+      "supplier": "C114572",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "R701",
+      "group": "FAN",
+      "supplier": "C273994",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "R702",
+      "group": "FAN",
+      "supplier": "C276305",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "R703",
+      "group": "FAN",
+      "supplier": "C114540",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "R704",
+      "group": "FAN",
+      "supplier": "C137568",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "R1401",
+      "group": "INPUT",
+      "supplier": "C84376",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "R1402",
+      "group": "INPUT",
+      "supplier": "C84376",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "U201",
+      "group": "C2",
+      "supplier": "C5444674",
+      "footprint_uuid": "449a3d2ef63d7f5d",
+      "width_mm": 4.8,
+      "height_mm": 4.8,
+      "body_and_pad_area_mm2": 23.04
+    },
+    {
+      "designator": "U301",
+      "group": "C3",
+      "supplier": "C5444674",
+      "footprint_uuid": "449a3d2ef63d7f5d",
+      "width_mm": 4.8,
+      "height_mm": 4.8,
+      "body_and_pad_area_mm2": 23.04
+    },
+    {
+      "designator": "U401",
+      "group": "C4",
+      "supplier": "C5444674",
+      "footprint_uuid": "449a3d2ef63d7f5d",
+      "width_mm": 4.8,
+      "height_mm": 4.8,
+      "body_and_pad_area_mm2": 23.04
+    },
+    {
+      "designator": "U501",
+      "group": "A1",
+      "supplier": "C406808",
+      "footprint_uuid": "5b0f5e1612304b18",
+      "width_mm": 4.48,
+      "height_mm": 4.48,
+      "body_and_pad_area_mm2": 20.07
+    },
+    {
+      "designator": "U701",
+      "group": "FAN",
+      "supplier": "C477928",
+      "footprint_uuid": "a0847eb9c16fdd1a",
+      "width_mm": 5.0,
+      "height_mm": 7.6,
+      "body_and_pad_area_mm2": 37.999
+    },
+    {
+      "designator": "J1401",
+      "group": "INPUT",
+      "supplier": "C428722",
+      "footprint_uuid": "0c6f857f567a66c3",
+      "width_mm": 15.5,
+      "height_mm": 17.3,
+      "body_and_pad_area_mm2": 268.147
+    },
+    {
+      "designator": "RT101",
+      "group": "C1",
+      "supplier": "C95970",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "RT201",
+      "group": "C2",
+      "supplier": "C95970",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "RT301",
+      "group": "C3",
+      "supplier": "C95970",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "RT401",
+      "group": "C4",
+      "supplier": "C95970",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "RT501",
+      "group": "A1",
+      "supplier": "C7497160",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "RT601",
+      "group": "A2",
+      "supplier": "C7497160",
+      "footprint_uuid": "d8f52fe6484601f4",
+      "width_mm": 3.133,
+      "height_mm": 1.377,
+      "body_and_pad_area_mm2": 4.314
+    },
+    {
+      "designator": "L501",
+      "group": "A1",
+      "supplier": "C20415555",
+      "footprint_uuid": "198c26619e228e8a",
+      "width_mm": 15.27,
+      "height_mm": 12.8,
+      "body_and_pad_area_mm2": 195.459
+    },
+    {
+      "designator": "L601",
+      "group": "A2",
+      "supplier": "C20415555",
+      "footprint_uuid": "198c26619e228e8a",
+      "width_mm": 15.27,
+      "height_mm": 12.8,
+      "body_and_pad_area_mm2": 195.459
+    }
+  ],
+  "sum_envelope_area_by_group_mm2": {
+    "C1": 827.159,
+    "A2": 951.981,
+    "C2": 827.159,
+    "C3": 827.159,
+    "C4": 827.159,
+    "A1": 951.981,
+    "FAN": 294.899,
+    "INPUT": 759.752
+  },
+  "limitations": [
+    "Area sums are not packing feasibility; require hand solder clearances, routes, bus copper, mounting and heat removal",
+    "Source export can lag live PCB; footprint association checked against live PCB",
+    "Physical six-layer stack and final size are not configured"
+  ]
+}

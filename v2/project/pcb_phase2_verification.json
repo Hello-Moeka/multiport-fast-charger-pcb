@@ -1,0 +1,134 @@
+{
+  "total_comps": 199,
+  "missing": [],
+  "extra": [],
+  "non_top_layer": [],
+  "pos_mismatches": [],
+  "m3_holes": [
+    {
+      "name": "M3_BL",
+      "x_mm": 4.5,
+      "y_mm": 4.5,
+      "diam_mm": 3.2,
+      "plated": false
+    },
+    {
+      "name": "M3_BR",
+      "x_mm": 95.5,
+      "y_mm": 4.5,
+      "diam_mm": 3.2,
+      "plated": false
+    },
+    {
+      "name": "M3_TL",
+      "x_mm": 4.5,
+      "y_mm": 95.5,
+      "diam_mm": 3.2,
+      "plated": false
+    },
+    {
+      "name": "M3_TR",
+      "x_mm": 95.5,
+      "y_mm": 95.5,
+      "diam_mm": 3.2,
+      "plated": false
+    }
+  ],
+  "j1401_epcb2_holes": [
+    {
+      "num": "1",
+      "holeType": "SLOT",
+      "w_mm": 1.9,
+      "h_mm": 0.8
+    },
+    {
+      "num": "2",
+      "holeType": "SLOT",
+      "w_mm": 1.9,
+      "h_mm": 0.8
+    },
+    {
+      "num": "3",
+      "holeType": "ROUND",
+      "w_mm": 2.9,
+      "h_mm": 2.9
+    },
+    {
+      "num": "4",
+      "holeType": "ROUND",
+      "w_mm": 2.9,
+      "h_mm": 2.9
+    }
+  ],
+  "j1401_live_pins": [
+    {
+      "num": "1",
+      "x_mm": 9.401,
+      "y_mm": 43.251,
+      "hole": [
+        "SLOT",
+        31.496,
+        74.803
+      ],
+      "pad": [
+        "OVAL",
+        102.4,
+        59.1
+      ]
+    },
+    {
+      "num": "2",
+      "x_mm": 9.401,
+      "y_mm": 56.751,
+      "hole": [
+        "SLOT",
+        31.496,
+        74.803
+      ],
+      "pad": [
+        "OVAL",
+        102.4,
+        59.1
+      ]
+    },
+    {
+      "num": "3",
+      "x_mm": 15.4,
+      "y_mm": 46.401,
+      "hole": [
+        "ROUND",
+        114.173
+      ],
+      "pad": [
+        "ELLIPSE",
+        149.6,
+        149.6
+      ]
+    },
+    {
+      "num": "4",
+      "x_mm": 15.4,
+      "y_mm": 53.602,
+      "hole": [
+        "ROUND",
+        114.173
+      ],
+      "pad": [
+        "ELLIPSE",
+        149.6,
+        149.6
+      ]
+    }
+  ],
+  "usbc_npth_slots": [
+    {
+      "type": "FILL_L12",
+      "w_mm": 8.972,
+      "h_mm": 8.972
+    }
+  ],
+  "oob": [],
+  "m3_hits": [],
+  "body_overlaps_lt_0.15mm": [],
+  "pad_collisions_lt_0.20mm": []
+}

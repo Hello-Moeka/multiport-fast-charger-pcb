@@ -1,0 +1,1166 @@
+=== PAGE 1 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+1 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+ 
+Table of Contents 
+General Description ......................................................................................................................................................................... 2 
+Key Features ..................................................................................................................................................................................... 2 
+Power Specifications ....................................................................................................................................................................... 2 
+Evaluation Board .............................................................................................................................................................................. 2 
+Evaluation Board Schematic .......................................................................................................................................................... 3 
+Bill of Materials (BOM) .................................................................................................................................................................... 4 
+PCB Board Layout ........................................................................................................................................................................... 5 
+Quick Start Guide ............................................................................................................................................................................. 6 
+Input & Output Characteristics ...................................................................................................................................................... 7 
+Input Standby Power ............................................................................................................................................................. 7 
+Measurement Efficiency ........................................................................................................................................................ 8 
+Key Performance Waveforms .......................................................................................................................................................10 
+Start-Up Time ...................................................................................................................................................................... 10 
+Switching Transistor Voltage Stress .................................................................................................................................... 11 
+System Output Ripple & Noise with the Cable .................................................................................................................... 12 
+Dynamic Load ..................................................................................................................................................................... 16 
+Output Voltage Transition Time ........................................................................................................................................... 20 
+Thermal Testing .................................................................................................................................................................. 22 
+ 
+ 
+ 
+ 
+
+=== PAGE 2 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+2 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+General Description 
+The APK43070 is a single-chip synchronous buck controller (SBC) 
+with a USB Type-C® PD3.1 source controller to support Standard 
+Power Range (SPR)/Programmable Power Supply (PPS) up to 21V, 
+and Extended Power Range (EPR)/Adjustable Voltage Supply 
+(AVS) up to 28V. It is targeted for DC power provider s and control 
+of single-port or multi-port charging applications. 
+ 
+The compact buck controller in the APK43070 is a constant -
+frequency, synchronous step -down controller with high driving 
+capability, optimized dead time, and high driving gate voltage to 
+cover middle- and high-power charging with integrated drivers for 
+external N-MOSFETs. 
+ 
+To support higher power efficiency, extreme low standby power, and 
+smart power sharing for multi-port applications without the need for 
+external MCU s, the APK43070 integrates an I2C interface, 
+master/slave addressing scheme, and interrupt/wake-up 
+mechanism. Up to 8 port addresses are supported through resistor 
+selection. 
+ 
+ 
+Key Features 
+• AEC-Q100 Qualified for Automotive Applications 
+• Device Temperature Grade 1: -40°C to +125°C TA Range 
+• Single-chip buck controller with USB Type-C PD3.1 source 
+controller 
+• Support USB PD3.1 EPR/AVS up to 28V, SPR/PPS up to 21V. 
+• Operating switching frequency from 125KHz to 400KHz 
+• Supports high-PWM duty cycles up to 99%. 
+• Operating input voltage: 4V to 36V 
+• Supports bypass mode to enhance output-power efficiency 
+• Frequency dithering for EMI restraining 
+• Supports legacy BC1.2, AFC, FCP, and QC3.0/4/4+/5.0 
+• Supports I2C-based topology by up to 8 ports without the need 
+for an external MCU 
+• Supports I2C addresses up to 8 and assigned by a resistor 
+• Supports PDO profiles selected by an external resistor or pre-
+fixed 
+• Supports extremely low standby power (<120uA) with wake-up 
+• Comprehensive protection scheme : OVP, UVP, OCP, OTP , 
+and moisture detection of the connector with auto-recovery 
+• VBUS short protection on CC1/CC2 and DP/DN pins up to 30V 
+ 
+Applications 
+• Extremely low standby power in multi-port USB Type-C PD3.1 
+SPR and EPR chargers, adaptors, power strips, or power hubs 
+• USB Type-C PD3.1 SPR and EPR charging for high -voltage 
+battery of portable outdoor generators 
+• USB Type-C PD3.1 SPR and EPR chargers for general -
+purpose charging applications 
+ 
+ 
+Power Specifications 
+Parameter Value 
+Input Voltage 7V - 36Vmax 
+Standby Power <15mW at 36VIN 
+PDO Data 
+SPR Fixed PDO: 5V/3A; 9V/3A; 15V3A; 
+20V/5A 
+EPR Fixed PDO: 28V / 5A 
+SPR AVS: 9V~15V / 3A; 15V~20V / 5A 
+EPR AVS PDO: 15V~28V / 140W 
+Protections OCP, OVP, UVP, OTP, SCP 
+Frequency 125KHz 
+Dimensions PCB: (24+0.5) mm * 24mm * 15mm 
+ 
+ 
+Evaluation Board 
+ 
+Figure 1: APK43070 140W EVB 
+ 
+  
+
+
+=== PAGE 3 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+3 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+Evaluation Board Schematic 
+ 
+ 
+Figure 2: Schematic of 140W EVB 
+ 
+  
+GND
+C210uF/50V
+2
+1
+3
+Q3
+DMTH45M5LPSW
+2
+1
+3
+Q2
+DMTH45M5LPSW
+2
+1
+3
+Q1
+DMTH43M7LFG
+L1 10uH
+C11
+220uF/35V
+GND
+R17 5mRC12
+10uF35V
+C13
+10uF35V
+GND
+GND
+SW
+HG
+BST
+LG
+COMP
+VOUT
+VOUT
+CC1_U
+CC2_U
+DN_U
+DP_U
+CC1_U
+CC2_U
+GND
+VBUS
+V5V
+VDRV GA TE
+VFB
+SCL
+SDA
+V5V
+GND
+GPIO1
+GPIO2
+GPIO3
+C310uF/50V
+DN_U
+DP_U
+GND
+C20
+NA
+C21
+NA
+GND1 A1
+VBUS1 A4
+CC1 A5
+Dp1 A6
+Dn1 A7
+VBUS2 A9
+GND2 A12GND4B1
+VBUS4B4
+CC2B5
+Dp2B6
+Dn2B7
+VBUS3B9
+GND3B12
+S
+USB1 CONN_TYPE_C_FOXCONN
+C19
+0.1uF/50V
+R11
+4.7K
+R10
+4.7K
+R9
+47K
+R15
+NA
+R16
+NA
+C71uF
+C61uF
+C9
+4.7nF
+C10
+22pF
+C18
+470pF
+C22
+0.1uF/50V
+R18 22R
+R19 22R
+R20 22R
+R21 22R
+D2TVS
+D3TVS
+D4TVS
+D5TVS
+GPIO4
+GPIO3
+GPIO1
+GPIO2
+SCL
+SDA
+SCL
+SDA
+1
+2
+3
+4
+5
+6
+7
+8 9
+10
+11
+12
+13
+14
+15
+16
+Rve01 Board_P AD
+C8
+0.1uF
+C4 1nF
+GPIO4
+GND
+VDC_IN
+DN
+DP
+CC2
+CC1
+VDC_IN
+GND
+PGND
+PGND
+GPIO1/ASEL9
+GPIO2/PSEL10
+GPIO311
+VFB12
+COMP 13
+PGND 14
+LG 15
+SW 16
+VIN1
+CC12
+CC23
+DN4
+DP5
+GPIO4/TS6
+SDA7
+SCL8
+HG 17
+GATE 19
+VDRV 20
+V5V 21
+GND 22
+BST 18
+CSN 23
+CSP 24
+PD 25 U1
+R1
+0R
+D6
+1N4148WS
+R2 33K
+
+=== PAGE 4 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+4 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+Bill of Materials (BOM) 
+Item Quantity Reference Description Manufacturer Part Number Manufacturer 
+1 1 U1 APK43070 APK43070DKZ-13-FA01 Diodes Incorporated 
+2 2 Q1, Q2 60V-17mR PowerDI5060-8 DMT6012LPSW-13 Diodes Incorporated 
+3 1 Q3 30V-9.0mR PowerDI3333-8 DMTH43M7LFGQ-13 Diodes Incorporated 
+4 1 D6 75V 300mA SOD323 4ns 1N4148WS-13-F Diodes Incorporated 
+5 1 L1 10uH, T12X6X6.8, 0.7Φ*2P, 6.5mΩ 'TCQ-100M-H044125H6-F - 
+6 4 C2, C3, C12, C13 MLCC, 10uF, 50V, 1206, X7R - - 
+7 1 C4 MLCC, 1nF, 50V, 0402, X7R - - 
+8 3 C8, C19, C22 MLCC, 100nF, 50V, 0603, X7R - - 
+9 2 C6, C7 MLCC, 1uF, 50V, 0603, X7R - - 
+10 1 C9 MLCC, 4.7nF, 50V, 0402, X7R - - 
+11 1 C10 MLCC, 22pFF, 50V, 0402, X7R - - 
+12 1 C18 MLCC, 4.7nF, 50V, 0402, X7R - - 
+13 1 C11 Hybrid Polymer, 220uF, 35V, 8*10, P3.5 - - 
+14 1 R17 5mR 1% 1206 1W Low TCR  TLR2BWDTD5L00F75 KOA. 
+15 1 R1 0R 1% 0603 - - 
+16 1 R2 33K 1% 0402 - - 
+17 1 R9 47K 1% 0402 - - 
+18 2 R10, R11 4.7K 1% 0402 - - 
+19 4 R18, R19, R20, R21 22R 1% 0402 - - 
+20 1 USB1 USB Type-C Receptacle - - 
+  
+
+=== PAGE 5 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+5 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+PCB Board Layout 
+ 
+Figure 3: PCB Layout Top View 
+ 
+Figure 4: PCB Layout Inner Layer 1 
+ 
+Figure 5: PCB Layout Inner Layer 2 
+ 
+Figure 6: PCB Layout Bottom View 
+ 
+  
+
+
+=== PAGE 6 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+6 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+Quick Start Guide 
+1. Before starting the 140W EVB test, the following tools need to be prepared. 
+ 
+ 
+DIODES PD3.1 Tester Certified Type-C E-marker Cable 
+ 
+Figure 7: DIODES PD3.1Tester 
+ 
+Figure 8: Certified Type-C Cable 
+ 
+ 
+2. Connect the EVB inputs “VIN+” & “VIN-” to the DC source output “VIN+” & “GND “. 
+3. Connect EVB and DIODES PD3.1 tester with a certified Type-C cable. 
+4. Connect the DIODES PD3.1 tester “VBUS+” & “VBUS GND” to E-load. 
+5. The DIODES PD3.1 tester can be powered by two options:  
+a. Jumper on the left side (VBUS): VBUS-powered. 
+b. Jumper on the right side (DC_IN): External DC 5V powered. 
+ 
+ 
+ 
+Figure 9: VBUS-powered 
+ 
+Figure 10 External DC 5V powered 
+ 
+  
+
+
+=== PAGE 7 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+7 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+Input & Output Characteristics 
+Input Standby Power 
+ 
+ 
+Input Voltage 
+(V) 
+Input Power 
+(mW) 
+7 1.14 
+12 2.25 
+18 3.91 
+24 5.92 
+32 9.19 
+36 11.09 
+ 
+ 
+ 
+Figure 11: Standby Power vs Input Voltage 
+ 
+0.00
+2.00
+ .00
+6.00
+8.00
+10.00
+12.00
+ 10 1 20 2  0    0
+          
+                 
+             
+
+=== PAGE 8 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+8 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+Measurement Efficiency 
+PDO_ 5V Average Efficiency 
+ 
+5V/3A Vin 
+(V) 
+IOUT 
+(A) 
+VOUT 
+(V) 
+PIN 
+(W) 
+POUT 
+(W) EFF Avg. Effi. 
+(%) 
+36VIN 
+36 100% 5.01 16.31 15.03 92.17% 
+89.95% 
+36 75% 5.02 12.43 11.34 91.23% 
+36 50% 5.02 8.53 7.59 88.95% 
+36 25% 5.02 4.37 3.82 87.47% 
+36 10% 5.02 1.80 1.51 83.78% 
+24VIN 
+24 100% 4.99 15.84 14.96 94.43% 
+92.19% 
+24 75% 4.99 12.07 11.22 92.99% 
+24 50% 4.99 8.19 7.49 91.42% 
+24 25% 4.99 4.17 3.75 89.93% 
+24 10% 4.99 1.72 1.50 87.14% 
+12VIN 
+12 100% 4.98 15.48 14.94 96.53% 
+95.19% 
+12 75% 4.98 11.67 11.21 96.13% 
+12 50% 4.98 7.90 7.48 94.67% 
+12 25% 4.98 4.01 3.74 93.42% 
+12 10% 4.98 1.63 1.50 91.99% 
+7VIN 
+7 100% 4.98 15.36 14.98 97.56% 
+97.31% 
+7 75% 4.98 11.45 11.20 97.85% 
+7 50% 4.98 7.66 7.47 97.54% 
+7 25% 4.98 3.88 3.74 96.32% 
+7 10% 4.98 1.57 1.50 95.55% 
+ 
+ 
+PDO_ 9V Average Efficiency 
+ 
+9V/3A Vin 
+(V) 
+IOUT 
+(A) 
+VOUT 
+(V) 
+PIN 
+(W) 
+POUT 
+(W) EFF Avg. Effi. 
+(%) 
+32VIN 
+36  100% 9.01  28.90  27.05  93.59% 
+92.75% 
+36  75% 9.01  21.80  20.27  92.99% 
+36  50% 9.01  14.58  13.53  92.78% 
+36  25% 9.02  7.39  6.77  91.62% 
+36  10% 9.02  3.04  2.72  89.32% 
+24VIN 
+24  100% 9.01  28.27  27.04  95.66% 
+94.71% 
+24  75% 9.01  21.38  20.28  94.84% 
+24  50% 9.01  14.32  13.52  94.47% 
+24  25% 9.01  7.21  6.77  93.87% 
+24  10% 9.01  2.94  2.70  91.87% 
+12VIN 
+12  100% 9.00  27.49  27.03  98.31% 
+97.95% 
+12  75% 9.00  20.63  20.27  98.24% 
+12  50% 9.00  13.79  13.52  98.00% 
+12  25% 9.01  6.96  6.76  97.25% 
+12  10% 9.01  2.81  2.70  96.18% 
+  
+
+=== PAGE 9 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+9 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+PDO_ 15V Average Efficiency 
+ 
+15V/3A Vin 
+(V) 
+IOUT 
+(A) 
+VOUT 
+(V) 
+PIN 
+(W) 
+POUT 
+(W) EFF Avg. Effi. 
+(%) 
+36VIN 
+36  100% 15.02  47.54  45.18  95.05% 
+94.61% 
+36  75% 15.02  35.74  33.92  94.91% 
+36  50% 15.02  23.95  22.67  94.68% 
+36  25% 15.02  12.15  11.39  93.81% 
+36  10% 15.03  5.02  4.65  92.58% 
+24VIN 
+24  100% 15.02  46.44  45.18  97.30% 
+96.72% 
+24  75% 15.02  35.02  33.90  96.80% 
+24  50% 15.02  23.46  22.67  96.62% 
+24  25% 15.02  11.86  11.41  96.16% 
+24  10% 15.03  4.90  4.65  94.95% 
+ 
+ 
+PDO_ 20V Average Efficiency 
+ 
+20V/5A Vin 
+(V) 
+IOUT 
+(A) 
+VOUT 
+(V) 
+PIN 
+(W) 
+POUT 
+(W) EFF Avg. Effi. 
+(%) 
+36VIN 
+36  100% 20.03  103.46  100.10  96.76% 
+96.24% 
+36  75% 20.02  78.06  75.19  96.32% 
+36  50% 20.02  52.31  50.28  96.14% 
+36  25% 20.03  26.19  25.07  95.74% 
+36  10% 20.04  10.63  10.09  94.88% 
+24VIN 
+24  100% 20.03  101.44  100.08  98.66% 
+98.45% 
+24  75% 20.02  76.14  75.15  98.69% 
+24  50% 20.03  51.01  50.28  98.58% 
+24  25% 20.03  25.60  25.05  97.87% 
+24  10% 20.03  10.36  10.08  97.29% 
+ 
+ 
+PDO_ 28V Average Efficiency 
+ 
+28V/5A Vin 
+(V) 
+IOUT 
+(A) 
+VOUT 
+(V) 
+PIN 
+(W) 
+POUT 
+(W) EFF Avg. Effi. 
+(%) 
+36VIN 
+36  100% 27.81  141.38  138.97  98.29% 
+97.91% 
+36  75% 27.82  106.45  104.45  98.12% 
+36  50% 27.83  71.51  69.87  97.71% 
+36  25% 27.83  35.75  34.86  97.52% 
+36  10% 27.82  14.48  13.98  96.58% 
+ 
+  
+
+=== PAGE 10 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+10 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+Key Performance Waveforms 
+Start-Up Time 
+ 
+CH1: VBUS, CH2: Input Voltage 
+ 
+Figure 12: Turn on time 156ms at Full Load / 7VIN 
+ 
+Figure 13: Turn on time 156ms at Full Load / 12VIN 
+ 
+Figure 14: Turn on time 156ms at Full Load / 24VIN 
+ 
+Figure 15: Turn on time 156ms at Full Load / 36VIN 
+ 
+  
+
+
+=== PAGE 11 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+11 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+Switching Transistor Voltage Stress 
+ 
+Component Input Voltage Output Vds Vds_Max_Spec Voltage Stress 
+Ratio 
+Q1 36V 28V/3A 38.1V 40V 95.25% 
+Q2 36V 28V/3A 36.7V 40V 91.75% 
+ 
+ 
+ 
+ 
+ 
+High-Side MOSFET Q1 Voltage Stress Low-Side MOSFET Q2 Voltage Stress 
+ 
+Figure 16: 28V/5A / 36VIN 
+ 
+Figure 17: 28V/5A / 36VIN 
+ 
+  
+
+
+=== PAGE 12 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+12 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+System Output Ripple & Noise with the Cable  
+Connect 10uF E-Cap and 0.1uF MLCC to the cable end in parallel. 
+ 
+ 
+5V Output Ripple & Noise: 
+ 
+Figure 18: 7VIN / 5V/3A  Vp-p=19.96mV 
+ 
+Figure 19: 12VIN / 5V/3A  Vp-p=27.77mV 
+ 
+Figure 20: 24VIN / 5V/3A  Vp-p=33.73mV 
+ 
+Figure 21: 36VIN / 5V/3A  Vp-p=36.51mV 
+ 
+  
+
+
+=== PAGE 13 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+13 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+9V Output Ripple & Noise: 
+ 
+Figure 22: 12VIN / 9V/3A VP-P =27.03mV 
+ 
+Figure 23: 24VIN / 9V/3A  VP-P =41.96mV 
+ 
+Figure 24: 36VIN / 9V/3A VP-P =55.73mV 
+ 
+ 
+  
+
+
+=== PAGE 14 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+14 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+15V Output Ripple & Noise: 
+ 
+Figure 25: 24VIN / 15V/3A VP-P =47.97mV 
+ 
+Figure 26: 36VIN / 15V/3A  VP-P =57.22mV 
+ 
+ 
+20V Output Ripple & Noise: 
+ 
+Figure 27: 24VIN / 20V/5A VP-P =32.84mV 
+ 
+Figure 28: 36VIN / 20V/5A  VP-P =51.25mV 
+ 
+ 
+28V Output Ripple & Noise: 
+
+
+=== PAGE 15 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+15 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+ 
+Figure 29: 32VIN / 28V/5A VP-P =42.16mV 
+ 
+Figure 30: 36VIN / 28V/5A VP-P =54.42mV 
+  
+
+
+=== PAGE 16 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+16 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+Dynamic Load 
+ 
+Load: 10% ~ 100% Load, T= 5ms / 5ms, Slew Rate=1.0A/us (Type-C Output side) 
+CH1: VBUS, CH4: Output Load 
+ 
+Figure 31: 7VIN / 5Vout Dynamic Load Test 
+ 
+Figure 32: 12VIN / 5Vout Dynamic Load Test 
+ 
+Figure 33: 24VIN / 5Vout Dynamic Load Test 
+ 
+Figure 34: 36VIN / 5Vout Dynamic Load Test 
+ 
+ 
+ 
+Input Voltage Output Condition Vo_ Undershoot Vo_ Overshoot 
+7V 5V/3A 4.569V 5.239V 
+12V 5V3A 4.753V 5.219V 
+24V 5V3A 4.845V 5.135V 
+36V 5V3A 4.835V 5.152V 
+  
+
+
+=== PAGE 17 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+17 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+Load: 10% ~ 100% Load, T= 5ms / 5ms, Slew Rate=1.0A/us (Type-C Output side) 
+CH1: VBUS, CH4: Output Load 
+ 
+Figure 35: 12VIN / 9Vout Dynamic Load Test 
+ 
+Figure 36: 24VIN / 9Vout Dynamic Load Test 
+ 
+Figure 37: 36VIN / 9Vout Dynamic Load Test 
+ 
+ 
+ 
+ 
+Input Voltage Output Condition Vo_ Undershoot Vo_ Overshoot 
+12V 9V3A 8.557V 9.345V 
+24V 9V3A 8.745V 9.258V 
+36V 9V3A 8.808V 9.188V 
+ 
+  
+
+
+=== PAGE 18 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+18 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+Load: 10% ~ 100% Load, T= 5ms / 5ms, Slew Rate=1.0A/us (Type-C Output side) 
+CH1: VBUS, CH4: Output Load 
+ 
+Figure 38: 24VIN / 15Vout Dynamic Load Test 
+ 
+Figure 39: 36VIN / 15Vout Dynamic Load Test 
+ 
+Figure 40: 24VIN / 20Vout Dynamic Load Test 
+ 
+Figure 41: 36VIN / 20Vout Dynamic Load Test 
+ 
+ 
+ 
+Input Voltage Output Condition Vo_ Undershoot Vo_ Overshoot 
+24V 15V3A 14.55V 15.39V 
+36V 15V3A 14.74V 15.26V 
+24V 20V5A 19.45V 20.29V 
+36V 20V5A 19.49V 20.40V 
+ 
+  
+
+
+=== PAGE 19 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+19 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+Load: 10% ~ 100% Load, T= 5ms / 5ms, Slew Rate=1.0A/us (Type-C Output side) 
+CH1: VBUS, CH4: Output Load 
+ 
+Figure 42: 32VIN / 28Vout Dynamic Load Test 
+ 
+Figure 43: 36VIN / 28Vout Dynamic Load Test 
+ 
+ 
+ 
+Input Voltage Output Condition Vo_ Undershoot Vo_ Overshoot 
+32V 28V5A 27.39V 28.35V 
+36V 28V5A 27.31V 28.41V 
+ 
+  
+
+
+=== PAGE 20 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+20 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+Output Voltage Transition Time 
+ 
+ 
+5V - 9V; SPR Mode <275ms. 
+ 
+Figure 44: 5 →9  Risi   Ti   = 49.03 s 
+ 
+Figure 45: 9 →5  F   i   Ti   = 53.03 s 
+ 
+ 
+9V - 15V; SPR Mode <275ms. 
+ 
+Figure 46: 9V to 15V Rising Time = 73.03ms 
+ 
+Figure 47: 15V to 9V Falling Time = 74.03ms 
+ 
+ 
+15V - 20V; SPR Mode <275ms. 
+ 
+Figure 48: 15V to 20V Rising Time = 65.03ms 
+ 
+Figure 49: 20V to 15V Falling Time = 63.03ms 
+
+
+=== PAGE 21 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+21 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+5V - 20V; SPR Mode <275ms. 
+ 
+Figure 50: 5V to 20V Rising Time = 196.0ms 
+ 
+Figure 51: 20V to 5V Falling Time = 198.0ms 
+ 
+ 
+20V - 28V; EPR Mode <700ms. 
+ 
+Figure 52: 20V to 28V Rising Time = 110.0ms 
+ 
+Figure 53: 28V to 20V Falling Time = 108.0ms 
+ 
+ 
+20V - 28V; EPR Mode <700ms. 
+ 
+Figure 54: 5V to 28V Rising Time = 305.0ms 
+ 
+Figure 55: 28V to 20V Falling Time = 300.0ms 
+ 
+  
+
+
+=== PAGE 22 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+22 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+ 
+Thermal Testing 
+Test Condition: Ambient Temperature : 25°C, Open Frame. 
+Input 
+Voltage Output 
+Temperature (°C) 
+TAmbient U1 Q2 Q3 L1 
+36V 20V / 5A 25 73.2 83.7 72.6 81.5 
+36V 28V / 5A 25 72.4 84.9 76.2 93.9 
+ 
+Figure 56: 36VIN 20V/5A (Top View) 
+ 
+Figure 57: 36VIN 20V/5A (Bottom View) 
+ 
+Figure 58: 36VIN 28V/5A (Top View) 
+ 
+Figure 59: 36VIN 28V/5A (Bottom View) 
+ 
+ 
+ 
+Item Directions Item Directions 
+TAmbient Ambient Temperature U1 APK43070 
+Q1 High-Side MOSFET Q2 Low-Side MOSFET 
+L1 Buck Converter Inductor - - 
+ 
+Note: Manufacturers can further optimize component temperatures through a variety of system  design and thermal management techniques. 
+  
+
+
+=== PAGE 23 ===
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+ 
+ 
+APK43070 140W PD3.1 
+EVB User Guide 
+Rev. 1 
+23 of 23 
+www.diodes.com 
+September 2025 
+© 2025 Copyright Diodes Incorporated. All Rights Reserved 
+ 
+ 
+ 
+IMPORTANT NOTICE 
+ 
+1. DIODES INCORPORATED (Diodes) AND ITS SUBSIDIARIES MAKE NO WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, WITH 
+REGARDS TO ANY INFORMATION CONTAINED IN THIS DOCUMENT, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES 
+OF MERCHANTABILITY, FITNESS FOR A PARTICU LAR PURPOSE OR NON -INFRINGEMENT OF THIRD PARTY INTELLECTUAL 
+PROPERTY RIGHTS (AND THEIR EQUIVALENTS UNDER THE LAWS OF ANY JURISDICTION).   
+ 
+2. The Information contained herein is for informational purpose only and is provided only to illustrate the operation of Diodes ’ products 
+described herein and application examples. Diodes does not assume any liability arising out of the application or use o f this document or any 
+product described herein. This document is intended for skilled and technically trained engineering customers and users who design with Diodes’ 
+products. Diodes’ products may be used to facilitate safety-related applications; however, in all instances customers and users are responsible for 
+(a) selecting the appropriate Diodes products for their applications, (b) evaluating the suitability of Diodes’ products for their intended applications, 
+(c) ensuring their applications, which incorporate Diodes’ products, comply the applicable legal and regulatory requirements as well as safety and 
+functional-safety related standards, and (d) ensuring they design with appropriate safeguards (including testing, validation, quality co ntrol 
+techniques, redundancy, malfunction prevention, and appropriate treatment for aging degradation) to minimize the risks associated with their 
+applications.    
+ 
+3. Diodes assumes no liability for any application -related information, support, assistance or feedback that may be provided by Diodes 
+from time to time. Any customer or user of this document or products described herein will assume all risks and liabilities  associated with such 
+use, and will hold Diodes and all companies whose products are represented herein or on Diodes’ websites, harmless against al l damages and 
+liabilities.   
+ 
+4. Products described herein may be covered by one or more United States, international or foreign patents and pending patent 
+applications. Product names and markings noted herein may also be covered by one or more United States, international or fore ign trademarks 
+and trademark applications. Diodes does not convey any license under any of its intellectual property rights or the rights of any third parties 
+(including third parties whose products and services may be described in this document or on Diodes’ website) under this document.   
+ 
+5. Diodes’ products are provided subject to Diodes’ Standard Terms and Conditions of Sale 
+(https://www.diodes.com/about/company/terms-and-conditions/terms-and-conditions-of-sales/) or other applicable terms. This document does not 
+alter or expand the applicable warranties provided by Diodes. Diodes does not warrant or accept any liability whatsoever in respect of any products 
+purchased through unauthorized sales channel.   
+ 
+6. Diodes’ products and technology may not be used for or incorporated into any products or systems whose manufacture, use or sale is 
+prohibited under any applicable laws and regulations. Should customers or users use Diodes’ products in contravention of any applicable laws or 
+regulations, or for any unintended or unauthorized application, customers and users will (a) be solely responsible for any da mages, losses or 
+penalties arising in connection therewith or as a result thereof, and (b) indemnify and hold D iodes and its representatives and agents harmless 
+against any and all claims, damages, expenses, and attorney fees arising out of, directly or indirectly, any claim relating t o any noncompliance 
+with the applicable laws and regulations, as well as any unintended or unauthorized application. 
+ 
+7. While efforts have been made to ensure the information contained in this document is accurate, complete and current, it may c ontain 
+technical inaccuracies, omissions and typographical errors. Diodes does not warrant that information contained in this document is error-free and 
+Diodes is under no obligation to update or otherwise correct this information. Notwithstanding the foregoing, Diodes reserves  the right to make 
+modifications, enhancements, improvements, corrections or other changes without further n otice to this document and any product described 
+herein. This document is written in English but may be translated into multiple languages for reference. Only the English version of this document 
+is the final and determinative format released by Diodes. 
+ 
+8. Any unauthorized copying, modification, distribution, transmission, display or other use of this document (or any portion her eof) is 
+prohibited. Diodes assumes no responsibility for any losses incurred by the customers or users or any third parties arisin g from any such 
+unauthorized use. 
+ 
+9. This Notice may be periodically updated with the most recent version available at https://www.diodes.com/about/company/terms-and-
+conditions/important-notice 
+ 
+ 
+The Diodes logo is a registered trademark of Diodes Incorporated in the United States and other countries. 
+All other trademarks are the property of their respective owners. 
+© 2025 Diodes Incorporated. All Rights Reserved. 
+ 
+www.diodes.com 
+ 

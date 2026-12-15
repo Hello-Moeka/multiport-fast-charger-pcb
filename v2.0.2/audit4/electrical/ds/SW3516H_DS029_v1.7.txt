@@ -1,0 +1,992 @@
+
+=====PAGE 1=====
+SW3516H 
+支持PD 的多快充协议双口充电解决方案 
+Copyright © 2022, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                     Aug, 2022 - DS029_v1.7 
+第 - 1 - 页 共 14 页 
+支持PD 的多快充协议双口充电解决方案 
+1. 概述 
+SW3516H 是一款高集成度的多快充协议双口充电芯片，支持A+C 口任意口快充输出，支
+持双口独立限流。其集成了5A 高效率同步降压变换器，支持PPS/PD /QC/AFC /FCP/SCP/PE 
+/SFCP 等多种快充协议，最大输出PD 100W（20V@5A），CC/CV 模式，以及双口管理逻辑。
+外围只需少量的器件，即可组成完整的高性能多快充协议双口充电解决方案。 
+2. 应用领域 
+• 车充 
+• 适配器 
+• 插排 
+3. 规格 
+• 同步降压变换器 
+➢ 输出电流高达5A 
+➢ 输入电压范围6~36V 
+➢ 支持CC/CV 模式 
+➢ 支持双口独立限流 
+➢ 支持线损补偿 
+➢ 支持温度控制 
+• 快充协议 
+➢ 支持PPS/PD3.0/PD2.0 
+➢ 支持QC4+/QC4/QC3.0/QC2.0 
+➢ 支持AFC 
+➢ 支持FCP 
+➢ 支持SCP 
+➢ 支持PE2.0/PE1.1 
+➢ 支持SFCP 
+• Type-C 接口 
+➢ 内置USB Type-C 接口逻辑 
+➢ 支持DFP/Source 角色 
+ 
+ 
+• BC1.2 模块 
+➢ 支持BC1.2 DCP 模式 
+➢ 支持苹果/三星大电流充电模式
+识别 
+• 快充指示灯 
+➢ 内置快充指示灯驱动 
+• 保护机制 
+➢ 软启动 
+➢ 输入过压保护 
+➢ 输入欠压保护 
+➢ 输出过流保护 
+➢ 输出短路保护 
+➢ 过温保护 
+• I2C 接口 
+• QFN-28(4x4mm) 封装 
+ 
+
+=====PAGE 2=====
+SW3516H 
+支持PD 的多快充协议双口充电解决方案 
+Copyright © 2022, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                     Aug, 2022 - DS029_v1.7 
+第 - 2 - 页 共 14 页 
+4. 功能框图 
+Buck 
+Module
+DMA
+DPA
+22uH
+5mΩ 
+220uF
+100uF
+10uF
+Control
+Loop
+BST
+VIN
+SW
+CSPC
+CSNC
+COMP
+NTC
+Module
+NTC
+VDD
+Internal
+Power
+VDRV
+VIN Port
+VIN
+GND
+VBUS
+GND
+DM
+DP
+VBUS
+DM
+DP
+GND
+EPAD
+1uF
+0.1uF
+LGATE
+1uF
+2.2nF
+20K
+CC1
+CC2
+CC1
+CC2
+100pF
+Power 
+Path
+10uF
+Type-A
+5mΩ 
+10uF
+10uF
+Type-C
+DMC
+DPC
+GATEC
+VBUSA
+VBUSC
+GATEA
+0.1uF
+0.1uF
+HGATE
+CSPA
+CSNA
+CSPC
+CSNC
+CSPA
+CSNA
+CSPC
+CSNC
+22uF
+CSNA
+CSPA
+Fast
+Charge
+Protocol
+CC1
+CC2
+DPA
+DMA
+CC1
+CC2
+DPA
+DMA
+DPC
+DMC
+DPC
+DMC
+FLED
+103AT
+GATEA
+GATEA
+GATEC
+GATEC
+VBUSA
+VBUSA
+VBUSC
+VBUSC
+DGND
+2K
+VDD
+VDD
+FLED
+PWR_LED
+2K
+2K
+330pF
+330pF
+VOUT
+Rcs
+Rcs
+I2C
+SCK
+SDA
+MCU
+ 
+ 
+
+=====PAGE 3=====
+SW3516H 
+支持PD 的多快充协议双口充电解决方案 
+Copyright © 2022, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                     Aug, 2022 - DS029_v1.7 
+第 - 3 - 页 共 14 页 
+5. 引脚定义及功能描述 
+5.1. 引脚定义 
+CC2
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+21
+20
+19
+18
+17
+16
+15
+28
+27
+26
+25
+24
+23
+22
+SW3516H
+EPAD
+CC1
+DPC
+DMC
+FLED
+CSPC
+CSNC
+CSNA
+CSPA
+VBUSC
+VBUSA
+VDD
+DGND
+VDRV
+SCK
+SDA
+VIN
+SW
+HGATE
+LGATE
+BST
+DMA
+DPA
+GND
+COMP
+NTC
+GATEA
+GATEC
+ 
+5.2. 引脚描述 
+Pin 
+Name 
+Function Description 
+1 
+CC2 
+Type-C 配置通道2。 
+2 
+CC1 
+Type-C 配置通道1。 
+3 
+DPC 
+Type-C 口DP 信号。 
+4 
+DMC 
+Type-C 口DM 信号。 
+5 
+FLED 
+快充指示。 
+6 
+CSPC 
+Type-C 口输出电流检测正端。 
+7 
+CSNC 
+Type-C 口输出电流检测负端。 
+8 
+CSNA 
+Type-A 口输出电流检测负端。 
+9 
+CSPA 
+Type-A 口输出电流检测正端。 
+10 
+VBUSC 
+Type-C 口负载接入检测引脚。 
+
+=====PAGE 4=====
+SW3516H 
+支持PD 的多快充协议双口充电解决方案 
+Copyright © 2022, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                     Aug, 2022 - DS029_v1.7 
+第 - 4 - 页 共 14 页 
+11 
+VBUSA 
+Type-A 口负载接入检测引脚。 
+12 
+VDD 
+内部工作电源。 
+13 
+DGND 
+数字地。 
+14 
+VDRV 
+驱动电源。 
+15 
+BST 
+上N 管驱动Bootstrap 引脚。 
+16 
+LGATE 
+下N 管驱动信号。 
+17 
+HGATE 
+上N 管驱动信号。 
+18 
+SW 
+开关节点电压检测引脚。 
+19 
+VIN 
+输入电源。 
+20 
+SDA 
+I2C 数据信号。 
+21 
+SCK 
+I2C 时钟信号。 
+22 
+GATEC 
+Type-C 口通路控制。 
+23 
+GATEA 
+Type-A 口通路控制。 
+24 
+NTC 
+板级温度检测引脚。 
+25 
+COMP 
+外部补偿引脚。 
+26 
+GND 
+接地。 
+27 
+DPA 
+Type-A 口DP 信号。 
+28 
+DMA 
+Type-A 口DM 信号。 
+ 
+EPAD 
+散热PAD，接地。 
+ 
+6. 极限参数 
+Parameters 
+Symbol 
+MIN 
+MAX 
+UNIT 
+输入电压 
+VIN 
+-0.3 
+50 
+V 
+输出电压 
+CSPA/CSNA/CSPC/ 
+CSNC/VBUSA/VBUSC 
+-0.3 
+30 
+V 
+SW 管脚电压 
+SW 
+-0.3 
+40 
+V 
+BST/HGATE 管脚电压 
+BST/HGATE-SW 
+-0.3 
+6 
+V 
+通路控制电压 
+GATEA/GATEC 
+-0.3 
+27 
+V 
+其它管脚电压 
+ 
+-0.3 
+6 
+V 
+结温 
+ 
+-40 
++150 
+°C 
+存储温度 
+ 
+-60 
++150 
+°C 
+ESD（HBM） 
+ 
+-4 
++4 
+KV 
+ 
+   【备注】超过此范围的电压电流及温度等条件可能导致器件永久损坏。 
+ 
+7. 推荐参数 
+Parameters 
+Symbol 
+MIN 
+Typical 
+MAX 
+UNIT 
+输入电压 
+VIN 
+5 
+ 
+36 
+V 
+ 
+
+=====PAGE 5=====
+SW3516H 
+支持PD 的多快充协议双口充电解决方案 
+Copyright © 2022, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                     Aug, 2022 - DS029_v1.7 
+第 - 5 - 页 共 14 页 
+8. 电气特性 
+ （VIN = 12V, TA = 25°C, 除特别说明。） 
+Parameters 
+Symbol 
+Test Conditions 
+MIN 
+TYP 
+MAX 
+UNIT 
+供电电源 
+VIN 输入电源 
+VIN 
+ 
+5 
+ 
+36 
+V 
+VIN 输入欠压门限 
+VIN_UVLO 
+VIN 输入电压下降 
+4.9 
+5 
+5.1 
+V 
+VIN 输入欠压门限迟滞 
+VIN_UVLO_HYS 
+VIN 输入电压上升 
+0.85 
+1 
+1.15 
+V 
+VIN 输入过压门限 
+VIN_OVP 
+VIN 输入电压上升 
+36 
+37.5 
+39 
+V 
+VIN 输入过压门限迟滞 
+VIN_OVP_HYS 
+VIN 输入电压下降 
+1.2 
+1.5 
+1.8 
+V 
+VDD 输出电压 
+VDD 
+VIN=12V 
+4.9 
+5 
+5.1 
+V 
+VDD 输出电流 
+IDD 
+VIN=12V 
+ 
+50 
+ 
+mA 
+VDRV 输出电压 
+VDRV 
+VIN=12V 
+4.9 
+5 
+5.1 
+V 
+空载电流 
+IQ 
+VIN=12V, IOUT=0mA 
+ 
+2 
+4 
+mA 
+降压变换器 
+开关频率 
+FCHG 
+ 
+110 
+125 
+140 
+KHz 
+输出电压 
+VOUT 
+VOUT=5V, IOUT=0V 
+5.0 
+5.1 
+5.2 
+V 
+VOUT=9V, IOUT=0V 
+8.9 
+9.1 
+9.3 
+V 
+VOUT=12V, IOUT=0V 
+11.7 
+12.1 
+12.3 
+V 
+VOUT=15V, IOUT=0V 
+14.6 
+15.1 
+15.4 
+V 
+VOUT=20V, IOUT=0V 
+19.5 
+20.1 
+20.5 
+V 
+CC 限流电流 
+ICC 
+VOUT=5V, IOUT =3A PDO 
+3.05 
+3.3 
+3.7 
+A 
+VOUT=20V, IOUT =5A PDO 
+5.05 
+5.4 
+5.8 
+A 
+损补偿 
+VOUT_WDC 
+RCS=5mΩ 
+50 
+65 
+80 
+mV/A 
+恒温温度值 
+TREGU_CHG 
+ 
+105 
+120 
+135 
+℃ 
+轻载检测 
+轻载电流检测门限值 
+ILIGHT_LOAD 
+RCS=5mΩ 
+10 
+15 
+25 
+mA 
+轻载检测关机时间 
+tLIGHT_LOAD 
+ 
+1.5 
+2 
+3 
+S 
+Type-C 接口 
+CC 管脚输出电流 
+ICC_SOURCE 
+Power Level=3.0A 
+310 
+330 
+350 
+uA 
+BC1.2 
+
+=====PAGE 6=====
+SW3516H 
+支持PD 的多快充协议双口充电解决方案 
+Copyright © 2022, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                     Aug, 2022 - DS029_v1.7 
+第 - 6 - 页 共 14 页 
+ 
+9. 功能描述 
+9.1. 降压变换器 
+SW3516H 集成了高效率的开关降压变换器。采用外置双N 功率管，负载能力可达5A，
+效率>95%（VIN=12V，VOUT=5V，IOUT=5A）。 
+降压变换器开关频率125KHz。采用PFM/PWM 自动切换模式，轻载时工作在PFM 模
+式，中载及重载时工作在PWM 模式。 
+降压变换器支持CC/CV 模式。当负载电流小于CC 限流时，降压电路输出设定电压。当
+负载达到CC 限流值时，将限定输出电流在CC 限流值，输出电压将下降。单口输出时，CC
+限流3.3A；双口同时输出时，每个口单独限流2.7A。 
+ 
+降压变换器支持线损补偿。输出补偿电压根据负载电流线性增加，增加电压为65mV/A。 
+降压变换器支持温度控制，当芯片温度超过120℃时，输出电压开始下降；如果继续过温
+超过150℃，则芯片进入过温关机模式。进入过温关机模式后，温度降低到过温门限迟滞以下，
+芯片自动开机，降压变换器启动回到默认状态。 
+降压变换器包含了输入过压/输入欠压/输出过流/输出短路等保护。 
+ 
+9.2. 通路控制 
+SW3516H 支持Type-A+Type-C 双口输出，任意口支持快充输出。 
+Type-A 口支持QC3.0/QC2.0/AFC/FCP/SCP/PE2.0/PE1.1/SFCP 快充输出。 
+Type-C 口支持PPS/PD3.0/PD2.0/QC4+/QC4/QC3.0/QC2.0/AFC/FCP/SCP/PE2.0/PE1.1/SFCP
+快充输出。 
+DP/DM 电压 
+DP 
+Apple 2.4A Mode 
+2.55 
+2.7 
+2.85 
+V 
+DM 
+Apple 2.4A Mode 
+2.55 
+2.7 
+2.85 
+V 
+PE 
+电流门限 
+IREF 
+ 
+150 
+250 
+350 
+mA 
+退出时间 
+tPLUG_OUT 
+ 
+160 
+200 
+240 
+mS 
+I2C 
+速率 
+fCLK 
+ 
+ 
+100 
+400 
+Kbit/S 
+热关机保护 
+过热关机门限 
+TSHDT 
+温度上升 
+135 
+150 
+165 
+℃ 
+过热关机迟滞 
+TSHDT_HYS 
+温度下降 
+35 
+50 
+65 
+℃ 
+
+=====PAGE 7=====
+SW3516H 
+支持PD 的多快充协议双口充电解决方案 
+Copyright © 2022, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                     Aug, 2022 - DS029_v1.7 
+第 - 7 - 页 共 14 页 
+默认状态下，Type-A 口输出5V，Type-C 无输出。单口输出时，支持快充输出。双口输出
+时，支持5V 输出，同时各口单独限流。 
+负载接入将打开已关闭的Type-A 口对外放电。在单口输出时，空载检测后Type-A 口恢复
+到默认的5V 输出；多口时，空载检测将关闭Type-A 口。空载检测电流门限约15mA。UFP 设
+备接入打开Type-C 口对外放电，UFP 设备移出关闭Type-C 口，同时Type-C 口空载时也会关
+闭Type-C 口通路。 
+ 
+9.3. Type-C 接口 
+SW3516H 集成了Type-C 接口控制器，支持DFP/Source 角色，当UFP 设备接入时自动对
+其放电，UFP 设备移出时自动关闭通路。 
+ 
+当UFP 设备连接时，SW3516H 将会在CC 引脚上广播3A 电流能力。 
+ 
+9.4. PD 快充 
+ 
+SW3516H集成了PPS/PD3.0/PD2.0快充协议，PPS输出最大支持3.3~21V@3A，PD3.0/PD2.0
+输出支持5V/9V/12V/15V@3A、20V@5A，最大支持100W 输出。 
+ 
+9.5. QC 快充 
+SW3516H 集成了QC 快充协议，支持QC4+/QC4/QC3.0/QC2.0，支持Class A/Class B。
+QC2.0 输出支持5V/9V/12V/20V。QC3.0 输出支持3.6V~20V，200mV/Step。 
+QC2.0/QC3.0 根据DP/DM 电压请求相应的输出电压，如下表： 
+接入设备 
+SW3516H 
+DP 
+DM 
+VOUT 
+Note 
+3.3V 
+3.3V 
+20V 
+ 
+0.6V 
+0.6V 
+12V 
+ 
+3.3V 
+0.6V 
+9V 
+ 
+0.6V 
+3.3V 
+连续模式 
+0.2V/Step 
+
+=====PAGE 8=====
+SW3516H 
+支持PD 的多快充协议双口充电解决方案 
+Copyright © 2022, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                     Aug, 2022 - DS029_v1.7 
+第 - 8 - 页 共 14 页 
+0.6V 
+GND 
+5V 
+ 
+ 
+9.6. AFC 快充 
+SW3516H 集成了AFC 快充协议，输出支持5V/9V/12V 
+ 
+9.7. FCP 快充 
+SW3516H 集成了FCP 快充协议，输出支持5V/9V/12V 
+ 
+9.8. SCP 快充 
+SW3516H 集成了SCP 快充协议，输出支持5V@4.5A、4.5V@5A。 
+ 
+9.9. PE 快充 
+SW3516H 集成了PE2.0 及PE1.1 快充协议，PE2.0 输出支持5V~20V，500mV/Step。PE1.1
+输出支持5V/7V/9V/12V 
+ 
+9.10. SFCP 快充 
+SW3516H 集成了SFCP 快充协议，输出支持5V/9V/12V 
+ 
+9.11. BC1.2 功能 
+SW3516H 包含了USB 智能自适应功能模块，其不仅支持BC1.2 功能，以及中国手机充电
+器标准，还能很好的兼容苹果和三星的大电流输出识别： 
+Apple 2.4A mode: DP=2.7V, DM=2.7V;  
+Samsung 2A mode: DP=1.2V, DM=1.2V; 
+ 
+
+=====PAGE 9=====
+SW3516H 
+支持PD 的多快充协议双口充电解决方案 
+Copyright © 2022, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                     Aug, 2022 - DS029_v1.7 
+第 - 9 - 页 共 14 页 
+9.12. 快充指示灯 
+SW3516H 内部集成快充指示灯驱动FLED Pin，在快充输出时，FLED 拉低，打开快充指
+示灯。 
+ 
+9.13. ADC 
+SW3516H 内部集成了12 bit ADC，可采集输入电压/输出电压/Type-A 口输出电流/Type-C
+口输出电流/板级温度。板级温度通过采集103AT NTC 电阻的电压进行折算，通过串接2K 电
+阻，提高高温时的检测精度。具体来说： 
+ADC 通路 
+范围 
+Step 
+输入电压 
+0~40.96V 
+10mV 
+输出电压 
+0~24.576V 
+6mV 
+Type-A 口输出电流 
+0~10.24A 
+2.5mA 
+Type-C 口输出电流 
+0~10.24A 
+2.5mA 
+NTC 电压 
+0~2.048V 
+0.5mV 
+ 
+9.14. I2C 接口 
+SW3516H 支持I2C 接口，支持100K/400K 通信速率。Master 可通过I2C 接口读取芯片的
+状态信息。 
+读操作： 
+Slave address ：0x3C 
+Register address： 0xB0 
+
+=====PAGE 10=====
+SW3516H 
+支持PD 的多快充协议双口充电解决方案 
+Copyright © 2022, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                     Aug, 2022 - DS029_v1.7 
+第 - 10 - 页 共 14 页 
+ 
+写操作： 
+Slave address ：0x3C 
+Register address： 0xB0 
+wr
+ack
+ack
+1st step
+2nd step
+3rd step
+SCL
+SDA
+D7
+D6
+D5
+D4
+D3
+D2
+D1
+D0
+ack
+S
+P
+SDA
+SCL
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+=====PAGE 11=====
+SW3516H 
+支持PD 的多快充协议双口充电解决方案 
+Copyright © 2022, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                     Aug, 2022 - DS029_v1.7 
+第 - 11 - 页 共 14 页 
+10. 典型应用电路图 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+=====PAGE 12=====
+SW3516H 
+支持PD 的多快充协议双口充电解决方案 
+Copyright © 2022, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                     Aug, 2022 - DS029_v1.7 
+第 - 12 - 页 共 14 页 
+11. 机械尺寸 
+11.1. 封装图 
+ 
+11.2. 封装尺寸 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Symbol 
+Dimension in Millimeters 
+MIN 
+NOM 
+MAX 
+A 
+0.70 
+0.75 
+0.80 
+A1 
+0 
+0.02 
+0.05 
+b 
+0.15 
+0.20 
+0.25 
+c 
+0.18 
+0.20 
+0.25 
+D 
+3.90 
+4.00 
+4.10 
+D2 
+2.30 
+2.40 
+2.50 
+e 
+0.40BSC 
+Nd 
+2.40BSC 
+E 
+3.90 
+4.00 
+4.10 
+E2 
+2.30 
+2.40 
+2.50 
+Ne 
+2.40BSC 
+L 
+0.35 
+0.40 
+0.45 
+h 
+0.30 
+0.35 
+0.40 
+
+=====PAGE 13=====
+SW3516H 
+支持PD 的多快充协议双口充电解决方案 
+Copyright © 2022, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                     Aug, 2022 - DS029_v1.7 
+第 - 13 - 页 共 14 页 
+12. 版本历史 
+V1.0  初始版本； 
+V1.1  修改输出电压范围； 
+V1.2  修改线补值； 
+V1.3  修改公司Logo； 
+V1.4  修改输入电压极限参数； 
+V1.5  修改输出耐压参数； 
+V1.6  更新文档模板； 
+V1.7  更新限流参数； 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+=====PAGE 14=====
+SW3516H 
+支持PD 的多快充协议双口充电解决方案 
+Copyright © 2022, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                     Aug, 2022 - DS029_v1.7 
+第 - 14 - 页 共 14 页 
+免责声明 
+珠海智融科技股份有限公司（以下简称“智融科技”）可能随时对所提供的产品、服务及
+本文件作出修改或更新，且不另行通知。客户应在下订单前获取最新的相关信息，并确认这些
+信息是否完整且是最新的。 
+本文件所含信息仅为您提供便利，智融科技不对这些信息作任何明示或暗示、书面或口头、
+法定或其他形式的声明或保证，包括不但限于产品的用途、特性、使用情况、适销性等方面。
+智融科技对这些信息及不合理使用这些信息而引起的后果不承担任何责任。 
+智融科技对应用帮助或客户产品设计不承担任何义务。客户应对其使用智融科技的产品和
+应用自行负责。客户应提供充分的设计与操作安全验证，且保证在将智融产品集成到任何应用
+程序中时不会侵犯第三方知识产权，如发生侵权行为智融科技对此概不承担任何责任。 
+在转售智融科技产品时，如果对该产品参数及其陈述相比存在差异或虚假成分，则会自动
+丧失智融科技相关产品的所有明示或暗示授权，且对此不正当的、欺诈性商业行为，智融科技
+保留采取一切合法方式维权。智融科技对任何此类虚假陈述均不承担任何责任或义务。 
+本文件仅在没有对内容进行任何篡改且带有相关授权、条件、限制和声明的情况下才允许
+进行复制，否则智融科技有权追究其法律责任。智融科技对此类篡改过的文件不承担任何责任
+或义务。复制如涉及第三方的信息应当服从额外的限制条件。 
+ 
+ 
+ 

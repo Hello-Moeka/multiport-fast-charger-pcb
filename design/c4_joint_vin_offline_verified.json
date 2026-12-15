@@ -1,0 +1,109 @@
+{
+  "status": "OFFLINE_NOT_APPLIED",
+  "topology": [
+    {
+      "net": "C4_VIN",
+      "verified_connected_pads": [
+        "F1101.2",
+        "U401.22",
+        "C405.1",
+        "C404.1",
+        "Q401.8"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C4_HG",
+      "verified_connected_pads": [
+        "U401.21",
+        "Q401.4"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C4_GATE",
+      "verified_connected_pads": [
+        "U401.23",
+        "Q403.4"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C4_BST",
+      "verified_connected_pads": [
+        "U401.19",
+        "C412.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C4_SW",
+      "verified_connected_pads": [
+        "U401.20",
+        "Q401.1",
+        "Q401.2",
+        "Q401.3",
+        "Q402.8",
+        "L401.1",
+        "C412.2"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C4_VBUS",
+      "verified_connected_pads": [
+        "Q403.1",
+        "J401.A4",
+        "R404.1"
+      ],
+      "floating_power_fills": []
+    }
+  ],
+  "all_SW_layer_regions_connected": true,
+  "new_copper_conflicts": [],
+  "body_gaps": [
+    {
+      "des": "C405",
+      "nearest_gaps_mm": [
+        [
+          "C412",
+          0.8200000000000074
+        ],
+        [
+          "C414",
+          1.4479822123606114
+        ],
+        [
+          "R401",
+          1.76658046
+        ],
+        [
+          "C410",
+          2.1499990800000006
+        ]
+      ]
+    },
+    {
+      "des": "C412",
+      "nearest_gaps_mm": [
+        [
+          "C405",
+          0.8200000000000074
+        ],
+        [
+          "C410",
+          1.0706390799999923
+        ],
+        [
+          "C411",
+          2.497341598039339
+        ],
+        [
+          "C415",
+          3.8007202085425225
+        ]
+      ]
+    }
+  ],
+  "native_drc_pending": true
+}

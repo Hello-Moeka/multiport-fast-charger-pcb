@@ -1,0 +1,2643 @@
+{
+  "meta": {
+    "project": "高压功率板_850W_v1 (psu_v1)",
+    "version": "2.1-SchemeA-150x100-4Layer-3xC81482-HGrooveDualSided-TopologyVerified",
+    "author": "power-architect & spec-drc-4l (#109 H-Profile Dual-Sided Groove Mounting + Topological Partition Sanity)",
+    "board_size_mm": [
+      150.0,
+      100.0,
+      1.6
+    ],
+    "layers": 4,
+    "stackup": {
+      "L1_Top": "layerId=1 (1oz / 35um): 47 Through-Hole (THT) Power/Magnetics/Heatsinks + Short Low-C Switching Polygons (PFC_SW, LLC_HB_SW, SR_DRAIN_A/B) + 27A Top Solder-Mask-Open Strips",
+      "L15_Inner1": "layerId=15 (0.5oz / 17.5um): Primary Full PGND Shield Plane (>=2.2mm antipad cutouts around HV/PE THT pads) + Secondary Full-Width SGND Return Plane (>=8.0mm 4-layer reinforced isolation gap)",
+      "L16_Inner2": "layerId=16 (0.5oz / 17.5um): Primary V_PFC_400V / HV_RECT_POS / VCC_PRI_15V Power Buses + Secondary Full-Width VOUT_31V5 / AUX_SEC_12V Power Planes (>=8.0mm 4-layer reinforced isolation gap)",
+      "L2_Bottom": "layerId=2 (1oz / 35um): 186 Hand-Solder-Friendly SMDs (0 QFN/DFN/BGA/0402/0603) + Power Polygons + 27A Bottom Solder-Mask-Open Copper Busbar Strips + FreeRouting Signal Traces"
+    },
+    "copper_weight": "Outer L1/L2 = 1oz (35um), Inner L15/L16 = 0.5oz (17.5um) + 4.0x1.0mm Hand-Soldered Pure Copper Busbar on 27A Secondary Paths (Direct Connect connectMode=1, 0 bridge-track bloat)",
+    "thermal_arbitration_note": "Scheme A Unified 3x C81482 (60.55x11.04x20.0mm, P=56.60mm, SINK-TH_L60.5-W11.0-P56.60-D1.4, H-profile central web y=+-0.90mm, -Y groove 43.10mm, +Y groove 35.50mm): HS1 (-Y:BD101 / +Y:Q201, 83.39C), HS2 (-Y:Q301+Q302 / +Y:D201, 69.85C), HS3 (-Y:Q401+Q402 / +Y:Q403+Q404, 58.43C).",
+    "assembly_discipline": {
+      "TOP": "100% Through-Hole (47 THT): 3x C81482 H-Groove Dual-Sided Heatsinks, 9 Groove-Mounted Power Semiconductors, Topological EMI/PFC/LLC/SR Clusters (>=0.85mm non-paired 3D clearance, >=1.50mm board edge inset, 0 ghost 3D STEP models)",
+      "BOTTOM": "100% Surface-Mount (186 SMD): Controllers (UCC28180, L6599ADTR, TEA2096T 200V SR, VIPER22ASTR-E SOIC-8), Wide-Body EL1018 Optocouplers, Shunts & >=0805 Passives (>=0.50mm hard / >=0.80mm target pad gap to THT pads)"
+    }
+  },
+  "mounting_holes_m3": [
+    {
+      "id": "M3_BL",
+      "x_mm": 4.5,
+      "y_mm": 4.5,
+      "drill_mm": 3.2,
+      "keepout_radius_mm": 4.2
+    },
+    {
+      "id": "M3_BR",
+      "x_mm": 145.5,
+      "y_mm": 4.5,
+      "drill_mm": 3.2,
+      "keepout_radius_mm": 4.2
+    },
+    {
+      "id": "M3_TL",
+      "x_mm": 4.5,
+      "y_mm": 95.5,
+      "drill_mm": 3.2,
+      "keepout_radius_mm": 4.2
+    },
+    {
+      "id": "M3_TR",
+      "x_mm": 145.5,
+      "y_mm": 95.5,
+      "drill_mm": 3.2,
+      "keepout_radius_mm": 4.2
+    }
+  ],
+  "insulation_and_zones": {
+    "standard": "IEC 62368-1 Class I Reinforced Insulation across ALL 4 Copper Layers L1/L15/L16/L2 (220VAC Single-Range -> 31.5VDC SELV)",
+    "min_clearance_mm": 6.4,
+    "target_clearance_mm": 8.0,
+    "min_creepage_mm": 8.0,
+    "target_creepage_mm": 8.0,
+    "achieved_copper_keepout_width_mm": 9.0,
+    "isolation_band_x_range_mm": [
+      102.5,
+      111.5
+    ],
+    "primary_copper_polygon_mm": [
+      [
+        0.4,
+        9.0
+      ],
+      [
+        9.0,
+        9.0
+      ],
+      [
+        9.0,
+        0.4
+      ],
+      [
+        102.5,
+        0.4
+      ],
+      [
+        102.5,
+        99.6
+      ],
+      [
+        9.0,
+        99.6
+      ],
+      [
+        9.0,
+        91.0
+      ],
+      [
+        0.4,
+        91.0
+      ]
+    ],
+    "secondary_copper_polygon_mm": [
+      [
+        111.5,
+        0.4
+      ],
+      [
+        141.0,
+        0.4
+      ],
+      [
+        141.0,
+        9.0
+      ],
+      [
+        149.6,
+        9.0
+      ],
+      [
+        149.6,
+        91.0
+      ],
+      [
+        141.0,
+        91.0
+      ],
+      [
+        141.0,
+        99.6
+      ],
+      [
+        111.5,
+        99.6
+      ]
+    ],
+    "milled_isolation_slots": [
+      {
+        "id": "SLOT_N_CY301",
+        "x_center_mm": 107.0,
+        "y_range_mm": [
+          85.5,
+          92.5
+        ],
+        "width_mm": 2.0,
+        "note": "CY301 Y1 跨界电容加强绝缘铣槽"
+      },
+      {
+        "id": "SLOT_M_T301",
+        "x_center_mm": 107.0,
+        "y_range_mm": [
+          45.0,
+          78.0
+        ],
+        "width_mm": 2.0,
+        "note": "T301 PQ3535 主变加强绝缘铣槽"
+      },
+      {
+        "id": "SLOT_M_OPTO",
+        "x_center_mm": 107.0,
+        "y_range_mm": [
+          28.0,
+          41.0
+        ],
+        "width_mm": 2.0,
+        "note": "U502/U504/U603 宽体光耦加强绝缘铣槽"
+      },
+      {
+        "id": "SLOT_S_T601",
+        "x_center_mm": 107.0,
+        "y_range_mm": [
+          7.5,
+          25.5
+        ],
+        "width_mm": 2.0,
+        "note": "T601 EE19 辅助变加强绝缘铣槽"
+      },
+      {
+        "id": "SLOT_AC_LN",
+        "x_center_mm": 5.5,
+        "y_range_mm": [
+          53.2,
+          55.2
+        ],
+        "width_mm": 1.2,
+        "note": "J101 L-N 直焊焊盘防爬电隔离短槽"
+      },
+      {
+        "id": "SLOT_AC_LPE",
+        "x_center_mm": 5.5,
+        "y_range_mm": [
+          44.8,
+          46.8
+        ],
+        "width_mm": 1.2,
+        "note": "J101 PE-L 直焊焊盘防爬电隔离短槽"
+      }
+    ]
+  },
+  "high_current_27a_busbars": [
+    {
+      "id": "BUSBAR_VOUT_POS",
+      "net": "VOUT_31V5",
+      "solder_mask_opening_layer": [
+        "TOP",
+        "BOTTOM"
+      ],
+      "corridor_bbox_mm": [
+        116.0,
+        26.0,
+        146.0,
+        74.0
+      ],
+      "copper_bar_spec": "4.0mm x 1.0mm Tinned Pure Copper Strip hand-soldered on Bottom (+ L1/L16/L2 3-layer parallel planes) connecting T301.9/10 -> C401..405(+) -> J401.1/2",
+      "open_area_target_mm2": 140.0
+    },
+    {
+      "id": "BUSBAR_VOUT_NEG",
+      "net": "SGND_TO_VOUT_RET_NEG",
+      "solder_mask_opening_layer": [
+        "TOP",
+        "BOTTOM"
+      ],
+      "corridor_bbox_mm": [
+        116.0,
+        12.0,
+        146.0,
+        48.0
+      ],
+      "copper_bar_spec": "4.0mm x 1.0mm Tinned Pure Copper Strip bridging Q401..404 Source Bank (+ L1/L15/L2 3-layer parallel planes) -> R410||R411 -> J401.3/4(-)",
+      "open_area_target_mm2": 120.0
+    }
+  ],
+  "components": {
+    "T301": {
+      "lcsc": "CUSTOM_MAG",
+      "part": "PQ3535-19:3:3",
+      "sheet": "P2_LLC_Power",
+      "domain": "BRIDGE",
+      "layer": "TOP",
+      "x_mm": 107.0,
+      "y_mm": 61.8,
+      "rot_deg": 180.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 32.58,
+      "courtyard_h_mm": 35.0,
+      "heatsink_group": null,
+      "note": "850W LLC 主变压器"
+    },
+    "CY301": {
+      "lcsc": "C2974840",
+      "part": "CY1222ME5IEE48O2A2",
+      "sheet": "P2_LLC_Power",
+      "domain": "BRIDGE",
+      "layer": "TOP",
+      "x_mm": 107.0,
+      "y_mm": 89.0,
+      "rot_deg": 90.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 5.0,
+      "courtyard_h_mm": 8.08,
+      "heatsink_group": null,
+      "note": "跨初次级 Y1 安规电容"
+    },
+    "T601": {
+      "lcsc": "C9900304480_REF",
+      "part": "EE19-112:15:18-TIW",
+      "sheet": "P4_Aux_Fan_Ctrl",
+      "domain": "BRIDGE",
+      "layer": "TOP",
+      "x_mm": 106.8,
+      "y_mm": 19.5,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 20.0,
+      "courtyard_h_mm": 17.0,
+      "heatsink_group": null,
+      "note": "10W 独立反激辅助变压器"
+    },
+    "J401": {
+      "lcsc": "DNP",
+      "part": "DNP_WIRE_PAD_4P_COMPACT",
+      "sheet": "P3_SR_Output_OVP",
+      "domain": "SEC",
+      "layer": "TOP",
+      "x_mm": 125.5,
+      "y_mm": 4.8,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 25.58,
+      "courtyard_h_mm": 5.8,
+      "heatsink_group": null,
+      "note": "DC 31.5V/27A 直焊导线大孔焊盘 (DNP 不装端子, 4孔双正双负 P=9.5mm 钻孔Ø3.0mm/焊环Ø6.0mm 直连27A紫铜条补强带, 丝印 DC OUT 31.5V/27A WIRE SOLDER +/+/-/-)"
+    },
+    "HS3": {
+      "lcsc": "C81482",
+      "part": "XSD-60x11x20-C81482",
+      "sheet": "P3_SR_Output_OVP",
+      "domain": "SEC",
+      "layer": "TOP",
+      "x_mm": 135.5,
+      "y_mm": 65.5,
+      "rot_deg": 270.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 11.04,
+      "courtyard_h_mm": 60.55,
+      "heatsink_group": "HS3",
+      "note": "方案A统一 H 型双面中腹凹槽 C81482 (SINK-TH_L60.5-W11.0-P56.60-D1.4)，中腹 y=±0.90mm 双面错孔贴装，距两端翼齿>=0.80mm"
+    },
+    "Q401": {
+      "lcsc": "C341726",
+      "part": "NCEP15T14",
+      "sheet": "P3_SR_Output_OVP",
+      "domain": "SEC",
+      "layer": "TOP",
+      "x_mm": 131.45,
+      "y_mm": 78.0,
+      "rot_deg": 270.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 4.8,
+      "courtyard_h_mm": 10.4,
+      "heatsink_group": "HS3",
+      "note": "150V SR MOS NCEP15T14 (rot=270° 单排一字贴装于 HS3 C81482 平坦背面，彻底消除双面夹散热齿碰撞)"
+    },
+    "Q402": {
+      "lcsc": "C341726",
+      "part": "NCEP15T14",
+      "sheet": "P3_SR_Output_OVP",
+      "domain": "SEC",
+      "layer": "TOP",
+      "x_mm": 131.45,
+      "y_mm": 61.0,
+      "rot_deg": 270.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 4.8,
+      "courtyard_h_mm": 10.4,
+      "heatsink_group": "HS3",
+      "note": "150V SR MOS NCEP15T14 (rot=270° 单排一字贴装于 HS3 C81482 平坦背面，彻底消除双面夹散热齿碰撞)"
+    },
+    "Q403": {
+      "lcsc": "C341726",
+      "part": "NCEP15T14",
+      "sheet": "P3_SR_Output_OVP",
+      "domain": "SEC",
+      "layer": "TOP",
+      "x_mm": 139.55,
+      "y_mm": 70.0,
+      "rot_deg": 90.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 4.8,
+      "courtyard_h_mm": 10.4,
+      "heatsink_group": "HS3",
+      "note": "150V SR MOS NCEP15T14 (rot=270° 单排一字贴装于 HS3 C81482 平坦背面，彻底消除双面夹散热齿碰撞)"
+    },
+    "Q404": {
+      "lcsc": "C341726",
+      "part": "NCEP15T14",
+      "sheet": "P3_SR_Output_OVP",
+      "domain": "SEC",
+      "layer": "TOP",
+      "x_mm": 139.55,
+      "y_mm": 54.3,
+      "rot_deg": 90.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 4.8,
+      "courtyard_h_mm": 10.4,
+      "heatsink_group": "HS3",
+      "note": "150V SR MOS NCEP15T14 (rot=270° 单排一字贴装于 HS3 C81482 平坦背面，彻底消除双面夹散热齿碰撞)"
+    },
+    "C405": {
+      "lcsc": "C53330120",
+      "part": "NXA_50V1000UF_12.5x25",
+      "sheet": "P3_SR_Output_OVP",
+      "domain": "SEC",
+      "layer": "TOP",
+      "x_mm": 141.2,
+      "y_mm": 15.6,
+      "rot_deg": 0.0,
+      "courtyard_shape": "CIRC",
+      "courtyard_w_mm": 12.58,
+      "courtyard_h_mm": 12.58,
+      "heatsink_group": null,
+      "note": "1000µF/50V 输出滤波电解"
+    },
+    "C401": {
+      "lcsc": "C46550451",
+      "part": "PA50V220M10x12",
+      "sheet": "P3_SR_Output_OVP",
+      "domain": "SEC",
+      "layer": "TOP",
+      "x_mm": 122.8,
+      "y_mm": 38.0,
+      "rot_deg": 0.0,
+      "courtyard_shape": "CIRC",
+      "courtyard_w_mm": 10.16,
+      "courtyard_h_mm": 10.16,
+      "heatsink_group": null,
+      "note": "50V 固态电容 #1"
+    },
+    "C402": {
+      "lcsc": "C46550451",
+      "part": "PA50V220M10x12",
+      "sheet": "P3_SR_Output_OVP",
+      "domain": "SEC",
+      "layer": "TOP",
+      "x_mm": 122.8,
+      "y_mm": 26.2,
+      "rot_deg": 0.0,
+      "courtyard_shape": "CIRC",
+      "courtyard_w_mm": 10.16,
+      "courtyard_h_mm": 10.16,
+      "heatsink_group": null,
+      "note": "50V 固态电容 #2"
+    },
+    "C403": {
+      "lcsc": "C46550451",
+      "part": "PA50V220M10x12",
+      "sheet": "P3_SR_Output_OVP",
+      "domain": "SEC",
+      "layer": "TOP",
+      "x_mm": 122.8,
+      "y_mm": 14.4,
+      "rot_deg": 0.0,
+      "courtyard_shape": "CIRC",
+      "courtyard_w_mm": 10.16,
+      "courtyard_h_mm": 10.16,
+      "heatsink_group": null,
+      "note": "50V 固态电容 #3"
+    },
+    "C404": {
+      "lcsc": "C46550451",
+      "part": "PA50V220M10x12",
+      "sheet": "P3_SR_Output_OVP",
+      "domain": "SEC",
+      "layer": "TOP",
+      "x_mm": 133.9,
+      "y_mm": 28.0,
+      "rot_deg": 0.0,
+      "courtyard_shape": "CIRC",
+      "courtyard_w_mm": 10.16,
+      "courtyard_h_mm": 10.16,
+      "heatsink_group": null,
+      "note": "50V 固态电容 #4"
+    },
+    "C602": {
+      "lcsc": "BASIC_THT_25V",
+      "part": "470uF-25V-D8x12",
+      "sheet": "P4_Aux_Fan_Ctrl",
+      "domain": "SEC",
+      "layer": "TOP",
+      "x_mm": 144.4,
+      "y_mm": 29.8,
+      "rot_deg": 0.0,
+      "courtyard_shape": "CIRC",
+      "courtyard_w_mm": 8.08,
+      "courtyard_h_mm": 8.08,
+      "heatsink_group": null,
+      "note": "次级 12V 辅助滤波电容"
+    },
+    "RV501": {
+      "lcsc": "C48084",
+      "part": "3296W-1-104LF",
+      "sheet": "P3_SR_Output_OVP",
+      "domain": "SEC",
+      "layer": "TOP",
+      "x_mm": 117.5,
+      "y_mm": 86.5,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 9.8,
+      "courtyard_h_mm": 9.8,
+      "heatsink_group": null,
+      "note": "30-33V 失效安全多圈电位器"
+    },
+    "J702": {
+      "lcsc": "C124378",
+      "part": "B-2100S04P-A110_HDR_1x4",
+      "sheet": "P4_Aux_Fan_Ctrl",
+      "domain": "SEC",
+      "layer": "TOP",
+      "x_mm": 116.8,
+      "y_mm": 95.8,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 10.24,
+      "courtyard_h_mm": 2.62,
+      "heatsink_group": null,
+      "note": "面板双色状态灯排针"
+    },
+    "J701": {
+      "lcsc": "C124375",
+      "part": "B-2100S02P-A110_HDR_1x2",
+      "sheet": "P4_Aux_Fan_Ctrl",
+      "domain": "SEC",
+      "layer": "TOP",
+      "x_mm": 125.8,
+      "y_mm": 95.8,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 5.16,
+      "courtyard_h_mm": 2.62,
+      "heatsink_group": null,
+      "note": "12V 温控风扇针座"
+    },
+    "RT501": {
+      "lcsc": "C479760",
+      "part": "MF5210KF3950-B1",
+      "sheet": "P3_SR_Output_OVP",
+      "domain": "SEC",
+      "layer": "TOP",
+      "x_mm": 126.5,
+      "y_mm": 89.5,
+      "rot_deg": 0.0,
+      "courtyard_shape": "CIRC",
+      "courtyard_w_mm": 2.6,
+      "courtyard_h_mm": 2.6,
+      "heatsink_group": "HS3",
+      "note": "次级散热片 OTP NTC"
+    },
+    "RT701": {
+      "lcsc": "C479760",
+      "part": "MF5210KF3950-B1",
+      "sheet": "P4_Aux_Fan_Ctrl",
+      "domain": "SEC",
+      "layer": "TOP",
+      "x_mm": 144.8,
+      "y_mm": 42.0,
+      "rot_deg": 0.0,
+      "courtyard_shape": "CIRC",
+      "courtyard_w_mm": 2.6,
+      "courtyard_h_mm": 2.6,
+      "heatsink_group": null,
+      "note": "温控风扇高边 NTC"
+    },
+    "BD101": {
+      "lcsc": "C2984755",
+      "part": "GBJ2510",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 42.0,
+      "y_mm": 81.95,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 30.4,
+      "courtyard_h_mm": 4.9,
+      "heatsink_group": "HS1",
+      "note": "25A 整流桥 GBJ2510 (+Y 散热背面贴齐北板边 Y=99.78mm 直锁铝合金外壳内壁导热，或随 #45 仲裁锁 HS1)"
+    },
+    "Q201": {
+      "lcsc": "C502878",
+      "part": "NCE65TF099T",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 54.0,
+      "y_mm": 90.25,
+      "rot_deg": 180.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 16.0,
+      "courtyard_h_mm": 5.9,
+      "heatsink_group": "HS1",
+      "note": "NCE65TF099T (按 #45 锁固于 HS1，垫导热硅胶片 + M3 绝缘粒)"
+    },
+    "D201": {
+      "lcsc": "C464168",
+      "part": "FFSP1065A",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 58.5,
+      "y_mm": 10.45,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 10.4,
+      "courtyard_h_mm": 4.8,
+      "heatsink_group": "HS2",
+      "note": "FFSP1065A (按 #45 锁固于 HS1，垫导热硅胶片 + M3 绝缘粒)"
+    },
+    "HS1": {
+      "lcsc": "C81482",
+      "part": "XSD-60x11x20-C81482",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 46.5,
+      "y_mm": 86.0,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 60.55,
+      "courtyard_h_mm": 11.04,
+      "heatsink_group": "HS1",
+      "note": "方案A统一 H 型双面中腹凹槽 C81482 (SINK-TH_L60.5-W11.0-P56.60-D1.4)，中腹 y=±0.90mm 双面错孔贴装，距两端翼齿>=0.80mm"
+    },
+    "RT301": {
+      "lcsc": "C479760",
+      "part": "MF5210KF3950-B1",
+      "sheet": "P2_LLC_Power",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 91.5,
+      "y_mm": 16.5,
+      "rot_deg": 0.0,
+      "courtyard_shape": "CIRC",
+      "courtyard_w_mm": 2.6,
+      "courtyard_h_mm": 2.6,
+      "heatsink_group": "HS2",
+      "note": "初级散热片 OTP NTC"
+    },
+    "CX101": {
+      "lcsc": "C2981467",
+      "part": "MPX474K31C6KN206G0",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 10.5,
+      "y_mm": 29.5,
+      "rot_deg": 90.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 6.1,
+      "courtyard_h_mm": 13.1,
+      "heatsink_group": null,
+      "note": "第一级 X2 安规电容"
+    },
+    "C201": {
+      "lcsc": "C150385",
+      "part": "TLA_220uF_450V_D25.4x40",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 57.0,
+      "y_mm": 38.0,
+      "rot_deg": 0.0,
+      "courtyard_shape": "CIRC",
+      "courtyard_w_mm": 25.4,
+      "courtyard_h_mm": 25.4,
+      "heatsink_group": null,
+      "note": "PFC 450V 电解 #1"
+    },
+    "U601": {
+      "lcsc": "C9216",
+      "part": "VIPER22ASTR-E (SOIC-8)",
+      "sheet": "P4_Aux_Fan_Ctrl",
+      "domain": "PRI",
+      "layer": "BOTTOM",
+      "x_mm": 32.25,
+      "y_mm": 17.0,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 5.18,
+      "courtyard_h_mm": 7.54,
+      "heatsink_group": null,
+      "note": "10W 独立反激控制器 (Bottom SOIC-8)"
+    },
+    "C202": {
+      "lcsc": "C150385",
+      "part": "TLA_220uF_450V_D25.4x40",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 57.0,
+      "y_mm": 64.5,
+      "rot_deg": 0.0,
+      "courtyard_shape": "CIRC",
+      "courtyard_w_mm": 25.4,
+      "courtyard_h_mm": 25.4,
+      "heatsink_group": null,
+      "note": "PFC 450V 电解 #2"
+    },
+    "J101": {
+      "lcsc": "DNP",
+      "part": "DNP_WIRE_PAD_3P_8.4mm",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 4.05,
+      "y_mm": 52.0,
+      "rot_deg": 90.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 5.0,
+      "courtyard_h_mm": 21.8,
+      "heatsink_group": null,
+      "note": "AC 220V 直焊导线大孔焊盘 (DNP 不装端子, 3孔 P=9.5mm 钻孔Ø2.2mm/焊环Ø5.0mm 净距4.5mm, 丝印 AC IN WIRE SOLDER PE/L/N)"
+    },
+    "C301": {
+      "lcsc": "C390163",
+      "part": "KP333J1000VP15",
+      "sheet": "P2_LLC_Power",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 74.6,
+      "y_mm": 34.0,
+      "rot_deg": 90.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 7.77,
+      "courtyard_h_mm": 18.27,
+      "heatsink_group": null,
+      "note": "LLC 谐振电容 #1"
+    },
+    "C302": {
+      "lcsc": "C390163",
+      "part": "KP333J1000VP15",
+      "sheet": "P2_LLC_Power",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 83.25,
+      "y_mm": 34.0,
+      "rot_deg": 90.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 7.77,
+      "courtyard_h_mm": 18.27,
+      "heatsink_group": null,
+      "note": "LLC 谐振电容 #2"
+    },
+    "CX102": {
+      "lcsc": "C2981467",
+      "part": "MPX474K31C6KN206G0",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 12.2,
+      "y_mm": 88.5,
+      "rot_deg": 90.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 6.1,
+      "courtyard_h_mm": 13.1,
+      "heatsink_group": null,
+      "note": "第二级 X2 安规电容"
+    },
+    "L301": {
+      "lcsc": "CUSTOM_MAG",
+      "part": "PQ2620-21uH-10T",
+      "sheet": "P2_LLC_Power",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 90.5,
+      "y_mm": 89.3,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 25.58,
+      "courtyard_h_mm": 18.28,
+      "heatsink_group": null,
+      "note": "外置 LLC 谐振电感 PQ2620"
+    },
+    "CY101": {
+      "lcsc": "C2974840",
+      "part": "CY1222ME5IEE48O2A2",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 5.5,
+      "y_mm": 83.0,
+      "rot_deg": 90.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 5.0,
+      "courtyard_h_mm": 8.1,
+      "heatsink_group": null,
+      "note": "Y2/Y1 接 PE 电容 L"
+    },
+    "L201": {
+      "lcsc": "CUSTOM_MAG",
+      "part": "CS330060-H15-78T",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 81.5,
+      "y_mm": 62.6,
+      "rot_deg": 90.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 15.28,
+      "courtyard_h_mm": 33.08,
+      "heatsink_group": null,
+      "note": "铁硅铝 PFC 立式电感"
+    },
+    "RV101": {
+      "lcsc": "C8852",
+      "part": "14D471K",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 13.0,
+      "y_mm": 73.0,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 16.8,
+      "courtyard_h_mm": 6.5,
+      "heatsink_group": null,
+      "note": "14D471K 压敏电阻"
+    },
+    "CY102": {
+      "lcsc": "C2974840",
+      "part": "CY1222ME5IEE48O2A2",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 5.5,
+      "y_mm": 17.5,
+      "rot_deg": 90.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 5.0,
+      "courtyard_h_mm": 8.1,
+      "heatsink_group": null,
+      "note": "Y2/Y1 接 PE 电容 N"
+    },
+    "K101": {
+      "lcsc": "C2976783",
+      "part": "HF115F/012-1HS3AF",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 29.0,
+      "y_mm": 27.5,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 29.2,
+      "courtyard_h_mm": 12.8,
+      "heatsink_group": null,
+      "note": "16A 浪涌旁路继电器"
+    },
+    "F101": {
+      "lcsc": "C3131",
+      "part": "5x20_BLX-A_T10A_CERAMIC",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 11.9,
+      "y_mm": 52.0,
+      "rot_deg": 90.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 8.9,
+      "courtyard_h_mm": 23.7,
+      "heatsink_group": null,
+      "note": ""
+    },
+    "C101": {
+      "lcsc": "C3148147",
+      "part": "MPB105J450V82CB0233",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 36.5,
+      "y_mm": 73.5,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 12.6,
+      "courtyard_h_mm": 6.5,
+      "heatsink_group": null,
+      "note": "整流桥后高频 CBB 电容"
+    },
+    "RT101": {
+      "lcsc": "C72690",
+      "part": "MF72-5D15",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 17.8,
+      "y_mm": 9.8,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 17.5,
+      "courtyard_h_mm": 6.2,
+      "heatsink_group": null,
+      "note": "5Ω 浪涌抑制 NTC"
+    },
+    "C303": {
+      "lcsc": "C390163",
+      "part": "KP333J1000VP15",
+      "sheet": "P2_LLC_Power",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 91.9,
+      "y_mm": 34.0,
+      "rot_deg": 90.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 7.77,
+      "courtyard_h_mm": 18.27,
+      "heatsink_group": null,
+      "note": "LLC 谐振电容 #3"
+    },
+    "HS2": {
+      "lcsc": "C81482",
+      "part": "XSD-60x11x20-C81482",
+      "sheet": "P2_LLC_Power",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 58.5,
+      "y_mm": 14.5,
+      "rot_deg": 180.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 60.55,
+      "courtyard_h_mm": 11.04,
+      "heatsink_group": "HS2",
+      "note": "方案A统一 H 型双面中腹凹槽 C81482 (SINK-TH_L60.5-W11.0-P56.60-D1.4)，中腹 y=±0.90mm 双面错孔贴装，距两端翼齿>=0.80mm"
+    },
+    "Q301": {
+      "lcsc": "C502881",
+      "part": "NCE65TF099F",
+      "sheet": "P2_LLC_Power",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 49.8,
+      "y_mm": 18.55,
+      "rot_deg": 180.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 10.4,
+      "courtyard_h_mm": 4.8,
+      "heatsink_group": "HS2",
+      "note": "NCE65TF099F 全塑封 TO-220F (按 #45 锁固于 HS2，涂导热硅脂直锁)"
+    },
+    "Q302": {
+      "lcsc": "C502881",
+      "part": "NCE65TF099F",
+      "sheet": "P2_LLC_Power",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 70.0,
+      "y_mm": 18.55,
+      "rot_deg": 180.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 10.4,
+      "courtyard_h_mm": 4.8,
+      "heatsink_group": "HS2",
+      "note": "NCE65TF099F 全塑封 TO-220F (按 #45 锁固于 HS2，涂导热硅脂直锁)"
+    },
+    "C601": {
+      "lcsc": "BASIC_THT_25V",
+      "part": "100uF-25V-D8x12",
+      "sheet": "P4_Aux_Fan_Ctrl",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 94.0,
+      "y_mm": 5.6,
+      "rot_deg": 0.0,
+      "courtyard_shape": "CIRC",
+      "courtyard_w_mm": 8.08,
+      "courtyard_h_mm": 8.08,
+      "heatsink_group": null,
+      "note": "初级 15V 辅助滤波电容"
+    },
+    "LF101": {
+      "lcsc": "C5142780",
+      "part": "FC-HLF2018-15mH-10A-LF",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "TOP",
+      "x_mm": 30.25,
+      "y_mm": 53.0,
+      "rot_deg": 90.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 26.0,
+      "courtyard_h_mm": 31.0,
+      "heatsink_group": null,
+      "note": "15mH/10A 共模电感"
+    },
+    "U502": {
+      "lcsc": "C79882",
+      "part": "EL1018(TA)-VG",
+      "sheet": "P3_SR_Output_OVP",
+      "domain": "BRIDGE",
+      "layer": "BOTTOM",
+      "x_mm": 107.0,
+      "y_mm": 39.5,
+      "rot_deg": 180.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 9.1,
+      "courtyard_h_mm": 4.98,
+      "heatsink_group": null,
+      "min_tht_pad_gap_mm": 6.65,
+      "note": "LLC 主稳压宽体光耦 (跨界焊盘内距 8.10mm)"
+    },
+    "U504": {
+      "lcsc": "C79882",
+      "part": "EL1018(TA)-VG",
+      "sheet": "P3_SR_Output_OVP",
+      "domain": "BRIDGE",
+      "layer": "BOTTOM",
+      "x_mm": 107.0,
+      "y_mm": 34.0,
+      "rot_deg": 180.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 9.1,
+      "courtyard_h_mm": 4.98,
+      "heatsink_group": null,
+      "min_tht_pad_gap_mm": 6.65,
+      "note": "34.78V 独立硬件 OVP 光耦"
+    },
+    "U603": {
+      "lcsc": "C79882",
+      "part": "EL1018(TA)-VG",
+      "sheet": "P4_Aux_Fan_Ctrl",
+      "domain": "BRIDGE",
+      "layer": "BOTTOM",
+      "x_mm": 107.0,
+      "y_mm": 28.5,
+      "rot_deg": 180.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 9.1,
+      "courtyard_h_mm": 4.98,
+      "heatsink_group": null,
+      "min_tht_pad_gap_mm": 1.2,
+      "note": "辅助反激 12.2V 稳压光耦"
+    },
+    "U201": {
+      "lcsc": "C88567",
+      "part": "UCC28180DR",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "BOTTOM",
+      "x_mm": 26.5,
+      "y_mm": 70.5,
+      "rot_deg": 90.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 7.18,
+      "courtyard_h_mm": 5.15,
+      "heatsink_group": null,
+      "min_tht_pad_gap_mm": 2.0,
+      "note": "85kHz CCM PFC 控制器"
+    },
+    "D202": {
+      "lcsc": "C5204901",
+      "part": "S3M",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "BOTTOM",
+      "x_mm": 5.5,
+      "y_mm": 83.25,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 6.98,
+      "courtyard_h_mm": 3.99,
+      "heatsink_group": null,
+      "min_tht_pad_gap_mm": 1.5,
+      "note": "PFC 开机浪涌旁路二极管"
+    },
+    "R210": {
+      "lcsc": "BASIC_2512_R10",
+      "part": "0.10R-2512",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "BOTTOM",
+      "x_mm": 23.65,
+      "y_mm": 76.8,
+      "rot_deg": 270.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 4.01,
+      "courtyard_h_mm": 7.97,
+      "heatsink_group": null,
+      "min_tht_pad_gap_mm": 4.23,
+      "note": "PFC 检流电阻 #1"
+    },
+    "R211": {
+      "lcsc": "BASIC_2512_R10",
+      "part": "0.10R-2512",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "BOTTOM",
+      "x_mm": 27.6,
+      "y_mm": 76.8,
+      "rot_deg": 270.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 4.01,
+      "courtyard_h_mm": 7.97,
+      "heatsink_group": null,
+      "min_tht_pad_gap_mm": 5.73,
+      "note": "PFC 检流电阻 #2"
+    },
+    "R212": {
+      "lcsc": "BASIC_2512_R10",
+      "part": "0.10R-2512",
+      "sheet": "P1_EMI_PFC",
+      "domain": "PRI",
+      "layer": "BOTTOM",
+      "x_mm": 31.55,
+      "y_mm": 76.8,
+      "rot_deg": 270.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 4.01,
+      "courtyard_h_mm": 7.97,
+      "heatsink_group": null,
+      "min_tht_pad_gap_mm": 2.75,
+      "note": "PFC 检流电阻 #3"
+    },
+    "U301": {
+      "lcsc": "C2969779",
+      "part": "L6599ADTR",
+      "sheet": "P2_LLC_Power",
+      "domain": "PRI",
+      "layer": "BOTTOM",
+      "x_mm": 51.5,
+      "y_mm": 6.75,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 10.47,
+      "courtyard_h_mm": 7.62,
+      "heatsink_group": null,
+      "min_tht_pad_gap_mm": 1.5,
+      "note": "半桥 LLC 控制器 (Pin8=DIS, Pin13=NC)"
+    },
+    "D301": {
+      "lcsc": "C330229",
+      "part": "US1M",
+      "sheet": "P2_LLC_Power",
+      "domain": "PRI",
+      "layer": "BOTTOM",
+      "x_mm": 52.25,
+      "y_mm": 29.5,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 6.6,
+      "courtyard_h_mm": 2.83,
+      "heatsink_group": null,
+      "min_tht_pad_gap_mm": 1.5,
+      "note": "LLC 自举超快恢复二极管"
+    },
+    "U401": {
+      "lcsc": "C5365715",
+      "part": "TEA2096T",
+      "sheet": "P3_SR_Output_OVP",
+      "domain": "SEC",
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 14.5,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 5.1,
+      "courtyard_h_mm": 7.54,
+      "heatsink_group": null,
+      "min_tht_pad_gap_mm": 3.36,
+      "note": "次级 200V 双路同步整流控制器 (DSA/DSB 低阻直连)"
+    },
+    "R410": {
+      "lcsc": "C4944118",
+      "part": "HoXGS2512-1mR",
+      "sheet": "P3_SR_Output_OVP",
+      "domain": "SEC",
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 49.0,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 7.97,
+      "courtyard_h_mm": 4.01,
+      "heatsink_group": null,
+      "min_tht_pad_gap_mm": 1.26,
+      "note": "27A 次级检流合金电阻 #1"
+    },
+    "R411": {
+      "lcsc": "C4944118",
+      "part": "HoXGS2512-1mR",
+      "sheet": "P3_SR_Output_OVP",
+      "domain": "SEC",
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 29.05,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 7.97,
+      "courtyard_h_mm": 4.01,
+      "heatsink_group": null,
+      "min_tht_pad_gap_mm": 1.55,
+      "note": "27A 次级检流合金电阻 #2"
+    },
+    "U501": {
+      "lcsc": "C23892",
+      "part": "TL431AIDBZR",
+      "sheet": "P3_SR_Output_OVP",
+      "domain": "SEC",
+      "layer": "BOTTOM",
+      "x_mm": 137.5,
+      "y_mm": 3.5,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 3.72,
+      "courtyard_h_mm": 3.15,
+      "heatsink_group": null,
+      "min_tht_pad_gap_mm": 1.12,
+      "note": "31.5V 主稳压基准"
+    },
+    "U503": {
+      "lcsc": "C23892",
+      "part": "TL431AIDBZR",
+      "sheet": "P3_SR_Output_OVP",
+      "domain": "SEC",
+      "layer": "BOTTOM",
+      "x_mm": 137.5,
+      "y_mm": 96.5,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 3.72,
+      "courtyard_h_mm": 3.15,
+      "heatsink_group": null,
+      "min_tht_pad_gap_mm": 3.6,
+      "note": "34.78V 独立硬件 OVP 基准"
+    },
+    "U505": {
+      "lcsc": "C5423",
+      "part": "LM358DR",
+      "sheet": "P3_SR_Output_OVP",
+      "domain": "SEC",
+      "layer": "BOTTOM",
+      "x_mm": 137.5,
+      "y_mm": 6.75,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 5.1,
+      "courtyard_h_mm": 7.54,
+      "heatsink_group": null,
+      "min_tht_pad_gap_mm": 1.5,
+      "note": "31.4A OCP 与 95°C OTP 双运放"
+    },
+    "U602": {
+      "lcsc": "C23892",
+      "part": "TL431AIDBZR",
+      "sheet": "P4_Aux_Fan_Ctrl",
+      "domain": "SEC",
+      "layer": "BOTTOM",
+      "x_mm": 137.5,
+      "y_mm": 3.5,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 3.72,
+      "courtyard_h_mm": 3.15,
+      "heatsink_group": null,
+      "min_tht_pad_gap_mm": 3.25,
+      "note": "辅助 12.2V 稳压基准"
+    },
+    "U701": {
+      "lcsc": "C5423",
+      "part": "LM358DR",
+      "sheet": "P4_Aux_Fan_Ctrl",
+      "domain": "SEC",
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 86.5,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 5.1,
+      "courtyard_h_mm": 7.54,
+      "heatsink_group": null,
+      "min_tht_pad_gap_mm": 1.65,
+      "note": "温控风扇与断线满速双运放"
+    },
+    "Q701": {
+      "lcsc": "C5378684",
+      "part": "BCP53-16",
+      "sheet": "P4_Aux_Fan_Ctrl",
+      "domain": "SEC",
+      "layer": "BOTTOM",
+      "x_mm": 137.5,
+      "y_mm": 93.5,
+      "rot_deg": 0.0,
+      "courtyard_shape": "RECT",
+      "courtyard_w_mm": 8.26,
+      "courtyard_h_mm": 6.75,
+      "heatsink_group": null,
+      "min_tht_pad_gap_mm": 1.45,
+      "note": "风扇高边线性调压功率 PNP"
+    },
+    "D603": {
+      "layer": "BOTTOM",
+      "x_mm": 137.5,
+      "y_mm": 92.75,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 3.08,
+      "courtyard_h_mm": 6.58
+    },
+    "D602": {
+      "layer": "BOTTOM",
+      "x_mm": 24.75,
+      "y_mm": 22.5,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 3.03,
+      "courtyard_h_mm": 6.37
+    },
+    "D601": {
+      "layer": "BOTTOM",
+      "x_mm": 22.0,
+      "y_mm": 34.75,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 2.83,
+      "courtyard_h_mm": 6.6
+    },
+    "Q503": {
+      "layer": "BOTTOM",
+      "x_mm": 137.5,
+      "y_mm": 7.25,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 3.1,
+      "courtyard_h_mm": 3.48
+    },
+    "Q601": {
+      "layer": "BOTTOM",
+      "x_mm": 32.0,
+      "y_mm": 65.0,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 3.1,
+      "courtyard_h_mm": 3.48
+    },
+    "Q702": {
+      "layer": "BOTTOM",
+      "x_mm": 137.5,
+      "y_mm": 8.0,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.48,
+      "courtyard_h_mm": 3.1
+    },
+    "Q501": {
+      "layer": "BOTTOM",
+      "x_mm": 137.5,
+      "y_mm": 10.0,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.18,
+      "courtyard_h_mm": 3.15
+    },
+    "Q502": {
+      "layer": "BOTTOM",
+      "x_mm": 137.5,
+      "y_mm": 10.0,
+      "rot_deg": 180.0,
+      "courtyard_w_mm": 3.18,
+      "courtyard_h_mm": 3.15
+    },
+    "D203": {
+      "layer": "BOTTOM",
+      "x_mm": 45.0,
+      "y_mm": 80.25,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.51,
+      "courtyard_h_mm": 1.83
+    },
+    "D302": {
+      "layer": "BOTTOM",
+      "x_mm": 42.25,
+      "y_mm": 9.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.51,
+      "courtyard_h_mm": 1.83
+    },
+    "D303": {
+      "layer": "BOTTOM",
+      "x_mm": 51.25,
+      "y_mm": 13.0,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.83,
+      "courtyard_h_mm": 4.51
+    },
+    "D304": {
+      "layer": "BOTTOM",
+      "x_mm": 36.75,
+      "y_mm": 27.25,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.83,
+      "courtyard_h_mm": 4.51
+    },
+    "D305": {
+      "layer": "BOTTOM",
+      "x_mm": 52.0,
+      "y_mm": 40.0,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.83,
+      "courtyard_h_mm": 4.51
+    },
+    "D306": {
+      "layer": "BOTTOM",
+      "x_mm": 56.75,
+      "y_mm": 48.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.51,
+      "courtyard_h_mm": 1.83
+    },
+    "D501": {
+      "layer": "BOTTOM",
+      "x_mm": 137.5,
+      "y_mm": 3.5,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.83,
+      "courtyard_h_mm": 4.51
+    },
+    "D502": {
+      "layer": "BOTTOM",
+      "x_mm": 137.5,
+      "y_mm": 90.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.51,
+      "courtyard_h_mm": 1.83
+    },
+    "D503": {
+      "layer": "BOTTOM",
+      "x_mm": 137.5,
+      "y_mm": 8.75,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.83,
+      "courtyard_h_mm": 4.51
+    },
+    "D504": {
+      "layer": "BOTTOM",
+      "x_mm": 137.5,
+      "y_mm": 90.0,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.83,
+      "courtyard_h_mm": 4.51
+    },
+    "D604": {
+      "layer": "BOTTOM",
+      "x_mm": 31.5,
+      "y_mm": 62.25,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.51,
+      "courtyard_h_mm": 1.83
+    },
+    "C406": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 13.0,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 3.26,
+      "courtyard_h_mm": 5.23
+    },
+    "C407": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 15.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 5.23,
+      "courtyard_h_mm": 3.26
+    },
+    "C408": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 17.0,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 5.23,
+      "courtyard_h_mm": 3.26
+    },
+    "C409": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 19.5,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 3.26,
+      "courtyard_h_mm": 5.23
+    },
+    "C410": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 18.0,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 3.26,
+      "courtyard_h_mm": 5.23
+    },
+    "C411": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 80.25,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 5.23,
+      "courtyard_h_mm": 3.26
+    },
+    "C610": {
+      "layer": "BOTTOM",
+      "x_mm": 26.5,
+      "y_mm": 37.25,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 3.26,
+      "courtyard_h_mm": 5.23
+    },
+    "C311": {
+      "layer": "BOTTOM",
+      "x_mm": 32.25,
+      "y_mm": 50.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 5.23,
+      "courtyard_h_mm": 2.29
+    },
+    "C315": {
+      "layer": "BOTTOM",
+      "x_mm": 37.0,
+      "y_mm": 52.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 5.23,
+      "courtyard_h_mm": 2.29
+    },
+    "C412": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 30.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 5.23,
+      "courtyard_h_mm": 2.29
+    },
+    "C413": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 19.25,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 5.23,
+      "courtyard_h_mm": 2.29
+    },
+    "C603": {
+      "layer": "BOTTOM",
+      "x_mm": 20.0,
+      "y_mm": 35.5,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 2.29,
+      "courtyard_h_mm": 5.23
+    },
+    "R101": {
+      "layer": "BOTTOM",
+      "x_mm": 33.0,
+      "y_mm": 48.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.72,
+      "courtyard_h_mm": 2.26
+    },
+    "R102": {
+      "layer": "BOTTOM",
+      "x_mm": 26.0,
+      "y_mm": 43.25,
+      "rot_deg": 270.0,
+      "courtyard_w_mm": 2.26,
+      "courtyard_h_mm": 4.72
+    },
+    "R103": {
+      "layer": "BOTTOM",
+      "x_mm": 38.25,
+      "y_mm": 55.75,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 2.26,
+      "courtyard_h_mm": 4.72
+    },
+    "R104": {
+      "layer": "BOTTOM",
+      "x_mm": 28.0,
+      "y_mm": 45.75,
+      "rot_deg": 270.0,
+      "courtyard_w_mm": 2.26,
+      "courtyard_h_mm": 4.72
+    },
+    "R201": {
+      "layer": "BOTTOM",
+      "x_mm": 41.75,
+      "y_mm": 24.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.72,
+      "courtyard_h_mm": 2.26
+    },
+    "R202": {
+      "layer": "BOTTOM",
+      "x_mm": 45.0,
+      "y_mm": 24.75,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 2.26,
+      "courtyard_h_mm": 4.72
+    },
+    "R203": {
+      "layer": "BOTTOM",
+      "x_mm": 57.25,
+      "y_mm": 52.0,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.72,
+      "courtyard_h_mm": 2.26
+    },
+    "R301": {
+      "layer": "BOTTOM",
+      "x_mm": 41.75,
+      "y_mm": 26.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.72,
+      "courtyard_h_mm": 2.26
+    },
+    "R302": {
+      "layer": "BOTTOM",
+      "x_mm": 45.0,
+      "y_mm": 29.25,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 2.26,
+      "courtyard_h_mm": 4.72
+    },
+    "R303": {
+      "layer": "BOTTOM",
+      "x_mm": 49.0,
+      "y_mm": 20.0,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 2.26,
+      "courtyard_h_mm": 4.72
+    },
+    "R401": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 86.25,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.72,
+      "courtyard_h_mm": 2.26
+    },
+    "R402": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 81.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.72,
+      "courtyard_h_mm": 2.26
+    },
+    "R601": {
+      "layer": "BOTTOM",
+      "x_mm": 52.0,
+      "y_mm": 34.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.72,
+      "courtyard_h_mm": 2.26
+    },
+    "R602": {
+      "layer": "BOTTOM",
+      "x_mm": 54.0,
+      "y_mm": 23.75,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 2.26,
+      "courtyard_h_mm": 4.72
+    },
+    "R612": {
+      "layer": "BOTTOM",
+      "x_mm": 60.75,
+      "y_mm": 48.5,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 2.26,
+      "courtyard_h_mm": 4.72
+    },
+    "R613": {
+      "layer": "BOTTOM",
+      "x_mm": 54.75,
+      "y_mm": 41.75,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 2.26,
+      "courtyard_h_mm": 4.72
+    },
+    "LED701": {
+      "layer": "BOTTOM",
+      "x_mm": 137.5,
+      "y_mm": 96.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.32,
+      "courtyard_h_mm": 2.16
+    },
+    "ZD601": {
+      "layer": "BOTTOM",
+      "x_mm": 51.5,
+      "y_mm": 43.0,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.36,
+      "courtyard_h_mm": 2.08
+    },
+    "LED702": {
+      "layer": "BOTTOM",
+      "x_mm": 137.5,
+      "y_mm": 89.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.18,
+      "courtyard_h_mm": 2.01
+    },
+    "C204": {
+      "layer": "BOTTOM",
+      "x_mm": 57.5,
+      "y_mm": 43.25,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C205": {
+      "layer": "BOTTOM",
+      "x_mm": 54.5,
+      "y_mm": 45.0,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C206": {
+      "layer": "BOTTOM",
+      "x_mm": 26.5,
+      "y_mm": 27.5,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 4.03
+    },
+    "C207": {
+      "layer": "BOTTOM",
+      "x_mm": 28.25,
+      "y_mm": 26.25,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 4.03
+    },
+    "C208": {
+      "layer": "BOTTOM",
+      "x_mm": 41.25,
+      "y_mm": 31.5,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 4.03
+    },
+    "C209": {
+      "layer": "BOTTOM",
+      "x_mm": 31.5,
+      "y_mm": 32.5,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 4.03
+    },
+    "C210": {
+      "layer": "BOTTOM",
+      "x_mm": 42.25,
+      "y_mm": 34.25,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C211": {
+      "layer": "BOTTOM",
+      "x_mm": 41.5,
+      "y_mm": 43.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C304": {
+      "layer": "BOTTOM",
+      "x_mm": 46.5,
+      "y_mm": 15.0,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C305": {
+      "layer": "BOTTOM",
+      "x_mm": 58.25,
+      "y_mm": 45.0,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C306": {
+      "layer": "BOTTOM",
+      "x_mm": 54.5,
+      "y_mm": 46.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C307": {
+      "layer": "BOTTOM",
+      "x_mm": 42.0,
+      "y_mm": 5.25,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 4.03
+    },
+    "C308": {
+      "layer": "BOTTOM",
+      "x_mm": 42.75,
+      "y_mm": 3.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C309": {
+      "layer": "BOTTOM",
+      "x_mm": 53.75,
+      "y_mm": 3.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C310": {
+      "layer": "BOTTOM",
+      "x_mm": 48.5,
+      "y_mm": 11.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C312": {
+      "layer": "BOTTOM",
+      "x_mm": 50.25,
+      "y_mm": 24.0,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 4.03
+    },
+    "C313": {
+      "layer": "BOTTOM",
+      "x_mm": 47.0,
+      "y_mm": 23.0,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 4.03
+    },
+    "C314": {
+      "layer": "BOTTOM",
+      "x_mm": 57.0,
+      "y_mm": 55.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C414": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 80.25,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 4.03
+    },
+    "C415": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 20.25,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 4.03
+    },
+    "C501": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 21.0,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C503": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 20.75,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 4.03
+    },
+    "C504": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 20.75,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 4.03
+    },
+    "C505": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 22.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C604": {
+      "layer": "BOTTOM",
+      "x_mm": 60.25,
+      "y_mm": 52.5,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 4.03
+    },
+    "C605": {
+      "layer": "BOTTOM",
+      "x_mm": 57.0,
+      "y_mm": 53.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C611": {
+      "layer": "BOTTOM",
+      "x_mm": 44.75,
+      "y_mm": 61.75,
+      "rot_deg": 180.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C612": {
+      "layer": "BOTTOM",
+      "x_mm": 29.5,
+      "y_mm": 66.25,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 4.03
+    },
+    "R204": {
+      "layer": "BOTTOM",
+      "x_mm": 35.75,
+      "y_mm": 37.5,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R205": {
+      "layer": "BOTTOM",
+      "x_mm": 35.25,
+      "y_mm": 78.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R206": {
+      "layer": "BOTTOM",
+      "x_mm": 52.25,
+      "y_mm": 76.5,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R207": {
+      "layer": "BOTTOM",
+      "x_mm": 29.5,
+      "y_mm": 30.0,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R208": {
+      "layer": "BOTTOM",
+      "x_mm": 45.5,
+      "y_mm": 81.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R209": {
+      "layer": "BOTTOM",
+      "x_mm": 41.75,
+      "y_mm": 82.5,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R304": {
+      "layer": "BOTTOM",
+      "x_mm": 33.25,
+      "y_mm": 3.5,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R305": {
+      "layer": "BOTTOM",
+      "x_mm": 47.75,
+      "y_mm": 25.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R306": {
+      "layer": "BOTTOM",
+      "x_mm": 65.5,
+      "y_mm": 32.0,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R307": {
+      "layer": "BOTTOM",
+      "x_mm": 37.0,
+      "y_mm": 9.25,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R308": {
+      "layer": "BOTTOM",
+      "x_mm": 35.25,
+      "y_mm": 8.25,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R309": {
+      "layer": "BOTTOM",
+      "x_mm": 68.0,
+      "y_mm": 8.75,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R310": {
+      "layer": "BOTTOM",
+      "x_mm": 43.0,
+      "y_mm": 15.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R311": {
+      "layer": "BOTTOM",
+      "x_mm": 40.5,
+      "y_mm": 21.0,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R312": {
+      "layer": "BOTTOM",
+      "x_mm": 35.75,
+      "y_mm": 16.5,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R313": {
+      "layer": "BOTTOM",
+      "x_mm": 35.75,
+      "y_mm": 20.0,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R314": {
+      "layer": "BOTTOM",
+      "x_mm": 46.0,
+      "y_mm": 32.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R315": {
+      "layer": "BOTTOM",
+      "x_mm": 57.5,
+      "y_mm": 50.25,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R316": {
+      "layer": "BOTTOM",
+      "x_mm": 65.0,
+      "y_mm": 22.25,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R317": {
+      "layer": "BOTTOM",
+      "x_mm": 22.5,
+      "y_mm": 22.5,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R318": {
+      "layer": "BOTTOM",
+      "x_mm": 43.0,
+      "y_mm": 31.5,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R518": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 62.5,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R522": {
+      "layer": "BOTTOM",
+      "x_mm": 56.75,
+      "y_mm": 57.25,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R603": {
+      "layer": "BOTTOM",
+      "x_mm": 58.0,
+      "y_mm": 47.0,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R610": {
+      "layer": "BOTTOM",
+      "x_mm": 48.5,
+      "y_mm": 50.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R611": {
+      "layer": "BOTTOM",
+      "x_mm": 47.5,
+      "y_mm": 63.0,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R614": {
+      "layer": "BOTTOM",
+      "x_mm": 35.25,
+      "y_mm": 67.75,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "D701": {
+      "layer": "BOTTOM",
+      "x_mm": 137.5,
+      "y_mm": 9.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.51,
+      "courtyard_h_mm": 1.83
+    },
+    "D702": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 50.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.51,
+      "courtyard_h_mm": 1.83
+    },
+    "D703": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 87.25,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.83,
+      "courtyard_h_mm": 4.51
+    },
+    "C502": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 79.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C506": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 76.75,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 4.03
+    },
+    "C507": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 22.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C508": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 33.0,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C606": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 83.75,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 4.03
+    },
+    "C607": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 24.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C608": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 23.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C609": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 26.25,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C701": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 76.25,
+      "rot_deg": 270.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 4.03
+    },
+    "C702": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 26.25,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "C703": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 80.0,
+      "rot_deg": 270.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 4.03
+    },
+    "C704": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 73.0,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 4.03
+    },
+    "C705": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 29.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 4.03,
+      "courtyard_h_mm": 1.91
+    },
+    "R405": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 88.0,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R406": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 14.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R407": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 69.5,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R408": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 69.5,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R409": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 69.0,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R501": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 69.25,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R502": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 64.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R503": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 31.25,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R504": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 31.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R505": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 67.25,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R506": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 27.0,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R507": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 32.25,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R508": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 33.0,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R509": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 66.0,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R510": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 66.0,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R511": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 66.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R512": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 24.5,
+      "rot_deg": 180.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R513": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 65.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R514": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 66.25,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R515": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 34.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R516": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 63.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R517": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 64.0,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R519": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 63.75,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R520": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 37.25,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R521": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 37.75,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R604": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 39.75,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R605": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 60.5,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R606": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 59.25,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R607": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 60.25,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R608": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 60.25,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R609": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 41.25,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R701": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 57.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R702": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 43.25,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R703": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 42.25,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R704": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 57.0,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R705": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 55.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R706": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 56.75,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R707": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 55.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R708": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 45.75,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R709": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 54.0,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R710": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 53.5,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R711": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 47.5,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R712": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 52.25,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    },
+    "R713": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 53.25,
+      "rot_deg": 90.0,
+      "courtyard_w_mm": 1.91,
+      "courtyard_h_mm": 3.6
+    },
+    "R714": {
+      "layer": "BOTTOM",
+      "x_mm": 145.5,
+      "y_mm": 49.25,
+      "rot_deg": 0.0,
+      "courtyard_w_mm": 3.6,
+      "courtyard_h_mm": 1.91
+    }
+  },
+  "heatsink_3d_mounting_spec": {
+    "heatsink_lcsc": "C81482",
+    "heatsink_footprint": "SINK-TH_L60.5-W11.0-P56.60-D1.4",
+    "h_profile_local_geometry_rot0": {
+      "central_web_y_mm": [
+        -0.9,
+        0.9
+      ],
+      "neg_y_pocket_x_mm": [
+        -21.55,
+        21.55
+      ],
+      "neg_y_pocket_width_mm": 43.1,
+      "pos_y_pocket_x_mm": [
+        -17.75,
+        17.75
+      ],
+      "pos_y_pocket_width_mm": 35.5,
+      "mandatory_rules": "neg_y devices rot_dev == rot_hs; pos_y devices rot_dev == (rot_hs + 180) % 360; web gap in [0.05, 0.85] mm; wing-fin clearance >= 0.80 mm; >= 3.0 mm unobstructed screw channel in front of all 9 plastic faces"
+    },
+    "dual_groove_bindings": {
+      "HS1": {
+        "neg_y": [
+          "BD101"
+        ],
+        "pos_y": [
+          "Q201"
+        ]
+      },
+      "HS2": {
+        "neg_y": [
+          "Q301",
+          "Q302"
+        ],
+        "pos_y": [
+          "D201"
+        ]
+      },
+      "HS3": {
+        "neg_y": [
+          "Q401",
+          "Q402"
+        ],
+        "pos_y": [
+          "Q403",
+          "Q404"
+        ]
+      }
+    }
+  },
+  "topology_partition_rules": {
+    "max_dist_RT101_K101_mm": 28.0,
+    "max_dist_C101_BD101_mm": 32.0,
+    "max_cluster_span_C301_C303_mm": 32.0,
+    "max_dist_C201_C202_mm": 36.0,
+    "min_board_edge_inset_target_mm": 1.5,
+    "min_board_edge_inset_hard_mm": 1.2
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "sim1_inrush_pfc": {
+    "c_bulk_total_uF": 540.0,
+    "cap_ripple_eq_120hz_A": 1.452,
+    "cap_ripple_rated_120hz_A": 1.62,
+    "cap_ripple_margin_pct": 10.3,
+    "inrush_264vac_pk_A": 66.67,
+    "inrush_I2t_A2s": 5.82,
+    "ntc_rms_after_bypass_A": 0.001,
+    "pfc_180vac_bus": {
+      "v_min_V": 393.34,
+      "v_max_V": 406.42,
+      "v_pp_V": 13.08,
+      "v_avg_V": 399.9,
+      "iac_rms_A": 5.07
+    },
+    "x2_bleed_v_at_1s_V": 14.77,
+    "pass": true
+  },
+  "sim2_llc_zvs_fmin": {
+    "r305_kOhm": 13.7,
+    "c309_pF": 330.0,
+    "f_min_v2_kHz": 73.73,
+    "f_min_v1_kHz": 55.5,
+    "f_zvs_boundary_27A_kHz": 59.0,
+    "f_zvs_boundary_31p4A_ocp_kHz": 66.25,
+    "phase_at_fmin_v2_27A_deg": 12.58,
+    "phase_at_fmin_v2_31p4A_deg": 6.32,
+    "phase_at_fmin_v1_31p4A_deg": -12.91,
+    "case_400V_27A": {
+      "vin_V": 400.0,
+      "fsw_kHz": 103.5,
+      "vo_avg_V": 31.481,
+      "vo_ripple_mVpp": 146.1,
+      "ir_rms_A": 5.16,
+      "ir_pk_A": 7.21,
+      "i_zvs_turnoff_A": 3.3,
+      "zvs_q_avail_nC": 924.5,
+      "zvs_q_req_nC": 144.0,
+      "zvs_pass": true,
+      "sr_vds_peak_V": 67.18
+    },
+    "case_360V_31p4A_fmin": {
+      "vin_V": 360.0,
+      "fsw_kHz": 73.73,
+      "vo_avg_V": 33.897,
+      "vo_ripple_mVpp": 576.0,
+      "ir_rms_A": 6.07,
+      "ir_pk_A": 10.27,
+      "i_zvs_turnoff_A": 3.95,
+      "zvs_q_avail_nC": 1105.5,
+      "zvs_q_req_nC": 129.6,
+      "zvs_pass": true,
+      "sr_vds_peak_V": 71.07
+    },
+    "pass": true
+  },
+  "sim3_4_5_regression": {
+    "sim3_softstart_overshoot_mV": 52.6,
+    "sim3_softstart_peak_A": 28.6,
+    "sim4_rv501_wiper_open_V": 29.881,
+    "sim4_rv501_detach_V": 29.303,
+    "sim4_ovp_trip_V": 34.871,
+    "sim4_ovp_peak_V": 34.871,
+    "sim4_ovp_trip_time_ms": 0.996,
+    "sim5_rt701_open_final_V": 12.05,
+    "sim5_rt701_open_resp_ms": 0.46,
+    "pass": true
+  },
+  "sim6_viper_startup_otp": {
+    "v1_deadlock_max_V": 3.468,
+    "v2_t_start_ms": 337.3,
+    "v2_vdd_min_after_start_V": 13.224,
+    "v2_vdd_steady_V": 14.623,
+    "v2_vcc_pri_steady_V": 13.999,
+    "v2_aux_sec_12v_steady_V": 12.104,
+    "r615_steady_loss_mW": 38.9,
+    "otp_25C_leakage_mA": 0.142,
+    "otp_v_dis_85C_V": 1.357,
+    "otp_v_dis_95C_V": 1.866,
+    "otp_v_dis_98C_V": 2.035,
+    "pass": true
+  },
+  "sim7_relay_k101": {
+    "q601_part": "2N7002 (C8545, SOT-23 1=G/2=S/3=D, zero base current loss)",
+    "v1_coil_max_V": 0.178,
+    "v2_pullin_9V_time_ms": 43.5,
+    "v2_coil_steady_V": 11.817,
+    "v2_coil_steady_mA": 32.83,
+    "v2_q601_vgs_steady_V": 7.553,
+    "v2_q601_vds_on_V": 0.057,
+    "pass": true
+  },
+  "sim8_l6599_isen_stby": {
+    "r316_Ohm": 8.2,
+    "r319_Ohm": 100.0,
+    "c312_nF": 1.0,
+    "isen_cases": {
+      "NO_LOAD_0A": {
+        "Ir_pk_A": 2.87,
+        "V_ISEN_pk_V": 0.226
+      },
+      "FULL_27A_400V": {
+        "Ir_pk_A": 8.14,
+        "V_ISEN_pk_V": 0.666
+      },
+      "FULL_27A_390V": {
+        "Ir_pk_A": 8.6,
+        "V_ISEN_pk_V": 0.704
+      },
+      "OCP_31p4A_390V": {
+        "Ir_pk_A": 12.43,
+        "V_ISEN_pk_V": 1.017
+      },
+      "SHORT_SCP": {
+        "Ir_pk_A": 25.56,
+        "V_ISEN_pk_V": 2.09
+      }
+    },
+    "zd301_100A_surge_raw_V": 8.0,
+    "zd301_100A_surge_clamped_V": 5.51,
+    "stby_full_load_V": 1.854,
+    "stby_noload_sat_V": 0.966,
+    "noload_burst_vo_min_V": 31.508,
+    "noload_burst_vo_max_V": 31.822,
+    "pass": true
+  },
+  "sim9_u505_ocp_precision": {
+    "u505_part": "OPA2197IDR (C139363, 36V RRI/RRO, Vos_typ=25uV, Vos_max=100uV)",
+    "r_shunt_mOhm": 0.5,
+    "ocp_nom_A": 31.4,
+    "v1_lm358_7mV_range_A": [
+      45.4,
+      17.4
+    ],
+    "v2_opa2197_25C_range_A": [
+      31.6,
+      31.2
+    ],
+    "v2_opa2197_fulltemp_range_A": [
+      31.75,
+      31.05
+    ],
+    "v2_total_rss_error_A": 0.72,
+    "v2_total_rss_range_A": [
+      30.67,
+      32.12
+    ],
+    "pass": true
+  },
+  "overall_pass": true
+}

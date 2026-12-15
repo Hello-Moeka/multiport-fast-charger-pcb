@@ -1,0 +1,82 @@
+[
+  {
+    "number": "1",
+    "before": {
+      "holeType": "SLOT",
+      "width": 59.056,
+      "height": 23.622,
+      "cornerRadius": 11.811
+    },
+    "after": {
+      "holeType": "SLOT",
+      "width": 74.80315,
+      "height": 31.496063,
+      "cornerRadius": 15.748031
+    },
+    "pad": {
+      "padType": "OVAL",
+      "width": 102.362205,
+      "height": 59.055118
+    }
+  },
+  {
+    "number": "2",
+    "before": {
+      "holeType": "SLOT",
+      "width": 59.056,
+      "height": 23.622,
+      "cornerRadius": 11.811
+    },
+    "after": {
+      "holeType": "SLOT",
+      "width": 74.80315,
+      "height": 31.496063,
+      "cornerRadius": 15.748031
+    },
+    "pad": {
+      "padType": "OVAL",
+      "width": 102.362205,
+      "height": 59.055118
+    }
+  },
+  {
+    "number": "3",
+    "before": {
+      "holeType": "ROUND",
+      "width": 110.236,
+      "height": 110.236,
+      "cornerRadius": 11.811
+    },
+    "after": {
+      "holeType": "ROUND",
+      "width": 114.173228,
+      "height": 114.173228,
+      "cornerRadius": 11.811
+    },
+    "pad": {
+      "padType": "ELLIPSE",
+      "width": 149.606,
+      "height": 149.606
+    }
+  },
+  {
+    "number": "4",
+    "before": {
+      "holeType": "ROUND",
+      "width": 110.236,
+      "height": 110.236,
+      "cornerRadius": 11.811
+    },
+    "after": {
+      "holeType": "ROUND",
+      "width": 114.173228,
+      "height": 114.173228,
+      "cornerRadius": 11.811
+    },
+    "pad": {
+      "padType": "ELLIPSE",
+      "width": 149.606,
+      "height": 149.606
+    }
+  }
+]

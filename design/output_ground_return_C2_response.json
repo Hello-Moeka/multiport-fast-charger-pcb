@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "result": {
+    "port": "C2",
+    "created": [
+      "7a3dc761a1f5b9c7",
+      "4edda3b051ac38cb",
+      "27c15f77b31d06f6",
+      "871d5c86aebd783b",
+      {
+        "id": "ab81755b4ce36ccc",
+        "net": "GND"
+      },
+      {
+        "id": "9d356e9d8de10564",
+        "net": "C2_VOUT"
+      }
+    ]
+  },
+  "windowId": "14c0869b-6092-4f77-b62e-21563854e13f"
+}

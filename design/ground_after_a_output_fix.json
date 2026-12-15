@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "result": {
+    "rebuilt": [
+      {
+        "id": "2d5140e93d92172f",
+        "layer": 15
+      },
+      {
+        "id": "0791fb2858de39fc",
+        "layer": 18
+      },
+      {
+        "id": "f25e4026dcebc9ad",
+        "layer": 1
+      },
+      {
+        "id": "d56963842d499da8",
+        "layer": 2
+      }
+    ]
+  },
+  "windowId": "def9a17e-45a5-4c1c-884b-450009cb46a2"
+}

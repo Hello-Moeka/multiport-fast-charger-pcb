@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "result": {
+    "changes": [
+      {
+        "net": "A1_VBUS",
+        "cap": "C511",
+        "via": "1888cc130694b8c2"
+      },
+      {
+        "net": "A2_VBUS",
+        "cap": "C611",
+        "via": "f584edb01ed54c17"
+      }
+    ]
+  },
+  "windowId": "6ce5876c-f496-4a84-b8f5-5e248e60a6ca"
+}

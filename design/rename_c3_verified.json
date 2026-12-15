@@ -1,0 +1,1161 @@
+{
+  "success": true,
+  "result": {
+    "pages": [
+      {
+        "titleBlockData": {
+          "Symbol": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "Drawing-Symbol_A4"
+          },
+          "Company": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "嘉立创EDA"
+          },
+          "Drawed": {
+            "showTitle": false,
+            "showValue": true,
+            "value": ""
+          },
+          "Reviewed": {
+            "showTitle": false,
+            "showValue": true,
+            "value": ""
+          },
+          "Part Number": {
+            "showTitle": false,
+            "showValue": true,
+            "value": ""
+          },
+          "Version": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "V1.0"
+          },
+          "Page Size": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "A4"
+          },
+          "@Project Name": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "多口快充模块pcb设计"
+          },
+          "@Update Date": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "2026-10-04"
+          },
+          "@Create Date": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "2026-10-04"
+          },
+          "Device": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "Drawing-Symbol_A4"
+          },
+          "@Board Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "Board1"
+          },
+          "@Page Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "P1"
+          },
+          "@Create Time": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "04:02:11"
+          },
+          "@Page Count": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 9
+          },
+          "@Page No": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 1
+          },
+          "@Schematic Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "Schematic1"
+          },
+          "@Update Time": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "04:02:12"
+          },
+          "@Assembly Variant": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "Basic"
+          },
+          "Border": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "1"
+          },
+          "Title Block Position": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "3"
+          },
+          "Size": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "A4"
+          },
+          "Width": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 1170
+          },
+          "Height": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 825
+          },
+          "Region Start": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "1"
+          },
+          "X Region Count": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 6
+          },
+          "Y Region Count": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 4
+          },
+          "Blade Width": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 10
+          },
+          "Color": {
+            "showTitle": null,
+            "showValue": null,
+            "value": ""
+          },
+          "Title Block": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "1"
+          },
+          "Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": ""
+          },
+          "Description": {
+            "showTitle": null,
+            "showValue": null,
+            "value": ""
+          },
+          "ID": {}
+        },
+        "showTitleBlock": true,
+        "itemType": "Schematic Page",
+        "uuid": "82a8e1e205742c45",
+        "name": "P1",
+        "parentSchematicUuid": "af6e4dffceb39746"
+      },
+      {
+        "titleBlockData": {
+          "Symbol": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "Drawing-Symbol_A4"
+          },
+          "Company": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "嘉立创EDA"
+          },
+          "Drawed": {
+            "showTitle": false,
+            "showValue": true,
+            "value": ""
+          },
+          "Reviewed": {
+            "showTitle": false,
+            "showValue": true,
+            "value": ""
+          },
+          "Part Number": {
+            "showTitle": false,
+            "showValue": true,
+            "value": ""
+          },
+          "Version": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "V1.0"
+          },
+          "Page Size": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "A4"
+          },
+          "@Project Name": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "多口快充模块pcb设计"
+          },
+          "@Update Date": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "2026-10-04"
+          },
+          "@Create Date": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "2026-10-04"
+          },
+          "Device": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "Drawing-Symbol_A4"
+          },
+          "@Board Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "Board1"
+          },
+          "@Page Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "07_12V风扇辅助电源_草稿"
+          },
+          "@Create Time": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "04:36:18"
+          },
+          "@Page Count": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 9
+          },
+          "@Page No": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 2
+          },
+          "@Schematic Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "Schematic1"
+          },
+          "@Update Time": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "06:25:28"
+          },
+          "@Assembly Variant": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "Basic"
+          },
+          "Border": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "1"
+          },
+          "Title Block Position": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "3"
+          },
+          "Size": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "A4"
+          },
+          "Width": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 1170
+          },
+          "Height": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 825
+          },
+          "Region Start": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "1"
+          },
+          "X Region Count": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 6
+          },
+          "Y Region Count": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 4
+          },
+          "Blade Width": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 10
+          },
+          "Color": {
+            "showTitle": null,
+            "showValue": null,
+            "value": ""
+          },
+          "Title Block": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "0"
+          },
+          "Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": ""
+          },
+          "Description": {
+            "showTitle": null,
+            "showValue": null,
+            "value": ""
+          },
+          "ID": {}
+        },
+        "showTitleBlock": false,
+        "itemType": "Schematic Page",
+        "uuid": "51634129074cf8ec",
+        "name": "07_12V风扇辅助电源_草稿",
+        "parentSchematicUuid": "af6e4dffceb39746"
+      },
+      {
+        "titleBlockData": {
+          "Symbol": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "Drawing-Symbol_A4"
+          },
+          "Company": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "嘉立创EDA"
+          },
+          "Drawed": {
+            "showTitle": false,
+            "showValue": true,
+            "value": ""
+          },
+          "Reviewed": {
+            "showTitle": false,
+            "showValue": true,
+            "value": ""
+          },
+          "Part Number": {
+            "showTitle": false,
+            "showValue": true,
+            "value": ""
+          },
+          "Version": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "V1.0"
+          },
+          "Page Size": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "A4"
+          },
+          "@Project Name": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "多口快充模块pcb设计"
+          },
+          "@Update Date": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "2026-10-04"
+          },
+          "@Create Date": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "2026-10-04"
+          },
+          "Device": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "Drawing-Symbol_A4"
+          },
+          "@Board Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "Board1"
+          },
+          "@Page Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "08_六路输入保护_草稿"
+          },
+          "@Create Time": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "05:01:32"
+          },
+          "@Page Count": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 9
+          },
+          "@Page No": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 3
+          },
+          "@Schematic Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "Schematic1"
+          },
+          "@Update Time": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "05:29:11"
+          },
+          "@Assembly Variant": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "Basic"
+          },
+          "Border": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "1"
+          },
+          "Title Block Position": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "3"
+          },
+          "Size": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "A4"
+          },
+          "Width": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 1170
+          },
+          "Height": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 825
+          },
+          "Region Start": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "1"
+          },
+          "X Region Count": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 6
+          },
+          "Y Region Count": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 4
+          },
+          "Blade Width": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 10
+          },
+          "Color": {
+            "showTitle": null,
+            "showValue": null,
+            "value": ""
+          },
+          "Title Block": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "1"
+          },
+          "Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": ""
+          },
+          "Description": {
+            "showTitle": null,
+            "showValue": null,
+            "value": ""
+          },
+          "ID": {}
+        },
+        "showTitleBlock": true,
+        "itemType": "Schematic Page",
+        "uuid": "6989069574a28474",
+        "name": "08_六路输入保护_草稿",
+        "parentSchematicUuid": "af6e4dffceb39746"
+      },
+      {
+        "titleBlockData": {},
+        "showTitleBlock": true,
+        "itemType": "Schematic Page",
+        "uuid": "7a63fffd1e96f4ee",
+        "name": "01_C1_140W_功率级草稿",
+        "parentSchematicUuid": "af6e4dffceb39746"
+      },
+      {
+        "titleBlockData": {},
+        "showTitleBlock": true,
+        "itemType": "Schematic Page",
+        "uuid": "6f2bc2cb0ba04d1f",
+        "name": "02_C2_140W_功率级草稿",
+        "parentSchematicUuid": "af6e4dffceb39746"
+      },
+      {
+        "titleBlockData": {},
+        "showTitleBlock": true,
+        "itemType": "Schematic Page",
+        "uuid": "1de01243998cbe88",
+        "name": "C3 - 140W Type-C",
+        "parentSchematicUuid": "af6e4dffceb39746"
+      },
+      {
+        "titleBlockData": {},
+        "showTitleBlock": true,
+        "itemType": "Schematic Page",
+        "uuid": "1ac89735a2062d51",
+        "name": "04_C4_140W_功率级草稿",
+        "parentSchematicUuid": "af6e4dffceb39746"
+      },
+      {
+        "titleBlockData": {},
+        "showTitleBlock": true,
+        "itemType": "Schematic Page",
+        "uuid": "336dddd7ed6f08e7",
+        "name": "05_A1_公版功率级草稿",
+        "parentSchematicUuid": "af6e4dffceb39746"
+      },
+      {
+        "titleBlockData": {},
+        "showTitleBlock": true,
+        "itemType": "Schematic Page",
+        "uuid": "5aaa1f0dca3305ce",
+        "name": "P7",
+        "parentSchematicUuid": "af6e4dffceb39746"
+      }
+    ],
+    "project": {
+      "itemType": "Project",
+      "uuid": "90cd93fd22eb4eec8737e57b1e9c960c",
+      "friendlyName": "多口快充模块pcb设计",
+      "name": "Moeka/多口快充模块pcb设计",
+      "teamUuid": "9d12505a4e644070825fc7292186f23f",
+      "description": "",
+      "data": [
+        {
+          "itemType": "Board",
+          "name": "Board1",
+          "schematic": {
+            "itemType": "Schematic",
+            "uuid": "af6e4dffceb39746",
+            "name": "Schematic1",
+            "page": [
+              {
+                "itemType": "Schematic Page",
+                "uuid": "82a8e1e205742c45",
+                "name": "P1",
+                "parentSchematicUuid": "af6e4dffceb39746",
+                "showTitleBlock": true,
+                "titleBlockData": {
+                  "Symbol": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "Drawing-Symbol_A4"
+                  },
+                  "Company": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "嘉立创EDA"
+                  },
+                  "Drawed": {
+                    "showTitle": false,
+                    "showValue": true,
+                    "value": ""
+                  },
+                  "Reviewed": {
+                    "showTitle": false,
+                    "showValue": true,
+                    "value": ""
+                  },
+                  "Part Number": {
+                    "showTitle": false,
+                    "showValue": true,
+                    "value": ""
+                  },
+                  "Version": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "V1.0"
+                  },
+                  "Page Size": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "A4"
+                  },
+                  "@Project Name": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "多口快充模块pcb设计"
+                  },
+                  "@Update Date": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "2026-10-04"
+                  },
+                  "@Create Date": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "2026-10-04"
+                  },
+                  "Device": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "Drawing-Symbol_A4"
+                  },
+                  "@Board Name": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "Board1"
+                  },
+                  "@Page Name": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "P1"
+                  },
+                  "@Create Time": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "04:02:11"
+                  },
+                  "@Page Count": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 9
+                  },
+                  "@Page No": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 1
+                  },
+                  "@Schematic Name": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "Schematic1"
+                  },
+                  "@Update Time": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "04:02:12"
+                  },
+                  "@Assembly Variant": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "Basic"
+                  },
+                  "Border": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "1"
+                  },
+                  "Title Block Position": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "3"
+                  },
+                  "Size": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "A4"
+                  },
+                  "Width": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 1170
+                  },
+                  "Height": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 825
+                  },
+                  "Region Start": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "1"
+                  },
+                  "X Region Count": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 6
+                  },
+                  "Y Region Count": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 4
+                  },
+                  "Blade Width": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 10
+                  },
+                  "Color": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": ""
+                  },
+                  "Title Block": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "1"
+                  },
+                  "Name": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": ""
+                  },
+                  "Description": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": ""
+                  },
+                  "ID": {}
+                }
+              },
+              {
+                "itemType": "Schematic Page",
+                "uuid": "51634129074cf8ec",
+                "name": "07_12V风扇辅助电源_草稿",
+                "parentSchematicUuid": "af6e4dffceb39746",
+                "showTitleBlock": false,
+                "titleBlockData": {
+                  "Symbol": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "Drawing-Symbol_A4"
+                  },
+                  "Company": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "嘉立创EDA"
+                  },
+                  "Drawed": {
+                    "showTitle": false,
+                    "showValue": true,
+                    "value": ""
+                  },
+                  "Reviewed": {
+                    "showTitle": false,
+                    "showValue": true,
+                    "value": ""
+                  },
+                  "Part Number": {
+                    "showTitle": false,
+                    "showValue": true,
+                    "value": ""
+                  },
+                  "Version": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "V1.0"
+                  },
+                  "Page Size": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "A4"
+                  },
+                  "@Project Name": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "多口快充模块pcb设计"
+                  },
+                  "@Update Date": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "2026-10-04"
+                  },
+                  "@Create Date": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "2026-10-04"
+                  },
+                  "Device": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "Drawing-Symbol_A4"
+                  },
+                  "@Board Name": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "Board1"
+                  },
+                  "@Page Name": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "07_12V风扇辅助电源_草稿"
+                  },
+                  "@Create Time": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "04:36:18"
+                  },
+                  "@Page Count": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 9
+                  },
+                  "@Page No": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 2
+                  },
+                  "@Schematic Name": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "Schematic1"
+                  },
+                  "@Update Time": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "06:25:28"
+                  },
+                  "@Assembly Variant": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "Basic"
+                  },
+                  "Border": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "1"
+                  },
+                  "Title Block Position": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "3"
+                  },
+                  "Size": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "A4"
+                  },
+                  "Width": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 1170
+                  },
+                  "Height": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 825
+                  },
+                  "Region Start": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "1"
+                  },
+                  "X Region Count": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 6
+                  },
+                  "Y Region Count": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 4
+                  },
+                  "Blade Width": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 10
+                  },
+                  "Color": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": ""
+                  },
+                  "Title Block": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "0"
+                  },
+                  "Name": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": ""
+                  },
+                  "Description": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": ""
+                  },
+                  "ID": {}
+                }
+              },
+              {
+                "itemType": "Schematic Page",
+                "uuid": "6989069574a28474",
+                "name": "08_六路输入保护_草稿",
+                "parentSchematicUuid": "af6e4dffceb39746",
+                "showTitleBlock": true,
+                "titleBlockData": {
+                  "Symbol": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "Drawing-Symbol_A4"
+                  },
+                  "Company": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "嘉立创EDA"
+                  },
+                  "Drawed": {
+                    "showTitle": false,
+                    "showValue": true,
+                    "value": ""
+                  },
+                  "Reviewed": {
+                    "showTitle": false,
+                    "showValue": true,
+                    "value": ""
+                  },
+                  "Part Number": {
+                    "showTitle": false,
+                    "showValue": true,
+                    "value": ""
+                  },
+                  "Version": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "V1.0"
+                  },
+                  "Page Size": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "A4"
+                  },
+                  "@Project Name": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "多口快充模块pcb设计"
+                  },
+                  "@Update Date": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "2026-10-04"
+                  },
+                  "@Create Date": {
+                    "showTitle": false,
+                    "showValue": false,
+                    "value": "2026-10-04"
+                  },
+                  "Device": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "Drawing-Symbol_A4"
+                  },
+                  "@Board Name": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "Board1"
+                  },
+                  "@Page Name": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "08_六路输入保护_草稿"
+                  },
+                  "@Create Time": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "05:01:32"
+                  },
+                  "@Page Count": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 9
+                  },
+                  "@Page No": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 3
+                  },
+                  "@Schematic Name": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "Schematic1"
+                  },
+                  "@Update Time": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "05:29:11"
+                  },
+                  "@Assembly Variant": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "Basic"
+                  },
+                  "Border": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "1"
+                  },
+                  "Title Block Position": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "3"
+                  },
+                  "Size": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "A4"
+                  },
+                  "Width": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 1170
+                  },
+                  "Height": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 825
+                  },
+                  "Region Start": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "1"
+                  },
+                  "X Region Count": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 6
+                  },
+                  "Y Region Count": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 4
+                  },
+                  "Blade Width": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": 10
+                  },
+                  "Color": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": ""
+                  },
+                  "Title Block": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": "1"
+                  },
+                  "Name": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": ""
+                  },
+                  "Description": {
+                    "showTitle": null,
+                    "showValue": null,
+                    "value": ""
+                  },
+                  "ID": {}
+                }
+              },
+              {
+                "itemType": "Schematic Page",
+                "uuid": "7a63fffd1e96f4ee",
+                "name": "01_C1_140W_功率级草稿",
+                "parentSchematicUuid": "af6e4dffceb39746",
+                "showTitleBlock": true,
+                "titleBlockData": {}
+              },
+              {
+                "itemType": "Schematic Page",
+                "uuid": "6f2bc2cb0ba04d1f",
+                "name": "02_C2_140W_功率级草稿",
+                "parentSchematicUuid": "af6e4dffceb39746",
+                "showTitleBlock": true,
+                "titleBlockData": {}
+              },
+              {
+                "itemType": "Schematic Page",
+                "uuid": "1de01243998cbe88",
+                "name": "C3 - 140W Type-C",
+                "parentSchematicUuid": "af6e4dffceb39746",
+                "showTitleBlock": true,
+                "titleBlockData": {}
+              },
+              {
+                "itemType": "Schematic Page",
+                "uuid": "1ac89735a2062d51",
+                "name": "04_C4_140W_功率级草稿",
+                "parentSchematicUuid": "af6e4dffceb39746",
+                "showTitleBlock": true,
+                "titleBlockData": {}
+              },
+              {
+                "itemType": "Schematic Page",
+                "uuid": "336dddd7ed6f08e7",
+                "name": "05_A1_公版功率级草稿",
+                "parentSchematicUuid": "af6e4dffceb39746",
+                "showTitleBlock": true,
+                "titleBlockData": {}
+              },
+              {
+                "itemType": "Schematic Page",
+                "uuid": "5aaa1f0dca3305ce",
+                "name": "P7",
+                "parentSchematicUuid": "af6e4dffceb39746",
+                "showTitleBlock": true,
+                "titleBlockData": {}
+              }
+            ],
+            "parentProjectUuid": "90cd93fd22eb4eec8737e57b1e9c960c",
+            "parentBoardName": "Board1"
+          },
+          "pcb": {
+            "itemType": "PCB",
+            "name": "PCB1",
+            "uuid": "fbf1394b3f9c5b81",
+            "parentBoardName": "Board1",
+            "parentProjectUuid": "90cd93fd22eb4eec8737e57b1e9c960c"
+          },
+          "parentProjectUuid": "90cd93fd22eb4eec8737e57b1e9c960c"
+        },
+        {
+          "itemType": "Panel",
+          "uuid": "3888c8c2ce78065b",
+          "name": "03_C3_140W_功率级草稿",
+          "parentProjectUuid": "90cd93fd22eb4eec8737e57b1e9c960c"
+        }
+      ]
+    }
+  },
+  "windowId": "f362189c-f45f-443c-bb9a-7a5e52642977"
+}

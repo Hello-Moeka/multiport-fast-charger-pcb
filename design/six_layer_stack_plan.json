@@ -1,0 +1,106 @@
+{
+  "manufacturer": "JLCPCB",
+  "configuration": "JLC061621-3313",
+  "manufacturer_nominal_finished_thickness_mm": 1.6,
+  "source_url": "https://jlcpcb.com/impedance",
+  "selected_outer_copper_oz": 2,
+  "selected_inner_copper_oz": 1,
+  "source_read_date": "2026-10-04",
+  "layers": [
+    {
+      "id": 1,
+      "name": "Top - SMD & local power",
+      "material": "COPPER",
+      "thickness_mm": 0.07,
+      "er": 0,
+      "zIndex": 1000
+    },
+    {
+      "id": 361,
+      "name": "Dielectric1 - PP3313",
+      "material": "FR4",
+      "thickness_mm": 0.092,
+      "er": 4.1,
+      "zIndex": 1001
+    },
+    {
+      "id": 15,
+      "name": "L2 - GND return",
+      "material": "COPPER",
+      "thickness_mm": 0.03,
+      "er": 0,
+      "zIndex": 1002
+    },
+    {
+      "id": 362,
+      "name": "Dielectric2 - Core",
+      "material": "FR4",
+      "thickness_mm": 0.45,
+      "er": 4.6,
+      "zIndex": 1003
+    },
+    {
+      "id": 16,
+      "name": "L3 - DC bus",
+      "material": "COPPER",
+      "thickness_mm": 0.03,
+      "er": 0,
+      "zIndex": 1004
+    },
+    {
+      "id": 363,
+      "name": "Dielectric3 - PP2116x2",
+      "material": "FR4",
+      "thickness_mm": 0.218,
+      "er": 4.16,
+      "zIndex": 1005
+    },
+    {
+      "id": 17,
+      "name": "L4 - local power & signals",
+      "material": "COPPER",
+      "thickness_mm": 0.03,
+      "er": 0,
+      "zIndex": 1006
+    },
+    {
+      "id": 364,
+      "name": "Dielectric4 - Core",
+      "material": "FR4",
+      "thickness_mm": 0.45,
+      "er": 4.6,
+      "zIndex": 1007
+    },
+    {
+      "id": 18,
+      "name": "L5 - GND heat spread",
+      "material": "COPPER",
+      "thickness_mm": 0.03,
+      "er": 0,
+      "zIndex": 1008
+    },
+    {
+      "id": 365,
+      "name": "Dielectric5 - PP3313",
+      "material": "FR4",
+      "thickness_mm": 0.092,
+      "er": 4.1,
+      "zIndex": 1009
+    },
+    {
+      "id": 2,
+      "name": "Bottom - GND heat spread",
+      "material": "COPPER",
+      "thickness_mm": 0.07,
+      "er": 0,
+      "zIndex": 9000
+    }
+  ],
+  "notes": [
+    "Published dielectric/copper sum is 1.562mm; 1.6mm is manufacturer nominal finished board, not artificially padded dielectric",
+    "Inner 1oz core foil is listed as 0.03mm by this manufacturer, not assumed 0.035mm",
+    "Back thermal pad and enclosure are electrically insulated; do not make the DC bus the external contact plane",
+    "Draft stack chosen for routing; fabrication quote and thermal performance are not final"
+  ],
+  "published_layer_sum_mm": 1.562
+}

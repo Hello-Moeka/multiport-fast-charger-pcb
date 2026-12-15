@@ -1,0 +1,42 @@
+[
+  {
+    "net": "A1_CSNA",
+    "verified_connected_pads": [
+      "R501.2",
+      "Q504.8",
+      "C522.1"
+    ],
+    "floating_power_fills": []
+  },
+  {
+    "net": "A1_VOUT",
+    "verified_connected_pads": [
+      "L501.2",
+      "R501.1",
+      "C506.1",
+      "C507.1",
+      "C508.1"
+    ],
+    "floating_power_fills": []
+  },
+  {
+    "net": "A2_CSNA",
+    "verified_connected_pads": [
+      "R601.2",
+      "Q604.8",
+      "C622.1"
+    ],
+    "floating_power_fills": []
+  },
+  {
+    "net": "A2_VOUT",
+    "verified_connected_pads": [
+      "L601.2",
+      "R601.1",
+      "C606.1",
+      "C607.1",
+      "C608.1"
+    ],
+    "floating_power_fills": []
+  }
+]

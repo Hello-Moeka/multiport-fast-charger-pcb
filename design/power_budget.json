@@ -1,0 +1,344 @@
+{
+  "status": "engineering_estimate_unvalidated",
+  "port_hardware_budget_w": {
+    "C1": 140,
+    "C2": 140,
+    "C3": 140,
+    "C4": 140,
+    "A1": 100,
+    "A2": 100
+  },
+  "total_hardware_budget_w": 760,
+  "confirmed_C_target_w": 560,
+  "A_protocol_rating_w": null,
+  "provisional_supply": {
+    "voltage_v": 31.5,
+    "current_a": 40,
+    "power_w": 1260.0
+  },
+  "auxiliary_budget_w": 12,
+  "efficiency_cases": [
+    {
+      "assumed_efficiency": 0.92,
+      "converter_input_w": 826.09,
+      "converter_loss_w": 66.09,
+      "input_including_aux_w": 838.09,
+      "input_current_a_at_nominal": 26.61,
+      "input_current_a_at_minimum": 27.04,
+      "supply_headroom_w": 421.91
+    },
+    {
+      "assumed_efficiency": 0.94,
+      "converter_input_w": 808.51,
+      "converter_loss_w": 48.51,
+      "input_including_aux_w": 820.51,
+      "input_current_a_at_nominal": 26.05,
+      "input_current_a_at_minimum": 26.47,
+      "supply_headroom_w": 439.49
+    },
+    {
+      "assumed_efficiency": 0.95,
+      "converter_input_w": 800.0,
+      "converter_loss_w": 40.0,
+      "input_including_aux_w": 812.0,
+      "input_current_a_at_nominal": 25.78,
+      "input_current_a_at_minimum": 26.19,
+      "supply_headroom_w": 448.0
+    }
+  ],
+  "buck_ripple_cases": [
+    {
+      "condition": "nominal",
+      "vin_v": 31.5,
+      "vout_v": 5.0,
+      "inductance_uh": 10.0,
+      "switching_khz": 180.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 2.337,
+      "inductor_peak_a": 6.168,
+      "inductor_rms_a": 5.045
+    },
+    {
+      "condition": "nominal",
+      "vin_v": 31.5,
+      "vout_v": 9.0,
+      "inductance_uh": 10.0,
+      "switching_khz": 180.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 3.571,
+      "inductor_peak_a": 6.786,
+      "inductor_rms_a": 5.105
+    },
+    {
+      "condition": "nominal",
+      "vin_v": 31.5,
+      "vout_v": 12.0,
+      "inductance_uh": 10.0,
+      "switching_khz": 180.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 4.127,
+      "inductor_peak_a": 7.063,
+      "inductor_rms_a": 5.14
+    },
+    {
+      "condition": "nominal",
+      "vin_v": 31.5,
+      "vout_v": 15.0,
+      "inductance_uh": 10.0,
+      "switching_khz": 180.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 4.365,
+      "inductor_peak_a": 7.183,
+      "inductor_rms_a": 5.156
+    },
+    {
+      "condition": "nominal",
+      "vin_v": 31.5,
+      "vout_v": 15.75,
+      "inductance_uh": 10.0,
+      "switching_khz": 180.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 4.375,
+      "inductor_peak_a": 7.188,
+      "inductor_rms_a": 5.157
+    },
+    {
+      "condition": "nominal",
+      "vin_v": 31.5,
+      "vout_v": 20.0,
+      "inductance_uh": 10.0,
+      "switching_khz": 180.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 4.056,
+      "inductor_peak_a": 7.028,
+      "inductor_rms_a": 5.135
+    },
+    {
+      "condition": "nominal",
+      "vin_v": 31.5,
+      "vout_v": 28.0,
+      "inductance_uh": 10.0,
+      "switching_khz": 180.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 1.728,
+      "inductor_peak_a": 5.864,
+      "inductor_rms_a": 5.025
+    },
+    {
+      "condition": "C_tolerance_corner_V1.0.1",
+      "vin_v": 32,
+      "vout_v": 5.0,
+      "inductance_uh": 8.0,
+      "switching_khz": 160.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 3.296,
+      "inductor_peak_a": 6.648,
+      "inductor_rms_a": 5.09
+    },
+    {
+      "condition": "C_tolerance_corner_V1.0.1",
+      "vin_v": 32,
+      "vout_v": 9.0,
+      "inductance_uh": 8.0,
+      "switching_khz": 160.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 5.054,
+      "inductor_peak_a": 7.527,
+      "inductor_rms_a": 5.208
+    },
+    {
+      "condition": "C_tolerance_corner_V1.0.1",
+      "vin_v": 32,
+      "vout_v": 12.0,
+      "inductance_uh": 8.0,
+      "switching_khz": 160.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 5.859,
+      "inductor_peak_a": 7.93,
+      "inductor_rms_a": 5.278
+    },
+    {
+      "condition": "C_tolerance_corner_V1.0.1",
+      "vin_v": 32,
+      "vout_v": 15.0,
+      "inductance_uh": 8.0,
+      "switching_khz": 160.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 6.226,
+      "inductor_peak_a": 8.113,
+      "inductor_rms_a": 5.313
+    },
+    {
+      "condition": "C_tolerance_corner_V1.0.1",
+      "vin_v": 32,
+      "vout_v": 16.0,
+      "inductance_uh": 8.0,
+      "switching_khz": 160.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 6.25,
+      "inductor_peak_a": 8.125,
+      "inductor_rms_a": 5.316
+    },
+    {
+      "condition": "C_tolerance_corner_V1.0.1",
+      "vin_v": 32,
+      "vout_v": 20.0,
+      "inductance_uh": 8.0,
+      "switching_khz": 160.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 5.859,
+      "inductor_peak_a": 7.93,
+      "inductor_rms_a": 5.278
+    },
+    {
+      "condition": "C_tolerance_corner_V1.0.1",
+      "vin_v": 32,
+      "vout_v": 28.0,
+      "inductance_uh": 8.0,
+      "switching_khz": 160.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 2.734,
+      "inductor_peak_a": 6.367,
+      "inductor_rms_a": 5.062
+    },
+    {
+      "condition": "A_nominal_SW3516H",
+      "vin_v": 31.5,
+      "vout_v": 5.0,
+      "inductance_uh": 22.0,
+      "switching_khz": 125.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 1.53,
+      "inductor_peak_a": 5.765,
+      "inductor_rms_a": 5.019
+    },
+    {
+      "condition": "A_nominal_SW3516H",
+      "vin_v": 31.5,
+      "vout_v": 9.0,
+      "inductance_uh": 22.0,
+      "switching_khz": 125.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 2.338,
+      "inductor_peak_a": 6.169,
+      "inductor_rms_a": 5.045
+    },
+    {
+      "condition": "A_nominal_SW3516H",
+      "vin_v": 31.5,
+      "vout_v": 12.0,
+      "inductance_uh": 22.0,
+      "switching_khz": 125.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 2.701,
+      "inductor_peak_a": 6.351,
+      "inductor_rms_a": 5.06
+    },
+    {
+      "condition": "A_nominal_SW3516H",
+      "vin_v": 31.5,
+      "vout_v": 15.0,
+      "inductance_uh": 22.0,
+      "switching_khz": 125.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 2.857,
+      "inductor_peak_a": 6.429,
+      "inductor_rms_a": 5.068
+    },
+    {
+      "condition": "A_nominal_SW3516H",
+      "vin_v": 31.5,
+      "vout_v": 15.75,
+      "inductance_uh": 22.0,
+      "switching_khz": 125.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 2.864,
+      "inductor_peak_a": 6.432,
+      "inductor_rms_a": 5.068
+    },
+    {
+      "condition": "A_nominal_SW3516H",
+      "vin_v": 31.5,
+      "vout_v": 20.0,
+      "inductance_uh": 22.0,
+      "switching_khz": 125.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 2.655,
+      "inductor_peak_a": 6.328,
+      "inductor_rms_a": 5.058
+    },
+    {
+      "condition": "A_tolerance_corner_SW3516H",
+      "vin_v": 32,
+      "vout_v": 5.0,
+      "inductance_uh": 17.6,
+      "switching_khz": 110.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 2.179,
+      "inductor_peak_a": 6.09,
+      "inductor_rms_a": 5.039
+    },
+    {
+      "condition": "A_tolerance_corner_SW3516H",
+      "vin_v": 32,
+      "vout_v": 9.0,
+      "inductance_uh": 17.6,
+      "switching_khz": 110.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 3.341,
+      "inductor_peak_a": 6.671,
+      "inductor_rms_a": 5.092
+    },
+    {
+      "condition": "A_tolerance_corner_SW3516H",
+      "vin_v": 32,
+      "vout_v": 12.0,
+      "inductance_uh": 17.6,
+      "switching_khz": 110.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 3.874,
+      "inductor_peak_a": 6.937,
+      "inductor_rms_a": 5.124
+    },
+    {
+      "condition": "A_tolerance_corner_SW3516H",
+      "vin_v": 32,
+      "vout_v": 15.0,
+      "inductance_uh": 17.6,
+      "switching_khz": 110.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 4.116,
+      "inductor_peak_a": 7.058,
+      "inductor_rms_a": 5.139
+    },
+    {
+      "condition": "A_tolerance_corner_SW3516H",
+      "vin_v": 32,
+      "vout_v": 16.0,
+      "inductance_uh": 17.6,
+      "switching_khz": 110.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 4.132,
+      "inductor_peak_a": 7.066,
+      "inductor_rms_a": 5.14
+    },
+    {
+      "condition": "A_tolerance_corner_SW3516H",
+      "vin_v": 32,
+      "vout_v": 20.0,
+      "inductance_uh": 17.6,
+      "switching_khz": 110.0,
+      "load_a_envelope": 5.0,
+      "delta_i_pp_a": 3.874,
+      "inductor_peak_a": 6.937,
+      "inductor_rms_a": 5.124
+    }
+  ],
+  "limitations": [
+    "Efficiency is assumed; losses depend on voltage, current, temperature and layout.",
+    "Inductance and frequency corners must be checked against final parts and firmware.",
+    "Ideal ripple calculation omits inductor saturation, parasitics and control-loop dynamics.",
+    "Five amps across the voltage sweep is a conservative envelope, not a protocol claim.",
+    "A ports follow default configuration; 100W per A is hardware allowance only."
+  ]
+}

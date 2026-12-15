@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "result": {
+    "renamed": false,
+    "info": {
+      "itemType": "Schematic Page",
+      "uuid": "bc7077736ad0e819",
+      "name": "P1",
+      "parentSchematicUuid": "af6e4dffceb39746",
+      "titleBlockData": {},
+      "showTitleBlock": true
+    }
+  },
+  "windowId": "f362189c-f45f-443c-bb9a-7a5e52642977"
+}

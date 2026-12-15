@@ -1,0 +1,79 @@
+{
+  "success": true,
+  "result": {
+    "removed": [],
+    "created": [
+      {
+        "net": "A1_BST",
+        "type": "via",
+        "id": "fc62ded0a3b75bf2"
+      },
+      {
+        "net": "A1_BST",
+        "type": "line",
+        "id": "83d9a083a626d263"
+      },
+      {
+        "net": "A1_BST",
+        "type": "line",
+        "id": "e76f0aac196b9b7d"
+      },
+      {
+        "net": "A1_BST",
+        "type": "line",
+        "id": "24aebaae0ed0ce81"
+      },
+      {
+        "net": "A1_VDD",
+        "type": "via",
+        "id": "d947fbed6d9a9281"
+      },
+      {
+        "net": "A1_VDD",
+        "type": "line",
+        "id": "6046b441a1f0183a"
+      },
+      {
+        "net": "A1_VDD",
+        "type": "line",
+        "id": "c07ec4ed24c1bda9"
+      },
+      {
+        "net": "A1_VDD",
+        "type": "line",
+        "id": "9316ee96ea7e4aa5"
+      },
+      {
+        "net": "A1_VDD",
+        "type": "line",
+        "id": "730ed9280c65cc59"
+      },
+      {
+        "net": "A1_VDD",
+        "type": "line",
+        "id": "70180abf6db7f361"
+      },
+      {
+        "net": "A1_VDRV",
+        "type": "via",
+        "id": "5d2ddf9840f9bf0c"
+      },
+      {
+        "net": "A1_VDRV",
+        "type": "line",
+        "id": "e8207fcf387c4ba7"
+      },
+      {
+        "net": "A1_VDRV",
+        "type": "line",
+        "id": "07131ec1b68d0700"
+      },
+      {
+        "net": "A1_VDRV",
+        "type": "line",
+        "id": "c645432797621a0f"
+      }
+    ]
+  },
+  "windowId": "def9a17e-45a5-4c1c-884b-450009cb46a2"
+}

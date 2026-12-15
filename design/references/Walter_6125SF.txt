@@ -1,0 +1,638 @@
+6125SF 系列保險絲規格書 
+The Fuse Specification of 6125SF Series 
+ 
+     
+ MS-DE-031-074 第七版 PAGE:01 OF 08 
+1. 適用範圍 / SCOPE 
+6125SF 系列快斷型保險絲，適用於一般電子設備。 
+6125SF series Inrush Fuse, used in electronic equipment. 
+ 
+2. 產品編碼 / Part Numbering 
+例「example」： 
+6125SF 
+1A 
+125V 
+ 
+○
+1 系列號/Series Number 
+○
+2 額定電流/Rated Current 
+ ○
+3 額定電壓/Rated Voltage 
+○
+4 認證符號/Approved Symbol 
+○
+1 
+○
+2 
+○
+3 
+○
+4 
+ 
+3. 額定電流和額定電壓/ RATED CURRENT AND RATED VOLTAGE  
+額定電流 / Rated Current:  
+1.0A~20A 
+額定電壓 / Rated Voltage: 
+1.0A~10A   : 125 V ac / 125 V dc /160 V dc  
+12A~20A :  65 V dc/ac 
+ 
+4. 標示 / MARKING 
+      
+保險絲上需有下列標示/The fuses shall have the following marking 
+○
+1  產品系列標識 / Series type  Logo  :  SF 
+② 額定電流 / Rated Current (A):    A 
+ 
+注意 / Note： 
+對標示的大小和位置沒有規定 / Size and position of the markings shall not be provided. 
+ 
+
+6125SF 系列保險絲規格書 
+The Fuse Specification of 6125SF Series 
+ 
+     
+ MS-DE-031-074 第七版 PAGE:02 OF 08 
+5. 外觀及形狀 / APPEARANCES AND CONFIGURATION 
+5-1 外觀：無顯著的汙點、鐵銹或裂紋; 標示應容易辨識。 
+Appearances：There shall not be any remarkable stain, rust or crack on the appearances; marking shall be easily legible. 
+5-2 形狀：表面貼裝式保險絲 
+Configuration：Surface Mount Fuse. 
+ 
+6. 工程圖和結構 / OUTLINE DRAWING AND STRUCTURE 
+6-1   工程圖（單位：mm）/  Outline Drawing and Dimensions (Unit: mm)  
+ 
+ 
+ 
+                                                                                         
+ 
+6-2   結構 / Structure 
+ 
+元件 
+Component 
+材質 
+Material 
+數量 
+Quantity 
+銅帽 
+Cap 
+黃銅鍍金 
+Brass with gold plated 
+2 
+本體 
+Body 
+陶瓷管 
+Ceramic tube 
+1 
+ 
+7. 產品特性 / PRODUCT CHARACTERISTICS 
+編號 
+No. 
+項目 
+Item 
+內容 
+Contain 
+參考標準 
+Reference standard 
+1 
+絕緣阻抗 
+Insulation resistance 
+10,000 ohms minimum 
+  MIL-STD-202G, Method 302 Test Condition A 
+2 
+可焊性 
+Solderability 
+T=240℃±5℃, t=3+0/-0.5s,  
+Cover ≧95% 
+MIL-STD-202G, Method 208H 
+3 
+耐焊接熱 
+Soldering heat resistance 
+10 sec at 260℃  
+|△R|:<10% 
+MIL-STD-202G, Method 210F Test Condition B 
+4 
+熱衝擊 
+Thermal Shock 
+100 cycles between -65℃/+125℃ 
+60 minutes ; each extreme 
+|△R|:<10% 
+ IEC 60068-2-14 
+5 
+高/低溫儲存 
+High/Low Temperature 
+Storage 
+T=125℃±2℃，96hours , 
+T=-55℃±3℃，96hours 
+|△R|: <10% 
+IEC60068-2-1 / IEC60068-2-2 
+6 
+高溫操作 
+High Temperature 
+Operating Life 
+ T=70℃±2℃，0.6In，96hours 
+|△R|: <10% 
+MIL-STD-202 Method 108 
+7 
+耐濕性 
+Humidity(steady state) 
+T=40℃±2℃，90%～95%RH，
+1000hours 
+|△R|: <10% 
+MIL-STD-202 Method 103 
+8 
+鹽霧實驗 
+Salt spray 
+5%  salt solution ，48hours 
+|△R|: <10% 
+MIL-STD-202G,Method 101E, Test Condition B 
+ 
+L(mm) 
+W(mm) 
+T(mm) 
+D(mm) 
+6.10±0.20 2.50±0.20 2.50±0.20 1.40±0.20 
+
+6125SF 系列保險絲規格書 
+The Fuse Specification of 6125SF Series 
+ 
+     
+ MS-DE-031-074 第七版 PAGE:03 OF 08 
+ 
+8. 電氣特性 / ELECTRICAL CHARACTERISTICS 
+8-1   熔斷 / 電流特性：Pre-Arcing Time / Current Characteristic（limits）    
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+8-2  產品規格/Specification 
+額定電流 
+ Rated Current 
+額定電壓 
+ Rated Voltage 
+分斷能力 
+Breaking Capacity 
+Typical 
+Cold DCR 
+(mΩ) 
+Normal  
+I
+2T** (A
+2s) 
+1 A 
+125Vac/125Vdc/160Vdc 
+50A@125V AC 
+50A@125V DC 
+50A@160V DC 
+82 
+0.54 
+1.25 A 
+125Vac/125Vdc/160Vdc 
+58 
+0.82 
+1.6 A 
+125Vac/125Vdc/160Vdc 
+36 
+1.19 
+2 A 
+125Vac/125Vdc/160Vdc 
+31 
+1.31 
+2.5 A 
+125Vac/125Vdc/160Vdc 
+28 
+1.40 
+3 A 
+125Vac/125Vdc/160Vdc 
+22.4 
+1.83 
+3.15 A 
+125Vac/125Vdc/160Vdc 
+20.5 
+2.08 
+4 A 
+125Vac/125Vdc/160Vdc 
+15.3 
+3.30 
+5 A 
+125Vac/125Vdc/160Vdc 
+13.7 
+4.59 
+6.3 A 
+125Vac/125Vdc/160Vdc 
+10.2 
+10.02 
+7 A 
+125Vac/125Vdc/160Vdc 
+9.0 
+10.12 
+8 A 
+125Vac/125Vdc/160Vdc 
+7.1 
+18.31 
+10 A 
+125Vac/125Vdc/160Vdc 
+5.1 
+31.15 
+12 A 
+65Vac/dc 
+50A@65V AC/DC 
+4.1 
+40.11 
+15 A 
+65Vac/dc 
+3.2 
+71.15 
+20 A 
+65Vac/dc 
+2.8 
+128.82 
+** Melting I
+2T at 10 times of rated current 
+RATED CURRENT 
+1 In 
+1.25 In 
+2 In 
+10 In 
+Min. 
+Min. 
+Max. 
+Min. 
+Max. 
+1.0A~10A 
+4hrs 
+1hr 
+5 s 
+1ms 
+10ms 
+12A~20A 
+4hrs 
+1hr 
+20 s 
+1ms 
+10ms 
+
+6125SF 系列保險絲規格書 
+The Fuse Specification of 6125SF Series 
+ 
+     
+ MS-DE-031-074 第七版 PAGE:04 OF 08 
+ 
+8-3  I-t 图/CHARACTERISTICS DIAGRAM(I-t) 
+TIME IN SECONDS  (S) 
+ 
+CURRENT IN AMPERES  (A) 
+8-4  I
+2t -t 图/CHARACTERISTICS DIAGRAM(I
+2t -t) 
+I
+2t (A
+2Sec) 
+ 
+TIME IN SECONDS  (S) 
+
+6125SF 系列保險絲規格書 
+The Fuse Specification of 6125SF Series 
+ 
+     
+ MS-DE-031-074 第七版 PAGE:05 OF 08 
+9. 環境特性 / ENVIRONMENTAL CHARACTERISTIC 
+操作溫度範圍: -55℃～125℃ / Operating Temperature:-55℃～125℃ 
+若貴司操作環境溫度超出25±5℃範圍，在選用保險絲規格時，需考慮操作環境溫度對保險絲的影響。 
+請參照：溫度-電流曲線圖。 
+ When choosing the fuse’s specification, if the operating environmental temperature beyond the  scope from 20~30℃,  
+you should consider the environmental temperature’s affection to fuses.  
+  please refer: 
+ 
+                 Temperature-Current curve: 
+ 
+ 
+10. 安裝方式及條件 / INSTALLATION WAY AND PARAMETERS 
+10-1   建議如下圖安裝方式安裝，並滿足所要求的尺寸。 
+          Propose that the following picture installation way is installed,  
+          and satisfied the required size. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Dimensions 
+A(mm) 
+B(mm) 
+C(mm) 
+D(mm) 
+6125SF
+3.00±0.30 8.00±0.30 3.00±0.30 
+2.50±0.30 
+B 
+A 
+D 
+C 
+
+6125SF 系列保險絲規格書 
+The Fuse Specification of 6125SF Series 
+ 
+     
+ MS-DE-031-074 第七版 PAGE:06 OF 08 
+10-2   建議客戶焊接參數 / Recommended Customer Soldering Parameters 
+   1. Infrared Reflow: 
+Temperature：260℃ 
+Time：5sec Max. 
+Recommend Reflow profile 
+Reflow Condition
+Pb-Free 
+assembly 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2. Wave soldering                              
+     Reservoir Temperature：260℃                      
+Time in Reservoir：10sec Max.                                                                        
+3.Hand Soldering :  
+Temperature：300℃ 
+    Time：2sec Max.  
+Soldering iron avoid touch Brass Cap. 
+ 
+11. 其他使用注意事項 / OTHER NOTICE IN USED 
+符合本公司可能的其它文件的要求。 
+It could be in conformance with another file which made by our company. 
+ 
+12. 安全認證及編號 / STANDARDS AND APPROVALS 
+UR 
+NO. ： 
+E56092  
+C-UR 
+NO. ： 
+E56092 
+PSE 
+NO. ： 
+JET5360-31007-2003 (1A~5A) 
+ 
+Preheating 
+-Temperature Min
+（Ts(min)） 
+150 ℃ 
+-Temperature Max
+（Ts(max)） 
+200 ℃ 
+-Time  
+60~120 Secs 
+Soldering 
+-Temperature 
+(TL)(Liquidus) 
+235 ℃ 
+-Time Max (TL)  
+20~40Secs 
+-Peak Temperature (Tp) 
+Max 260 ℃ 
+-Time Max (Tp) 
+5 Secs 
+
+6125SF 系列保險絲規格書 
+The Fuse Specification of 6125SF Series 
+ 
+     
+ MS-DE-031-074 第七版 PAGE:07 OF 08 
+A
+W1
+N
+W2
+13. 包裝訊息 / PACKING INFORMATION 
+13-1包裝數量、重量 / QUANTITY & WEIGHT 
+型號 Type Number 
+數量(pcs) Quantity(pcs) 
+6125SF 
+1,000 
+ 
+13-2 捲輪規格/ Reel & Tape specifications 
+ 
+ 
+                                                                                                           
+  Unit(mm) 
+            
+ 
+ 
+A0
+F
+P2
+E
+P0
+D1
+B0
+W
+P
+D0
+A
+A
+K0
+T1
+T
+ 
+Unit(mm) 
+W 
+12.0 ± 0.15 
+D0 
+           1.50 ± 0.10 
+P0 
+ 4.00 ± 0.10 
+F 
+ 5.50 ± 0.10 
+P 
+ 4.00 ± 0.10 
+E 
+ 1.75 ± 0.10 
+P2 
+ 2.00 ± 0.10 
+T  
+ 0.25 ± 0.05 
+A0 
+ 2.70 ± 0.10 
+T1 
+ Max. 0.1 
+B0 
+ 6.40 ± 0.10 
+K0 
+ 2.70 ± 0.10 
+ 
+13-3 密封膠膜剝離強度要求 / Peeling Strength of Seal Tape 
+ 
+F = 剝離強度 : 0.1 – 1.0N ( 10 - 100gf )         
+ 
+A ± 2 
+N ± 2 
+W1 ± 1  W2 ± 1.5 
+178 
+58 
+12.5 
+14.5 
+1
+6
+5
+～
+1
+8
+0
+°
+Ｆ
+
+6125SF 系列保險絲規格書
+The Fuse Specification of 6125SF Series 
+ MS-DE-031-074 第七版 PAGE:08 OF 08 
+14.其他 / OTHERS
+14-1   如果在使用中有超出本規格書的要求，必須經由雙方協商確認.
+    In the event that an impropriety is found beyond this specification ,it shall be 
+    fixed by mutual agreement between the parties. 
+   14-2   如果本規格書有不適當的情況，必須通過雙方協商並由本公司修改. 
+    In the event that an impropriety is found in this specification , WALTER ELECTRONIC 
+    CO., LTD. shall amend it by mutual agreement between the parties. 
+版次 
+製作
+確認
+審核
+第七 版 
+Kevin 
+18-Feb-2019 
+Lucky 
+18-Feb-2019 
+Russel  2019/2/19
+
+2018/11/24
+UL Certification: E56092 - Fuses
+https://iq.ul.com/ul/cert.aspx?ULID=102042022
+1/1
+UL iQ for Fuses
+ 
+Fuses
+E56092
+Guide Information
+SUZHOU WALTER ELECTRONIC CO LTD
+Fenhu Technic Development Zone, Wujiang Jiangsu 215211 CN
+6125SF (@)
+Supplemental micro fuses
+Size
+ 
+mm(in)
+Amps
+ 
+(A)
+Volts
+ 
+(V)
+Interrupting
+ 
+Rating (A)
+6.0 x 2.5 x 2.5 (0.24 x 0.10 x 0.10)
+12 - 20
+65Vac
+50
+12 - 20
+65Vdc
+50
+(@) - followed by A,G,S or blank,and followed by F or blank.
+Report Date:
+2014-10-20
+© 2018 UL LLC
+Last Revised: 2014-10-27
+
+2018/11/24
+UL Certification: E56092 - Fuses
+https://iq.ul.com/ul/cert.aspx?ULID=102042021
+1/1
+UL iQ for Fuses
+ 
+Fuses
+E56092
+Guide Information
+SUZHOU WALTER ELECTRONIC CO LTD
+Fenhu Technic Development Zone, Wujiang Jiangsu 215211 CN
+6125SF(@)
+Supplemental micro fuses
+Size
+ 
+mm(in)
+Amps
+ 
+(A)
+Volts
+ 
+(V)
+Interrupting
+ 
+Rating (A)
+6.0 x 2.5 x 2.5 (0.24 x 0.10 x 0.10)
+0.75 - 6.0
+125Vac
+50
+0.75 - 6.0
+160Vdc
+50
+0.75 - 6.0
+125Vdc
+50
+(@) - followed by A,G,S or blank,and followed by F or blank.
+Report Date:
+2014-10-20
+© 2018 UL LLC
+Last Revised: 2014-10-27
+
+2018/11/24
+UL Certification: E56092 - Fuses
+https://iq.ul.com/ul/cert.aspx?ULID=102042020
+1/1
+UL iQ for Fuses
+ 
+Fuses
+E56092
+Guide Information
+SUZHOU WALTER ELECTRONIC CO LTD
+Fenhu Technic Development Zone, Wujiang Jiangsu 215211 CN
+6125SF (@)
+Supplemental micro fuses
+Size
+ 
+mm(in)
+Amps
+ 
+(A)
+Volts
+ 
+(V)
+Interrupting
+ 
+Rating (A)
+6.0 x 2.5 x 2.5 (0.24 x 0.10 x 0.10)
+0.4 - 10
+125Vac
+50
+0.4 - 10
+160Vdc
+50
+0.4 - 10
+125Vdc
+50
+(@) - followed by A,G,S or blank,and followed by F or blank.
+Report Date:
+2014-10-20
+© 2018 UL LLC
+Last Revised: 2014-10-27
+
+
+
+

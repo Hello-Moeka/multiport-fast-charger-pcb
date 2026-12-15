@@ -1,0 +1,2925 @@
+{
+  "overall_pass": true,
+  "release_status": "NOT_EVALUATED",
+  "release_note": "Model-only result; selected fan, thermal-protection threshold/dynamics, enclosure and sample measurements are not represented as confirmed evidence.",
+  "user_max_ambient_C": 30.0,
+  "fan_cases_are_sensitivity_only": true,
+  "cases": {
+    "daily_356W_nofan_1oz_30C": {
+      "case_id": "daily_356W_nofan_1oz_30C",
+      "short_label": "Daily 356W\nNoFan 1oz\n30C",
+      "scenario": "daily_356W",
+      "copper": "1oz_0p5oz",
+      "cooling": "no_fan",
+      "T_amb_C": 30.0,
+      "q_in_W": 14.48,
+      "energy_err_pct": 0.024,
+      "t_top_max_C": 129.82,
+      "t_top_avg_C": 91.48,
+      "t_bot_max_C": 124.83,
+      "hotspot_xy_mm": [
+        47.5,
+        78.5
+      ],
+      "bot_hotspot_xy_mm": [
+        47.5,
+        84.5
+      ],
+      "max_thermal_gradient_C_per_mm": 9.18,
+      "xt60_corridor_max_C": 91.0,
+      "bare_cu_max_C": 115.81,
+      "bare_cu_excess_over_avg_C": -13.84,
+      "no_localized_darkspots": true,
+      "copper_joule_stats": {
+        "solved_cu_loss_W": 0.753,
+        "injected_cu_loss_W": 1.408,
+        "elec_branch_sum_W": 1.408,
+        "max_local_cu_flux_mW_mm2": 78.59,
+        "max_cu_flux_xy_mm": [
+          88.5,
+          93.5
+        ],
+        "breakdown_W": {
+          "MAIN_IN_RAW": 0.068,
+          "BUS_32V_FUSED_simultaneous": 0.033,
+          "channels_power": 0.579,
+          "GND_simultaneous": 0.073
+        }
+      },
+      "max_mos_C": 130.8,
+      "max_ind_C": 122.5,
+      "max_ic_C": 133.5,
+      "max_fuse_C": 100.9,
+      "max_cap_C": 107.3,
+      "component_temps": {
+        "J1401 (XT60)": {
+          "t_board_C": 87.5,
+          "t_junction_C": 88.8,
+          "power_W": 0.34
+        },
+        "F1401 (TE60 60A Fuse)": {
+          "t_board_C": 88.8,
+          "t_junction_C": 90.4,
+          "power_W": 0.14
+        },
+        "U701+L701 (12V Aux)": {
+          "t_board_C": 84.6,
+          "t_junction_C": 92.1,
+          "power_W": 0.62
+        },
+        "F801 (Fuse)": {
+          "t_board_C": 99.0,
+          "t_junction_C": 100.9,
+          "power_W": 0.15
+        },
+        "C101 (In Cap)": {
+          "t_board_C": 107.2,
+          "t_junction_C": 107.3,
+          "power_W": 0.02
+        },
+        "C106 (Out Cap)": {
+          "t_board_C": 105.7,
+          "t_junction_C": 105.8,
+          "power_W": 0.01
+        },
+        "Q101 (HS MOS)": {
+          "t_board_C": 128.4,
+          "t_junction_C": 129.8,
+          "power_W": 0.51
+        },
+        "Q102 (LS MOS)": {
+          "t_board_C": 127.4,
+          "t_junction_C": 128.7,
+          "power_W": 0.48
+        },
+        "L101 (Inductor)": {
+          "t_board_C": 118.0,
+          "t_junction_C": 120.8,
+          "power_W": 0.62
+        },
+        "Q103 (Out SW)": {
+          "t_board_C": 104.2,
+          "t_junction_C": 104.5,
+          "power_W": 0.11
+        },
+        "U101 (SW3566H)": {
+          "t_board_C": 127.5,
+          "t_junction_C": 133.5,
+          "power_W": 0.75
+        },
+        "J101 (USB C1)": {
+          "t_board_C": 107.7,
+          "t_junction_C": 109.4,
+          "power_W": 0.34
+        },
+        "F901 (Fuse)": {
+          "t_board_C": 97.1,
+          "t_junction_C": 98.0,
+          "power_W": 0.08
+        },
+        "C201 (In Cap)": {
+          "t_board_C": 105.5,
+          "t_junction_C": 105.9,
+          "power_W": 0.05
+        },
+        "C206 (Out Cap)": {
+          "t_board_C": 104.1,
+          "t_junction_C": 104.3,
+          "power_W": 0.04
+        },
+        "Q201 (HS MOS)": {
+          "t_board_C": 124.3,
+          "t_junction_C": 125.7,
+          "power_W": 0.49
+        },
+        "Q202 (LS MOS)": {
+          "t_board_C": 129.4,
+          "t_junction_C": 130.8,
+          "power_W": 0.51
+        },
+        "L201 (Inductor)": {
+          "t_board_C": 118.7,
+          "t_junction_C": 122.5,
+          "power_W": 0.84
+        },
+        "Q203 (Out SW)": {
+          "t_board_C": 101.6,
+          "t_junction_C": 101.9,
+          "power_W": 0.11
+        },
+        "U201 (SW3566H)": {
+          "t_board_C": 125.3,
+          "t_junction_C": 131.3,
+          "power_W": 0.75
+        },
+        "J201 (USB C2)": {
+          "t_board_C": 102.6,
+          "t_junction_C": 104.3,
+          "power_W": 0.34
+        },
+        "F1001 (Fuse)": {
+          "t_board_C": 93.0,
+          "t_junction_C": 93.4,
+          "power_W": 0.03
+        },
+        "C301 (In Cap)": {
+          "t_board_C": 98.9,
+          "t_junction_C": 99.1,
+          "power_W": 0.03
+        },
+        "C306 (Out Cap)": {
+          "t_board_C": 95.5,
+          "t_junction_C": 95.7,
+          "power_W": 0.02
+        },
+        "Q301 (HS MOS)": {
+          "t_board_C": 107.8,
+          "t_junction_C": 108.7,
+          "power_W": 0.32
+        },
+        "Q302 (LS MOS)": {
+          "t_board_C": 117.2,
+          "t_junction_C": 118.1,
+          "power_W": 0.34
+        },
+        "L301 (Inductor)": {
+          "t_board_C": 106.2,
+          "t_junction_C": 108.3,
+          "power_W": 0.47
+        },
+        "Q303 (Out SW)": {
+          "t_board_C": 92.6,
+          "t_junction_C": 92.7,
+          "power_W": 0.04
+        },
+        "U301 (SW3566H)": {
+          "t_board_C": 114.7,
+          "t_junction_C": 120.7,
+          "power_W": 0.75
+        },
+        "J301 (USB C3)": {
+          "t_board_C": 90.1,
+          "t_junction_C": 90.7,
+          "power_W": 0.12
+        },
+        "F1201 (Fuse)": {
+          "t_board_C": 83.1,
+          "t_junction_C": 83.2,
+          "power_W": 0.01
+        },
+        "C501 (In Cap)": {
+          "t_board_C": 86.0,
+          "t_junction_C": 86.1,
+          "power_W": 0.02
+        },
+        "C506 (Out Cap)": {
+          "t_board_C": 78.5,
+          "t_junction_C": 78.6,
+          "power_W": 0.02
+        },
+        "Q501 (HS MOS)": {
+          "t_board_C": 92.7,
+          "t_junction_C": 93.3,
+          "power_W": 0.22
+        },
+        "Q502 (LS MOS)": {
+          "t_board_C": 94.8,
+          "t_junction_C": 95.5,
+          "power_W": 0.25
+        },
+        "L501 (Inductor)": {
+          "t_board_C": 87.8,
+          "t_junction_C": 89.7,
+          "power_W": 0.43
+        },
+        "Q504 (Out SW)": {
+          "t_board_C": 77.2,
+          "t_junction_C": 77.4,
+          "power_W": 0.04
+        },
+        "U501 (SW3516H)": {
+          "t_board_C": 97.7,
+          "t_junction_C": 102.7,
+          "power_W": 0.62
+        },
+        "J501 (USB A1)": {
+          "t_board_C": 75.7,
+          "t_junction_C": 76.2,
+          "power_W": 0.1
+        },
+        "F1301 (Fuse)": {
+          "t_board_C": 81.9,
+          "t_junction_C": 81.9,
+          "power_W": 0.0
+        },
+        "C601 (In Cap)": {
+          "t_board_C": 83.4,
+          "t_junction_C": 83.4,
+          "power_W": 0.01
+        },
+        "C606 (Out Cap)": {
+          "t_board_C": 74.8,
+          "t_junction_C": 74.8,
+          "power_W": 0.01
+        },
+        "Q601 (HS MOS)": {
+          "t_board_C": 87.9,
+          "t_junction_C": 88.5,
+          "power_W": 0.21
+        },
+        "Q602 (LS MOS)": {
+          "t_board_C": 91.2,
+          "t_junction_C": 91.9,
+          "power_W": 0.26
+        },
+        "L601 (Inductor)": {
+          "t_board_C": 83.3,
+          "t_junction_C": 85.0,
+          "power_W": 0.37
+        },
+        "Q604 (Out SW)": {
+          "t_board_C": 73.7,
+          "t_junction_C": 73.8,
+          "power_W": 0.04
+        },
+        "U601 (SW3516H)": {
+          "t_board_C": 93.7,
+          "t_junction_C": 98.7,
+          "power_W": 0.62
+        },
+        "J601 (USB A2)": {
+          "t_board_C": 72.6,
+          "t_junction_C": 73.1,
+          "power_W": 0.1
+        }
+      }
+    },
+    "daily_356W_6010_1oz_30C": {
+      "case_id": "daily_356W_6010_1oz_30C",
+      "short_label": "Daily 356W\n6010 1oz\n30C",
+      "scenario": "daily_356W",
+      "copper": "1oz_0p5oz",
+      "cooling": "fan_6010",
+      "T_amb_C": 30.0,
+      "q_in_W": 14.48,
+      "energy_err_pct": 0.0342,
+      "t_top_max_C": 81.2,
+      "t_top_avg_C": 52.69,
+      "t_bot_max_C": 76.05,
+      "hotspot_xy_mm": [
+        40.5,
+        86.5
+      ],
+      "bot_hotspot_xy_mm": [
+        45.5,
+        84.5
+      ],
+      "max_thermal_gradient_C_per_mm": 6.19,
+      "xt60_corridor_max_C": 50.83,
+      "bare_cu_max_C": 67.26,
+      "bare_cu_excess_over_avg_C": -12.48,
+      "no_localized_darkspots": true,
+      "copper_joule_stats": {
+        "solved_cu_loss_W": 0.753,
+        "injected_cu_loss_W": 1.408,
+        "elec_branch_sum_W": 1.408,
+        "max_local_cu_flux_mW_mm2": 78.59,
+        "max_cu_flux_xy_mm": [
+          88.5,
+          93.5
+        ],
+        "breakdown_W": {
+          "MAIN_IN_RAW": 0.068,
+          "BUS_32V_FUSED_simultaneous": 0.033,
+          "channels_power": 0.579,
+          "GND_simultaneous": 0.073
+        }
+      },
+      "max_mos_C": 80.9,
+      "max_ind_C": 73.8,
+      "max_ic_C": 85.8,
+      "max_fuse_C": 58.7,
+      "max_cap_C": 62.6,
+      "component_temps": {
+        "J1401 (XT60)": {
+          "t_board_C": 49.9,
+          "t_junction_C": 51.2,
+          "power_W": 0.34
+        },
+        "F1401 (TE60 60A Fuse)": {
+          "t_board_C": 50.1,
+          "t_junction_C": 51.7,
+          "power_W": 0.14
+        },
+        "U701+L701 (12V Aux)": {
+          "t_board_C": 51.7,
+          "t_junction_C": 59.1,
+          "power_W": 0.62
+        },
+        "F801 (Fuse)": {
+          "t_board_C": 56.8,
+          "t_junction_C": 58.7,
+          "power_W": 0.15
+        },
+        "C101 (In Cap)": {
+          "t_board_C": 62.5,
+          "t_junction_C": 62.6,
+          "power_W": 0.02
+        },
+        "C106 (Out Cap)": {
+          "t_board_C": 59.7,
+          "t_junction_C": 59.8,
+          "power_W": 0.01
+        },
+        "Q101 (HS MOS)": {
+          "t_board_C": 78.9,
+          "t_junction_C": 80.3,
+          "power_W": 0.51
+        },
+        "Q102 (LS MOS)": {
+          "t_board_C": 77.9,
+          "t_junction_C": 79.2,
+          "power_W": 0.48
+        },
+        "L101 (Inductor)": {
+          "t_board_C": 69.4,
+          "t_junction_C": 72.2,
+          "power_W": 0.62
+        },
+        "Q103 (Out SW)": {
+          "t_board_C": 61.2,
+          "t_junction_C": 61.5,
+          "power_W": 0.11
+        },
+        "U101 (SW3566H)": {
+          "t_board_C": 79.8,
+          "t_junction_C": 85.8,
+          "power_W": 0.75
+        },
+        "J101 (USB C1)": {
+          "t_board_C": 65.6,
+          "t_junction_C": 67.4,
+          "power_W": 0.34
+        },
+        "F901 (Fuse)": {
+          "t_board_C": 54.9,
+          "t_junction_C": 55.9,
+          "power_W": 0.08
+        },
+        "C201 (In Cap)": {
+          "t_board_C": 60.8,
+          "t_junction_C": 61.2,
+          "power_W": 0.05
+        },
+        "C206 (Out Cap)": {
+          "t_board_C": 58.5,
+          "t_junction_C": 58.8,
+          "power_W": 0.04
+        },
+        "Q201 (HS MOS)": {
+          "t_board_C": 75.5,
+          "t_junction_C": 76.9,
+          "power_W": 0.49
+        },
+        "Q202 (LS MOS)": {
+          "t_board_C": 79.5,
+          "t_junction_C": 80.9,
+          "power_W": 0.51
+        },
+        "L201 (Inductor)": {
+          "t_board_C": 70.0,
+          "t_junction_C": 73.8,
+          "power_W": 0.84
+        },
+        "Q203 (Out SW)": {
+          "t_board_C": 58.9,
+          "t_junction_C": 59.2,
+          "power_W": 0.11
+        },
+        "U201 (SW3566H)": {
+          "t_board_C": 77.5,
+          "t_junction_C": 83.5,
+          "power_W": 0.75
+        },
+        "J201 (USB C2)": {
+          "t_board_C": 61.3,
+          "t_junction_C": 63.0,
+          "power_W": 0.34
+        },
+        "F1001 (Fuse)": {
+          "t_board_C": 52.0,
+          "t_junction_C": 52.4,
+          "power_W": 0.03
+        },
+        "C301 (In Cap)": {
+          "t_board_C": 55.9,
+          "t_junction_C": 56.0,
+          "power_W": 0.03
+        },
+        "C306 (Out Cap)": {
+          "t_board_C": 52.6,
+          "t_junction_C": 52.7,
+          "power_W": 0.02
+        },
+        "Q301 (HS MOS)": {
+          "t_board_C": 62.8,
+          "t_junction_C": 63.7,
+          "power_W": 0.32
+        },
+        "Q302 (LS MOS)": {
+          "t_board_C": 69.8,
+          "t_junction_C": 70.8,
+          "power_W": 0.34
+        },
+        "L301 (Inductor)": {
+          "t_board_C": 60.6,
+          "t_junction_C": 62.7,
+          "power_W": 0.47
+        },
+        "Q303 (Out SW)": {
+          "t_board_C": 51.9,
+          "t_junction_C": 52.0,
+          "power_W": 0.04
+        },
+        "U301 (SW3566H)": {
+          "t_board_C": 69.4,
+          "t_junction_C": 75.4,
+          "power_W": 0.75
+        },
+        "J301 (USB C3)": {
+          "t_board_C": 51.2,
+          "t_junction_C": 51.8,
+          "power_W": 0.12
+        },
+        "F1201 (Fuse)": {
+          "t_board_C": 47.1,
+          "t_junction_C": 47.3,
+          "power_W": 0.01
+        },
+        "C501 (In Cap)": {
+          "t_board_C": 49.0,
+          "t_junction_C": 49.1,
+          "power_W": 0.02
+        },
+        "C506 (Out Cap)": {
+          "t_board_C": 43.8,
+          "t_junction_C": 43.9,
+          "power_W": 0.02
+        },
+        "Q501 (HS MOS)": {
+          "t_board_C": 54.8,
+          "t_junction_C": 55.4,
+          "power_W": 0.22
+        },
+        "Q502 (LS MOS)": {
+          "t_board_C": 55.6,
+          "t_junction_C": 56.3,
+          "power_W": 0.25
+        },
+        "L501 (Inductor)": {
+          "t_board_C": 50.3,
+          "t_junction_C": 52.2,
+          "power_W": 0.43
+        },
+        "Q504 (Out SW)": {
+          "t_board_C": 43.5,
+          "t_junction_C": 43.6,
+          "power_W": 0.04
+        },
+        "U501 (SW3516H)": {
+          "t_board_C": 59.5,
+          "t_junction_C": 64.4,
+          "power_W": 0.62
+        },
+        "J501 (USB A1)": {
+          "t_board_C": 43.4,
+          "t_junction_C": 43.9,
+          "power_W": 0.1
+        },
+        "F1301 (Fuse)": {
+          "t_board_C": 48.3,
+          "t_junction_C": 48.3,
+          "power_W": 0.0
+        },
+        "C601 (In Cap)": {
+          "t_board_C": 49.1,
+          "t_junction_C": 49.2,
+          "power_W": 0.01
+        },
+        "C606 (Out Cap)": {
+          "t_board_C": 43.1,
+          "t_junction_C": 43.2,
+          "power_W": 0.01
+        },
+        "Q601 (HS MOS)": {
+          "t_board_C": 53.3,
+          "t_junction_C": 53.9,
+          "power_W": 0.21
+        },
+        "Q602 (LS MOS)": {
+          "t_board_C": 55.4,
+          "t_junction_C": 56.1,
+          "power_W": 0.26
+        },
+        "L601 (Inductor)": {
+          "t_board_C": 49.3,
+          "t_junction_C": 51.0,
+          "power_W": 0.37
+        },
+        "Q604 (Out SW)": {
+          "t_board_C": 43.0,
+          "t_junction_C": 43.1,
+          "power_W": 0.04
+        },
+        "U601 (SW3516H)": {
+          "t_board_C": 58.7,
+          "t_junction_C": 63.6,
+          "power_W": 0.62
+        },
+        "J601 (USB A2)": {
+          "t_board_C": 43.0,
+          "t_junction_C": 43.5,
+          "power_W": 0.1
+        }
+      }
+    },
+    "full_760W_nofan_1oz_30C": {
+      "case_id": "full_760W_nofan_1oz_30C",
+      "short_label": "Full 760W\nNoFan 1oz\n30C",
+      "scenario": "full_760W",
+      "copper": "1oz_0p5oz",
+      "cooling": "no_fan",
+      "T_amb_C": 30.0,
+      "q_in_W": 24.76,
+      "energy_err_pct": 0.0137,
+      "t_top_max_C": 166.07,
+      "t_top_avg_C": 135.09,
+      "t_bot_max_C": 160.82,
+      "hotspot_xy_mm": [
+        39.5,
+        62.5
+      ],
+      "bot_hotspot_xy_mm": [
+        40.5,
+        63.5
+      ],
+      "max_thermal_gradient_C_per_mm": 12.2,
+      "xt60_corridor_max_C": 151.17,
+      "bare_cu_max_C": 151.93,
+      "bare_cu_excess_over_avg_C": -13.24,
+      "no_localized_darkspots": true,
+      "copper_joule_stats": {
+        "solved_cu_loss_W": 1.801,
+        "injected_cu_loss_W": 3.464,
+        "elec_branch_sum_W": 3.464,
+        "max_local_cu_flux_mW_mm2": 80.85,
+        "max_cu_flux_xy_mm": [
+          88.5,
+          93.5
+        ],
+        "breakdown_W": {
+          "MAIN_IN_RAW": 0.31,
+          "BUS_32V_FUSED_simultaneous": 0.144,
+          "channels_power": 1.184,
+          "GND_simultaneous": 0.163
+        }
+      },
+      "max_mos_C": 166.1,
+      "max_ind_C": 153.3,
+      "max_ic_C": 171.0,
+      "max_fuse_C": 154.9,
+      "max_cap_C": 149.7,
+      "component_temps": {
+        "J1401 (XT60)": {
+          "t_board_C": 153.3,
+          "t_junction_C": 159.4,
+          "power_W": 1.52
+        },
+        "F1401 (TE60 60A Fuse)": {
+          "t_board_C": 147.9,
+          "t_junction_C": 154.9,
+          "power_W": 0.63
+        },
+        "U701+L701 (12V Aux)": {
+          "t_board_C": 125.8,
+          "t_junction_C": 133.2,
+          "power_W": 0.62
+        },
+        "F801 (Fuse)": {
+          "t_board_C": 134.0,
+          "t_junction_C": 135.8,
+          "power_W": 0.15
+        },
+        "C101 (In Cap)": {
+          "t_board_C": 140.8,
+          "t_junction_C": 140.9,
+          "power_W": 0.02
+        },
+        "C106 (Out Cap)": {
+          "t_board_C": 132.9,
+          "t_junction_C": 133.0,
+          "power_W": 0.01
+        },
+        "Q101 (HS MOS)": {
+          "t_board_C": 159.5,
+          "t_junction_C": 160.9,
+          "power_W": 0.51
+        },
+        "Q102 (LS MOS)": {
+          "t_board_C": 156.7,
+          "t_junction_C": 158.1,
+          "power_W": 0.48
+        },
+        "L101 (Inductor)": {
+          "t_board_C": 146.0,
+          "t_junction_C": 148.8,
+          "power_W": 0.62
+        },
+        "Q103 (Out SW)": {
+          "t_board_C": 130.1,
+          "t_junction_C": 130.5,
+          "power_W": 0.11
+        },
+        "U101 (SW3566H)": {
+          "t_board_C": 159.3,
+          "t_junction_C": 165.3,
+          "power_W": 0.75
+        },
+        "J101 (USB C1)": {
+          "t_board_C": 134.4,
+          "t_junction_C": 136.2,
+          "power_W": 0.34
+        },
+        "F901 (Fuse)": {
+          "t_board_C": 139.9,
+          "t_junction_C": 141.8,
+          "power_W": 0.15
+        },
+        "C201 (In Cap)": {
+          "t_board_C": 146.2,
+          "t_junction_C": 146.3,
+          "power_W": 0.02
+        },
+        "C206 (Out Cap)": {
+          "t_board_C": 135.2,
+          "t_junction_C": 135.3,
+          "power_W": 0.01
+        },
+        "Q201 (HS MOS)": {
+          "t_board_C": 163.4,
+          "t_junction_C": 164.8,
+          "power_W": 0.51
+        },
+        "Q202 (LS MOS)": {
+          "t_board_C": 163.6,
+          "t_junction_C": 164.9,
+          "power_W": 0.48
+        },
+        "L201 (Inductor)": {
+          "t_board_C": 150.0,
+          "t_junction_C": 152.8,
+          "power_W": 0.62
+        },
+        "Q203 (Out SW)": {
+          "t_board_C": 131.4,
+          "t_junction_C": 131.7,
+          "power_W": 0.11
+        },
+        "U201 (SW3566H)": {
+          "t_board_C": 164.5,
+          "t_junction_C": 170.5,
+          "power_W": 0.75
+        },
+        "J201 (USB C2)": {
+          "t_board_C": 134.4,
+          "t_junction_C": 136.1,
+          "power_W": 0.34
+        },
+        "F1001 (Fuse)": {
+          "t_board_C": 146.8,
+          "t_junction_C": 148.7,
+          "power_W": 0.15
+        },
+        "C301 (In Cap)": {
+          "t_board_C": 149.6,
+          "t_junction_C": 149.7,
+          "power_W": 0.02
+        },
+        "C306 (Out Cap)": {
+          "t_board_C": 135.1,
+          "t_junction_C": 135.2,
+          "power_W": 0.01
+        },
+        "Q301 (HS MOS)": {
+          "t_board_C": 162.8,
+          "t_junction_C": 164.2,
+          "power_W": 0.51
+        },
+        "Q302 (LS MOS)": {
+          "t_board_C": 164.8,
+          "t_junction_C": 166.1,
+          "power_W": 0.48
+        },
+        "L301 (Inductor)": {
+          "t_board_C": 150.5,
+          "t_junction_C": 153.3,
+          "power_W": 0.62
+        },
+        "Q303 (Out SW)": {
+          "t_board_C": 130.9,
+          "t_junction_C": 131.3,
+          "power_W": 0.11
+        },
+        "U301 (SW3566H)": {
+          "t_board_C": 165.0,
+          "t_junction_C": 171.0,
+          "power_W": 0.75
+        },
+        "J301 (USB C3)": {
+          "t_board_C": 133.7,
+          "t_junction_C": 135.4,
+          "power_W": 0.34
+        },
+        "F1101 (Fuse)": {
+          "t_board_C": 147.2,
+          "t_junction_C": 149.1,
+          "power_W": 0.15
+        },
+        "C401 (In Cap)": {
+          "t_board_C": 147.7,
+          "t_junction_C": 147.9,
+          "power_W": 0.02
+        },
+        "C406 (Out Cap)": {
+          "t_board_C": 132.9,
+          "t_junction_C": 133.0,
+          "power_W": 0.01
+        },
+        "Q401 (HS MOS)": {
+          "t_board_C": 157.6,
+          "t_junction_C": 159.1,
+          "power_W": 0.51
+        },
+        "Q402 (LS MOS)": {
+          "t_board_C": 162.6,
+          "t_junction_C": 163.9,
+          "power_W": 0.48
+        },
+        "L401 (Inductor)": {
+          "t_board_C": 147.9,
+          "t_junction_C": 150.7,
+          "power_W": 0.62
+        },
+        "Q403 (Out SW)": {
+          "t_board_C": 128.7,
+          "t_junction_C": 129.0,
+          "power_W": 0.11
+        },
+        "U401 (SW3566H)": {
+          "t_board_C": 161.9,
+          "t_junction_C": 167.9,
+          "power_W": 0.75
+        },
+        "J401 (USB C4)": {
+          "t_board_C": 130.5,
+          "t_junction_C": 132.2,
+          "power_W": 0.34
+        },
+        "F1201 (Fuse)": {
+          "t_board_C": 133.8,
+          "t_junction_C": 135.0,
+          "power_W": 0.1
+        },
+        "C501 (In Cap)": {
+          "t_board_C": 136.8,
+          "t_junction_C": 137.1,
+          "power_W": 0.05
+        },
+        "C506 (Out Cap)": {
+          "t_board_C": 125.5,
+          "t_junction_C": 125.7,
+          "power_W": 0.04
+        },
+        "Q501 (HS MOS)": {
+          "t_board_C": 146.9,
+          "t_junction_C": 147.9,
+          "power_W": 0.36
+        },
+        "Q502 (LS MOS)": {
+          "t_board_C": 152.2,
+          "t_junction_C": 153.2,
+          "power_W": 0.36
+        },
+        "L501 (Inductor)": {
+          "t_board_C": 144.3,
+          "t_junction_C": 149.0,
+          "power_W": 1.04
+        },
+        "Q504 (Out SW)": {
+          "t_board_C": 124.8,
+          "t_junction_C": 125.1,
+          "power_W": 0.11
+        },
+        "U501 (SW3516H)": {
+          "t_board_C": 150.6,
+          "t_junction_C": 155.5,
+          "power_W": 0.62
+        },
+        "J501 (USB A1)": {
+          "t_board_C": 123.5,
+          "t_junction_C": 124.9,
+          "power_W": 0.28
+        },
+        "F1301 (Fuse)": {
+          "t_board_C": 125.3,
+          "t_junction_C": 126.4,
+          "power_W": 0.1
+        },
+        "C601 (In Cap)": {
+          "t_board_C": 127.3,
+          "t_junction_C": 127.6,
+          "power_W": 0.05
+        },
+        "C606 (Out Cap)": {
+          "t_board_C": 120.2,
+          "t_junction_C": 120.4,
+          "power_W": 0.04
+        },
+        "Q601 (HS MOS)": {
+          "t_board_C": 136.6,
+          "t_junction_C": 137.6,
+          "power_W": 0.36
+        },
+        "Q602 (LS MOS)": {
+          "t_board_C": 141.8,
+          "t_junction_C": 142.9,
+          "power_W": 0.36
+        },
+        "L601 (Inductor)": {
+          "t_board_C": 136.9,
+          "t_junction_C": 141.6,
+          "power_W": 1.04
+        },
+        "Q604 (Out SW)": {
+          "t_board_C": 120.0,
+          "t_junction_C": 120.3,
+          "power_W": 0.11
+        },
+        "U601 (SW3516H)": {
+          "t_board_C": 140.3,
+          "t_junction_C": 145.3,
+          "power_W": 0.62
+        },
+        "J601 (USB A2)": {
+          "t_board_C": 118.7,
+          "t_junction_C": 120.1,
+          "power_W": 0.28
+        }
+      }
+    },
+    "full_760W_6010_1oz_30C": {
+      "case_id": "full_760W_6010_1oz_30C",
+      "short_label": "Full 760W\n6010 sensitivity\n30C",
+      "scenario": "full_760W",
+      "copper": "1oz_0p5oz",
+      "cooling": "fan_6010",
+      "T_amb_C": 30.0,
+      "q_in_W": 24.76,
+      "energy_err_pct": 0.0093,
+      "t_top_max_C": 90.99,
+      "t_top_avg_C": 68.7,
+      "t_bot_max_C": 85.48,
+      "hotspot_xy_mm": [
+        39.5,
+        75.5
+      ],
+      "bot_hotspot_xy_mm": [
+        40.5,
+        63.5
+      ],
+      "max_thermal_gradient_C_per_mm": 7.23,
+      "xt60_corridor_max_C": 80.74,
+      "bare_cu_max_C": 83.29,
+      "bare_cu_excess_over_avg_C": -6.81,
+      "no_localized_darkspots": true,
+      "copper_joule_stats": {
+        "solved_cu_loss_W": 1.801,
+        "injected_cu_loss_W": 3.464,
+        "elec_branch_sum_W": 3.464,
+        "max_local_cu_flux_mW_mm2": 80.85,
+        "max_cu_flux_xy_mm": [
+          88.5,
+          93.5
+        ],
+        "breakdown_W": {
+          "MAIN_IN_RAW": 0.31,
+          "BUS_32V_FUSED_simultaneous": 0.144,
+          "channels_power": 1.184,
+          "GND_simultaneous": 0.163
+        }
+      },
+      "max_mos_C": 89.6,
+      "max_ind_C": 79.3,
+      "max_ic_C": 95.9,
+      "max_fuse_C": 85.8,
+      "max_cap_C": 76.1,
+      "component_temps": {
+        "J1401 (XT60)": {
+          "t_board_C": 83.8,
+          "t_junction_C": 89.9,
+          "power_W": 1.52
+        },
+        "F1401 (TE60 60A Fuse)": {
+          "t_board_C": 78.9,
+          "t_junction_C": 85.8,
+          "power_W": 0.63
+        },
+        "U701+L701 (12V Aux)": {
+          "t_board_C": 65.2,
+          "t_junction_C": 72.6,
+          "power_W": 0.62
+        },
+        "F801 (Fuse)": {
+          "t_board_C": 67.0,
+          "t_junction_C": 68.8,
+          "power_W": 0.15
+        },
+        "C101 (In Cap)": {
+          "t_board_C": 71.6,
+          "t_junction_C": 71.7,
+          "power_W": 0.02
+        },
+        "C106 (Out Cap)": {
+          "t_board_C": 65.3,
+          "t_junction_C": 65.3,
+          "power_W": 0.01
+        },
+        "Q101 (HS MOS)": {
+          "t_board_C": 86.2,
+          "t_junction_C": 87.7,
+          "power_W": 0.51
+        },
+        "Q102 (LS MOS)": {
+          "t_board_C": 84.3,
+          "t_junction_C": 85.6,
+          "power_W": 0.48
+        },
+        "L101 (Inductor)": {
+          "t_board_C": 75.0,
+          "t_junction_C": 77.8,
+          "power_W": 0.62
+        },
+        "Q103 (Out SW)": {
+          "t_board_C": 66.8,
+          "t_junction_C": 67.1,
+          "power_W": 0.11
+        },
+        "U101 (SW3566H)": {
+          "t_board_C": 87.7,
+          "t_junction_C": 93.7,
+          "power_W": 0.75
+        },
+        "J101 (USB C1)": {
+          "t_board_C": 71.9,
+          "t_junction_C": 73.6,
+          "power_W": 0.34
+        },
+        "F901 (Fuse)": {
+          "t_board_C": 70.4,
+          "t_junction_C": 72.3,
+          "power_W": 0.15
+        },
+        "C201 (In Cap)": {
+          "t_board_C": 74.3,
+          "t_junction_C": 74.4,
+          "power_W": 0.02
+        },
+        "C206 (Out Cap)": {
+          "t_board_C": 65.7,
+          "t_junction_C": 65.8,
+          "power_W": 0.01
+        },
+        "Q201 (HS MOS)": {
+          "t_board_C": 87.7,
+          "t_junction_C": 89.1,
+          "power_W": 0.51
+        },
+        "Q202 (LS MOS)": {
+          "t_board_C": 88.3,
+          "t_junction_C": 89.6,
+          "power_W": 0.48
+        },
+        "L201 (Inductor)": {
+          "t_board_C": 76.4,
+          "t_junction_C": 79.3,
+          "power_W": 0.62
+        },
+        "Q203 (Out SW)": {
+          "t_board_C": 66.6,
+          "t_junction_C": 66.9,
+          "power_W": 0.11
+        },
+        "U201 (SW3566H)": {
+          "t_board_C": 89.9,
+          "t_junction_C": 95.9,
+          "power_W": 0.75
+        },
+        "J201 (USB C2)": {
+          "t_board_C": 70.6,
+          "t_junction_C": 72.3,
+          "power_W": 0.34
+        },
+        "F1001 (Fuse)": {
+          "t_board_C": 75.3,
+          "t_junction_C": 77.1,
+          "power_W": 0.15
+        },
+        "C301 (In Cap)": {
+          "t_board_C": 75.9,
+          "t_junction_C": 76.1,
+          "power_W": 0.02
+        },
+        "C306 (Out Cap)": {
+          "t_board_C": 65.0,
+          "t_junction_C": 65.1,
+          "power_W": 0.01
+        },
+        "Q301 (HS MOS)": {
+          "t_board_C": 86.8,
+          "t_junction_C": 88.2,
+          "power_W": 0.51
+        },
+        "Q302 (LS MOS)": {
+          "t_board_C": 88.2,
+          "t_junction_C": 89.6,
+          "power_W": 0.48
+        },
+        "L301 (Inductor)": {
+          "t_board_C": 76.2,
+          "t_junction_C": 79.0,
+          "power_W": 0.62
+        },
+        "Q303 (Out SW)": {
+          "t_board_C": 65.4,
+          "t_junction_C": 65.7,
+          "power_W": 0.11
+        },
+        "U301 (SW3566H)": {
+          "t_board_C": 89.3,
+          "t_junction_C": 95.3,
+          "power_W": 0.75
+        },
+        "J301 (USB C3)": {
+          "t_board_C": 69.3,
+          "t_junction_C": 71.0,
+          "power_W": 0.34
+        },
+        "F1101 (Fuse)": {
+          "t_board_C": 76.3,
+          "t_junction_C": 78.1,
+          "power_W": 0.15
+        },
+        "C401 (In Cap)": {
+          "t_board_C": 75.0,
+          "t_junction_C": 75.1,
+          "power_W": 0.02
+        },
+        "C406 (Out Cap)": {
+          "t_board_C": 64.0,
+          "t_junction_C": 64.0,
+          "power_W": 0.01
+        },
+        "Q401 (HS MOS)": {
+          "t_board_C": 83.4,
+          "t_junction_C": 84.8,
+          "power_W": 0.51
+        },
+        "Q402 (LS MOS)": {
+          "t_board_C": 86.7,
+          "t_junction_C": 88.1,
+          "power_W": 0.48
+        },
+        "L401 (Inductor)": {
+          "t_board_C": 74.8,
+          "t_junction_C": 77.6,
+          "power_W": 0.62
+        },
+        "Q403 (Out SW)": {
+          "t_board_C": 63.6,
+          "t_junction_C": 63.9,
+          "power_W": 0.11
+        },
+        "U401 (SW3566H)": {
+          "t_board_C": 87.4,
+          "t_junction_C": 93.4,
+          "power_W": 0.75
+        },
+        "J401 (USB C4)": {
+          "t_board_C": 67.3,
+          "t_junction_C": 69.0,
+          "power_W": 0.34
+        },
+        "F1201 (Fuse)": {
+          "t_board_C": 67.0,
+          "t_junction_C": 68.1,
+          "power_W": 0.1
+        },
+        "C501 (In Cap)": {
+          "t_board_C": 68.3,
+          "t_junction_C": 68.6,
+          "power_W": 0.05
+        },
+        "C506 (Out Cap)": {
+          "t_board_C": 61.0,
+          "t_junction_C": 61.2,
+          "power_W": 0.04
+        },
+        "Q501 (HS MOS)": {
+          "t_board_C": 76.8,
+          "t_junction_C": 77.8,
+          "power_W": 0.36
+        },
+        "Q502 (LS MOS)": {
+          "t_board_C": 79.9,
+          "t_junction_C": 81.0,
+          "power_W": 0.36
+        },
+        "L501 (Inductor)": {
+          "t_board_C": 74.5,
+          "t_junction_C": 79.2,
+          "power_W": 1.04
+        },
+        "Q504 (Out SW)": {
+          "t_board_C": 62.5,
+          "t_junction_C": 62.8,
+          "power_W": 0.11
+        },
+        "U501 (SW3516H)": {
+          "t_board_C": 80.2,
+          "t_junction_C": 85.1,
+          "power_W": 0.62
+        },
+        "J501 (USB A1)": {
+          "t_board_C": 63.0,
+          "t_junction_C": 64.4,
+          "power_W": 0.28
+        },
+        "F1301 (Fuse)": {
+          "t_board_C": 63.4,
+          "t_junction_C": 64.5,
+          "power_W": 0.1
+        },
+        "C601 (In Cap)": {
+          "t_board_C": 64.2,
+          "t_junction_C": 64.5,
+          "power_W": 0.05
+        },
+        "C606 (Out Cap)": {
+          "t_board_C": 59.8,
+          "t_junction_C": 60.0,
+          "power_W": 0.04
+        },
+        "Q601 (HS MOS)": {
+          "t_board_C": 72.1,
+          "t_junction_C": 73.1,
+          "power_W": 0.36
+        },
+        "Q602 (LS MOS)": {
+          "t_board_C": 75.4,
+          "t_junction_C": 76.4,
+          "power_W": 0.36
+        },
+        "L601 (Inductor)": {
+          "t_board_C": 72.4,
+          "t_junction_C": 77.1,
+          "power_W": 1.04
+        },
+        "Q604 (Out SW)": {
+          "t_board_C": 61.3,
+          "t_junction_C": 61.6,
+          "power_W": 0.11
+        },
+        "U601 (SW3516H)": {
+          "t_board_C": 75.7,
+          "t_junction_C": 80.6,
+          "power_W": 0.62
+        },
+        "J601 (USB A2)": {
+          "t_board_C": 61.7,
+          "t_junction_C": 63.1,
+          "power_W": 0.28
+        }
+      }
+    },
+    "full_760W_6015_1oz_30C": {
+      "case_id": "full_760W_6015_1oz_30C",
+      "short_label": "Full 760W\n6015 sensitivity\n30C",
+      "scenario": "full_760W",
+      "copper": "1oz_0p5oz",
+      "cooling": "fan_6015",
+      "T_amb_C": 30.0,
+      "q_in_W": 24.76,
+      "energy_err_pct": 0.0053,
+      "t_top_max_C": 79.98,
+      "t_top_avg_C": 59.39,
+      "t_bot_max_C": 74.52,
+      "hotspot_xy_mm": [
+        39.5,
+        75.5
+      ],
+      "bot_hotspot_xy_mm": [
+        40.5,
+        72.5
+      ],
+      "max_thermal_gradient_C_per_mm": 6.32,
+      "xt60_corridor_max_C": 70.37,
+      "bare_cu_max_C": 72.86,
+      "bare_cu_excess_over_avg_C": -6.27,
+      "no_localized_darkspots": true,
+      "copper_joule_stats": {
+        "solved_cu_loss_W": 1.801,
+        "injected_cu_loss_W": 3.464,
+        "elec_branch_sum_W": 3.464,
+        "max_local_cu_flux_mW_mm2": 80.85,
+        "max_cu_flux_xy_mm": [
+          88.5,
+          93.5
+        ],
+        "breakdown_W": {
+          "MAIN_IN_RAW": 0.31,
+          "BUS_32V_FUSED_simultaneous": 0.144,
+          "channels_power": 1.184,
+          "GND_simultaneous": 0.163
+        }
+      },
+      "max_mos_C": 78.6,
+      "max_ind_C": 69.7,
+      "max_ic_C": 85.0,
+      "max_fuse_C": 75.5,
+      "max_cap_C": 65.4,
+      "component_temps": {
+        "J1401 (XT60)": {
+          "t_board_C": 73.4,
+          "t_junction_C": 79.5,
+          "power_W": 1.52
+        },
+        "F1401 (TE60 60A Fuse)": {
+          "t_board_C": 68.6,
+          "t_junction_C": 75.5,
+          "power_W": 0.63
+        },
+        "U701+L701 (12V Aux)": {
+          "t_board_C": 56.4,
+          "t_junction_C": 63.9,
+          "power_W": 0.62
+        },
+        "F801 (Fuse)": {
+          "t_board_C": 57.3,
+          "t_junction_C": 59.2,
+          "power_W": 0.15
+        },
+        "C101 (In Cap)": {
+          "t_board_C": 61.5,
+          "t_junction_C": 61.7,
+          "power_W": 0.02
+        },
+        "C106 (Out Cap)": {
+          "t_board_C": 55.9,
+          "t_junction_C": 56.0,
+          "power_W": 0.01
+        },
+        "Q101 (HS MOS)": {
+          "t_board_C": 75.4,
+          "t_junction_C": 76.8,
+          "power_W": 0.51
+        },
+        "Q102 (LS MOS)": {
+          "t_board_C": 73.6,
+          "t_junction_C": 74.9,
+          "power_W": 0.48
+        },
+        "L101 (Inductor)": {
+          "t_board_C": 64.8,
+          "t_junction_C": 67.6,
+          "power_W": 0.62
+        },
+        "Q103 (Out SW)": {
+          "t_board_C": 57.9,
+          "t_junction_C": 58.2,
+          "power_W": 0.11
+        },
+        "U101 (SW3566H)": {
+          "t_board_C": 77.1,
+          "t_junction_C": 83.1,
+          "power_W": 0.75
+        },
+        "J101 (USB C1)": {
+          "t_board_C": 63.0,
+          "t_junction_C": 64.7,
+          "power_W": 0.34
+        },
+        "F901 (Fuse)": {
+          "t_board_C": 60.4,
+          "t_junction_C": 62.2,
+          "power_W": 0.15
+        },
+        "C201 (In Cap)": {
+          "t_board_C": 63.9,
+          "t_junction_C": 64.0,
+          "power_W": 0.02
+        },
+        "C206 (Out Cap)": {
+          "t_board_C": 56.3,
+          "t_junction_C": 56.4,
+          "power_W": 0.01
+        },
+        "Q201 (HS MOS)": {
+          "t_board_C": 76.6,
+          "t_junction_C": 78.1,
+          "power_W": 0.51
+        },
+        "Q202 (LS MOS)": {
+          "t_board_C": 77.2,
+          "t_junction_C": 78.6,
+          "power_W": 0.48
+        },
+        "L201 (Inductor)": {
+          "t_board_C": 66.1,
+          "t_junction_C": 68.9,
+          "power_W": 0.62
+        },
+        "Q203 (Out SW)": {
+          "t_board_C": 57.6,
+          "t_junction_C": 57.9,
+          "power_W": 0.11
+        },
+        "U201 (SW3566H)": {
+          "t_board_C": 79.0,
+          "t_junction_C": 85.0,
+          "power_W": 0.75
+        },
+        "J201 (USB C2)": {
+          "t_board_C": 61.7,
+          "t_junction_C": 63.4,
+          "power_W": 0.34
+        },
+        "F1001 (Fuse)": {
+          "t_board_C": 64.8,
+          "t_junction_C": 66.7,
+          "power_W": 0.15
+        },
+        "C301 (In Cap)": {
+          "t_board_C": 65.3,
+          "t_junction_C": 65.4,
+          "power_W": 0.02
+        },
+        "C306 (Out Cap)": {
+          "t_board_C": 55.7,
+          "t_junction_C": 55.8,
+          "power_W": 0.01
+        },
+        "Q301 (HS MOS)": {
+          "t_board_C": 75.8,
+          "t_junction_C": 77.3,
+          "power_W": 0.51
+        },
+        "Q302 (LS MOS)": {
+          "t_board_C": 77.2,
+          "t_junction_C": 78.5,
+          "power_W": 0.48
+        },
+        "L301 (Inductor)": {
+          "t_board_C": 66.0,
+          "t_junction_C": 68.8,
+          "power_W": 0.62
+        },
+        "Q303 (Out SW)": {
+          "t_board_C": 56.5,
+          "t_junction_C": 56.8,
+          "power_W": 0.11
+        },
+        "U301 (SW3566H)": {
+          "t_board_C": 78.3,
+          "t_junction_C": 84.3,
+          "power_W": 0.75
+        },
+        "J301 (USB C3)": {
+          "t_board_C": 60.6,
+          "t_junction_C": 62.3,
+          "power_W": 0.34
+        },
+        "F1101 (Fuse)": {
+          "t_board_C": 66.0,
+          "t_junction_C": 67.8,
+          "power_W": 0.15
+        },
+        "C401 (In Cap)": {
+          "t_board_C": 64.6,
+          "t_junction_C": 64.7,
+          "power_W": 0.02
+        },
+        "C406 (Out Cap)": {
+          "t_board_C": 54.9,
+          "t_junction_C": 55.0,
+          "power_W": 0.01
+        },
+        "Q401 (HS MOS)": {
+          "t_board_C": 72.8,
+          "t_junction_C": 74.3,
+          "power_W": 0.51
+        },
+        "Q402 (LS MOS)": {
+          "t_board_C": 75.9,
+          "t_junction_C": 77.2,
+          "power_W": 0.48
+        },
+        "L401 (Inductor)": {
+          "t_board_C": 64.8,
+          "t_junction_C": 67.6,
+          "power_W": 0.62
+        },
+        "Q403 (Out SW)": {
+          "t_board_C": 55.0,
+          "t_junction_C": 55.3,
+          "power_W": 0.11
+        },
+        "U401 (SW3566H)": {
+          "t_board_C": 76.7,
+          "t_junction_C": 82.7,
+          "power_W": 0.75
+        },
+        "J401 (USB C4)": {
+          "t_board_C": 58.8,
+          "t_junction_C": 60.5,
+          "power_W": 0.34
+        },
+        "F1201 (Fuse)": {
+          "t_board_C": 57.5,
+          "t_junction_C": 58.7,
+          "power_W": 0.1
+        },
+        "C501 (In Cap)": {
+          "t_board_C": 58.7,
+          "t_junction_C": 59.0,
+          "power_W": 0.05
+        },
+        "C506 (Out Cap)": {
+          "t_board_C": 52.6,
+          "t_junction_C": 52.8,
+          "power_W": 0.04
+        },
+        "Q501 (HS MOS)": {
+          "t_board_C": 67.0,
+          "t_junction_C": 68.0,
+          "power_W": 0.36
+        },
+        "Q502 (LS MOS)": {
+          "t_board_C": 69.8,
+          "t_junction_C": 70.8,
+          "power_W": 0.36
+        },
+        "L501 (Inductor)": {
+          "t_board_C": 65.0,
+          "t_junction_C": 69.7,
+          "power_W": 1.04
+        },
+        "Q504 (Out SW)": {
+          "t_board_C": 54.3,
+          "t_junction_C": 54.6,
+          "power_W": 0.11
+        },
+        "U501 (SW3516H)": {
+          "t_board_C": 70.3,
+          "t_junction_C": 75.2,
+          "power_W": 0.62
+        },
+        "J501 (USB A1)": {
+          "t_board_C": 54.9,
+          "t_junction_C": 56.3,
+          "power_W": 0.28
+        },
+        "F1301 (Fuse)": {
+          "t_board_C": 54.6,
+          "t_junction_C": 55.8,
+          "power_W": 0.1
+        },
+        "C601 (In Cap)": {
+          "t_board_C": 55.4,
+          "t_junction_C": 55.6,
+          "power_W": 0.05
+        },
+        "C606 (Out Cap)": {
+          "t_board_C": 51.7,
+          "t_junction_C": 51.9,
+          "power_W": 0.04
+        },
+        "Q601 (HS MOS)": {
+          "t_board_C": 63.0,
+          "t_junction_C": 64.0,
+          "power_W": 0.36
+        },
+        "Q602 (LS MOS)": {
+          "t_board_C": 66.1,
+          "t_junction_C": 67.1,
+          "power_W": 0.36
+        },
+        "L601 (Inductor)": {
+          "t_board_C": 63.5,
+          "t_junction_C": 68.2,
+          "power_W": 1.04
+        },
+        "Q604 (Out SW)": {
+          "t_board_C": 53.4,
+          "t_junction_C": 53.7,
+          "power_W": 0.11
+        },
+        "U601 (SW3516H)": {
+          "t_board_C": 66.5,
+          "t_junction_C": 71.5,
+          "power_W": 0.62
+        },
+        "J601 (USB A2)": {
+          "t_board_C": 54.0,
+          "t_junction_C": 55.4,
+          "power_W": 0.28
+        }
+      }
+    },
+    "full_760W_6010_2oz_30C": {
+      "case_id": "full_760W_6010_2oz_30C",
+      "short_label": "Full 760W\n6010 sensitivity 2oz\n30C",
+      "scenario": "full_760W",
+      "copper": "2oz_1oz",
+      "cooling": "fan_6010",
+      "T_amb_C": 30.0,
+      "q_in_W": 23.13,
+      "energy_err_pct": 0.0473,
+      "t_top_max_C": 79.51,
+      "t_top_avg_C": 66.35,
+      "t_bot_max_C": 76.37,
+      "hotspot_xy_mm": [
+        39.5,
+        75.5
+      ],
+      "bot_hotspot_xy_mm": [
+        40.5,
+        57.5
+      ],
+      "max_thermal_gradient_C_per_mm": 6.81,
+      "xt60_corridor_max_C": 71.94,
+      "bare_cu_max_C": 71.92,
+      "bare_cu_excess_over_avg_C": -7.04,
+      "no_localized_darkspots": true,
+      "copper_joule_stats": {
+        "solved_cu_loss_W": 0.801,
+        "injected_cu_loss_W": 1.845,
+        "elec_branch_sum_W": 1.845,
+        "max_local_cu_flux_mW_mm2": 48.3,
+        "max_cu_flux_xy_mm": [
+          88.5,
+          93.5
+        ],
+        "breakdown_W": {
+          "MAIN_IN_RAW": 0.11,
+          "BUS_32V_FUSED_simultaneous": 0.067,
+          "channels_power": 0.578,
+          "GND_simultaneous": 0.047
+        }
+      },
+      "max_mos_C": 80.2,
+      "max_ind_C": 75.4,
+      "max_ic_C": 84.9,
+      "max_fuse_C": 78.2,
+      "max_cap_C": 70.8,
+      "component_temps": {
+        "J1401 (XT60)": {
+          "t_board_C": 73.0,
+          "t_junction_C": 79.1,
+          "power_W": 1.51
+        },
+        "F1401 (TE60 60A Fuse)": {
+          "t_board_C": 71.3,
+          "t_junction_C": 78.2,
+          "power_W": 0.63
+        },
+        "U701+L701 (12V Aux)": {
+          "t_board_C": 64.3,
+          "t_junction_C": 71.8,
+          "power_W": 0.62
+        },
+        "F801 (Fuse)": {
+          "t_board_C": 65.8,
+          "t_junction_C": 67.7,
+          "power_W": 0.15
+        },
+        "C101 (In Cap)": {
+          "t_board_C": 68.5,
+          "t_junction_C": 68.6,
+          "power_W": 0.02
+        },
+        "C106 (Out Cap)": {
+          "t_board_C": 64.9,
+          "t_junction_C": 65.0,
+          "power_W": 0.01
+        },
+        "Q101 (HS MOS)": {
+          "t_board_C": 77.4,
+          "t_junction_C": 78.9,
+          "power_W": 0.51
+        },
+        "Q102 (LS MOS)": {
+          "t_board_C": 76.4,
+          "t_junction_C": 77.7,
+          "power_W": 0.48
+        },
+        "L101 (Inductor)": {
+          "t_board_C": 71.2,
+          "t_junction_C": 74.0,
+          "power_W": 0.62
+        },
+        "Q103 (Out SW)": {
+          "t_board_C": 64.7,
+          "t_junction_C": 65.0,
+          "power_W": 0.11
+        },
+        "U101 (SW3566H)": {
+          "t_board_C": 77.4,
+          "t_junction_C": 83.4,
+          "power_W": 0.75
+        },
+        "J101 (USB C1)": {
+          "t_board_C": 67.5,
+          "t_junction_C": 69.3,
+          "power_W": 0.34
+        },
+        "F901 (Fuse)": {
+          "t_board_C": 67.6,
+          "t_junction_C": 69.4,
+          "power_W": 0.15
+        },
+        "C201 (In Cap)": {
+          "t_board_C": 69.9,
+          "t_junction_C": 70.0,
+          "power_W": 0.02
+        },
+        "C206 (Out Cap)": {
+          "t_board_C": 65.2,
+          "t_junction_C": 65.3,
+          "power_W": 0.01
+        },
+        "Q201 (HS MOS)": {
+          "t_board_C": 78.4,
+          "t_junction_C": 79.9,
+          "power_W": 0.51
+        },
+        "Q202 (LS MOS)": {
+          "t_board_C": 78.8,
+          "t_junction_C": 80.2,
+          "power_W": 0.48
+        },
+        "L201 (Inductor)": {
+          "t_board_C": 72.2,
+          "t_junction_C": 75.0,
+          "power_W": 0.62
+        },
+        "Q203 (Out SW)": {
+          "t_board_C": 64.7,
+          "t_junction_C": 65.0,
+          "power_W": 0.11
+        },
+        "U201 (SW3566H)": {
+          "t_board_C": 78.9,
+          "t_junction_C": 84.9,
+          "power_W": 0.75
+        },
+        "J201 (USB C2)": {
+          "t_board_C": 66.9,
+          "t_junction_C": 68.6,
+          "power_W": 0.34
+        },
+        "F1001 (Fuse)": {
+          "t_board_C": 69.9,
+          "t_junction_C": 71.7,
+          "power_W": 0.15
+        },
+        "C301 (In Cap)": {
+          "t_board_C": 70.7,
+          "t_junction_C": 70.8,
+          "power_W": 0.02
+        },
+        "C306 (Out Cap)": {
+          "t_board_C": 64.8,
+          "t_junction_C": 64.9,
+          "power_W": 0.01
+        },
+        "Q301 (HS MOS)": {
+          "t_board_C": 77.9,
+          "t_junction_C": 79.3,
+          "power_W": 0.51
+        },
+        "Q302 (LS MOS)": {
+          "t_board_C": 78.8,
+          "t_junction_C": 80.2,
+          "power_W": 0.48
+        },
+        "L301 (Inductor)": {
+          "t_board_C": 72.1,
+          "t_junction_C": 74.9,
+          "power_W": 0.62
+        },
+        "Q303 (Out SW)": {
+          "t_board_C": 64.1,
+          "t_junction_C": 64.4,
+          "power_W": 0.11
+        },
+        "U301 (SW3566H)": {
+          "t_board_C": 78.6,
+          "t_junction_C": 84.6,
+          "power_W": 0.75
+        },
+        "J301 (USB C3)": {
+          "t_board_C": 66.2,
+          "t_junction_C": 67.9,
+          "power_W": 0.34
+        },
+        "F1101 (Fuse)": {
+          "t_board_C": 70.0,
+          "t_junction_C": 71.8,
+          "power_W": 0.15
+        },
+        "C401 (In Cap)": {
+          "t_board_C": 69.9,
+          "t_junction_C": 70.0,
+          "power_W": 0.02
+        },
+        "C406 (Out Cap)": {
+          "t_board_C": 64.0,
+          "t_junction_C": 64.1,
+          "power_W": 0.01
+        },
+        "Q401 (HS MOS)": {
+          "t_board_C": 75.7,
+          "t_junction_C": 77.2,
+          "power_W": 0.51
+        },
+        "Q402 (LS MOS)": {
+          "t_board_C": 77.9,
+          "t_junction_C": 79.2,
+          "power_W": 0.48
+        },
+        "L401 (Inductor)": {
+          "t_board_C": 71.1,
+          "t_junction_C": 73.9,
+          "power_W": 0.62
+        },
+        "Q403 (Out SW)": {
+          "t_board_C": 63.0,
+          "t_junction_C": 63.3,
+          "power_W": 0.11
+        },
+        "U401 (SW3566H)": {
+          "t_board_C": 77.3,
+          "t_junction_C": 83.3,
+          "power_W": 0.75
+        },
+        "J401 (USB C4)": {
+          "t_board_C": 65.0,
+          "t_junction_C": 66.7,
+          "power_W": 0.34
+        },
+        "F1201 (Fuse)": {
+          "t_board_C": 65.1,
+          "t_junction_C": 66.3,
+          "power_W": 0.1
+        },
+        "C501 (In Cap)": {
+          "t_board_C": 66.2,
+          "t_junction_C": 66.4,
+          "power_W": 0.05
+        },
+        "C506 (Out Cap)": {
+          "t_board_C": 61.9,
+          "t_junction_C": 62.1,
+          "power_W": 0.04
+        },
+        "Q501 (HS MOS)": {
+          "t_board_C": 71.7,
+          "t_junction_C": 72.7,
+          "power_W": 0.36
+        },
+        "Q502 (LS MOS)": {
+          "t_board_C": 73.7,
+          "t_junction_C": 74.7,
+          "power_W": 0.36
+        },
+        "L501 (Inductor)": {
+          "t_board_C": 70.7,
+          "t_junction_C": 75.4,
+          "power_W": 1.04
+        },
+        "Q504 (Out SW)": {
+          "t_board_C": 62.3,
+          "t_junction_C": 62.6,
+          "power_W": 0.11
+        },
+        "U501 (SW3516H)": {
+          "t_board_C": 73.2,
+          "t_junction_C": 78.1,
+          "power_W": 0.62
+        },
+        "J501 (USB A1)": {
+          "t_board_C": 62.5,
+          "t_junction_C": 63.9,
+          "power_W": 0.28
+        },
+        "F1301 (Fuse)": {
+          "t_board_C": 63.3,
+          "t_junction_C": 64.4,
+          "power_W": 0.1
+        },
+        "C601 (In Cap)": {
+          "t_board_C": 63.8,
+          "t_junction_C": 64.1,
+          "power_W": 0.05
+        },
+        "C606 (Out Cap)": {
+          "t_board_C": 61.0,
+          "t_junction_C": 61.2,
+          "power_W": 0.04
+        },
+        "Q601 (HS MOS)": {
+          "t_board_C": 68.6,
+          "t_junction_C": 69.6,
+          "power_W": 0.36
+        },
+        "Q602 (LS MOS)": {
+          "t_board_C": 70.7,
+          "t_junction_C": 71.7,
+          "power_W": 0.36
+        },
+        "L601 (Inductor)": {
+          "t_board_C": 69.1,
+          "t_junction_C": 73.8,
+          "power_W": 1.04
+        },
+        "Q604 (Out SW)": {
+          "t_board_C": 61.5,
+          "t_junction_C": 61.8,
+          "power_W": 0.11
+        },
+        "U601 (SW3516H)": {
+          "t_board_C": 70.3,
+          "t_junction_C": 75.2,
+          "power_W": 0.62
+        },
+        "J601 (USB A2)": {
+          "t_board_C": 61.7,
+          "t_junction_C": 63.1,
+          "power_W": 0.28
+        }
+      }
+    },
+    "full_760W_6015_2oz_30C": {
+      "case_id": "full_760W_6015_2oz_30C",
+      "short_label": "Full 760W\n6015 sensitivity 2oz\n30C",
+      "scenario": "full_760W",
+      "copper": "2oz_1oz",
+      "cooling": "fan_6015",
+      "T_amb_C": 30.0,
+      "q_in_W": 23.13,
+      "energy_err_pct": 0.0452,
+      "t_top_max_C": 70.0,
+      "t_top_avg_C": 57.61,
+      "t_bot_max_C": 66.89,
+      "hotspot_xy_mm": [
+        39.5,
+        75.5
+      ],
+      "bot_hotspot_xy_mm": [
+        40.5,
+        57.5
+      ],
+      "max_thermal_gradient_C_per_mm": 5.91,
+      "xt60_corridor_max_C": 62.8,
+      "bare_cu_max_C": 62.81,
+      "bare_cu_excess_over_avg_C": -6.68,
+      "no_localized_darkspots": true,
+      "copper_joule_stats": {
+        "solved_cu_loss_W": 0.801,
+        "injected_cu_loss_W": 1.845,
+        "elec_branch_sum_W": 1.845,
+        "max_local_cu_flux_mW_mm2": 48.3,
+        "max_cu_flux_xy_mm": [
+          88.5,
+          93.5
+        ],
+        "breakdown_W": {
+          "MAIN_IN_RAW": 0.11,
+          "BUS_32V_FUSED_simultaneous": 0.067,
+          "channels_power": 0.578,
+          "GND_simultaneous": 0.047
+        }
+      },
+      "max_mos_C": 70.6,
+      "max_ind_C": 66.6,
+      "max_ic_C": 75.4,
+      "max_fuse_C": 69.1,
+      "max_cap_C": 61.5,
+      "component_temps": {
+        "J1401 (XT60)": {
+          "t_board_C": 63.9,
+          "t_junction_C": 69.9,
+          "power_W": 1.51
+        },
+        "F1401 (TE60 60A Fuse)": {
+          "t_board_C": 62.2,
+          "t_junction_C": 69.1,
+          "power_W": 0.63
+        },
+        "U701+L701 (12V Aux)": {
+          "t_board_C": 55.8,
+          "t_junction_C": 63.3,
+          "power_W": 0.62
+        },
+        "F801 (Fuse)": {
+          "t_board_C": 56.8,
+          "t_junction_C": 58.7,
+          "power_W": 0.15
+        },
+        "C101 (In Cap)": {
+          "t_board_C": 59.3,
+          "t_junction_C": 59.4,
+          "power_W": 0.02
+        },
+        "C106 (Out Cap)": {
+          "t_board_C": 56.0,
+          "t_junction_C": 56.1,
+          "power_W": 0.01
+        },
+        "Q101 (HS MOS)": {
+          "t_board_C": 68.0,
+          "t_junction_C": 69.4,
+          "power_W": 0.51
+        },
+        "Q102 (LS MOS)": {
+          "t_board_C": 66.9,
+          "t_junction_C": 68.3,
+          "power_W": 0.48
+        },
+        "L101 (Inductor)": {
+          "t_board_C": 62.0,
+          "t_junction_C": 64.8,
+          "power_W": 0.62
+        },
+        "Q103 (Out SW)": {
+          "t_board_C": 56.1,
+          "t_junction_C": 56.4,
+          "power_W": 0.11
+        },
+        "U101 (SW3566H)": {
+          "t_board_C": 68.1,
+          "t_junction_C": 74.1,
+          "power_W": 0.75
+        },
+        "J101 (USB C1)": {
+          "t_board_C": 59.0,
+          "t_junction_C": 60.7,
+          "power_W": 0.34
+        },
+        "F901 (Fuse)": {
+          "t_board_C": 58.5,
+          "t_junction_C": 60.3,
+          "power_W": 0.15
+        },
+        "C201 (In Cap)": {
+          "t_board_C": 60.6,
+          "t_junction_C": 60.7,
+          "power_W": 0.02
+        },
+        "C206 (Out Cap)": {
+          "t_board_C": 56.3,
+          "t_junction_C": 56.4,
+          "power_W": 0.01
+        },
+        "Q201 (HS MOS)": {
+          "t_board_C": 68.9,
+          "t_junction_C": 70.3,
+          "power_W": 0.51
+        },
+        "Q202 (LS MOS)": {
+          "t_board_C": 69.3,
+          "t_junction_C": 70.6,
+          "power_W": 0.48
+        },
+        "L201 (Inductor)": {
+          "t_board_C": 62.9,
+          "t_junction_C": 65.7,
+          "power_W": 0.62
+        },
+        "Q203 (Out SW)": {
+          "t_board_C": 56.1,
+          "t_junction_C": 56.4,
+          "power_W": 0.11
+        },
+        "U201 (SW3566H)": {
+          "t_board_C": 69.4,
+          "t_junction_C": 75.4,
+          "power_W": 0.75
+        },
+        "J201 (USB C2)": {
+          "t_board_C": 58.3,
+          "t_junction_C": 60.0,
+          "power_W": 0.34
+        },
+        "F1001 (Fuse)": {
+          "t_board_C": 60.7,
+          "t_junction_C": 62.5,
+          "power_W": 0.15
+        },
+        "C301 (In Cap)": {
+          "t_board_C": 61.4,
+          "t_junction_C": 61.5,
+          "power_W": 0.02
+        },
+        "C306 (Out Cap)": {
+          "t_board_C": 56.0,
+          "t_junction_C": 56.1,
+          "power_W": 0.01
+        },
+        "Q301 (HS MOS)": {
+          "t_board_C": 68.4,
+          "t_junction_C": 69.8,
+          "power_W": 0.51
+        },
+        "Q302 (LS MOS)": {
+          "t_board_C": 69.3,
+          "t_junction_C": 70.6,
+          "power_W": 0.48
+        },
+        "L301 (Inductor)": {
+          "t_board_C": 62.9,
+          "t_junction_C": 65.7,
+          "power_W": 0.62
+        },
+        "Q303 (Out SW)": {
+          "t_board_C": 55.5,
+          "t_junction_C": 55.8,
+          "power_W": 0.11
+        },
+        "U301 (SW3566H)": {
+          "t_board_C": 69.1,
+          "t_junction_C": 75.1,
+          "power_W": 0.75
+        },
+        "J301 (USB C3)": {
+          "t_board_C": 57.7,
+          "t_junction_C": 59.4,
+          "power_W": 0.34
+        },
+        "F1101 (Fuse)": {
+          "t_board_C": 60.9,
+          "t_junction_C": 62.7,
+          "power_W": 0.15
+        },
+        "C401 (In Cap)": {
+          "t_board_C": 60.7,
+          "t_junction_C": 60.8,
+          "power_W": 0.02
+        },
+        "C406 (Out Cap)": {
+          "t_board_C": 55.4,
+          "t_junction_C": 55.4,
+          "power_W": 0.01
+        },
+        "Q401 (HS MOS)": {
+          "t_board_C": 66.5,
+          "t_junction_C": 67.9,
+          "power_W": 0.51
+        },
+        "Q402 (LS MOS)": {
+          "t_board_C": 68.4,
+          "t_junction_C": 69.8,
+          "power_W": 0.48
+        },
+        "L401 (Inductor)": {
+          "t_board_C": 62.0,
+          "t_junction_C": 64.8,
+          "power_W": 0.62
+        },
+        "Q403 (Out SW)": {
+          "t_board_C": 54.6,
+          "t_junction_C": 54.9,
+          "power_W": 0.11
+        },
+        "U401 (SW3566H)": {
+          "t_board_C": 67.9,
+          "t_junction_C": 73.9,
+          "power_W": 0.75
+        },
+        "J401 (USB C4)": {
+          "t_board_C": 56.6,
+          "t_junction_C": 58.4,
+          "power_W": 0.34
+        },
+        "F1201 (Fuse)": {
+          "t_board_C": 56.3,
+          "t_junction_C": 57.5,
+          "power_W": 0.1
+        },
+        "C501 (In Cap)": {
+          "t_board_C": 57.3,
+          "t_junction_C": 57.6,
+          "power_W": 0.05
+        },
+        "C506 (Out Cap)": {
+          "t_board_C": 53.5,
+          "t_junction_C": 53.7,
+          "power_W": 0.04
+        },
+        "Q501 (HS MOS)": {
+          "t_board_C": 62.7,
+          "t_junction_C": 63.7,
+          "power_W": 0.36
+        },
+        "Q502 (LS MOS)": {
+          "t_board_C": 64.6,
+          "t_junction_C": 65.6,
+          "power_W": 0.36
+        },
+        "L501 (Inductor)": {
+          "t_board_C": 61.9,
+          "t_junction_C": 66.6,
+          "power_W": 1.04
+        },
+        "Q504 (Out SW)": {
+          "t_board_C": 54.1,
+          "t_junction_C": 54.4,
+          "power_W": 0.11
+        },
+        "U501 (SW3516H)": {
+          "t_board_C": 64.2,
+          "t_junction_C": 69.2,
+          "power_W": 0.62
+        },
+        "J501 (USB A1)": {
+          "t_board_C": 54.3,
+          "t_junction_C": 55.7,
+          "power_W": 0.28
+        },
+        "F1301 (Fuse)": {
+          "t_board_C": 54.8,
+          "t_junction_C": 55.9,
+          "power_W": 0.1
+        },
+        "C601 (In Cap)": {
+          "t_board_C": 55.2,
+          "t_junction_C": 55.5,
+          "power_W": 0.05
+        },
+        "C606 (Out Cap)": {
+          "t_board_C": 52.8,
+          "t_junction_C": 53.0,
+          "power_W": 0.04
+        },
+        "Q601 (HS MOS)": {
+          "t_board_C": 60.0,
+          "t_junction_C": 61.0,
+          "power_W": 0.36
+        },
+        "Q602 (LS MOS)": {
+          "t_board_C": 61.9,
+          "t_junction_C": 63.0,
+          "power_W": 0.36
+        },
+        "L601 (Inductor)": {
+          "t_board_C": 60.6,
+          "t_junction_C": 65.3,
+          "power_W": 1.04
+        },
+        "Q604 (Out SW)": {
+          "t_board_C": 53.4,
+          "t_junction_C": 53.7,
+          "power_W": 0.11
+        },
+        "U601 (SW3516H)": {
+          "t_board_C": 61.6,
+          "t_junction_C": 66.6,
+          "power_W": 0.62
+        },
+        "J601 (USB A2)": {
+          "t_board_C": 53.7,
+          "t_junction_C": 55.1,
+          "power_W": 0.28
+        }
+      }
+    },
+    "full_760W_6015_1oz_35C": {
+      "case_id": "full_760W_6015_1oz_35C",
+      "short_label": "Full 760W\n6015 1oz\n35C",
+      "scenario": "full_760W",
+      "copper": "1oz_0p5oz",
+      "cooling": "fan_6015",
+      "T_amb_C": 35.0,
+      "q_in_W": 24.76,
+      "energy_err_pct": 0.005,
+      "t_top_max_C": 84.83,
+      "t_top_avg_C": 64.26,
+      "t_bot_max_C": 79.38,
+      "hotspot_xy_mm": [
+        39.5,
+        75.5
+      ],
+      "bot_hotspot_xy_mm": [
+        40.5,
+        72.5
+      ],
+      "max_thermal_gradient_C_per_mm": 6.31,
+      "xt60_corridor_max_C": 75.23,
+      "bare_cu_max_C": 77.71,
+      "bare_cu_excess_over_avg_C": -6.28,
+      "no_localized_darkspots": true,
+      "copper_joule_stats": {
+        "solved_cu_loss_W": 1.801,
+        "injected_cu_loss_W": 3.464,
+        "elec_branch_sum_W": 3.464,
+        "max_local_cu_flux_mW_mm2": 80.85,
+        "max_cu_flux_xy_mm": [
+          88.5,
+          93.5
+        ],
+        "breakdown_W": {
+          "MAIN_IN_RAW": 0.31,
+          "BUS_32V_FUSED_simultaneous": 0.144,
+          "channels_power": 1.184,
+          "GND_simultaneous": 0.163
+        }
+      },
+      "max_mos_C": 83.4,
+      "max_ind_C": 74.6,
+      "max_ic_C": 89.8,
+      "max_fuse_C": 80.4,
+      "max_cap_C": 70.3,
+      "component_temps": {
+        "J1401 (XT60)": {
+          "t_board_C": 78.2,
+          "t_junction_C": 84.3,
+          "power_W": 1.52
+        },
+        "F1401 (TE60 60A Fuse)": {
+          "t_board_C": 73.4,
+          "t_junction_C": 80.4,
+          "power_W": 0.63
+        },
+        "U701+L701 (12V Aux)": {
+          "t_board_C": 61.3,
+          "t_junction_C": 68.7,
+          "power_W": 0.62
+        },
+        "F801 (Fuse)": {
+          "t_board_C": 62.2,
+          "t_junction_C": 64.0,
+          "power_W": 0.15
+        },
+        "C101 (In Cap)": {
+          "t_board_C": 66.4,
+          "t_junction_C": 66.5,
+          "power_W": 0.02
+        },
+        "C106 (Out Cap)": {
+          "t_board_C": 60.8,
+          "t_junction_C": 60.9,
+          "power_W": 0.01
+        },
+        "Q101 (HS MOS)": {
+          "t_board_C": 80.3,
+          "t_junction_C": 81.7,
+          "power_W": 0.51
+        },
+        "Q102 (LS MOS)": {
+          "t_board_C": 78.5,
+          "t_junction_C": 79.8,
+          "power_W": 0.48
+        },
+        "L101 (Inductor)": {
+          "t_board_C": 69.7,
+          "t_junction_C": 72.5,
+          "power_W": 0.62
+        },
+        "Q103 (Out SW)": {
+          "t_board_C": 62.7,
+          "t_junction_C": 63.0,
+          "power_W": 0.11
+        },
+        "U101 (SW3566H)": {
+          "t_board_C": 81.9,
+          "t_junction_C": 87.9,
+          "power_W": 0.75
+        },
+        "J101 (USB C1)": {
+          "t_board_C": 67.8,
+          "t_junction_C": 69.5,
+          "power_W": 0.34
+        },
+        "F901 (Fuse)": {
+          "t_board_C": 65.2,
+          "t_junction_C": 67.1,
+          "power_W": 0.15
+        },
+        "C201 (In Cap)": {
+          "t_board_C": 68.7,
+          "t_junction_C": 68.8,
+          "power_W": 0.02
+        },
+        "C206 (Out Cap)": {
+          "t_board_C": 61.2,
+          "t_junction_C": 61.3,
+          "power_W": 0.01
+        },
+        "Q201 (HS MOS)": {
+          "t_board_C": 81.5,
+          "t_junction_C": 82.9,
+          "power_W": 0.51
+        },
+        "Q202 (LS MOS)": {
+          "t_board_C": 82.1,
+          "t_junction_C": 83.4,
+          "power_W": 0.48
+        },
+        "L201 (Inductor)": {
+          "t_board_C": 71.0,
+          "t_junction_C": 73.8,
+          "power_W": 0.62
+        },
+        "Q203 (Out SW)": {
+          "t_board_C": 62.5,
+          "t_junction_C": 62.8,
+          "power_W": 0.11
+        },
+        "U201 (SW3566H)": {
+          "t_board_C": 83.8,
+          "t_junction_C": 89.8,
+          "power_W": 0.75
+        },
+        "J201 (USB C2)": {
+          "t_board_C": 66.5,
+          "t_junction_C": 68.2,
+          "power_W": 0.34
+        },
+        "F1001 (Fuse)": {
+          "t_board_C": 69.7,
+          "t_junction_C": 71.6,
+          "power_W": 0.15
+        },
+        "C301 (In Cap)": {
+          "t_board_C": 70.1,
+          "t_junction_C": 70.3,
+          "power_W": 0.02
+        },
+        "C306 (Out Cap)": {
+          "t_board_C": 60.6,
+          "t_junction_C": 60.7,
+          "power_W": 0.01
+        },
+        "Q301 (HS MOS)": {
+          "t_board_C": 80.7,
+          "t_junction_C": 82.1,
+          "power_W": 0.51
+        },
+        "Q302 (LS MOS)": {
+          "t_board_C": 82.0,
+          "t_junction_C": 83.4,
+          "power_W": 0.48
+        },
+        "L301 (Inductor)": {
+          "t_board_C": 70.8,
+          "t_junction_C": 73.6,
+          "power_W": 0.62
+        },
+        "Q303 (Out SW)": {
+          "t_board_C": 61.4,
+          "t_junction_C": 61.7,
+          "power_W": 0.11
+        },
+        "U301 (SW3566H)": {
+          "t_board_C": 83.2,
+          "t_junction_C": 89.2,
+          "power_W": 0.75
+        },
+        "J301 (USB C3)": {
+          "t_board_C": 65.4,
+          "t_junction_C": 67.2,
+          "power_W": 0.34
+        },
+        "F1101 (Fuse)": {
+          "t_board_C": 70.8,
+          "t_junction_C": 72.7,
+          "power_W": 0.15
+        },
+        "C401 (In Cap)": {
+          "t_board_C": 69.4,
+          "t_junction_C": 69.5,
+          "power_W": 0.02
+        },
+        "C406 (Out Cap)": {
+          "t_board_C": 59.8,
+          "t_junction_C": 59.9,
+          "power_W": 0.01
+        },
+        "Q401 (HS MOS)": {
+          "t_board_C": 77.7,
+          "t_junction_C": 79.1,
+          "power_W": 0.51
+        },
+        "Q402 (LS MOS)": {
+          "t_board_C": 80.8,
+          "t_junction_C": 82.1,
+          "power_W": 0.48
+        },
+        "L401 (Inductor)": {
+          "t_board_C": 69.6,
+          "t_junction_C": 72.4,
+          "power_W": 0.62
+        },
+        "Q403 (Out SW)": {
+          "t_board_C": 59.9,
+          "t_junction_C": 60.2,
+          "power_W": 0.11
+        },
+        "U401 (SW3566H)": {
+          "t_board_C": 81.6,
+          "t_junction_C": 87.6,
+          "power_W": 0.75
+        },
+        "J401 (USB C4)": {
+          "t_board_C": 63.7,
+          "t_junction_C": 65.4,
+          "power_W": 0.34
+        },
+        "F1201 (Fuse)": {
+          "t_board_C": 62.4,
+          "t_junction_C": 63.6,
+          "power_W": 0.1
+        },
+        "C501 (In Cap)": {
+          "t_board_C": 63.6,
+          "t_junction_C": 63.8,
+          "power_W": 0.05
+        },
+        "C506 (Out Cap)": {
+          "t_board_C": 57.5,
+          "t_junction_C": 57.7,
+          "power_W": 0.04
+        },
+        "Q501 (HS MOS)": {
+          "t_board_C": 71.8,
+          "t_junction_C": 72.8,
+          "power_W": 0.36
+        },
+        "Q502 (LS MOS)": {
+          "t_board_C": 74.7,
+          "t_junction_C": 75.7,
+          "power_W": 0.36
+        },
+        "L501 (Inductor)": {
+          "t_board_C": 69.9,
+          "t_junction_C": 74.6,
+          "power_W": 1.04
+        },
+        "Q504 (Out SW)": {
+          "t_board_C": 59.2,
+          "t_junction_C": 59.5,
+          "power_W": 0.11
+        },
+        "U501 (SW3516H)": {
+          "t_board_C": 75.1,
+          "t_junction_C": 80.1,
+          "power_W": 0.62
+        },
+        "J501 (USB A1)": {
+          "t_board_C": 59.8,
+          "t_junction_C": 61.2,
+          "power_W": 0.28
+        },
+        "F1301 (Fuse)": {
+          "t_board_C": 59.5,
+          "t_junction_C": 60.7,
+          "power_W": 0.1
+        },
+        "C601 (In Cap)": {
+          "t_board_C": 60.2,
+          "t_junction_C": 60.5,
+          "power_W": 0.05
+        },
+        "C606 (Out Cap)": {
+          "t_board_C": 56.5,
+          "t_junction_C": 56.8,
+          "power_W": 0.04
+        },
+        "Q601 (HS MOS)": {
+          "t_board_C": 67.9,
+          "t_junction_C": 68.9,
+          "power_W": 0.36
+        },
+        "Q602 (LS MOS)": {
+          "t_board_C": 70.9,
+          "t_junction_C": 72.0,
+          "power_W": 0.36
+        },
+        "L601 (Inductor)": {
+          "t_board_C": 68.4,
+          "t_junction_C": 73.1,
+          "power_W": 1.04
+        },
+        "Q604 (Out SW)": {
+          "t_board_C": 58.3,
+          "t_junction_C": 58.6,
+          "power_W": 0.11
+        },
+        "U601 (SW3516H)": {
+          "t_board_C": 71.4,
+          "t_junction_C": 76.4,
+          "power_W": 0.62
+        },
+        "J601 (USB A2)": {
+          "t_board_C": 58.9,
+          "t_junction_C": 60.2,
+          "power_W": 0.28
+        }
+      }
+    },
+    "full_760W_6015_2oz_35C": {
+      "case_id": "full_760W_6015_2oz_35C",
+      "short_label": "Full 760W\n6015 2oz\n35C",
+      "scenario": "full_760W",
+      "copper": "2oz_1oz",
+      "cooling": "fan_6015",
+      "T_amb_C": 35.0,
+      "q_in_W": 23.13,
+      "energy_err_pct": 0.0436,
+      "t_top_max_C": 74.88,
+      "t_top_avg_C": 62.49,
+      "t_bot_max_C": 71.77,
+      "hotspot_xy_mm": [
+        39.5,
+        75.5
+      ],
+      "bot_hotspot_xy_mm": [
+        40.5,
+        57.5
+      ],
+      "max_thermal_gradient_C_per_mm": 5.9,
+      "xt60_corridor_max_C": 67.68,
+      "bare_cu_max_C": 67.68,
+      "bare_cu_excess_over_avg_C": -6.68,
+      "no_localized_darkspots": true,
+      "copper_joule_stats": {
+        "solved_cu_loss_W": 0.801,
+        "injected_cu_loss_W": 1.845,
+        "elec_branch_sum_W": 1.845,
+        "max_local_cu_flux_mW_mm2": 48.3,
+        "max_cu_flux_xy_mm": [
+          88.5,
+          93.5
+        ],
+        "breakdown_W": {
+          "MAIN_IN_RAW": 0.11,
+          "BUS_32V_FUSED_simultaneous": 0.067,
+          "channels_power": 0.578,
+          "GND_simultaneous": 0.047
+        }
+      },
+      "max_mos_C": 75.5,
+      "max_ind_C": 71.5,
+      "max_ic_C": 80.2,
+      "max_fuse_C": 74.0,
+      "max_cap_C": 66.4,
+      "component_temps": {
+        "J1401 (XT60)": {
+          "t_board_C": 68.8,
+          "t_junction_C": 74.8,
+          "power_W": 1.51
+        },
+        "F1401 (TE60 60A Fuse)": {
+          "t_board_C": 67.0,
+          "t_junction_C": 74.0,
+          "power_W": 0.63
+        },
+        "U701+L701 (12V Aux)": {
+          "t_board_C": 60.7,
+          "t_junction_C": 68.1,
+          "power_W": 0.62
+        },
+        "F801 (Fuse)": {
+          "t_board_C": 61.7,
+          "t_junction_C": 63.5,
+          "power_W": 0.15
+        },
+        "C101 (In Cap)": {
+          "t_board_C": 64.2,
+          "t_junction_C": 64.3,
+          "power_W": 0.02
+        },
+        "C106 (Out Cap)": {
+          "t_board_C": 60.9,
+          "t_junction_C": 61.0,
+          "power_W": 0.01
+        },
+        "Q101 (HS MOS)": {
+          "t_board_C": 72.8,
+          "t_junction_C": 74.3,
+          "power_W": 0.51
+        },
+        "Q102 (LS MOS)": {
+          "t_board_C": 71.8,
+          "t_junction_C": 73.2,
+          "power_W": 0.48
+        },
+        "L101 (Inductor)": {
+          "t_board_C": 66.9,
+          "t_junction_C": 69.7,
+          "power_W": 0.62
+        },
+        "Q103 (Out SW)": {
+          "t_board_C": 60.9,
+          "t_junction_C": 61.2,
+          "power_W": 0.11
+        },
+        "U101 (SW3566H)": {
+          "t_board_C": 72.9,
+          "t_junction_C": 78.9,
+          "power_W": 0.75
+        },
+        "J101 (USB C1)": {
+          "t_board_C": 63.8,
+          "t_junction_C": 65.6,
+          "power_W": 0.34
+        },
+        "F901 (Fuse)": {
+          "t_board_C": 63.3,
+          "t_junction_C": 65.2,
+          "power_W": 0.15
+        },
+        "C201 (In Cap)": {
+          "t_board_C": 65.5,
+          "t_junction_C": 65.6,
+          "power_W": 0.02
+        },
+        "C206 (Out Cap)": {
+          "t_board_C": 61.2,
+          "t_junction_C": 61.3,
+          "power_W": 0.01
+        },
+        "Q201 (HS MOS)": {
+          "t_board_C": 73.8,
+          "t_junction_C": 75.2,
+          "power_W": 0.51
+        },
+        "Q202 (LS MOS)": {
+          "t_board_C": 74.1,
+          "t_junction_C": 75.5,
+          "power_W": 0.48
+        },
+        "L201 (Inductor)": {
+          "t_board_C": 67.8,
+          "t_junction_C": 70.6,
+          "power_W": 0.62
+        },
+        "Q203 (Out SW)": {
+          "t_board_C": 61.0,
+          "t_junction_C": 61.3,
+          "power_W": 0.11
+        },
+        "U201 (SW3566H)": {
+          "t_board_C": 74.3,
+          "t_junction_C": 80.2,
+          "power_W": 0.75
+        },
+        "J201 (USB C2)": {
+          "t_board_C": 63.2,
+          "t_junction_C": 64.9,
+          "power_W": 0.34
+        },
+        "F1001 (Fuse)": {
+          "t_board_C": 65.6,
+          "t_junction_C": 67.4,
+          "power_W": 0.15
+        },
+        "C301 (In Cap)": {
+          "t_board_C": 66.3,
+          "t_junction_C": 66.4,
+          "power_W": 0.02
+        },
+        "C306 (Out Cap)": {
+          "t_board_C": 60.9,
+          "t_junction_C": 61.0,
+          "power_W": 0.01
+        },
+        "Q301 (HS MOS)": {
+          "t_board_C": 73.3,
+          "t_junction_C": 74.7,
+          "power_W": 0.51
+        },
+        "Q302 (LS MOS)": {
+          "t_board_C": 74.2,
+          "t_junction_C": 75.5,
+          "power_W": 0.48
+        },
+        "L301 (Inductor)": {
+          "t_board_C": 67.7,
+          "t_junction_C": 70.5,
+          "power_W": 0.62
+        },
+        "Q303 (Out SW)": {
+          "t_board_C": 60.4,
+          "t_junction_C": 60.7,
+          "power_W": 0.11
+        },
+        "U301 (SW3566H)": {
+          "t_board_C": 74.0,
+          "t_junction_C": 80.0,
+          "power_W": 0.75
+        },
+        "J301 (USB C3)": {
+          "t_board_C": 62.6,
+          "t_junction_C": 64.3,
+          "power_W": 0.34
+        },
+        "F1101 (Fuse)": {
+          "t_board_C": 65.8,
+          "t_junction_C": 67.6,
+          "power_W": 0.15
+        },
+        "C401 (In Cap)": {
+          "t_board_C": 65.6,
+          "t_junction_C": 65.7,
+          "power_W": 0.02
+        },
+        "C406 (Out Cap)": {
+          "t_board_C": 60.2,
+          "t_junction_C": 60.3,
+          "power_W": 0.01
+        },
+        "Q401 (HS MOS)": {
+          "t_board_C": 71.3,
+          "t_junction_C": 72.8,
+          "power_W": 0.51
+        },
+        "Q402 (LS MOS)": {
+          "t_board_C": 73.3,
+          "t_junction_C": 74.7,
+          "power_W": 0.48
+        },
+        "L401 (Inductor)": {
+          "t_board_C": 66.9,
+          "t_junction_C": 69.7,
+          "power_W": 0.62
+        },
+        "Q403 (Out SW)": {
+          "t_board_C": 59.5,
+          "t_junction_C": 59.8,
+          "power_W": 0.11
+        },
+        "U401 (SW3566H)": {
+          "t_board_C": 72.8,
+          "t_junction_C": 78.8,
+          "power_W": 0.75
+        },
+        "J401 (USB C4)": {
+          "t_board_C": 61.5,
+          "t_junction_C": 63.2,
+          "power_W": 0.34
+        },
+        "F1201 (Fuse)": {
+          "t_board_C": 61.2,
+          "t_junction_C": 62.3,
+          "power_W": 0.1
+        },
+        "C501 (In Cap)": {
+          "t_board_C": 62.2,
+          "t_junction_C": 62.4,
+          "power_W": 0.05
+        },
+        "C506 (Out Cap)": {
+          "t_board_C": 58.4,
+          "t_junction_C": 58.6,
+          "power_W": 0.04
+        },
+        "Q501 (HS MOS)": {
+          "t_board_C": 67.6,
+          "t_junction_C": 68.6,
+          "power_W": 0.36
+        },
+        "Q502 (LS MOS)": {
+          "t_board_C": 69.5,
+          "t_junction_C": 70.5,
+          "power_W": 0.36
+        },
+        "L501 (Inductor)": {
+          "t_board_C": 66.8,
+          "t_junction_C": 71.5,
+          "power_W": 1.04
+        },
+        "Q504 (Out SW)": {
+          "t_board_C": 59.0,
+          "t_junction_C": 59.3,
+          "power_W": 0.11
+        },
+        "U501 (SW3516H)": {
+          "t_board_C": 69.1,
+          "t_junction_C": 74.0,
+          "power_W": 0.62
+        },
+        "J501 (USB A1)": {
+          "t_board_C": 59.2,
+          "t_junction_C": 60.6,
+          "power_W": 0.28
+        },
+        "F1301 (Fuse)": {
+          "t_board_C": 59.6,
+          "t_junction_C": 60.8,
+          "power_W": 0.1
+        },
+        "C601 (In Cap)": {
+          "t_board_C": 60.1,
+          "t_junction_C": 60.4,
+          "power_W": 0.05
+        },
+        "C606 (Out Cap)": {
+          "t_board_C": 57.7,
+          "t_junction_C": 57.9,
+          "power_W": 0.04
+        },
+        "Q601 (HS MOS)": {
+          "t_board_C": 64.9,
+          "t_junction_C": 65.9,
+          "power_W": 0.36
+        },
+        "Q602 (LS MOS)": {
+          "t_board_C": 66.8,
+          "t_junction_C": 67.8,
+          "power_W": 0.36
+        },
+        "L601 (Inductor)": {
+          "t_board_C": 65.5,
+          "t_junction_C": 70.2,
+          "power_W": 1.04
+        },
+        "Q604 (Out SW)": {
+          "t_board_C": 58.3,
+          "t_junction_C": 58.6,
+          "power_W": 0.11
+        },
+        "U601 (SW3516H)": {
+          "t_board_C": 66.5,
+          "t_junction_C": 71.4,
+          "power_W": 0.62
+        },
+        "J601 (USB A2)": {
+          "t_board_C": 58.6,
+          "t_junction_C": 59.9,
+          "power_W": 0.28
+        }
+      }
+    }
+  }
+}

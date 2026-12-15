@@ -1,0 +1,41 @@
+
+* Sim2 LNK305DN High-Side Buck (132kHz, 280mA Peak Current Limit, On/Off Cycle Control) + K101
+V_bus bus400 0 DC 397
+* LNK305DN switches at 132kHz (T=7.57us), physical t_on = L*280mA/(397-13.7) = 730ns;
+* On/Off feedback is sampled only when SW is OFF (during D601 freewheel or before rising edge)
+V_clk clk 0 PULSE(0 5 100n 20n 20n 730n 7.57u)
+V_pre pre 0 PULSE(0 5 0 10n 10n 80n 7.57u)
+S_samp fb_lat fb_hold pre 0 SW_SAMP
+C_hold fb_hold 0 100p IC=5
+R_hold fb_hold 0 10meg
+B_cmp fb_lat 0 V = 5.0 * 0.5 * (1.0 + tanh((1.65 - V(fb_node, sw)) * 50.0))
+.model SW_SAMP SW(Ron=10 Roff=1e9 Vt=2.5)
+B_gate g_raw 0 V = (V(clk) > 2.5 && V(fb_hold) > 2.5 && I(V_sense_l) < 0.285) ? 10.0 : 0.0
+R_g g_raw g_drv 100
+C_g g_drv 0 150p
+S_lnk bus400 sw g_drv 0 SW_LNK
+.model SW_LNK SW(Ron=15.0 Roff=1e8 Vt=5.0 Vh=-1.0)
+D_601 0 sw D_ES1J
+C_snub sw 0 47p
+L_601 sw vcc_pri 1m IC=0
+R_l601 vcc_pri vcc_node 1.2
+V_sense_l vcc_node vcc_15 0
+* Output bulk + HF + preload
+C_601 vcc_15 0 100u IC=13.5
+C_604 vcc_15 0 100n IC=13.5
+R_604 vcc_15 0 2000
+* Primary controller static load (~32mA) + K101 360R coil via 2x100R (50R) (~33.4mA) -> total ~72mA w/ R604
+I_ic_load vcc_15 0 DC 0.032
+R_612 vcc_15 coil_pos 100
+R_613 vcc_15 coil_pos 100
+R_k101 coil_pos 0 360
+* Feedback sampling network: D602 (ES1J) -> C605 (10uF to sw) -> R602(15k)/R603(2.2k) + 49uA FB bias
+D_602 vcc_15 fb_sup D_ES1J
+C_605 fb_sup sw 10u IC=13.4
+R_602 fb_sup fb_node 15000
+R_603 fb_node sw 2200
+B_ifb fb_node sw I = 49u * tanh(V(fb_node, sw)/0.1)
+.model D_ES1J D(Is=2e-8 Rs=0.06 N=1.4 BV=600 Cjo=15p)
+.options reltol=0.005 trtol=7
+.tran 50n 6m 3m uic
+.end

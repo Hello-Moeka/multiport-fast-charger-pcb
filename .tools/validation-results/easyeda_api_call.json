@@ -1,0 +1,23 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"ok\": true,\n  \"path\": \"DMT_EditorControl.zoomToAllPrimitives\",\n  \"resolvedPath\": \"eda.dmt_EditorControl.zoomToAllPrimitives\",\n  \"result\": {\n    \"left\": -119.82010582010577,\n    \"right\": 969.8201058201059,\n    \"bottom\": 296.5,\n    \"top\": 722\n  }\n}"
+      }
+    ],
+    "structuredContent": {
+      "ok": true,
+      "path": "DMT_EditorControl.zoomToAllPrimitives",
+      "resolvedPath": "eda.dmt_EditorControl.zoomToAllPrimitives",
+      "result": {
+        "left": -119.82010582010577,
+        "right": 969.8201058201059,
+        "bottom": 296.5,
+        "top": 722
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

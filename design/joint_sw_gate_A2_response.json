@@ -1,0 +1,124 @@
+{
+  "success": true,
+  "result": {
+    "removed": [
+      "688312442d91eb25",
+      "bc6e2735e611bb88",
+      "d2b349e373ffc6ca",
+      "b8bdafe29be0c787",
+      "157682d4943b7a48",
+      "4dd0a76ed046f81f",
+      "082299f6ad73b30d",
+      "2ce7e6f9b17017d1",
+      "6cd1e0d2af0cee55"
+    ],
+    "created": [
+      {
+        "net": "A2_LG",
+        "type": "line",
+        "id": "2aa1b051c4cbb0b9"
+      },
+      {
+        "net": "A2_LG",
+        "type": "line",
+        "id": "c9112810d2c402f3"
+      },
+      {
+        "net": "A2_LG",
+        "type": "line",
+        "id": "ecd37b17ccc24852"
+      },
+      {
+        "net": "A2_LG",
+        "type": "line",
+        "id": "ca5a1537021d5585"
+      },
+      {
+        "net": "A2_LG",
+        "type": "line",
+        "id": "d4d406881c121ae2"
+      },
+      {
+        "net": "A2_LG",
+        "type": "line",
+        "id": "0dd35beff0290372"
+      },
+      {
+        "net": "A2_SW",
+        "type": "line",
+        "id": "fefd201d15a2d249"
+      },
+      {
+        "net": "A2_SW",
+        "type": "line",
+        "id": "95bf9c4131539fd9"
+      },
+      {
+        "net": "A2_SW",
+        "type": "line",
+        "id": "641db379c109c0cb"
+      },
+      {
+        "net": "A2_SW",
+        "type": "line",
+        "id": "dd259f1605a70e38"
+      },
+      {
+        "net": "A2_BST",
+        "type": "via",
+        "id": "16d7c274e72758ce"
+      },
+      {
+        "net": "A2_BST",
+        "type": "line",
+        "id": "f2d0aeb15f94a347"
+      },
+      {
+        "net": "A2_BST",
+        "type": "line",
+        "id": "cef6e1607879860c"
+      },
+      {
+        "net": "A2_BST",
+        "type": "line",
+        "id": "3a8cc55c60b537e8"
+      },
+      {
+        "net": "A2_HG",
+        "type": "line",
+        "id": "72dccc958157a593"
+      },
+      {
+        "net": "A2_HG",
+        "type": "line",
+        "id": "827e87a88a515c53"
+      },
+      {
+        "net": "A2_HG",
+        "type": "line",
+        "id": "d914018ca4c73997"
+      },
+      {
+        "net": "A2_HG",
+        "type": "line",
+        "id": "410316401a241925"
+      },
+      {
+        "net": "A2_SW",
+        "type": "via",
+        "id": "cb050d536e3f0094"
+      },
+      {
+        "net": "A2_SW",
+        "type": "line",
+        "id": "4475b7495d24cdc9"
+      },
+      {
+        "net": "A2_SW",
+        "type": "line",
+        "id": "152fd1393d0f4731"
+      }
+    ]
+  },
+  "windowId": "def9a17e-45a5-4c1c-884b-450009cb46a2"
+}

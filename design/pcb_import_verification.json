@@ -1,0 +1,20 @@
+{
+  "status": "import_mapping_verified_not_routed",
+  "components": 308,
+  "physical_pads": 1223,
+  "active_copper_layers": [
+    1,
+    2,
+    15,
+    16,
+    17,
+    18
+  ],
+  "outline_mm": 100.00000066,
+  "failures": [],
+  "limitations": [
+    "Placement not completed",
+    "No routing or PCB DRC sign-off",
+    "Logical six-layer setup; physical stack still requires implementation"
+  ]
+}

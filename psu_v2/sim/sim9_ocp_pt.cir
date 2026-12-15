@@ -1,0 +1,12 @@
+* Sim-9 OCP Trip Point with Vos=7.0mV on 0.50mOhm Shunt
+I_out 0 shunt_p PWL(0 0 100m 50.0)
+R_shunt shunt_p 0 0.5m
+Vref fb_ref 0 2.495
+R519 fb_ref in_p 158k
+R520 in_p 0 1k
+R518 shunt_p in_n 1k
+V_os in_p in_p_eff 7.0m
+* Rail-to-rail OPA2197 comparator output (pulls low to 0.05V when in_n > in_p_eff)
+B_op ocp_out 0 V = 12.15 / (1.0 + exp((v(in_n) - v(in_p_eff)) * 50000.0)) + 0.05
+.tran 100u 100m UIC
+.end

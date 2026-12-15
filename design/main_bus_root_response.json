@@ -1,0 +1,162 @@
+{
+  "success": true,
+  "result": {
+    "created": [
+      {
+        "type": "fill",
+        "id": "e4eda5805f0365df",
+        "layer": 16
+      },
+      {
+        "type": "fill",
+        "id": "95780dcaff924bcd",
+        "layer": 17
+      },
+      {
+        "type": "via",
+        "id": "0e5e14ed55c4cd0a"
+      },
+      {
+        "type": "via",
+        "id": "7ae072407e798c72"
+      },
+      {
+        "type": "via",
+        "id": "68fc1b7fd73733a2"
+      },
+      {
+        "type": "via",
+        "id": "60defbce2732dc55"
+      },
+      {
+        "type": "via",
+        "id": "6fee19ee40b1f6a9"
+      },
+      {
+        "type": "via",
+        "id": "e9e791684358257e"
+      },
+      {
+        "type": "via",
+        "id": "f377fdb3e11c7443"
+      },
+      {
+        "type": "via",
+        "id": "460268d3aec57847"
+      },
+      {
+        "type": "via",
+        "id": "0514a6aa8740e652"
+      },
+      {
+        "type": "via",
+        "id": "4d6dcf16beb84cc9"
+      },
+      {
+        "type": "via",
+        "id": "e81d455a9291a8b5"
+      },
+      {
+        "type": "via",
+        "id": "59583d61c26e09f3"
+      },
+      {
+        "type": "via",
+        "id": "a09529a7bd2a1e8e"
+      },
+      {
+        "type": "via",
+        "id": "108f28362873dfb8"
+      },
+      {
+        "type": "via",
+        "id": "e7434a1b1ea3cac6"
+      },
+      {
+        "type": "via",
+        "id": "900118886b7692f1"
+      },
+      {
+        "type": "via",
+        "id": "ae9f9a8be286b9d4"
+      },
+      {
+        "type": "via",
+        "id": "a3e64d0c13e83482"
+      },
+      {
+        "type": "via",
+        "id": "f3c2b6df962a0587"
+      },
+      {
+        "type": "via",
+        "id": "abbb99f9db27d6a3"
+      },
+      {
+        "type": "via",
+        "id": "3b6bb2c4c1b3c461"
+      },
+      {
+        "type": "via",
+        "id": "7c9643a85596b748"
+      },
+      {
+        "type": "via",
+        "id": "eb9e5b6323dca1e1"
+      },
+      {
+        "type": "via",
+        "id": "f3737083a0e93edd"
+      },
+      {
+        "type": "via",
+        "id": "027c9873f88e1d35"
+      },
+      {
+        "type": "via",
+        "id": "a25df541db1a0ff3"
+      },
+      {
+        "type": "via",
+        "id": "54e714092af6ef68"
+      },
+      {
+        "type": "via",
+        "id": "79137b9ca9671e3c"
+      },
+      {
+        "type": "via",
+        "id": "0a8afe950883ea7f"
+      },
+      {
+        "type": "via",
+        "id": "1719ff3f98c276fa"
+      },
+      {
+        "type": "via",
+        "id": "9d90ce884763ea3e"
+      },
+      {
+        "type": "via",
+        "id": "218cd22560655b31"
+      },
+      {
+        "type": "via",
+        "id": "498d6f21b723d012"
+      },
+      {
+        "type": "via",
+        "id": "2efc4d82be1e147a"
+      },
+      {
+        "type": "via",
+        "id": "84cfd8ab4d3afed3"
+      },
+      {
+        "type": "via",
+        "id": "b4959e6e4744ef8d"
+      }
+    ]
+  },
+  "windowId": "753ffc1a-1460-4957-939e-703e06e7a381"
+}

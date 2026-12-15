@@ -1,0 +1,4 @@
+const tab=await eda.dmt_EditorControl.openDocument('fbf1394b3f9c5b81');await eda.dmt_EditorControl.activateDocument(tab);
+const d=await eda.dmt_SelectControl.getCurrentDocumentInfo();
+if(d?.uuid!=='fbf1394b3f9c5b81')throw Error('PCB not active');
+return {document:d,lines:(await eda.pcb_PrimitiveLine.getAll()).map(l=>({id:l.getState_PrimitiveId(),net:l.getState_Net(),layer:l.getState_Layer(),x1:l.getState_StartX(),y1:l.getState_StartY(),x2:l.getState_EndX(),y2:l.getState_EndY(),width:l.getState_LineWidth()})),vias:(await eda.pcb_PrimitiveVia.getAll()).map(v=>({id:v.getState_PrimitiveId(),net:v.getState_Net(),x:v.getState_X(),y:v.getState_Y()})),ratline:typeof eda.pcb_Document.getCalculatingRatlineStatus==='function'?await eda.pcb_Document.getCalculatingRatlineStatus():null,canvas:typeof eda.pcb_Document.getCanvasUpdateCalculationStatus==='function'?await eda.pcb_Document.getCanvasUpdateCalculationStatus():null};

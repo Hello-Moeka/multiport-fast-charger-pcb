@@ -1,0 +1,57 @@
+
+* Sim2 XL1509-ADJE1 150kHz Buck Fan Controller (Decoupled Dual-Diode Failsafe): 42C_warm_cooling
+V_aux aux12 0 DC 12.0
+* NTC divider
+R_701 aux12 ntc_node 10000
+R_T701 ntc_node 0 4893.63
+C_701 ntc_node 0 100n IC=3.00
+* U701A Zero-RPM Schmitt trigger (V_TH_REF = 3.75V, R706=330k -> ON ~43.8C, OFF ~39.1C)
+R_703 aux12 vth_ref 22000
+R_704 vth_ref 0 10000
+R_705 ntc_node sch_p 10000
+R_706 sch_out sch_p 330000
+B_u701a sch_raw 0 V = 0.05 + 10.55 * 0.5 * (1.0 + tanh((V(sch_p) - V(vth_ref)) * 200.0))
+R_u701a sch_raw sch_out 1000
+C_u701a sch_out 0 10n IC=0.05
+R_711 sch_out buck_en 10000
+* U701B NTC Open-Wire comparator (V_OPEN_REF = 8.16V; normal 0C<=7.7V, OPEN=9.4V)
+R_702 aux12 vopen_ref 4700
+R_717 vopen_ref 0 10000
+B_u701b open_out 0 V = 0.05 + 10.55 * 0.5 * (1.0 + tanh((V(ntc_node) - V(vopen_ref)) * 200.0))
+R_708 open_out q703_b 10000
+Q_703 fs_pull q703_b 0 QN3904
+.model QN3904 NPN(Is=1e-14 Bf=200 Vaf=100 Rb=10 Rc=1)
+* Dual Schottky wire-OR pull-down into Q703.C (100% decoupled from ntc_node!)
+D_702 buck_en fs_pull D_B5819W
+R_716 fb_node d703_a 2200
+D_703 d703_a fs_pull D_B5819W
+.model D_B5819W D(Is=3e-6 Rs=0.35 N=1.08 BV=40)
+* Direct NTC-to-FB analog slope network (C707=2.2nF feed-forward across R709=100k -> fz=723Hz!)
+R_715 ntc_node fb_node 30000
+R_709 v_fan fb_node 100000
+C_707 v_fan fb_node 2.2n
+R_710 fb_node 0 10000
+* XL1509-ADJE1 150kHz Voltage-Mode PWM Core (active-LOW ON/OFF: <0.8V ON, >2.0V OFF, V_FB=1.23V)
+* Datasheet Type-II internal transconductance EA (R_z=18k in series with C_ea=10n -> zero at 880Hz + HF pole C_p=220p)
+B_ea ea_src 0 V = min(2.8, max(0.1, 1.4 + 400.0 * (1.23 - V(fb_node))))
+R_ea ea_src v_comp 100k
+R_eaz v_comp ea_z 18k
+C_ea ea_z 0 10n IC=1.2
+C_eap v_comp 0 220p IC=1.2
+V_ramp ramp 0 PULSE(0.4 2.4 0 6.55u 100n 10n 6.667u)
+B_pwm pwm_drv 0 V = (V(buck_en) < 1.3 && V(v_comp) > V(ramp)) ? 10.0 : 0.0
+V_vcesat aux12 sw_in DC 0.90
+S_buck sw_in sw_node pwm_drv 0 SW_XL1509
+.model SW_XL1509 SW(Ron=0.50 Roff=1e7 Vt=5.0)
+D_701 0 sw_node D_SS34
+.model D_SS34 D(Is=1e-5 Rs=0.06 N=1.12 BV=40 Cjo=180p)
+L_701 sw_node l_mid 47u IC=0
+R_l701 l_mid v_fan 0.18
+C_705 v_fan c705_e 100u IC=6.00
+R_esr705 c705_e 0 0.030
+C_706 v_fan c706_e 10u IC=6.00
+R_esr706 c706_e 0 0.008
+R_fan v_fan 0 34.3
+.options reltol=0.004 trtol=7 method=gear
+.tran 200n 26m 22m uic
+.end

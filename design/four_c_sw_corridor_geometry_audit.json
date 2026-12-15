@@ -1,0 +1,26 @@
+[
+  {
+    "port": "C1",
+    "inner_connected_corridor_width_mm_at_least": 1.8,
+    "method": "polygon erosion, needs same eroded component touching a via center in each bank",
+    "limitation": "Not full-path resistance, thermal rating, hole plating capacity or high-frequency validation."
+  },
+  {
+    "port": "C2",
+    "inner_connected_corridor_width_mm_at_least": 1.6,
+    "method": "polygon erosion, needs same eroded component touching a via center in each bank",
+    "limitation": "Not full-path resistance, thermal rating, hole plating capacity or high-frequency validation."
+  },
+  {
+    "port": "C3",
+    "inner_connected_corridor_width_mm_at_least": 2.6,
+    "method": "polygon erosion, needs same eroded component touching a via center in each bank",
+    "limitation": "Not full-path resistance, thermal rating, hole plating capacity or high-frequency validation."
+  },
+  {
+    "port": "C4",
+    "inner_connected_corridor_width_mm_at_least": 2.3,
+    "method": "polygon erosion, needs same eroded component touching a via center in each bank",
+    "limitation": "Not full-path resistance, thermal rating, hole plating capacity or high-frequency validation."
+  }
+]

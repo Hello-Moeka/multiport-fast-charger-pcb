@@ -1,0 +1,287 @@
+{
+  "success": true,
+  "result": [
+    {
+      "query": "C428722",
+      "matches": [
+        {
+          "uuid": "b9a31963c07d49b5aaa61d5b053db49b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [
+            "工控电气",
+            "电源连接器/插接器"
+          ],
+          "ordinal": 0,
+          "name": "XT60PW-F",
+          "symbolName": "XT60PW-F_C428722",
+          "symbolUuid": "77f5299e6a3e4beaaff5cb9ab001aedb",
+          "footprintName": "TH_2P-XT60PW-F",
+          "footprintUuid": "f9cffd07550640c2b3673408a9969404",
+          "model3DName": "TH_2P-XT60PW-F",
+          "model3DUuid": "fb7f1476572b4237b19d13abdfc4d8d7",
+          "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20260910/BEDA6483A323749BEFF0774EA86F5B1F.jpg",
+          "description": "",
+          "manufacturer": "AMASS(艾迈斯)",
+          "manufacturerId": "XT60PW-F",
+          "supplier": "LCSC",
+          "supplierId": "C428722",
+          "otherProperty": {
+            "LCSC Part Name": "AMASS(艾迈斯)插头锂电池组充电接头 线到板连接器大电流30A连接器 航模电调卧式焊板 母头XT60PW-F.G.Y",
+            "Supplier Part": "C428722",
+            "Manufacturer": "AMASS(艾迈斯)",
+            "Manufacturer Part": "XT60PW-F",
+            "Supplier Footprint": "-",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/XT60PW-F/423834.html",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "77f5299e6a3e4beaaff5cb9ab001aedb",
+            "Designator": "U?",
+            "Footprint": "f9cffd07550640c2b3673408a9969404",
+            "3D Model": "fb7f1476572b4237b19d13abdfc4d8d7",
+            "3D Model Title": "TH_2P-XT60PW-F",
+            "3D Model Transform": "610.235,677.164,0,0,0,0,-2.4,150.43,-149.606",
+            "colour": "黄色",
+            "Connector type": "卧式插头",
+            "interface form": "母头",
+            "Name": "={Manufacturer Part}",
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "query": "C720195",
+      "matches": [
+        {
+          "uuid": "9618f00f4237430c8aefa609c7922b2f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [
+            "TVS/保险丝/板级保护",
+            "一次性保险丝"
+          ],
+          "ordinal": 0,
+          "name": "0456040.DR",
+          "symbolName": "0456040.DR",
+          "symbolUuid": "4182d33661304ba5b79ec71e50457074",
+          "footprintName": "FUSE-SMD_L12.1-W4.5",
+          "footprintUuid": "425c1536feed45658f39053156f5c82c",
+          "model3DName": "FUSE-SMD_L12.1-W4.5-H4.5",
+          "model3DUuid": "b23e96096fac4d658c82ec29113e9872",
+          "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20251022/279EC348CD7C84B6E639FB884580D361.jpg",
+          "description": "类型:贴片式保险丝;额定电流:40A;额定电压:72V;分断能力:600A;",
+          "manufacturer": "Littelfuse(美国力特)",
+          "manufacturerId": "0456040.DR",
+          "supplier": "LCSC",
+          "supplierId": "C720195",
+          "otherProperty": {
+            "LCSC Part Name": "40A 60V 快断",
+            "Supplier Part": "C720195",
+            "Manufacturer": "Littelfuse(美国力特)",
+            "Manufacturer Part": "0456040.DR",
+            "Supplier Footprint": "SMD,12.5x4.5mm",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/0456040.DR/763217.html",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "4182d33661304ba5b79ec71e50457074",
+            "Designator": "F?",
+            "Footprint": "425c1536feed45658f39053156f5c82c",
+            "3D Model": "b23e96096fac4d658c82ec29113e9872",
+            "3D Model Title": "FUSE-SMD_L12.1-W4.5-H4.5",
+            "3D Model Transform": "476.377,177.165,0,0,0,0,0,0,0",
+            "Type": "贴片式保险丝",
+            "Current Rating": "40A",
+            "Voltage Rating (DC)": "72V",
+            "Operating Temperature": "-55℃~+125℃",
+            "Melting I2t": "191",
+            "Interrupt Rating": "600A",
+            "Diameter (φD)": "-",
+            "Length": "12.5mm",
+            "Width": "4.445mm",
+            "Height": "4.445mm",
+            "Pitch": "-",
+            "Name": "={Manufacturer Part}",
+            "Description": "类型:贴片式保险丝;额定电流:40A;额定电压:72V;分断能力:600A;"
+          }
+        }
+      ]
+    },
+    {
+      "query": "EG2132",
+      "matches": [
+        {
+          "uuid": "fe9846982a3548d4ae679cee7c5612f0",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [
+            "电机驱动芯片",
+            "栅极驱动芯片"
+          ],
+          "ordinal": 0,
+          "name": "EG2132",
+          "symbolName": "EG2132",
+          "symbolUuid": "2e196b08860642508d704e06f55d29e0",
+          "footprintName": "SOP-8_L4.9-W3.9-P1.27-LS6.0-BL",
+          "footprintUuid": "9a7a99f8efd1447bb8a97e5685d724e2",
+          "model3DName": "SOP-8_L4.9-W3.9-P1.27-LS6.0-BL-1",
+          "model3DUuid": "75c24a7891ee4dd6bdac16a7163ff87e",
+          "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20251211/B0BE6030AD9D85A5F0C449388C16512F.jpg",
+          "description": "驱动配置:低边；高边;负载类型:MOSFET；IGBT;驱动通道数:2;灌电流(IOL):1.5A;拉电流(IOH):1A;工作电压:8V~20V;上升时间(tr):180ns;下降时间(tf):70ns;",
+          "manufacturer": "EG(屹晶微)",
+          "manufacturerId": "EG2132",
+          "supplier": "LCSC",
+          "supplierId": "C480660",
+          "otherProperty": {
+            "LCSC Part Name": "大功率MOS管、IGBT管栅极驱动芯片",
+            "Supplier Part": "C480660",
+            "Manufacturer": "EG(屹晶微)",
+            "Manufacturer Part": "EG2132",
+            "Supplier Footprint": "SOP-8",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/EG2132/488583.html",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "2e196b08860642508d704e06f55d29e0",
+            "Designator": "U?",
+            "Footprint": "9a7a99f8efd1447bb8a97e5685d724e2",
+            "3D Model": "75c24a7891ee4dd6bdac16a7163ff87e",
+            "3D Model Title": "SOP-8_L4.9-W3.9-P1.27-LS6.0-BL-1",
+            "3D Model Transform": "192.913,236.22,0,0,0,0,-0.393,2.749,0",
+            "Driven Configuration": "低边；高边",
+            "Load Type": "MOSFET；IGBT",
+            "Number of Drivers": "2",
+            "Current - Output Low(IOL)": "1.5A",
+            "Current - Output High(IOH)": "1A",
+            "Voltage - Supply": "8V~20V",
+            "Rise Time": "180ns",
+            "Fall Time": "70ns",
+            "Propagation Delay tpLH": "-",
+            "Propagation Delay tpHL": "-",
+            "Operating Temperature": "-45℃~+125℃",
+            "Input Logic Level - High": "-",
+            "Input Logic Level - Low": "-300mV~1V",
+            "Quiescent Current(Iq)": "100uA",
+            "Features": "交错导通保护；死区时间控制",
+            "Name": "={Manufacturer Part}",
+            "Description": "驱动配置:低边；高边;负载类型:MOSFET；IGBT;驱动通道数:2;灌电流(IOL):1.5A;拉电流(IOH):1A;工作电压:8V~20V;上升时间(tr):180ns;下降时间(tf):70ns;"
+          }
+        }
+      ]
+    },
+    {
+      "query": "HCM1A1010-100",
+      "matches": []
+    },
+    {
+      "query": "CSHB1265-220",
+      "matches": []
+    },
+    {
+      "query": "C6358489",
+      "matches": [
+        {
+          "uuid": "e0dc71e251e64e8199feeb712cb01df7",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [
+            "电感/线圈/变压器",
+            "功率电感"
+          ],
+          "ordinal": 0,
+          "name": "XAL1010-103MED",
+          "symbolName": "XAL1010-103MED",
+          "symbolUuid": "5077a7e19e4845c3a4ad01d5242ee51e",
+          "footprintName": "IND-SMD_L11.3-W10.0_XAL1010-332ME",
+          "footprintUuid": "5d20459ed8044c868c25bf9ca7a5cc15",
+          "model3DName": "IND-SMD_L11.3-W10.0_XAL1010-332ME",
+          "model3DUuid": "69457f05ef884524bf9c4f19041796f6",
+          "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20240201/C417594359023B60AC2FA69514E2EDFF.jpg",
+          "description": "电感值:10uH;精度:±20%;额定电流:15.5A;饱和电流(Isat):17.5A;类型:磁胶屏蔽电感;",
+          "manufacturer": "Coilcraft(线艺)",
+          "manufacturerId": "XAL1010-103MED",
+          "supplier": "LCSC",
+          "supplierId": "C6358489",
+          "otherProperty": {
+            "LCSC Part Name": "10uH ±20% 17.5A",
+            "Supplier Part": "C6358489",
+            "Manufacturer": "Coilcraft(线艺)",
+            "Manufacturer Part": "XAL1010-103MED",
+            "Supplier Footprint": "SMD,10x11.3mm",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://www.coilcraft.com/getmedia/dd74e670-e705-456a-9a69-585fe02eaf3c/xal1010.pdf",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "5077a7e19e4845c3a4ad01d5242ee51e",
+            "Designator": "L?",
+            "Footprint": "5d20459ed8044c868c25bf9ca7a5cc15",
+            "3D Model": "69457f05ef884524bf9c4f19041796f6",
+            "3D Model Title": "IND-SMD_L11.3-W10.0_XAL1010-332ME",
+            "3D Model Transform": "444.881,393.7,0,90,0,0,0,0,0",
+            "Value": "10uH",
+            "Tolerance": "±20%",
+            "Current Rating": "15.5A",
+            "Current - Saturation(Isat)": "17.5A",
+            "DC Resistance(DCR)": "14.75mΩ",
+            "Type": "磁胶屏蔽电感",
+            "Ratings": "AEC-Q200",
+            "Name": "={Value}",
+            "Description": "电感值:10uH;精度:±20%;额定电流:15.5A;饱和电流(Isat):17.5A;类型:磁胶屏蔽电感;"
+          }
+        }
+      ]
+    },
+    {
+      "query": "C3911658",
+      "matches": [
+        {
+          "uuid": "73612e8f0c3f422aae9ead50ee99e111",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [
+            "电感/线圈/变压器",
+            "功率电感"
+          ],
+          "ordinal": 0,
+          "name": "XAL1510-223MED",
+          "symbolName": "XAL1510-223MED",
+          "symbolUuid": "bed94256d2b343a7b7c4fea005468cea",
+          "footprintName": "IND-SMD_L16.2-W15.2",
+          "footprintUuid": "56e8b2f6b5aa45e5a97b1b98e1b428fd",
+          "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20240413/4C1DACAE5DDE78ED19B56A0C4A3174FB.jpg",
+          "description": "电感值:22uH;精度:±20%;额定电流:14A;饱和电流(Isat):18.7A;类型:磁胶屏蔽电感;",
+          "manufacturer": "Coilcraft(线艺)",
+          "manufacturerId": "XAL1510-223MED",
+          "supplier": "LCSC",
+          "supplierId": "C3911658",
+          "otherProperty": {
+            "LCSC Part Name": "22uH ±20% 18.7A",
+            "Supplier Part": "C3911658",
+            "Manufacturer": "Coilcraft(线艺)",
+            "Manufacturer Part": "XAL1510-223MED",
+            "Supplier Footprint": "-",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://www.coilcraft.com/getmedia/cd1cef27-13f0-4568-8894-f7311475209b/xal1510.pdf",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "bed94256d2b343a7b7c4fea005468cea",
+            "Designator": "U?",
+            "Footprint": "56e8b2f6b5aa45e5a97b1b98e1b428fd",
+            "Value": "22uH",
+            "Tolerance": "±20%",
+            "Current Rating": "14A",
+            "Current - Saturation(Isat)": "18.7A",
+            "DC Resistance(DCR)": "16mΩ",
+            "Type": "磁胶屏蔽电感",
+            "Ratings": "AEC-Q200",
+            "Name": "={Value}",
+            "Description": "电感值:22uH;精度:±20%;额定电流:14A;饱和电流(Isat):18.7A;类型:磁胶屏蔽电感;"
+          }
+        }
+      ]
+    }
+  ],
+  "windowId": "f362189c-f45f-443c-bb9a-7a5e52642977"
+}

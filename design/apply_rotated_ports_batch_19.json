@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "result": {
+    "updated": [
+      "C419",
+      "C420",
+      "C422",
+      "R403",
+      "R404",
+      "R405"
+    ],
+    "status": "rotated_ports_compaction_trial"
+  },
+  "windowId": "def9a17e-45a5-4c1c-884b-450009cb46a2"
+}

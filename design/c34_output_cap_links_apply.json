@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "result": {
+    "bypass_caps_connected": [
+      "C314",
+      "C414"
+    ],
+    "via_count": 2
+  },
+  "windowId": "b9f80e09-3341-4748-8868-062d80bbbe58"
+}

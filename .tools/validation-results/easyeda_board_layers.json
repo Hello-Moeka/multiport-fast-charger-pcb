@@ -1,0 +1,207 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"project_id\": \"c8f62e331c9741eca0f22495b865afb5\",\n  \"layers\": [\n    {\n      \"name\": \"Top Layer\",\n      \"type\": \"SIGNAL\",\n      \"color\": \"#ff0000\",\n      \"visible\": true,\n      \"order\": 0\n    },\n    {\n      \"name\": \"Bottom Layer\",\n      \"type\": \"SIGNAL\",\n      \"color\": \"#0000ff\",\n      \"visible\": true,\n      \"order\": 1\n    },\n    {\n      \"name\": \"Top Silkscreen Layer\",\n      \"type\": \"SILKSCREEN\",\n      \"color\": \"#ffcc00\",\n      \"visible\": true,\n      \"order\": 2\n    },\n    {\n      \"name\": \"Bottom Silkscreen Layer\",\n      \"type\": \"SILKSCREEN\",\n      \"color\": \"#66cc33\",\n      \"visible\": true,\n      \"order\": 3\n    },\n    {\n      \"name\": \"Top Solder Mask Layer\",\n      \"type\": \"SOLDER_MASK\",\n      \"color\": \"#800080\",\n      \"visible\": true,\n      \"order\": 4\n    },\n    {\n      \"name\": \"Bottom Solder Mask Layer\",\n      \"type\": \"SOLDER_MASK\",\n      \"color\": \"#aa00ff\",\n      \"visible\": true,\n      \"order\": 5\n    },\n    {\n      \"name\": \"Top Paste Mask Layer\",\n      \"type\": \"PASTE_MASK\",\n      \"color\": \"#808080\",\n      \"visible\": true,\n      \"order\": 6\n    },\n    {\n      \"name\": \"Bottom Paste Mask Layer\",\n      \"type\": \"PASTE_MASK\",\n      \"color\": \"#800000\",\n      \"visible\": true,\n      \"order\": 7\n    },\n    {\n      \"name\": \"Top Assembly Layer\",\n      \"type\": \"ASSEMBLY\",\n      \"color\": \"#33cc99\",\n      \"visible\": true,\n      \"order\": 8\n    },\n    {\n      \"name\": \"Bottom Assembly Layer\",\n      \"type\": \"ASSEMBLY\",\n      \"color\": \"#5555ff\",\n      \"visible\": true,\n      \"order\": 9\n    },\n    {\n      \"name\": \"Board Outline Layer\",\n      \"type\": \"OTHER\",\n      \"color\": \"#ff00ff\",\n      \"visible\": true,\n      \"order\": 10\n    },\n    {\n      \"name\": \"Multi-Layer\",\n      \"type\": \"OTHER\",\n      \"color\": \"#c0c0c0\",\n      \"visible\": true,\n      \"order\": 11\n    },\n    {\n      \"name\": \"Document Layer\",\n      \"type\": \"OTHER\",\n      \"color\": \"#ffffff\",\n      \"visible\": true,\n      \"order\": 12\n    },\n    {\n      \"name\": \"Mechanical Layer\",\n      \"type\": \"OTHER\",\n      \"color\": \"#f022f0\",\n      \"visible\": true,\n      \"order\": 13\n    },\n    {\n      \"name\": \"Hole Layer\",\n      \"type\": \"OTHER\",\n      \"color\": \"#222222\",\n      \"visible\": true,\n      \"order\": 14\n    },\n    {\n      \"name\": \"Component Shape Layer\",\n      \"type\": \"OTHER\",\n      \"color\": \"#00cccc\",\n      \"visible\": true,\n      \"order\": 15\n    },\n    {\n      \"name\": \"Component Marking Layer\",\n      \"type\": \"OTHER\",\n      \"color\": \"#66ffcc\",\n      \"visible\": true,\n      \"order\": 16\n    },\n    {\n      \"name\": \"Pin Soldering Layer\",\n      \"type\": \"OTHER\",\n      \"color\": \"#cc9999\",\n      \"visible\": true,\n      \"order\": 17\n    },\n    {\n      \"name\": \"Pin Floating Layer\",\n      \"type\": \"OTHER\",\n      \"color\": \"#ff99ff\",\n      \"visible\": true,\n      \"order\": 18\n    },\n    {\n      \"name\": \"Component Model Layer\",\n      \"type\": \"OTHER\",\n      \"color\": \"#ffffff\",\n      \"visible\": true,\n      \"order\": 19\n    },\n    {\n      \"name\": \"3D Shell Outline Layer\",\n      \"type\": \"OTHER\",\n      \"color\": \"#66ff99\",\n      \"visible\": true,\n      \"order\": 20\n    },\n    {\n      \"name\": \"3D Top Layer\",\n      \"type\": \"OTHER\",\n      \"color\": \"#ffccff\",\n      \"visible\": true,\n      \"order\": 21\n    },\n    {\n      \"name\": \"3D Bottom Layer\",\n      \"type\": \"OTHER\",\n      \"color\": \"#0066cc\",\n      \"visible\": true,\n      \"order\": 22\n    },\n    {\n      \"name\": \"Drill Drawing Layer\",\n      \"type\": \"OTHER\",\n      \"color\": \"#008080\",\n      \"visible\": true,\n      \"order\": 23\n    },\n    {\n      \"name\": \"Ratline Layer\",\n      \"type\": \"OTHER\",\n      \"color\": \"#6464ff\",\n      \"visible\": true,\n      \"order\": 24\n    },\n    {\n      \"name\": \"Top Stiffener Layer\",\n      \"type\": \"OTHER\",\n      \"color\": \"#eee666\",\n      \"visible\": true,\n      \"order\": 25\n    },\n    {\n      \"name\": \"Bottom Stiffener Layer\",\n      \"type\": \"OTHER\",\n      \"color\": \"#ccff00\",\n      \"visible\": true,\n      \"order\": 26\n    }\n  ],\n  \"total\": 27\n}"
+      }
+    ],
+    "structuredContent": {
+      "project_id": "c8f62e331c9741eca0f22495b865afb5",
+      "layers": [
+        {
+          "name": "Top Layer",
+          "type": "SIGNAL",
+          "color": "#ff0000",
+          "visible": true,
+          "order": 0
+        },
+        {
+          "name": "Bottom Layer",
+          "type": "SIGNAL",
+          "color": "#0000ff",
+          "visible": true,
+          "order": 1
+        },
+        {
+          "name": "Top Silkscreen Layer",
+          "type": "SILKSCREEN",
+          "color": "#ffcc00",
+          "visible": true,
+          "order": 2
+        },
+        {
+          "name": "Bottom Silkscreen Layer",
+          "type": "SILKSCREEN",
+          "color": "#66cc33",
+          "visible": true,
+          "order": 3
+        },
+        {
+          "name": "Top Solder Mask Layer",
+          "type": "SOLDER_MASK",
+          "color": "#800080",
+          "visible": true,
+          "order": 4
+        },
+        {
+          "name": "Bottom Solder Mask Layer",
+          "type": "SOLDER_MASK",
+          "color": "#aa00ff",
+          "visible": true,
+          "order": 5
+        },
+        {
+          "name": "Top Paste Mask Layer",
+          "type": "PASTE_MASK",
+          "color": "#808080",
+          "visible": true,
+          "order": 6
+        },
+        {
+          "name": "Bottom Paste Mask Layer",
+          "type": "PASTE_MASK",
+          "color": "#800000",
+          "visible": true,
+          "order": 7
+        },
+        {
+          "name": "Top Assembly Layer",
+          "type": "ASSEMBLY",
+          "color": "#33cc99",
+          "visible": true,
+          "order": 8
+        },
+        {
+          "name": "Bottom Assembly Layer",
+          "type": "ASSEMBLY",
+          "color": "#5555ff",
+          "visible": true,
+          "order": 9
+        },
+        {
+          "name": "Board Outline Layer",
+          "type": "OTHER",
+          "color": "#ff00ff",
+          "visible": true,
+          "order": 10
+        },
+        {
+          "name": "Multi-Layer",
+          "type": "OTHER",
+          "color": "#c0c0c0",
+          "visible": true,
+          "order": 11
+        },
+        {
+          "name": "Document Layer",
+          "type": "OTHER",
+          "color": "#ffffff",
+          "visible": true,
+          "order": 12
+        },
+        {
+          "name": "Mechanical Layer",
+          "type": "OTHER",
+          "color": "#f022f0",
+          "visible": true,
+          "order": 13
+        },
+        {
+          "name": "Hole Layer",
+          "type": "OTHER",
+          "color": "#222222",
+          "visible": true,
+          "order": 14
+        },
+        {
+          "name": "Component Shape Layer",
+          "type": "OTHER",
+          "color": "#00cccc",
+          "visible": true,
+          "order": 15
+        },
+        {
+          "name": "Component Marking Layer",
+          "type": "OTHER",
+          "color": "#66ffcc",
+          "visible": true,
+          "order": 16
+        },
+        {
+          "name": "Pin Soldering Layer",
+          "type": "OTHER",
+          "color": "#cc9999",
+          "visible": true,
+          "order": 17
+        },
+        {
+          "name": "Pin Floating Layer",
+          "type": "OTHER",
+          "color": "#ff99ff",
+          "visible": true,
+          "order": 18
+        },
+        {
+          "name": "Component Model Layer",
+          "type": "OTHER",
+          "color": "#ffffff",
+          "visible": true,
+          "order": 19
+        },
+        {
+          "name": "3D Shell Outline Layer",
+          "type": "OTHER",
+          "color": "#66ff99",
+          "visible": true,
+          "order": 20
+        },
+        {
+          "name": "3D Top Layer",
+          "type": "OTHER",
+          "color": "#ffccff",
+          "visible": true,
+          "order": 21
+        },
+        {
+          "name": "3D Bottom Layer",
+          "type": "OTHER",
+          "color": "#0066cc",
+          "visible": true,
+          "order": 22
+        },
+        {
+          "name": "Drill Drawing Layer",
+          "type": "OTHER",
+          "color": "#008080",
+          "visible": true,
+          "order": 23
+        },
+        {
+          "name": "Ratline Layer",
+          "type": "OTHER",
+          "color": "#6464ff",
+          "visible": true,
+          "order": 24
+        },
+        {
+          "name": "Top Stiffener Layer",
+          "type": "OTHER",
+          "color": "#eee666",
+          "visible": true,
+          "order": 25
+        },
+        {
+          "name": "Bottom Stiffener Layer",
+          "type": "OTHER",
+          "color": "#ccff00",
+          "visible": true,
+          "order": 26
+        }
+      ],
+      "total": 27
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

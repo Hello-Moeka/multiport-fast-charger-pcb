@@ -1,0 +1,3 @@
+from pathlib import Path
+p=Path('design/copper_geometry.py');s=p.read_text(encoding='utf-8').replace('def load(state_file):','def load(state_file, components_file="pcb_rotated_usb_verified_read.json", positions_file="native_pad_positions_rotated_usb.json"):').replace("read('pcb_rotated_usb_verified_read.json')",'read(components_file)').replace("read('native_pad_positions_rotated_usb.json')",'read(positions_file)');p.write_text(s,encoding='utf-8')
+p=Path('design/plan_sw_power_four_c.py');s=p.read_text(encoding='utf-8').replace("load('copper_before_sw_power.json')","load('copper_before_sw_power.json','pcb_after_sw_via_resistor_relocation.json','pads_after_sw_via_resistor_relocation.json')");p.write_text(s,encoding='utf-8')

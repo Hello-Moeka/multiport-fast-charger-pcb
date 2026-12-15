@@ -1,0 +1,68 @@
+{
+  "success": true,
+  "result": {
+    "created": [
+      {
+        "oldId": "1d71927bc012a0dc",
+        "newId": "0fb32adc7451b57e"
+      },
+      {
+        "oldId": "6046b441a1f0183a",
+        "newId": "26f8b2b712847c85"
+      },
+      {
+        "oldId": "c07ec4ed24c1bda9",
+        "newId": "a65b6875b6d90ff7"
+      },
+      {
+        "oldId": "9316ee96ea7e4aa5",
+        "newId": "42cdfe34286df444"
+      },
+      {
+        "oldId": "730ed9280c65cc59",
+        "newId": "bec4de4b65c0a7b5"
+      },
+      {
+        "oldId": "70180abf6db7f361",
+        "newId": "0b07d6d7fa2494cf"
+      },
+      {
+        "oldId": "e8207fcf387c4ba7",
+        "newId": "9d3e2332bfea89dd"
+      },
+      {
+        "oldId": "07131ec1b68d0700",
+        "newId": "2c6287be4d6ecd41"
+      },
+      {
+        "oldId": "c645432797621a0f",
+        "newId": "8a307c91930bfd0a"
+      },
+      {
+        "oldId": "7384fd52915d1fd8",
+        "newId": "b55ddfdb4d041789"
+      },
+      {
+        "oldId": "ca3b7e2cc2c4721c",
+        "newId": "32e06977c33c7d4f"
+      },
+      {
+        "oldId": "93c2cebf20ecd3d8",
+        "newId": "7d3754033893f11b"
+      },
+      {
+        "oldId": "f461a37bdb675ca2",
+        "newId": "0ebaa8dedcc9b506"
+      },
+      {
+        "oldId": "67861b0af7cd179e",
+        "newId": "abfe00fee5f774ea"
+      },
+      {
+        "oldId": "0bccf726c081ea54",
+        "newId": "e6654141344b1d4b"
+      }
+    ]
+  },
+  "windowId": "3983c221-417e-4c2e-8bb2-b6b3b0c6b874"
+}

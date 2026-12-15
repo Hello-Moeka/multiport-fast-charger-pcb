@@ -1,0 +1,21 @@
+{
+  "native_copper": "copper_four_c_sense_complete.json",
+  "verified": [
+    {
+      "net": "A1_GATE",
+      "verified_connected_pads": [
+        "U501.23",
+        "Q504.4"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A2_GATE",
+      "verified_connected_pads": [
+        "U601.23",
+        "Q604.4"
+      ],
+      "floating_power_fills": []
+    }
+  ]
+}

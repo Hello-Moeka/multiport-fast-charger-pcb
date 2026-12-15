@@ -1,0 +1,23 @@
+{
+  "outline_mm": [
+    96,
+    96
+  ],
+  "components": 235,
+  "top": 106,
+  "bottom": 129,
+  "ports_rotated_90": true,
+  "component_identity_footprint_layer_rotation_padnets_unchanged": true,
+  "component_positions_verified": true,
+  "existing_tracks_vias_fills_translations_verified": true,
+  "max_fill_geometry_deviation_mm": 1.6298244401766294e-06,
+  "native_DRC_groups": {
+    "Connection Error": 394
+  },
+  "active_gate_HG_C12_CSN_ground_errors": [],
+  "limitations": [
+    "Other nets still require routing.",
+    "Not final fabrication/thermal/current/firmware qualification.",
+    "Actual plug and enclosure samples remain to be checked."
+  ]
+}

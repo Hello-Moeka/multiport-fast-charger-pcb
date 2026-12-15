@@ -1,0 +1,106 @@
+{
+  "reports": [
+    {
+      "net": "C1_VIN",
+      "top_input_fuse_MOS_storage_ceramic_connected": true,
+      "verified_pads": [
+        "F801.2",
+        "C101.1",
+        "C102.1",
+        "C103.1",
+        "C104.1",
+        "Q101.8"
+      ],
+      "remaining_local_input_work": [
+        "U101.VIN",
+        "C105.1"
+      ]
+    },
+    {
+      "net": "C2_VIN",
+      "top_input_fuse_MOS_storage_ceramic_connected": true,
+      "verified_pads": [
+        "F901.2",
+        "C201.1",
+        "C202.1",
+        "C203.1",
+        "C204.1",
+        "Q201.8"
+      ],
+      "remaining_local_input_work": [
+        "U201.VIN",
+        "C205.1"
+      ]
+    },
+    {
+      "net": "C3_VIN",
+      "top_input_fuse_MOS_storage_ceramic_connected": true,
+      "verified_pads": [
+        "F1001.2",
+        "C301.1",
+        "C302.1",
+        "C303.1",
+        "C304.1",
+        "Q301.8"
+      ],
+      "remaining_local_input_work": [
+        "U301.VIN",
+        "C305.1"
+      ]
+    },
+    {
+      "net": "C4_VIN",
+      "top_input_fuse_MOS_storage_ceramic_connected": true,
+      "verified_pads": [
+        "F1101.2",
+        "C401.1",
+        "C402.1",
+        "C403.1",
+        "C404.1",
+        "Q401.8"
+      ],
+      "remaining_local_input_work": [
+        "U401.VIN",
+        "C405.1"
+      ]
+    },
+    {
+      "net": "A1_VIN",
+      "top_input_fuse_MOS_storage_ceramic_connected": true,
+      "verified_pads": [
+        "F1201.2",
+        "C501.1",
+        "C503.1",
+        "Q501.8"
+      ],
+      "remaining_local_input_work": [
+        "U501.VIN",
+        "C505.1",
+        "C504.1"
+      ]
+    },
+    {
+      "net": "A2_VIN",
+      "top_input_fuse_MOS_storage_ceramic_connected": true,
+      "verified_pads": [
+        "F1301.2",
+        "C601.1",
+        "C603.1",
+        "Q601.8"
+      ],
+      "remaining_local_input_work": [
+        "U601.VIN",
+        "C605.1",
+        "C604.1"
+      ]
+    }
+  ],
+  "counts": {
+    "lines": 431,
+    "vias": 420,
+    "fills": 75
+  },
+  "remaining_connection_entries": 358,
+  "native_clearance_hole_netlist_errors": 0,
+  "complete": false
+}

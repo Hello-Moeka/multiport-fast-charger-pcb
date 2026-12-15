@@ -1,0 +1,13 @@
+* Sim-1C: 85kHz Switching-Level CCM Boost PFC Inductor Current @ Vin=200V (Max Ripple Point)
+.options reltol=1e-3 abstol=1e-9 vntol=1e-5 method=gear
+Vin vin_n 0 200.0
+Lpfc vin_n n_r 421u IC=5.83
+Rpfc n_r sw 92.1m
+Vdrv g_pfc 0 PULSE(0 12 0 20n 20n 5.882352941e-06 1.176470588e-05)
+S_q201 sw 0 g_pfc 0 SW_Q
+.model SW_Q SW(Ron=89m Roff=1e7 Vt=4.0 Vh=0.5)
+D_sic sw vbus D_SIC
+.model D_SIC D(IS=1e-10 N=1.8 RS=60m)
+Vbus vbus 0 400.0
+.tran 50n 300u UIC
+.end

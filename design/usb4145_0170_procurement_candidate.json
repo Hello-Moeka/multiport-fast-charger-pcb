@@ -1,0 +1,16 @@
+{
+  "candidate_lcsc": "C5181332",
+  "manufacturer_part": "USB4145-03-0170-C",
+  "stock_observed_chinese_self_operated": 803,
+  "price_1_RMB": 10.24,
+  "price_10_RMB": 8.69,
+  "current_formal_lcsc": "C5291559",
+  "rating_from_common_vendor_drawing": "48VDC, 5A collectively for VBUS",
+  "common_XY_footprint": true,
+  "difference": "Shell stake S=1.70mm +0.10/-0.20; current formal 2.30mm",
+  "status": "Candidate only; preserve current formal source until routing operation is resolved and mechanical solder depth reviewed",
+  "limits": [
+    "1.6mm board thickness tolerance may leave shell stakes flush or recessed; prototype solder fill and insertion-force retention checks needed",
+    "Do not substitute 0.70mm shell stake option for this board"
+  ]
+}

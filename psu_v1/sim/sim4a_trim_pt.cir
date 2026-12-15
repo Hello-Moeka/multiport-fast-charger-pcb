@@ -1,0 +1,9 @@
+* Sim-4A Trim point RV501=100.0k
+R501 vout fb 27.4k
+R502 fb 0 2.55k
+R503 fb n_pot 18.2k
+RV501 n_pot 0 100.0k
+* TL431 closed-loop regulator forcing v(fb) = 2.495V (open-loop gain 50000)
+B_reg vout 0 V = min(45.0, max(0.0, (2.495 - v(fb)) * 50000.0))
+.tran 1u 10u
+.end

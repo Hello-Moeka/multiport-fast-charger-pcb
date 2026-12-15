@@ -1,0 +1,15 @@
+﻿designator,value,manufacturer_part,lcsc,footprint,status
+U701,LM5164DDAR,LM5164DDAR,C477928,SO-8_L4.9-W3.9-P1.27-LS6.0-BL-EP,draft_not_procurement_approved
+L701,33uH / MSS1246,MSS1246-333MLC,C22398298,IND-SMD_L12.0-W12.0_MSS1246,draft_not_procurement_approved
+C701,2.2uF / 100V,CGA6N3X7R2A225K230AB,C6112656,C1210,draft_not_procurement_approved
+C702,2.2uF / 100V,CGA6N3X7R2A225K230AB,C6112656,C1210,draft_not_procurement_approved
+C703,22uF / 25V,TMK325B7226KMHT,C2168048,C1210,draft_not_procurement_approved
+C704,22uF / 25V,TMK325B7226KMHT,C2168048,C1210,draft_not_procurement_approved
+C705,2.2nF / 50V,CC0805KRX7R9BB222,C107146,C0805,draft_not_procurement_approved
+C706,3.3nF / 50V,CC0805KRX7R9BB332,C107149,C0805,draft_not_procurement_approved
+C707,56pF / C0G,CC0805JRNPO9BN560,C113831,C0805,draft_not_procurement_approved
+R701,60.4k / 1%,RC0805FR-0760K4L,C273994,R0805,draft_not_procurement_approved
+R702,453k / 1%,RC0805FR-07453KL,C276305,R0805,draft_not_procurement_approved
+R703,49.9k / 1%,RC0805FR-0749K9L,C114540,R0805,draft_not_procurement_approved
+R704,220k / 1%,RC0805FR-07220KL,C137568,R0805,draft_not_procurement_approved
+J701,FAN / 1x4 / 2.54,,C492403,HDR-TH_4P-P2.54-V-M,draft_not_procurement_approved

@@ -1,0 +1,19 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"project_id\": \"c8f62e331c9741eca0f22495b865afb5\",\n  \"format\": \"csv\",\n  \"file_path\": \"C:\\\\Users\\\\Moeka\\\\.easyeda-mcp-pro\\\\artifacts\\\\test-pick-place.csv\",\n  \"byte_length\": 6696,\n  \"exported\": true\n}"
+      }
+    ],
+    "structuredContent": {
+      "project_id": "c8f62e331c9741eca0f22495b865afb5",
+      "format": "csv",
+      "file_path": "C:\\Users\\Moeka\\.easyeda-mcp-pro\\artifacts\\test-pick-place.csv",
+      "byte_length": 6696,
+      "exported": true
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

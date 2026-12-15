@@ -1,0 +1,25 @@
+{
+  "success": true,
+  "result": {
+    "port": "A2",
+    "created": [
+      "7d857a2ae7bffa3b",
+      "59a2e4e53a8d191a",
+      "bb0d141b29e0ef41",
+      "b5150a2ca6a37746",
+      {
+        "id": "e5ebc69fb109aaa8",
+        "net": "GND"
+      },
+      {
+        "id": "443b569db0e1e26e",
+        "net": "A2_VOUT"
+      },
+      {
+        "id": "ebaee999b2d8946c",
+        "net": "A2_VOUT"
+      }
+    ]
+  },
+  "windowId": "14c0869b-6092-4f77-b62e-21563854e13f"
+}

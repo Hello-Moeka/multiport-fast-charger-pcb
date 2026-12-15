@@ -1,0 +1,19 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"project_id\": \"c8f62e331c9741eca0f22495b865afb5\",\n  \"format\": \"allegro\",\n  \"exported\": false,\n  \"not_available\": true,\n  \"error\": \"Bridge did not return export data.\"\n}"
+      }
+    ],
+    "structuredContent": {
+      "project_id": "c8f62e331c9741eca0f22495b865afb5",
+      "format": "allegro",
+      "exported": false,
+      "not_available": true,
+      "error": "Bridge did not return export data."
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

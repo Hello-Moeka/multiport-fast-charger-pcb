@@ -1,0 +1,74 @@
+[
+  {
+    "net": "C1_VOUT",
+    "pickup_pad": "R101.1",
+    "pickup_xy": [
+      16.322979900000004,
+      34.86658
+    ],
+    "power_fill_overlap_outside_pickup_mm2": 0.0
+  },
+  {
+    "net": "C2_VOUT",
+    "pickup_pad": "R201.1",
+    "pickup_xy": [
+      48.62161989999999,
+      34.86658
+    ],
+    "power_fill_overlap_outside_pickup_mm2": 0.0
+  },
+  {
+    "net": "A1_VOUT",
+    "pickup_pad": "R501.1",
+    "pickup_xy": [
+      81.2225199,
+      45.56506
+    ],
+    "power_fill_overlap_outside_pickup_mm2": 0.0
+  },
+  {
+    "net": "A1_CSNA",
+    "pickup_pad": "R501.2",
+    "pickup_xy": [
+      81.2225199,
+      39.433499999999995
+    ],
+    "power_fill_overlap_outside_pickup_mm2": 0.0
+  },
+  {
+    "net": "A2_VOUT",
+    "pickup_pad": "R601.1",
+    "pickup_xy": [
+      81.2225199,
+      86.26602
+    ],
+    "power_fill_overlap_outside_pickup_mm2": 0.0
+  },
+  {
+    "net": "A2_CSNA",
+    "pickup_pad": "R601.2",
+    "pickup_xy": [
+      81.2225199,
+      80.13446
+    ],
+    "power_fill_overlap_outside_pickup_mm2": 0.0
+  },
+  {
+    "net": "C1_CSN",
+    "pickup_pad": "R101.2",
+    "pickup_xy": [
+      16.322979900000004,
+      28.73248
+    ],
+    "power_fill_overlap_outside_pickup_mm2": 0.0
+  },
+  {
+    "net": "C2_CSN",
+    "pickup_pad": "R201.2",
+    "pickup_xy": [
+      48.62161989999999,
+      28.73248
+    ],
+    "power_fill_overlap_outside_pickup_mm2": 0.0
+  }
+]

@@ -1,0 +1,18 @@
+# Third-party tools, JRE & autorouter binaries/logs
+v2/tools/
+v2.0.2/tools/
+.tools/npm-cache/
+.tools/easyeda-mcp-pro/node_modules/
+
+# Local backups, temp files, agent caches & logs
+**/audit_backups/
+**/backup_before_*/
+**/*_backup/
+*.bak_*
+**/tmp/
+**/__pycache__/
+*.py[cod]
+*.log
+.codex/
+.DS_Store
+Thumbs.db

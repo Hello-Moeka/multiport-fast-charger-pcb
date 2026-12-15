@@ -1,0 +1,308 @@
+{
+  "success": true,
+  "result": {
+    "updated": [
+      {
+        "des": "J1401",
+        "before": {
+          "x": 5561.396999999999,
+          "y": -21945.658,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 8.5,
+          "y": 86.1,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "F1401",
+        "before": {
+          "x": 2902.8585,
+          "y": -21392.433,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 27,
+          "y": 83.6,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "C1404",
+        "before": {
+          "x": 1320.737,
+          "y": -21814.905,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 26,
+          "y": 93.1,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "C1405",
+        "before": {
+          "x": 1320.737,
+          "y": -22467.025,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 39,
+          "y": 93.1,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "C1402",
+        "before": {
+          "x": 605.129,
+          "y": -27704.075000000004,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 18,
+          "y": 89.7,
+          "rotation": 90
+        }
+      },
+      {
+        "des": "C1403",
+        "before": {
+          "x": 605.129,
+          "y": -27984.375,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 18,
+          "y": 94.9,
+          "rotation": 90
+        }
+      },
+      {
+        "des": "D1401",
+        "before": {
+          "x": 1873.1040000000003,
+          "y": -21444.048,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 40.1,
+          "y": 83.52,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "J701",
+        "before": {
+          "x": 4946.399,
+          "y": -21226.725,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 82,
+          "y": 12.85,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "U701",
+        "before": {
+          "x": 9718.9895,
+          "y": -21510.542,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 49.9,
+          "y": 84,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "L701",
+        "before": {
+          "x": 7461.696,
+          "y": -21785.388,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 59,
+          "y": 93.5,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "C701",
+        "before": {
+          "x": 605.129,
+          "y": -26582.875,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 55,
+          "y": 85.1,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "C702",
+        "before": {
+          "x": 605.129,
+          "y": -26863.175000000003,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 60.2,
+          "y": 85.1,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "C703",
+        "before": {
+          "x": 605.129,
+          "y": -27143.475,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 49.9,
+          "y": 92.1,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "C704",
+        "before": {
+          "x": 605.129,
+          "y": -27423.775,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 49.9,
+          "y": 96.5,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "C705",
+        "before": {
+          "x": 889.365,
+          "y": -33897.85,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 49.9,
+          "y": 89.3,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "R703",
+        "before": {
+          "x": 8616.77,
+          "y": -24145.799,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 54.35,
+          "y": 81.1,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "R702",
+        "before": {
+          "x": 8616.77,
+          "y": -23917.587,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 58,
+          "y": 81.1,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "C707",
+        "before": {
+          "x": 889.365,
+          "y": -34352.15,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 54.5,
+          "y": 82.8,
+          "rotation": 0
+        }
+      },
+      {
+        "des": "C706",
+        "before": {
+          "x": 889.365,
+          "y": -34125,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 46.500000000000014,
+          "y": 89.89999999999944,
+          "rotation": 90
+        }
+      },
+      {
+        "des": "R701",
+        "before": {
+          "x": 8616.77,
+          "y": -23689.375,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 46.40000000000001,
+          "y": 82.19999999999987,
+          "rotation": 90
+        }
+      },
+      {
+        "des": "R704",
+        "before": {
+          "x": 8616.77,
+          "y": -24374.011,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 46.40000000000001,
+          "y": 86.29999999999964,
+          "rotation": 90
+        }
+      },
+      {
+        "des": "R1401",
+        "before": {
+          "x": 8616.77,
+          "y": -24602.223000000005,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 18,
+          "y": 82,
+          "rotation": 90
+        }
+      },
+      {
+        "des": "R1402",
+        "before": {
+          "x": 8616.77,
+          "y": -24830.435,
+          "rotation": 0
+        },
+        "target_mm": {
+          "x": 33.25,
+          "y": 78.75,
+          "rotation": 270
+        }
+      }
+    ],
+    "status": "initial_top_side_placement_unrouted_silkscreen_deferred"
+  },
+  "windowId": "f52226be-82ab-4c84-abab-9474c4c83537"
+}

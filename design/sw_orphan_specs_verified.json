@@ -1,0 +1,17 @@
+{
+  "native_source": "copper_c2_controller_vin.json",
+  "removable_isolated_specs": [
+    {
+      "id": "6c530c8de471e45b",
+      "net": "C3_SW",
+      "area_mm2": 0.038650635881305975,
+      "contacts": []
+    },
+    {
+      "id": "f85f249b6ae9cbf7",
+      "net": "C4_SW",
+      "area_mm2": 0.03836307049694898,
+      "contacts": []
+    }
+  ]
+}

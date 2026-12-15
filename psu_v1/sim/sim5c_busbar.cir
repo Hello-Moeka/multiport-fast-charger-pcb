@@ -1,0 +1,8 @@
+* Sim-5C: 27A DC Bus Drop & Steady Thermal Model (1oz Single vs 2-Layer 1oz vs 1oz + 4x1mm Copper Busbar)
+I_dc 0 i_src DC 0
+* Branch 1: Single-layer 1oz 10mm bare PCB (R_loop = 4.16mOhm, Rth = 19.5 C/W)
+R_s1 i_src 0 4.16m
+* Branch 2: Dual-layer 1oz 12mm stitched PCB (R_loop = 2.20mOhm, Rth = 14.0 C/W)
+* Branch 3: Dual-layer 1oz + Hand-soldered 4x1mm Copper Busbar (R_loop = 0.55mOhm, Rth = 11.5 C/W)
+.dc I_dc 0 30 1
+.end

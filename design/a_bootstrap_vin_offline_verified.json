@@ -1,0 +1,281 @@
+{
+  "status": "OFFLINE_PROPOSAL_NOT_APPLIED",
+  "source_checkpoint": "six_port_96x96_a_vbus_controller.epro2",
+  "proposed_net_checks": [
+    {
+      "net": "MAIN_IN_RAW",
+      "verified_connected_pads": [
+        "J1401.3",
+        "F1401.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "BUS_32V_FUSED",
+      "verified_connected_pads": [
+        "F1401.2",
+        "F801.1",
+        "F901.1",
+        "F1001.1",
+        "F1101.1",
+        "F1201.1",
+        "F1301.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C1_VIN",
+      "verified_connected_pads": [
+        "F801.2",
+        "Q101.8",
+        "C104.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C1_VBUS",
+      "verified_connected_pads": [
+        "Q103.1",
+        "J101.A4",
+        "R104.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C2_VIN",
+      "verified_connected_pads": [
+        "F901.2",
+        "Q201.8",
+        "C204.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C2_VBUS",
+      "verified_connected_pads": [
+        "Q203.1",
+        "J201.A4",
+        "R204.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C3_VIN",
+      "verified_connected_pads": [
+        "F1001.2",
+        "Q301.8",
+        "C304.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C3_VBUS",
+      "verified_connected_pads": [
+        "Q303.1",
+        "J301.A4",
+        "R304.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C4_VIN",
+      "verified_connected_pads": [
+        "F1101.2",
+        "Q401.8",
+        "C404.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C4_VBUS",
+      "verified_connected_pads": [
+        "Q403.1",
+        "J401.A4",
+        "R404.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A1_VIN",
+      "verified_connected_pads": [
+        "F1201.2",
+        "Q501.8",
+        "C504.1",
+        "U501.19",
+        "C505.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A1_VBUS",
+      "verified_connected_pads": [
+        "Q504.1",
+        "J501.1",
+        "U501.11"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A1_SW",
+      "verified_connected_pads": [
+        "U501.18",
+        "Q501.1",
+        "Q502.8",
+        "L501.1",
+        "C512.2"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A1_BST",
+      "verified_connected_pads": [
+        "U501.15",
+        "C512.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A1_VDRV",
+      "verified_connected_pads": [
+        "U501.14",
+        "C511.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A2_VIN",
+      "verified_connected_pads": [
+        "F1301.2",
+        "Q601.8",
+        "C604.1",
+        "U601.19",
+        "C605.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A2_VBUS",
+      "verified_connected_pads": [
+        "Q604.1",
+        "J601.1",
+        "U601.11"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A2_SW",
+      "verified_connected_pads": [
+        "U601.18",
+        "Q601.1",
+        "Q602.8",
+        "L601.1",
+        "C612.2"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A2_BST",
+      "verified_connected_pads": [
+        "U601.15",
+        "C612.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A2_VDRV",
+      "verified_connected_pads": [
+        "U601.14",
+        "C611.1"
+      ],
+      "floating_power_fills": []
+    }
+  ],
+  "body_checks": [
+    {
+      "des": "C605",
+      "nearest_body_gaps_mm": [
+        [
+          "C616",
+          0.21999938000000438
+        ],
+        [
+          "C615",
+          0.3484212000000042
+        ],
+        [
+          "C621",
+          0.9601006599999805
+        ],
+        [
+          "R601",
+          1.5501948727693957
+        ]
+      ]
+    },
+    {
+      "des": "C612",
+      "nearest_body_gaps_mm": [
+        [
+          "R604",
+          1.1435979885203909
+        ],
+        [
+          "C611",
+          1.5520962717777784
+        ],
+        [
+          "C605",
+          1.6000000000000085
+        ],
+        [
+          "C610",
+          1.651578740000005
+        ]
+      ]
+    },
+    {
+      "des": "C505",
+      "nearest_body_gaps_mm": [
+        [
+          "C516",
+          0.21999938000000438
+        ],
+        [
+          "C515",
+          0.3500010800000126
+        ],
+        [
+          "C521",
+          0.9601006599999805
+        ],
+        [
+          "R501",
+          1.5498699321368792
+        ]
+      ]
+    },
+    {
+      "des": "C512",
+      "nearest_body_gaps_mm": [
+        [
+          "R504",
+          1.1425098294183738
+        ],
+        [
+          "C511",
+          1.5505169170318043
+        ],
+        [
+          "C505",
+          1.6000000000000014
+        ],
+        [
+          "C510",
+          1.6499988600000037
+        ]
+      ]
+    }
+  ],
+  "proposed_spacing_conflicts": [],
+  "native_drc_pending": true
+}

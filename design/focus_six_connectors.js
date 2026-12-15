@@ -1,0 +1,11 @@
+const p=await eda.dmt_Project.getCurrentProjectInfo();
+if(p?.uuid!=='90cd93fd22eb4eec8737e57b1e9c960c')throw Error('Wrong project');
+const tab=await eda.dmt_EditorControl.openDocument('fbf1394b3f9c5b81');
+await eda.dmt_EditorControl.activateDocument(tab);
+const wanted=['J101','J201','J301','J401','J501','J601'];
+const all=await eda.pcb_PrimitiveComponent.getAll();
+const ports=wanted.map(d=>all.filter(c=>c.getState_Designator()===d));
+if(ports.some(a=>a.length!==1))throw Error('Missing or duplicate connector');
+await eda.pcb_SelectControl.clearSelected();
+await eda.pcb_SelectControl.doSelectPrimitives(ports.flat().map(c=>c.getState_PrimitiveId()));
+return {ports:wanted,bounds:await eda.dmt_EditorControl.zoomToSelectedPrimitives(tab)};

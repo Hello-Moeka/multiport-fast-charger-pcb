@@ -1,0 +1,583 @@
+PRODUCT DATASHEET
+JFC2410TS TIME-LAG FUSE
+Surface Mount  Fuse
+
+JFC2410TS TIME-LAG FUSE
+Pre-Arcing Time / Current Characteristics:
+% of Ampere Rating(In)
+Opening Time
+100%*In
+200%*In
+1000%*In
+4 hours Min
+60 sec Max
+10ms Min
+●
+Electrical Characteristics
+Agency Approvals
+AGENCY
+AGENCY FILE NUMBER
+E486200
+LED lighting
+Notebook PC
+Battery devices
+LCD/PDP devices
+LCD backlight  in verter
+Portable Device
+Power supply
+Networking devices
+PC server
+Cooling fan system
+Applications
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+Descriptions
+    JFC2410TS series are time-lag square Surface 
+Mount  fuses are ceramic tube/end cap constructions, 
+RoHS compliant, Halogen Free and lead(Pb) exempts 
+of the requirements of RoHS Directive(2002/95/EC), 
+with U.S. (UL/CSA) safety agency approvals. Provide 
+board level primary and secondary circuit protection in 
+a wide variety of applications. With excellent inrush 
+current withstanding capability, excellent reliability for 
+thermal and mechanic shock, also have a high reliability 
+and stable solder ability, end caps are available in 
+gold/silver/nickel plated.
+Storage system
+Telecom system
+Wireless base station
+White goods
+Game console
+Digital camera
+Office equipment
+Digital camera
+Automotive devices
+Medical equipment
+Industrial equipment
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+Wide range of current rating available
+Wide operating temperature range
+Low temperature de-rating
+Tape and Reel for automatic placement
+●
+●
+●
+●
+Features
+Time-Lag
+RoHS compliant
+Conflict free metals
+Small size (6.1mm*2.5mm)
+●
+●
+●
+●
+Page 1/6
+Revised 01/17/22
+JDT FUSE Industrial Co., Ltd
+www.jdtfuse.com
+
+JFC2410TS TIME-LAG FUSE
+Performance Specification
+Part Number
+Rated
+Current
+(A)
+Max
+Voltage
+Rating(V)
+Interrupting
+Rating
+Nominal Cold
+Resistance
+(mΩ)
+Nominal
+Melting
+I2t (A2sec)
+JFC2410-0062TS
+JFC2410-0100TS
+JFC2410-0160TS
+JFC2410-0200TS
+JFC2410-0250TS
+JFC2410-0300TS
+JFC2410-0315TS
+JFC2410-0375TS
+JFC2410-0400TS
+JFC2410-0500TS
+JFC2410-0600TS
+JFC2410-0630TS
+JFC2410-0700TS
+JFC2410-0750TS
+JFC2410-0800TS
+JFC2410-1100TS
+JFC2410-1125TS
+JFC2410-1150TS
+JFC2410-1160TS
+JFC2410-1200TS
+JFC2410-1250TS
+JFC2410-1300TS
+JFC2410-1315TS
+JFC2410-1350TS
+JFC2410-1400TS
+JFC2410-1500TS
+JFC2410-1600TS
+JFC2410-1630TS
+JFC2410-1700TS
+JFC2410-1800TS
+JFC2410-2100TS
+JFC2410-2120TS
+JFC2410-2150TS
+JFC2410-2160TS
+JFC2410-2200TS
+JFC2410-2250TS
+JFC2410-2300TS
+JFC2410-2400TS
+0.062
+0.10
+0.16
+0.20
+0.25
+0.30
+0.315
+0.375
+0.40
+0.50
+0.60
+0.63
+0.70
+0.75
+0.80
+1.00
+1.25
+1.50
+1.60
+2.00
+2.50
+3.00
+3.15
+3.50
+4.00
+5.00
+6.00
+6.30
+7.00
+8.00
+10.0
+12.0
+15.0
+16.0
+20.0
+25.0
+30.0
+40.0
+250V
+5645
+3136
+2295
+1646
+1446
+847
+646
+608
+577
+316
+263
+252
+226
+224
+201
+126
+90.2
+83.8
+72.3
+35.6
+33.2
+24.5
+24.7
+22.1
+18.2
+12.5
+10.2
+9.15
+8.63
+7.33
+6.48
+4.36
+2.86
+2.68
+1.88
+1.36
+1.22
+1.13
+0.00028
+0.0404
+0.0638
+0.0682
+0.0715
+0.2101
+0.2222
+0.3630
+0.4089
+0.520
+0.852
+1.085
+2.315
+2.464
+2.618
+4.059
+4.136
+7.441
+7.485
+13.365
+17.627
+23.716
+28.325
+33.055
+47.528
+60.775
+82.769
+102.905
+106.832
+119.625
+130.218
+154.088
+231.748
+236.775
+393.888
+511.687
+1088.615
+1155.858
+50A@250V
+100A@125V
+500A@72V
+125V
+100A@125V
+72V
+63V
+500A@63V
+Page 2/6
+Revised 01/17/22
+JDT FUSE Industrial Co., Ltd
+www.jdtfuse.com
+
+ 
+No.
+Item
+Contain
+Reference standard
+Insulation Resistance
+10,000 ohms minimum
+MIL-STD-202G, Method 302 Test ConditionA
+1
+2
+3
+4
+5
+6
+7
+8
+Solderability
+T=240°C±5°C, t=5+0/-0.5s, Cover≥95%
+MIL-STD-202G, Method 208H
+Resistance to Soldering
+Heat
+10 sec at 260°C
+MIL-STD-202G, Method 210F Test Condition B
+Thermal Shock
+5 cycles, -65°C to +125°C, 
+15minutes @each extreme
+MIL-STD-202G, Method 107G Test Condition B
+Mechanical Shock
+100G’s peak for 6 milliseconds, 
+3 cycles
+MIL-STD-202G, Method 213B Test 1
+Vibration
+Moisture Resistance
+Salt Spray
+0.03” amplitude, 10-55 Hz in
+1 min. 2hrs each XYZ=6hrs
+10 cycles
+5% salt solution,48hrs
+MIL-STD-202G, Method 201A
+MIL-STD-202G, Method 106G
+MIL-STD-202G, Method 101E Test Condition B
+JFC2410TS TIME-LAG FUSE
+8.0±0.3
+3.0±0.3
+3.0±0.3
+2.5±0.3
+Recommended pad layout
+6.10 ± .20
+1.4±0.1
+① Cap
+② Ceramic tube
+2.5±0.1
+2.5±0.1
+NO.
+Component
+Material
+①
+②
+③
+End caps
+Body
+Fuse element
+Au Plated Brass Cap
+Non-Transparent Square Ceramic Tube
+Cu-Ag Alloy wire
+●
+●
+Outline Drawing and dimensions (unit : mm) 
+Material Details：
+Dimensions and Structure
+Product Characteristics
+9
+Operating Temperature
+-55°C to +125°C
+IEC60068-2-1/2
+Page 3/6
+Revised 01/17/22
+JDT FUSE Industrial Co., Ltd
+www.jdtfuse.com
+
+●
+Test
+Temperature Rerating Curve
+Company operating temperature of the environment more than 25+/-5℃, in the selection of 
+fuse specifications, it needs to consider the impact of the operating environment of the 
+temperature fuse.  Photo: temperature derating curve.
+Reflow Condition
+Pb-Free assembly
+Preheat
+Reflow
+Temperature Min (Ts(min))
+150°C
+220°C
+60 seconds
+200°C
+60~120 seconds
+Temperature Max (Ts(max))
+Time (Min to Max)(ts)
+JFC2410TS TIME-LAG FUSE
+Temperature (TL)
+Time Max (tL)
+Peak Temperature (Tp)
+Ramp-down Rate
+260°C max
+5°C/second max
+Environmental Characteristic
+Recommended Soldering Parameters
+Average ramp-up rate(Ts(max)to Tp)
+5°C/second max.
+Time 25°C to peak Temperature(Tp)
+8 minutes max
+t L 
+ts
+Preheat
+time to peak temperature
+（t 25°C to peak）
+Time
+TL 
+TP 
+25
+tp
+Ramp-up
+Critical Zone
+TL to TP  
+Ramp-down 
+Ts(max) 
+Temperature (°C )
+Ts(min) 
+Soldering Method 
+Solder Pot Temperature
+Solder Dwell Time
+Parameter 
+260°C  max
+5 seconds max
+Solder Iron Temperature
+Heating Time
+300±5°C  max
+1-2 s max
+    Reflow solder
+Hand-Solder
+Solder paste process
+Average Time-Current Curve
+0.062A
+0.20A
+0.5A
+1A
+1.5A
+2.0A
+2.5A
+5A
+25A
+30A
+CURRENT IN AMPERES
+TIME IN SECONDS
+100
+10
+1
+0.1
+0.01
+0.001
+0.1
+1
+10
+100
+1000
+0.10A
+3.0A
+3.15A
+4A
+6A
+7A
+8A
+10A
+6.3A
+0.63A
+3.5A
+20A
+12A
+15A
+0.30A
+0.16A
+0.25A
+0.315A
+0.375A
+0.40A
+0.6A
+0.70A
+0.75A
+0.80A
+1.25A
+1.6A
+16A
+40A
+Page 4/6
+Revised 01/17/22
+JDT FUSE Industrial Co., Ltd
+www.jdtfuse.com
+
+JFC2410TS TIME-LAG FUSE
+Packing
+Quantity &Packaging Code
+No.
+JFC2410TS
+1500 fuses/reel
+(12mm tape-and-reel on a 7 inch (178mm) reel per EIA Standard 481)
+A
+Item
+Spec.(mm)
+178±0.10
+B
+C
+D
+E
+W1
+W2
+60±0.50
+13±0.20
+21±0.20
+2.2±0.20
+12.5±0.20
+14.5±0.20
+A0
+Item
+Spec.(mm)
+2.70±0.10
+B0
+D0
+D1
+E
+F
+6.4±0.10
+1.5±0.10
+1.50±0.25
+1.75±0.10
+5.50±0.10
+K0
+Item
+Spec.(mm)
+2.70±0.10
+P0
+P1
+P2
+W
+t
+4.00±0.10
+4.00±0.10
+2.0±0.10
+12.00±0.15
+0.25±0.05
+08
+06
+04
+02
+08
+06
+04
+02
+W1=12.5±0.20
+Wp=14.5±0.20
+B=φ6000±0.50
+E=2.2±0.20
+C=φ13±0.20
+D=φ21±0.20
+A=φ178.00±0.10
+D0
+P0
+P2
+A0
+P1
+D1
+W
+F
+E
+5°
+B0
+K0
+5°(MAX)
+t
+Page 5/6
+Revised 01/17/22
+JDT FUSE Industrial Co., Ltd
+www.jdtfuse.com
+
+JFC2410TS TIME-LAG FUSE
+If in use beyond the requirements of the specifications, must pass through the mutual confirmation !
+If the specification is not appropriate, must through consultation between the two sides and by the company to modify.
+It could be in conformance with another file which made by our company.
+●
+●
+●
+OTHERS
+Part Numbering
+JF  C  2410  -  xxxx  T  S
+S=SMD
+T=Time-Lag
+Rated Current
+2410 Series
+C=Ceramic
+JF=JDT Fuse
+Page 6/6
+Revised 01/17/22
+JDT FUSE Industrial Co., Ltd
+www.jdtfuse.com

@@ -1,0 +1,48 @@
+{
+  "status": "native_connectivity_and_package_check_only",
+  "channels": [
+    {
+      "channel": "C1",
+      "devices": 35,
+      "connected_pins": 130,
+      "NC_pins": 10
+    },
+    {
+      "channel": "C2",
+      "devices": 35,
+      "connected_pins": 130,
+      "NC_pins": 10
+    },
+    {
+      "channel": "C3",
+      "devices": 35,
+      "connected_pins": 130,
+      "NC_pins": 10
+    },
+    {
+      "channel": "C4",
+      "devices": 35,
+      "connected_pins": 130,
+      "NC_pins": 10
+    }
+  ],
+  "new_C_components": 140,
+  "project_components": 244,
+  "shared_C_nets": [
+    "GND"
+  ],
+  "failures": [],
+  "eda_drc": [
+    {
+      "type": "warn",
+      "count": 452
+    }
+  ],
+  "limits": [
+    "No complete ERC sign-off",
+    "No PCB routing or thermal proof",
+    "Default firmware and unused internal paths require sample tests",
+    "12 external polymer capacitors; layout fit and startup validation pending",
+    "Off-board 104AT-2 NTCs are additional BOM items"
+  ]
+}

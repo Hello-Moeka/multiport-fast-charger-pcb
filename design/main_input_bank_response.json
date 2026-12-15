@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "result": {
+    "created": [
+      {
+        "id": "504d13020b4f5c3f",
+        "net": "MAIN_IN_RAW"
+      },
+      {
+        "id": "786e2589a7ffcd30",
+        "net": "BUS_32V_FUSED"
+      },
+      {
+        "id": "ad35d4e816cb665d",
+        "net": "BUS_32V_FUSED"
+      },
+      {
+        "id": "d25499c2fc2b15df",
+        "net": "BUS_32V_FUSED"
+      },
+      {
+        "id": "b5fc77a06c1bffd2",
+        "net": "BUS_32V_FUSED"
+      },
+      {
+        "id": "e2ad0a3c5fcbc7d9",
+        "net": "BUS_32V_FUSED"
+      },
+      {
+        "id": "843de9bfca5637e9",
+        "net": "BUS_32V_FUSED"
+      },
+      {
+        "id": "cbbc7a229b07b9b7",
+        "net": "BUS_32V_FUSED"
+      },
+      {
+        "id": "12fd0aaaffa7e508",
+        "net": "BUS_32V_FUSED"
+      },
+      {
+        "id": "721871f11460888d",
+        "net": "BUS_32V_FUSED"
+      },
+      {
+        "id": "e218a5e1aacd9816",
+        "net": "BUS_32V_FUSED"
+      }
+    ],
+    "updatedFills": [
+      "3f1ea5aea90ff7c3"
+    ]
+  },
+  "windowId": "753ffc1a-1460-4957-939e-703e06e7a381"
+}

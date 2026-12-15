@@ -1,0 +1,62 @@
+{
+  "source": "SW3566_LCSC_search.pdf, V1.0.1, pages 3-4",
+  "expected_pins": {
+    "1": "DM1",
+    "2": "CC11",
+    "3": "CC21",
+    "4": "DP2",
+    "5": "DM2",
+    "6": "CC12",
+    "7": "CC22",
+    "8": "COMP",
+    "9": "GPIO0",
+    "10": "GPIO1",
+    "11": "GPIO2",
+    "12": "GPIO3",
+    "13": "GPIO6",
+    "14": "GPIO7",
+    "15": "VDD5V",
+    "16": "VD",
+    "17": "VDD3V3",
+    "18": "LG",
+    "19": "BST",
+    "20": "SW",
+    "21": "HG",
+    "22": "VIN",
+    "23": "GATE1",
+    "24": "VBUS1",
+    "25": "CSN1",
+    "26": "CSP1",
+    "27": "DSC",
+    "28": "CSP2",
+    "29": "CSN2",
+    "30": "GATE2",
+    "31": "VBUS2",
+    "32": "DP1",
+    "33": "EPAD"
+  },
+  "symbols": [
+    {
+      "designator": "U2",
+      "differences": []
+    },
+    {
+      "designator": "U6",
+      "differences": []
+    },
+    {
+      "designator": "U9",
+      "differences": []
+    },
+    {
+      "designator": "U12",
+      "differences": []
+    }
+  ],
+  "pin_names_match": true,
+  "limitations": [
+    "Names and pin numbers only; does not approve reference circuit connections",
+    "CSP2/CSN2 description polarity conflicts with names and application drawing",
+    "Actual firmware and 100W configuration remain unconfirmed"
+  ]
+}

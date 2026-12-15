@@ -1,0 +1,101 @@
+{
+  "standard_reference": "ST L6599A Datasheet (DocID15308 Rev 8, Table 2 / Table 5 / Section 7.4)",
+  "case_a_soft_overload_hiccup_and_auto_recovery": {
+    "as_built_R308_100k": {
+      "r308_ohm": 100000.0,
+      "fault_clear_ms": 50.0,
+      "t_end_ms": 100.0,
+      "isen_peak_V": 1.341,
+      "t_first_isen_0p8V_ms": 2.0,
+      "t_delay_2p05V_pfc_stop_ms": 3.493,
+      "t_delay_3p50V_gate_off_ms": 4.673,
+      "t_hiccup_restart_ms": 28.246,
+      "hiccup_off_duration_ms": 23.573,
+      "fsw_max_kHz": 255.0,
+      "pfc_stop_pulled_low": true,
+      "vout_recovered_after_fault_clear_V": 31.403,
+      "auto_recovered": true,
+      "hiccup_cycle_verified": true
+    },
+    "recommended_comparison_R308_1M": {
+      "r308_ohm": 1000000.0,
+      "fault_clear_ms": 220.0,
+      "t_end_ms": 320.0,
+      "isen_peak_V": 1.341,
+      "t_first_isen_0p8V_ms": 2.0,
+      "t_delay_2p05V_pfc_stop_ms": 3.393,
+      "t_delay_3p50V_gate_off_ms": 4.393,
+      "t_hiccup_restart_ms": 240.815,
+      "hiccup_off_duration_ms": 236.422,
+      "fsw_max_kHz": 255.0,
+      "pfc_stop_pulled_low": true,
+      "vout_recovered_after_fault_clear_V": 31.403,
+      "auto_recovered": true,
+      "hiccup_cycle_verified": true
+    },
+    "note": "R308=100k/C308=100nF 下打嗝离线约 23.6 ms，连续软过载占空比偏高但可正常触发关断并自恢复；硬短路 (>1.5V) 则直接走工况 B 二级锁死。"
+  },
+  "case_b_hard_short_level2_latch_lm_sweep": [
+    {
+      "lm_uH": 133.0,
+      "pre_short_isen_pk_V": 1.214,
+      "pre_short_ipri_pk_A": 17.894,
+      "short_injected_at_us": 150.0,
+      "latch_triggered": true,
+      "t_latch_trip_us": 172.004,
+      "latch_delay_from_short_us": 22.004,
+      "isen_peak_during_short_V": 1.855,
+      "zd301_clamped_under_5p5V": true,
+      "ipri_peak_before_latch_A": 27.949,
+      "ipri_tail_after_latch_A": 0.0017,
+      "pfc_stop_asserted_low": true,
+      "pass": true
+    },
+    {
+      "lm_uH": 140.0,
+      "pre_short_isen_pk_V": 0.962,
+      "pre_short_ipri_pk_A": 14.182,
+      "short_injected_at_us": 150.0,
+      "latch_triggered": true,
+      "t_latch_trip_us": 171.908,
+      "latch_delay_from_short_us": 21.908,
+      "isen_peak_during_short_V": 1.88,
+      "zd301_clamped_under_5p5V": true,
+      "ipri_peak_before_latch_A": 28.303,
+      "ipri_tail_after_latch_A": 0.0018,
+      "pfc_stop_asserted_low": true,
+      "pass": true
+    },
+    {
+      "lm_uH": 147.0,
+      "pre_short_isen_pk_V": 0.751,
+      "pre_short_ipri_pk_A": 11.065,
+      "short_injected_at_us": 150.0,
+      "latch_triggered": true,
+      "t_latch_trip_us": 171.828,
+      "latch_delay_from_short_us": 21.828,
+      "isen_peak_during_short_V": 1.921,
+      "zd301_clamped_under_5p5V": true,
+      "ipri_peak_before_latch_A": 28.872,
+      "ipri_tail_after_latch_A": 0.0018,
+      "pfc_stop_asserted_low": true,
+      "pass": true
+    }
+  ],
+  "case_c_hard_short_power_cycle_recovery": {
+    "latched_during_short_at_3ms": true,
+    "stayed_latched_before_power_cycle": true,
+    "gate_disabled_before_power_cycle": true,
+    "latch_cleared_when_vcc_below_8V": true,
+    "vout_after_power_cycle_recovery_V": 31.404,
+    "recovered_cleanly": true,
+    "pass": true
+  },
+  "overall_closedloop_behavioral_pass": true,
+  "hardware_prototype_gates_remaining": [
+    "实测初级 ISEN 尖峰与前沿消隐 tLEB=250ns 抗误触发裕量",
+    "实测 Q301/Q302 在硬短路锁死脉冲下的真实 Vds 过冲与 SOA 安全余量",
+    "实测连续软短路/过载下以当前 R308=100k 打嗝周期的热平衡（如过热可改 R308=1M 延长休眠）",
+    "实测硬短路锁死后拔插 AC 电源 10 次重复性解锁恢复"
+  ]
+}

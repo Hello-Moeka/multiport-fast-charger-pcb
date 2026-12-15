@@ -1,0 +1,22 @@
+{
+  "configuration": "JLC061621-3313",
+  "nominal_finished_thickness_mm": 1.6,
+  "native_published_material_sum_mm": 1.5620238,
+  "enabled_copper": [
+    1,
+    2,
+    15,
+    16,
+    17,
+    18
+  ],
+  "dielectric_count": 5,
+  "unchanged_parts_and_nets": true,
+  "position_roundoff_mm": 1.2400000032812385e-06,
+  "failures": [],
+  "limitations": [
+    "No final routing or manufacturing approval",
+    "Layer sum excludes mask/plating manufacturing tolerances; fab nominal board is 1.6mm",
+    "Disabled unused default layers added by native source normalizer are not active copper layers"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "result": {
+    "removed": [
+      {
+        "net": "A1_VOUT",
+        "id": "bced4b9d92671be2",
+        "type": "line"
+      },
+      {
+        "net": "A1_VOUT",
+        "id": "100feda0276bf647",
+        "type": "line"
+      },
+      {
+        "net": "A2_VOUT",
+        "id": "a5dc7e80ad2fa0a9",
+        "type": "line"
+      },
+      {
+        "net": "A2_VOUT",
+        "id": "9befa21b6a90322c",
+        "type": "line"
+      }
+    ]
+  },
+  "windowId": "f6d4b4ef-afcb-4cba-b5f6-95696b48cf15"
+}

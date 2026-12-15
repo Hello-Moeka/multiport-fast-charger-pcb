@@ -1,0 +1,7218 @@
+{
+"comps": {
+"F1401": {
+"page": "P1",
+"symbol": "0456040.DR",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "1e5a09c858f79f39",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"D1401": {
+"page": "P1",
+"symbol": "SMCJ33A_C3039953",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "9a6f4cf77206ed83",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C1404": {
+"page": "P1",
+"symbol": "63YXJ470MG412.5X25",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "96e99a3970993be1",
+"Manufacturer Part": "ERS1JM471K20OT",
+"Supplier Part": "C106675",
+"Footprint": null,
+"Value": "470uF",
+"Add into BOM": "yes"
+}
+},
+"C1405": {
+"page": "P1",
+"symbol": "63YXJ470MG412.5X25",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "96e99a3970993be1",
+"Manufacturer Part": "ERS1JM471K20OT",
+"Supplier Part": "C106675",
+"Footprint": null,
+"Value": "470uF",
+"Add into BOM": "yes"
+}
+},
+"C1402": {
+"page": "P1",
+"symbol": "TCC1210X7R225K101MTM",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "f555d2700ec27b94",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C1403": {
+"page": "P1",
+"symbol": "TCC1210X7R225K101MTM",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "f555d2700ec27b94",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R1401": {
+"page": "P1",
+"symbol": "RC0805FR-0710KL",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "87a82292695f9339",
+"Manufacturer Part": "0805W8F1002T5E",
+"Supplier Part": "C17414",
+"Footprint": null,
+"Value": "10kΩ",
+"Add into BOM": "yes"
+}
+},
+"R1402": {
+"page": "P1",
+"symbol": "RC0805FR-0710KL",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "87a82292695f9339",
+"Manufacturer Part": "0805W8F1002T5E",
+"Supplier Part": "C17414",
+"Footprint": null,
+"Value": "10kΩ",
+"Add into BOM": "yes"
+}
+},
+"F801": {
+"page": "P1",
+"symbol": "JFC2410-2100FS",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "54563935dc6fecff",
+"Manufacturer Part": "JFC2410-2100TS",
+"Supplier Part": "C136391",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"F901": {
+"page": "P1",
+"symbol": "JFC2410-2100FS",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "54563935dc6fecff",
+"Manufacturer Part": "JFC2410-2100TS",
+"Supplier Part": "C136391",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"F1001": {
+"page": "P1",
+"symbol": "JFC2410-2100FS",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "54563935dc6fecff",
+"Manufacturer Part": "JFC2410-2100TS",
+"Supplier Part": "C136391",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"F1101": {
+"page": "P1",
+"symbol": "JFC2410-2100FS",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "54563935dc6fecff",
+"Manufacturer Part": "JFC2410-2100TS",
+"Supplier Part": "C136391",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"F1201": {
+"page": "P1",
+"symbol": "JFC2410-1800TS",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "83201dce1f5d9901",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"F1301": {
+"page": "P1",
+"symbol": "JFC2410-1800TS",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "83201dce1f5d9901",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"J1401": {
+"page": "P1",
+"symbol": "XT60PW-M",
+"pins": {
+"1": "-",
+"2": "+",
+"3": "3",
+"4": "4"
+},
+"attrs": {
+"Name": null,
+"Device": "e3baa135018b9755",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C101": {
+"page": "P2",
+"symbol": "50PZJ220M10X15",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "de1e3961e89a1e0d",
+"Manufacturer Part": "PA50V220M10x12",
+"Supplier Part": "C46550451",
+"Footprint": null,
+"Value": "220uF",
+"Add into BOM": "yes"
+}
+},
+"C103": {
+"page": "P2",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C104": {
+"page": "P2",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C105": {
+"page": "P2",
+"symbol": "CC0805KRX7R9BB104",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "ca9d2a31bd4f3fc9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"Q101": {
+"page": "P2",
+"symbol": "CSD18540Q5B",
+"pins": {
+"1": "S",
+"2": "S",
+"3": "S",
+"4": "G",
+"5": "D",
+"6": "D",
+"7": "D",
+"8": "D"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "802cc5ee3575730d",
+"Manufacturer Part": "BSC0702LS-MS",
+"Supplier Part": "C51908845",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"Q102": {
+"page": "P2",
+"symbol": "CSD18540Q5B",
+"pins": {
+"1": "S",
+"2": "S",
+"3": "S",
+"4": "G",
+"5": "D",
+"6": "D",
+"7": "D",
+"8": "D"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "802cc5ee3575730d",
+"Manufacturer Part": "BSC0702LS-MS",
+"Supplier Part": "C51908845",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"L101": {
+"page": "P2",
+"symbol": "AAPS1010M100F",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "4a8ce6357b19dccc",
+"Manufacturer Part": "YSPI1050-100M",
+"Supplier Part": "C497897",
+"Footprint": null,
+"Value": "10uH",
+"Add into BOM": "yes"
+}
+},
+"C106": {
+"page": "P2",
+"symbol": "50PZJ220M10X15",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "de1e3961e89a1e0d",
+"Manufacturer Part": "PA50V220M10x12",
+"Supplier Part": "C46550451",
+"Footprint": null,
+"Value": "220uF",
+"Add into BOM": "yes"
+}
+},
+"C107": {
+"page": "P2",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C108": {
+"page": "P2",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C109": {
+"page": "P2",
+"symbol": "CC0805KRX7R9BB104",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "ca9d2a31bd4f3fc9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R101": {
+"page": "P2",
+"symbol": "CUM2512-24FR003",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "da72abd239cffd6a",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"Q103": {
+"page": "P2",
+"symbol": "BSC0702LS-MS",
+"pins": {
+"5": "D",
+"4": "G",
+"1": "S",
+"2": "S",
+"3": "S"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "a468b0c6253fffc1",
+"Manufacturer Part": "BSC0702LS-MS",
+"Supplier Part": "C51908845",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"C121": {
+"page": "P2",
+"symbol": "CL21B105KBFNNNE",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "b672ec9cc15438ab",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R104": {
+"page": "P2",
+"symbol": "RC0805FR-07510RL",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "a3edb51d1d87fa52",
+"Manufacturer Part": "0805W8F5100T5E",
+"Supplier Part": "C17734",
+"Footprint": null,
+"Value": "510Ω",
+"Add into BOM": "yes"
+}
+},
+"C110": {
+"page": "P2",
+"symbol": "CL21B105KBFNNNE",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "b672ec9cc15438ab",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C111": {
+"page": "P2",
+"symbol": "GRM21BR71C106KE51L",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "e4f932c818a883c4",
+"Manufacturer Part": "TCC0805X7R106K160FT",
+"Supplier Part": "C380347",
+"Footprint": null,
+"Value": "10uF",
+"Add into BOM": "yes"
+}
+},
+"C112": {
+"page": "P2",
+"symbol": "CC0805KRX7R9BB104",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "ca9d2a31bd4f3fc9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C113": {
+"page": "P2",
+"symbol": "GRM21BR71C106KE51L",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "e4f932c818a883c4",
+"Manufacturer Part": "TCC0805X7R106K160FT",
+"Supplier Part": "C380347",
+"Footprint": null,
+"Value": "10uF",
+"Add into BOM": "yes"
+}
+},
+"C115": {
+"page": "P2",
+"symbol": "CC0805KRX7R9BB222",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "732aac2571aae11a",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R103": {
+"page": "P2",
+"symbol": "RC0805FR-0720KL",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "e96c5a5e340c692a",
+"Manufacturer Part": "0805W8F2002T5E",
+"Supplier Part": "C4328",
+"Footprint": null,
+"Value": "20kΩ",
+"Add into BOM": "yes"
+}
+},
+"C116": {
+"page": "P2",
+"symbol": "CC0805JRNPO9BN101",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "a136c53f2382ff24",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"RT101": {
+"page": "P2",
+"symbol": "SDNT2012X104F4250FTF",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "35fc302e0e775053",
+"Manufacturer Part": "SDNT2012X104F4250FTF",
+"Supplier Part": "C95970",
+"Footprint": null,
+"Value": "100kΩ 4250K",
+"Add into BOM": "yes"
+}
+},
+"C117": {
+"page": "P2",
+"symbol": "CC0805JRNPO9BN331",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "73d0f0141a1349cc",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C118": {
+"page": "P2",
+"symbol": "CC0805JRNPO9BN331",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "73d0f0141a1349cc",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R105": {
+"page": "P2",
+"symbol": "0805W8F220JT5E",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6b661472aa751353",
+"Manufacturer Part": "ERJP06J2R2V",
+"Supplier Part": "C543414",
+"Footprint": null,
+"Value": "2.2Ω",
+"Add into BOM": "yes"
+}
+},
+"C123": {
+"page": "P2",
+"symbol": "CC0805KRX7R0BB102",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "0f21cd6c8793672a",
+"Manufacturer Part": "TCC0805X7R102K101DT",
+"Supplier Part": "C282718",
+"Footprint": null,
+"Value": "1nF",
+"Add into BOM": "yes"
+}
+},
+"TP101": {
+"page": "P2",
+"symbol": "68002-200HLF",
+"pins": {
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "33c86810843bc5c2",
+"Manufacturer Part": "68002-200HLF",
+"Supplier Part": "C213443",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "no"
+}
+},
+"TP102": {
+"page": "P2",
+"symbol": "68002-200HLF",
+"pins": {
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "33c86810843bc5c2",
+"Manufacturer Part": "68002-200HLF",
+"Supplier Part": "C213443",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "no"
+}
+},
+"TP103": {
+"page": "P2",
+"symbol": "68002-200HLF",
+"pins": {
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "33c86810843bc5c2",
+"Manufacturer Part": "68002-200HLF",
+"Supplier Part": "C213443",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "no"
+}
+},
+"TP104": {
+"page": "P2",
+"symbol": "68002-200HLF",
+"pins": {
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "33c86810843bc5c2",
+"Manufacturer Part": "68002-200HLF",
+"Supplier Part": "C213443",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "no"
+}
+},
+"TP105": {
+"page": "P2",
+"symbol": "68002-200HLF",
+"pins": {
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "33c86810843bc5c2",
+"Manufacturer Part": "68002-200HLF",
+"Supplier Part": "C213443",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "no"
+}
+},
+"U101": {
+"page": "P2",
+"symbol": "SW3566H",
+"pins": {
+"1": "DM1",
+"2": "CC11",
+"3": "CC21",
+"4": "DP2",
+"5": "DM2",
+"6": "CC12",
+"7": "CC22",
+"8": "COMP",
+"9": "GPIO0",
+"10": "GPIO1",
+"11": "GPIO2",
+"12": "GPIO3",
+"13": "GPIO6",
+"14": "GPIO7",
+"15": "VDD5V",
+"16": "VD",
+"17": "VDD3V3",
+"18": "LG",
+"19": "BST",
+"20": "SW",
+"21": "HG",
+"22": "VIN",
+"23": "GATE1",
+"24": "VBUS1",
+"25": "CSN1",
+"26": "CSP1",
+"27": "DSC",
+"28": "CSP2",
+"29": "CSN2",
+"30": "GATE2",
+"31": "VBUS2",
+"32": "DP1",
+"33": "EPAD"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "4dfc3654078fe4a2",
+"Manufacturer Part": "SW3566H",
+"Supplier Part": "C5444674",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"D101": {
+"page": "P2",
+"symbol": "USBLC6-2SC6_C2687116",
+"pins": {
+"1": "I/O1",
+"2": "GND",
+"3": "I/O2",
+"4": "I/O2",
+"5": "VBUS",
+"6": "I/O1"
+},
+"attrs": {
+"Name": null,
+"Device": "44c4d6736d283fc0",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"D102": {
+"page": "P2",
+"symbol": "PESD36VS2UT,215",
+"pins": {
+"1": "1",
+"2": "2",
+"3": "3"
+},
+"attrs": {
+"Name": null,
+"Device": "e1c54783a9ec020d",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"J101": {
+"page": "P2",
+"symbol": "USB4145-03-0070-C",
+"pins": {
+"0": "SHELL",
+"A5": "CC1",
+"B5": "CC2",
+"A7": "DN1",
+"B7": "DN2",
+"A6": "DP1",
+"B6": "DP2",
+"B12": "GND",
+"B1": "GND",
+"A12": "GND",
+"A1": "GND",
+"B9": "VBUS",
+"B4": "VBUS",
+"A9": "VBUS",
+"A4": "VBUS",
+"B8": "SBU2",
+"A8": "SBU1"
+},
+"attrs": {
+"Name": null,
+"Device": "8cf4b12dc1b6fa76",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C201": {
+"page": "P2",
+"symbol": "50PZJ220M10X15",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "de1e3961e89a1e0d",
+"Manufacturer Part": "PA50V220M10x12",
+"Supplier Part": "C46550451",
+"Footprint": null,
+"Value": "220uF",
+"Add into BOM": "yes"
+}
+},
+"C203": {
+"page": "P2",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C204": {
+"page": "P2",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C205": {
+"page": "P2",
+"symbol": "CC0805KRX7R9BB104",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "ca9d2a31bd4f3fc9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"Q201": {
+"page": "P2",
+"symbol": "CSD18540Q5B",
+"pins": {
+"1": "S",
+"2": "S",
+"3": "S",
+"4": "G",
+"5": "D",
+"6": "D",
+"7": "D",
+"8": "D"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "802cc5ee3575730d",
+"Manufacturer Part": "BSC0702LS-MS",
+"Supplier Part": "C51908845",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"Q202": {
+"page": "P2",
+"symbol": "CSD18540Q5B",
+"pins": {
+"1": "S",
+"2": "S",
+"3": "S",
+"4": "G",
+"5": "D",
+"6": "D",
+"7": "D",
+"8": "D"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "802cc5ee3575730d",
+"Manufacturer Part": "BSC0702LS-MS",
+"Supplier Part": "C51908845",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"L201": {
+"page": "P2",
+"symbol": "AAPS1010M100F",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "4a8ce6357b19dccc",
+"Manufacturer Part": "YSPI1050-100M",
+"Supplier Part": "C497897",
+"Footprint": null,
+"Value": "10uH",
+"Add into BOM": "yes"
+}
+},
+"C206": {
+"page": "P2",
+"symbol": "50PZJ220M10X15",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "de1e3961e89a1e0d",
+"Manufacturer Part": "PA50V220M10x12",
+"Supplier Part": "C46550451",
+"Footprint": null,
+"Value": "220uF",
+"Add into BOM": "yes"
+}
+},
+"C207": {
+"page": "P2",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C208": {
+"page": "P2",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C209": {
+"page": "P2",
+"symbol": "CC0805KRX7R9BB104",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "ca9d2a31bd4f3fc9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R201": {
+"page": "P2",
+"symbol": "CUM2512-24FR003",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "da72abd239cffd6a",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"Q203": {
+"page": "P2",
+"symbol": "BSC0702LS-MS",
+"pins": {
+"5": "D",
+"4": "G",
+"1": "S",
+"2": "S",
+"3": "S"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "a468b0c6253fffc1",
+"Manufacturer Part": "BSC0702LS-MS",
+"Supplier Part": "C51908845",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"C221": {
+"page": "P2",
+"symbol": "CL21B105KBFNNNE",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "b672ec9cc15438ab",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R204": {
+"page": "P2",
+"symbol": "RC0805FR-07510RL",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "a3edb51d1d87fa52",
+"Manufacturer Part": "0805W8F5100T5E",
+"Supplier Part": "C17734",
+"Footprint": null,
+"Value": "510Ω",
+"Add into BOM": "yes"
+}
+},
+"C210": {
+"page": "P2",
+"symbol": "CL21B105KBFNNNE",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "b672ec9cc15438ab",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C211": {
+"page": "P2",
+"symbol": "GRM21BR71C106KE51L",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "e4f932c818a883c4",
+"Manufacturer Part": "TCC0805X7R106K160FT",
+"Supplier Part": "C380347",
+"Footprint": null,
+"Value": "10uF",
+"Add into BOM": "yes"
+}
+},
+"C212": {
+"page": "P2",
+"symbol": "CC0805KRX7R9BB104",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "ca9d2a31bd4f3fc9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C213": {
+"page": "P2",
+"symbol": "GRM21BR71C106KE51L",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "e4f932c818a883c4",
+"Manufacturer Part": "TCC0805X7R106K160FT",
+"Supplier Part": "C380347",
+"Footprint": null,
+"Value": "10uF",
+"Add into BOM": "yes"
+}
+},
+"C215": {
+"page": "P2",
+"symbol": "CC0805KRX7R9BB222",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "732aac2571aae11a",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R203": {
+"page": "P2",
+"symbol": "RC0805FR-0720KL",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "e96c5a5e340c692a",
+"Manufacturer Part": "0805W8F2002T5E",
+"Supplier Part": "C4328",
+"Footprint": null,
+"Value": "20kΩ",
+"Add into BOM": "yes"
+}
+},
+"C216": {
+"page": "P2",
+"symbol": "CC0805JRNPO9BN101",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "a136c53f2382ff24",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"RT201": {
+"page": "P2",
+"symbol": "SDNT2012X104F4250FTF",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "35fc302e0e775053",
+"Manufacturer Part": "SDNT2012X104F4250FTF",
+"Supplier Part": "C95970",
+"Footprint": null,
+"Value": "100kΩ 4250K",
+"Add into BOM": "yes"
+}
+},
+"C217": {
+"page": "P2",
+"symbol": "CC0805JRNPO9BN331",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "73d0f0141a1349cc",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C218": {
+"page": "P2",
+"symbol": "CC0805JRNPO9BN331",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "73d0f0141a1349cc",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R205": {
+"page": "P2",
+"symbol": "0805W8F220JT5E",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6b661472aa751353",
+"Manufacturer Part": "ERJP06J2R2V",
+"Supplier Part": "C543414",
+"Footprint": null,
+"Value": "2.2Ω",
+"Add into BOM": "yes"
+}
+},
+"C223": {
+"page": "P2",
+"symbol": "CC0805KRX7R0BB102",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "0f21cd6c8793672a",
+"Manufacturer Part": "TCC0805X7R102K101DT",
+"Supplier Part": "C282718",
+"Footprint": null,
+"Value": "1nF",
+"Add into BOM": "yes"
+}
+},
+"TP201": {
+"page": "P2",
+"symbol": "68002-200HLF",
+"pins": {
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "33c86810843bc5c2",
+"Manufacturer Part": "68002-200HLF",
+"Supplier Part": "C213443",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "no"
+}
+},
+"TP202": {
+"page": "P2",
+"symbol": "68002-200HLF",
+"pins": {
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "33c86810843bc5c2",
+"Manufacturer Part": "68002-200HLF",
+"Supplier Part": "C213443",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "no"
+}
+},
+"TP203": {
+"page": "P2",
+"symbol": "68002-200HLF",
+"pins": {
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "33c86810843bc5c2",
+"Manufacturer Part": "68002-200HLF",
+"Supplier Part": "C213443",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "no"
+}
+},
+"TP204": {
+"page": "P2",
+"symbol": "68002-200HLF",
+"pins": {
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "33c86810843bc5c2",
+"Manufacturer Part": "68002-200HLF",
+"Supplier Part": "C213443",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "no"
+}
+},
+"TP205": {
+"page": "P2",
+"symbol": "68002-200HLF",
+"pins": {
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "33c86810843bc5c2",
+"Manufacturer Part": "68002-200HLF",
+"Supplier Part": "C213443",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "no"
+}
+},
+"U201": {
+"page": "P2",
+"symbol": "SW3566H",
+"pins": {
+"1": "DM1",
+"2": "CC11",
+"3": "CC21",
+"4": "DP2",
+"5": "DM2",
+"6": "CC12",
+"7": "CC22",
+"8": "COMP",
+"9": "GPIO0",
+"10": "GPIO1",
+"11": "GPIO2",
+"12": "GPIO3",
+"13": "GPIO6",
+"14": "GPIO7",
+"15": "VDD5V",
+"16": "VD",
+"17": "VDD3V3",
+"18": "LG",
+"19": "BST",
+"20": "SW",
+"21": "HG",
+"22": "VIN",
+"23": "GATE1",
+"24": "VBUS1",
+"25": "CSN1",
+"26": "CSP1",
+"27": "DSC",
+"28": "CSP2",
+"29": "CSN2",
+"30": "GATE2",
+"31": "VBUS2",
+"32": "DP1",
+"33": "EPAD"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "4dfc3654078fe4a2",
+"Manufacturer Part": "SW3566H",
+"Supplier Part": "C5444674",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"D201": {
+"page": "P2",
+"symbol": "USBLC6-2SC6_C2687116",
+"pins": {
+"1": "I/O1",
+"2": "GND",
+"3": "I/O2",
+"4": "I/O2",
+"5": "VBUS",
+"6": "I/O1"
+},
+"attrs": {
+"Name": null,
+"Device": "44c4d6736d283fc0",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"D202": {
+"page": "P2",
+"symbol": "PESD36VS2UT,215",
+"pins": {
+"1": "1",
+"2": "2",
+"3": "3"
+},
+"attrs": {
+"Name": null,
+"Device": "e1c54783a9ec020d",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"J201": {
+"page": "P2",
+"symbol": "USB4145-03-0070-C",
+"pins": {
+"0": "SHELL",
+"A5": "CC1",
+"B5": "CC2",
+"A7": "DN1",
+"B7": "DN2",
+"A6": "DP1",
+"B6": "DP2",
+"B12": "GND",
+"B1": "GND",
+"A12": "GND",
+"A1": "GND",
+"B9": "VBUS",
+"B4": "VBUS",
+"A9": "VBUS",
+"A4": "VBUS",
+"B8": "SBU2",
+"A8": "SBU1"
+},
+"attrs": {
+"Name": null,
+"Device": "8cf4b12dc1b6fa76",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C301": {
+"page": "P3",
+"symbol": "50PZJ220M10X15",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "de1e3961e89a1e0d",
+"Manufacturer Part": "PA50V220M10x12",
+"Supplier Part": "C46550451",
+"Footprint": null,
+"Value": "220uF",
+"Add into BOM": "yes"
+}
+},
+"C303": {
+"page": "P3",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C304": {
+"page": "P3",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C305": {
+"page": "P3",
+"symbol": "CC0805KRX7R9BB104",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "ca9d2a31bd4f3fc9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"Q301": {
+"page": "P3",
+"symbol": "CSD18540Q5B",
+"pins": {
+"1": "S",
+"2": "S",
+"3": "S",
+"4": "G",
+"5": "D",
+"6": "D",
+"7": "D",
+"8": "D"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "802cc5ee3575730d",
+"Manufacturer Part": "BSC0702LS-MS",
+"Supplier Part": "C51908845",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"Q302": {
+"page": "P3",
+"symbol": "CSD18540Q5B",
+"pins": {
+"1": "S",
+"2": "S",
+"3": "S",
+"4": "G",
+"5": "D",
+"6": "D",
+"7": "D",
+"8": "D"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "802cc5ee3575730d",
+"Manufacturer Part": "BSC0702LS-MS",
+"Supplier Part": "C51908845",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"L301": {
+"page": "P3",
+"symbol": "AAPS1010M100F",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "4a8ce6357b19dccc",
+"Manufacturer Part": "YSPI1050-100M",
+"Supplier Part": "C497897",
+"Footprint": null,
+"Value": "10uH",
+"Add into BOM": "yes"
+}
+},
+"C306": {
+"page": "P3",
+"symbol": "50PZJ220M10X15",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "de1e3961e89a1e0d",
+"Manufacturer Part": "PA50V220M10x12",
+"Supplier Part": "C46550451",
+"Footprint": null,
+"Value": "220uF",
+"Add into BOM": "yes"
+}
+},
+"C307": {
+"page": "P3",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C308": {
+"page": "P3",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C309": {
+"page": "P3",
+"symbol": "CC0805KRX7R9BB104",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "ca9d2a31bd4f3fc9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R301": {
+"page": "P3",
+"symbol": "CUM2512-24FR003",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "da72abd239cffd6a",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"Q303": {
+"page": "P3",
+"symbol": "BSC0702LS-MS",
+"pins": {
+"5": "D",
+"4": "G",
+"1": "S",
+"2": "S",
+"3": "S"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "a468b0c6253fffc1",
+"Manufacturer Part": "BSC0702LS-MS",
+"Supplier Part": "C51908845",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"C321": {
+"page": "P3",
+"symbol": "CL21B105KBFNNNE",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "b672ec9cc15438ab",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R304": {
+"page": "P3",
+"symbol": "RC0805FR-07510RL",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "a3edb51d1d87fa52",
+"Manufacturer Part": "0805W8F5100T5E",
+"Supplier Part": "C17734",
+"Footprint": null,
+"Value": "510Ω",
+"Add into BOM": "yes"
+}
+},
+"C310": {
+"page": "P3",
+"symbol": "CL21B105KBFNNNE",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "b672ec9cc15438ab",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C311": {
+"page": "P3",
+"symbol": "GRM21BR71C106KE51L",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "e4f932c818a883c4",
+"Manufacturer Part": "TCC0805X7R106K160FT",
+"Supplier Part": "C380347",
+"Footprint": null,
+"Value": "10uF",
+"Add into BOM": "yes"
+}
+},
+"C312": {
+"page": "P3",
+"symbol": "CC0805KRX7R9BB104",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "ca9d2a31bd4f3fc9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C313": {
+"page": "P3",
+"symbol": "GRM21BR71C106KE51L",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "e4f932c818a883c4",
+"Manufacturer Part": "TCC0805X7R106K160FT",
+"Supplier Part": "C380347",
+"Footprint": null,
+"Value": "10uF",
+"Add into BOM": "yes"
+}
+},
+"C315": {
+"page": "P3",
+"symbol": "CC0805KRX7R9BB222",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "732aac2571aae11a",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R303": {
+"page": "P3",
+"symbol": "RC0805FR-0720KL",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "e96c5a5e340c692a",
+"Manufacturer Part": "0805W8F2002T5E",
+"Supplier Part": "C4328",
+"Footprint": null,
+"Value": "20kΩ",
+"Add into BOM": "yes"
+}
+},
+"C316": {
+"page": "P3",
+"symbol": "CC0805JRNPO9BN101",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "a136c53f2382ff24",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"RT301": {
+"page": "P3",
+"symbol": "SDNT2012X104F4250FTF",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "35fc302e0e775053",
+"Manufacturer Part": "SDNT2012X104F4250FTF",
+"Supplier Part": "C95970",
+"Footprint": null,
+"Value": "100kΩ 4250K",
+"Add into BOM": "yes"
+}
+},
+"C317": {
+"page": "P3",
+"symbol": "CC0805JRNPO9BN331",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "73d0f0141a1349cc",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C318": {
+"page": "P3",
+"symbol": "CC0805JRNPO9BN331",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "73d0f0141a1349cc",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R305": {
+"page": "P3",
+"symbol": "0805W8F220JT5E",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6b661472aa751353",
+"Manufacturer Part": "ERJP06J2R2V",
+"Supplier Part": "C543414",
+"Footprint": null,
+"Value": "2.2Ω",
+"Add into BOM": "yes"
+}
+},
+"C323": {
+"page": "P3",
+"symbol": "CC0805KRX7R0BB102",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "0f21cd6c8793672a",
+"Manufacturer Part": "TCC0805X7R102K101DT",
+"Supplier Part": "C282718",
+"Footprint": null,
+"Value": "1nF",
+"Add into BOM": "yes"
+}
+},
+"TP301": {
+"page": "P3",
+"symbol": "68002-200HLF",
+"pins": {
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "33c86810843bc5c2",
+"Manufacturer Part": "68002-200HLF",
+"Supplier Part": "C213443",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "no"
+}
+},
+"TP302": {
+"page": "P3",
+"symbol": "68002-200HLF",
+"pins": {
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "33c86810843bc5c2",
+"Manufacturer Part": "68002-200HLF",
+"Supplier Part": "C213443",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "no"
+}
+},
+"TP303": {
+"page": "P3",
+"symbol": "68002-200HLF",
+"pins": {
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "33c86810843bc5c2",
+"Manufacturer Part": "68002-200HLF",
+"Supplier Part": "C213443",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "no"
+}
+},
+"TP304": {
+"page": "P3",
+"symbol": "68002-200HLF",
+"pins": {
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "33c86810843bc5c2",
+"Manufacturer Part": "68002-200HLF",
+"Supplier Part": "C213443",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "no"
+}
+},
+"TP305": {
+"page": "P3",
+"symbol": "68002-200HLF",
+"pins": {
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "33c86810843bc5c2",
+"Manufacturer Part": "68002-200HLF",
+"Supplier Part": "C213443",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "no"
+}
+},
+"U301": {
+"page": "P3",
+"symbol": "SW3566H",
+"pins": {
+"1": "DM1",
+"2": "CC11",
+"3": "CC21",
+"4": "DP2",
+"5": "DM2",
+"6": "CC12",
+"7": "CC22",
+"8": "COMP",
+"9": "GPIO0",
+"10": "GPIO1",
+"11": "GPIO2",
+"12": "GPIO3",
+"13": "GPIO6",
+"14": "GPIO7",
+"15": "VDD5V",
+"16": "VD",
+"17": "VDD3V3",
+"18": "LG",
+"19": "BST",
+"20": "SW",
+"21": "HG",
+"22": "VIN",
+"23": "GATE1",
+"24": "VBUS1",
+"25": "CSN1",
+"26": "CSP1",
+"27": "DSC",
+"28": "CSP2",
+"29": "CSN2",
+"30": "GATE2",
+"31": "VBUS2",
+"32": "DP1",
+"33": "EPAD"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "4dfc3654078fe4a2",
+"Manufacturer Part": "SW3566H",
+"Supplier Part": "C5444674",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"D301": {
+"page": "P3",
+"symbol": "USBLC6-2SC6_C2687116",
+"pins": {
+"1": "I/O1",
+"2": "GND",
+"3": "I/O2",
+"4": "I/O2",
+"5": "VBUS",
+"6": "I/O1"
+},
+"attrs": {
+"Name": null,
+"Device": "44c4d6736d283fc0",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"D302": {
+"page": "P3",
+"symbol": "PESD36VS2UT,215",
+"pins": {
+"1": "1",
+"2": "2",
+"3": "3"
+},
+"attrs": {
+"Name": null,
+"Device": "e1c54783a9ec020d",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"J301": {
+"page": "P3",
+"symbol": "USB4145-03-0070-C",
+"pins": {
+"0": "SHELL",
+"A5": "CC1",
+"B5": "CC2",
+"A7": "DN1",
+"B7": "DN2",
+"A6": "DP1",
+"B6": "DP2",
+"B12": "GND",
+"B1": "GND",
+"A12": "GND",
+"A1": "GND",
+"B9": "VBUS",
+"B4": "VBUS",
+"A9": "VBUS",
+"A4": "VBUS",
+"B8": "SBU2",
+"A8": "SBU1"
+},
+"attrs": {
+"Name": null,
+"Device": "8cf4b12dc1b6fa76",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C401": {
+"page": "P3",
+"symbol": "50PZJ220M10X15",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "de1e3961e89a1e0d",
+"Manufacturer Part": "PA50V220M10x12",
+"Supplier Part": "C46550451",
+"Footprint": null,
+"Value": "220uF",
+"Add into BOM": "yes"
+}
+},
+"C403": {
+"page": "P3",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C404": {
+"page": "P3",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C405": {
+"page": "P3",
+"symbol": "CC0805KRX7R9BB104",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "ca9d2a31bd4f3fc9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"Q401": {
+"page": "P3",
+"symbol": "CSD18540Q5B",
+"pins": {
+"1": "S",
+"2": "S",
+"3": "S",
+"4": "G",
+"5": "D",
+"6": "D",
+"7": "D",
+"8": "D"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "802cc5ee3575730d",
+"Manufacturer Part": "BSC0702LS-MS",
+"Supplier Part": "C51908845",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"Q402": {
+"page": "P3",
+"symbol": "CSD18540Q5B",
+"pins": {
+"1": "S",
+"2": "S",
+"3": "S",
+"4": "G",
+"5": "D",
+"6": "D",
+"7": "D",
+"8": "D"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "802cc5ee3575730d",
+"Manufacturer Part": "BSC0702LS-MS",
+"Supplier Part": "C51908845",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"L401": {
+"page": "P3",
+"symbol": "AAPS1010M100F",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "4a8ce6357b19dccc",
+"Manufacturer Part": "YSPI1050-100M",
+"Supplier Part": "C497897",
+"Footprint": null,
+"Value": "10uH",
+"Add into BOM": "yes"
+}
+},
+"C406": {
+"page": "P3",
+"symbol": "50PZJ220M10X15",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "de1e3961e89a1e0d",
+"Manufacturer Part": "PA50V220M10x12",
+"Supplier Part": "C46550451",
+"Footprint": null,
+"Value": "220uF",
+"Add into BOM": "yes"
+}
+},
+"C407": {
+"page": "P3",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C408": {
+"page": "P3",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C409": {
+"page": "P3",
+"symbol": "CC0805KRX7R9BB104",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "ca9d2a31bd4f3fc9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R401": {
+"page": "P3",
+"symbol": "CUM2512-24FR003",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "da72abd239cffd6a",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"Q403": {
+"page": "P3",
+"symbol": "BSC0702LS-MS",
+"pins": {
+"5": "D",
+"4": "G",
+"1": "S",
+"2": "S",
+"3": "S"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "a468b0c6253fffc1",
+"Manufacturer Part": "BSC0702LS-MS",
+"Supplier Part": "C51908845",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"C421": {
+"page": "P3",
+"symbol": "CL21B105KBFNNNE",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "b672ec9cc15438ab",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R404": {
+"page": "P3",
+"symbol": "RC0805FR-07510RL",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "a3edb51d1d87fa52",
+"Manufacturer Part": "0805W8F5100T5E",
+"Supplier Part": "C17734",
+"Footprint": null,
+"Value": "510Ω",
+"Add into BOM": "yes"
+}
+},
+"C410": {
+"page": "P3",
+"symbol": "CL21B105KBFNNNE",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "b672ec9cc15438ab",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C411": {
+"page": "P3",
+"symbol": "GRM21BR71C106KE51L",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "e4f932c818a883c4",
+"Manufacturer Part": "TCC0805X7R106K160FT",
+"Supplier Part": "C380347",
+"Footprint": null,
+"Value": "10uF",
+"Add into BOM": "yes"
+}
+},
+"C412": {
+"page": "P3",
+"symbol": "CC0805KRX7R9BB104",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "ca9d2a31bd4f3fc9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C413": {
+"page": "P3",
+"symbol": "GRM21BR71C106KE51L",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "e4f932c818a883c4",
+"Manufacturer Part": "TCC0805X7R106K160FT",
+"Supplier Part": "C380347",
+"Footprint": null,
+"Value": "10uF",
+"Add into BOM": "yes"
+}
+},
+"C415": {
+"page": "P3",
+"symbol": "CC0805KRX7R9BB222",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "732aac2571aae11a",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R403": {
+"page": "P3",
+"symbol": "RC0805FR-0720KL",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "e96c5a5e340c692a",
+"Manufacturer Part": "0805W8F2002T5E",
+"Supplier Part": "C4328",
+"Footprint": null,
+"Value": "20kΩ",
+"Add into BOM": "yes"
+}
+},
+"C416": {
+"page": "P3",
+"symbol": "CC0805JRNPO9BN101",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "a136c53f2382ff24",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"RT401": {
+"page": "P3",
+"symbol": "SDNT2012X104F4250FTF",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "35fc302e0e775053",
+"Manufacturer Part": "SDNT2012X104F4250FTF",
+"Supplier Part": "C95970",
+"Footprint": null,
+"Value": "100kΩ 4250K",
+"Add into BOM": "yes"
+}
+},
+"C417": {
+"page": "P3",
+"symbol": "CC0805JRNPO9BN331",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "73d0f0141a1349cc",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C418": {
+"page": "P3",
+"symbol": "CC0805JRNPO9BN331",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "73d0f0141a1349cc",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R405": {
+"page": "P3",
+"symbol": "0805W8F220JT5E",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6b661472aa751353",
+"Manufacturer Part": "ERJP06J2R2V",
+"Supplier Part": "C543414",
+"Footprint": null,
+"Value": "2.2Ω",
+"Add into BOM": "yes"
+}
+},
+"C423": {
+"page": "P3",
+"symbol": "CC0805KRX7R0BB102",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "0f21cd6c8793672a",
+"Manufacturer Part": "TCC0805X7R102K101DT",
+"Supplier Part": "C282718",
+"Footprint": null,
+"Value": "1nF",
+"Add into BOM": "yes"
+}
+},
+"TP401": {
+"page": "P3",
+"symbol": "68002-200HLF",
+"pins": {
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "33c86810843bc5c2",
+"Manufacturer Part": "68002-200HLF",
+"Supplier Part": "C213443",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "no"
+}
+},
+"TP402": {
+"page": "P3",
+"symbol": "68002-200HLF",
+"pins": {
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "33c86810843bc5c2",
+"Manufacturer Part": "68002-200HLF",
+"Supplier Part": "C213443",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "no"
+}
+},
+"TP403": {
+"page": "P3",
+"symbol": "68002-200HLF",
+"pins": {
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "33c86810843bc5c2",
+"Manufacturer Part": "68002-200HLF",
+"Supplier Part": "C213443",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "no"
+}
+},
+"TP404": {
+"page": "P3",
+"symbol": "68002-200HLF",
+"pins": {
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "33c86810843bc5c2",
+"Manufacturer Part": "68002-200HLF",
+"Supplier Part": "C213443",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "no"
+}
+},
+"TP405": {
+"page": "P3",
+"symbol": "68002-200HLF",
+"pins": {
+"1": "1"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "33c86810843bc5c2",
+"Manufacturer Part": "68002-200HLF",
+"Supplier Part": "C213443",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "no"
+}
+},
+"U401": {
+"page": "P3",
+"symbol": "SW3566H",
+"pins": {
+"1": "DM1",
+"2": "CC11",
+"3": "CC21",
+"4": "DP2",
+"5": "DM2",
+"6": "CC12",
+"7": "CC22",
+"8": "COMP",
+"9": "GPIO0",
+"10": "GPIO1",
+"11": "GPIO2",
+"12": "GPIO3",
+"13": "GPIO6",
+"14": "GPIO7",
+"15": "VDD5V",
+"16": "VD",
+"17": "VDD3V3",
+"18": "LG",
+"19": "BST",
+"20": "SW",
+"21": "HG",
+"22": "VIN",
+"23": "GATE1",
+"24": "VBUS1",
+"25": "CSN1",
+"26": "CSP1",
+"27": "DSC",
+"28": "CSP2",
+"29": "CSN2",
+"30": "GATE2",
+"31": "VBUS2",
+"32": "DP1",
+"33": "EPAD"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "4dfc3654078fe4a2",
+"Manufacturer Part": "SW3566H",
+"Supplier Part": "C5444674",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"D401": {
+"page": "P3",
+"symbol": "USBLC6-2SC6_C2687116",
+"pins": {
+"1": "I/O1",
+"2": "GND",
+"3": "I/O2",
+"4": "I/O2",
+"5": "VBUS",
+"6": "I/O1"
+},
+"attrs": {
+"Name": null,
+"Device": "44c4d6736d283fc0",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"D402": {
+"page": "P3",
+"symbol": "PESD36VS2UT,215",
+"pins": {
+"1": "1",
+"2": "2",
+"3": "3"
+},
+"attrs": {
+"Name": null,
+"Device": "e1c54783a9ec020d",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"J401": {
+"page": "P3",
+"symbol": "USB4145-03-0070-C",
+"pins": {
+"0": "SHELL",
+"A5": "CC1",
+"B5": "CC2",
+"A7": "DN1",
+"B7": "DN2",
+"A6": "DP1",
+"B6": "DP2",
+"B12": "GND",
+"B1": "GND",
+"A12": "GND",
+"A1": "GND",
+"B9": "VBUS",
+"B4": "VBUS",
+"A9": "VBUS",
+"A4": "VBUS",
+"B8": "SBU2",
+"A8": "SBU1"
+},
+"attrs": {
+"Name": null,
+"Device": "8cf4b12dc1b6fa76",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C501": {
+"page": "P4",
+"symbol": "50PZJ220M10X15",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "de1e3961e89a1e0d",
+"Manufacturer Part": "PA50V220M10x12",
+"Supplier Part": "C46550451",
+"Footprint": null,
+"Value": "220uF",
+"Add into BOM": "yes"
+}
+},
+"C503": {
+"page": "P4",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C504": {
+"page": "P4",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C505": {
+"page": "P4",
+"symbol": "CC0805KRX7R9BB104",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "ca9d2a31bd4f3fc9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"Q501": {
+"page": "P4",
+"symbol": "CSD18540Q5B",
+"pins": {
+"1": "S",
+"2": "S",
+"3": "S",
+"4": "G",
+"5": "D",
+"6": "D",
+"7": "D",
+"8": "D"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "802cc5ee3575730d",
+"Manufacturer Part": "BSC0702LS-MS",
+"Supplier Part": "C51908845",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"Q502": {
+"page": "P4",
+"symbol": "CSD18540Q5B",
+"pins": {
+"1": "S",
+"2": "S",
+"3": "S",
+"4": "G",
+"5": "D",
+"6": "D",
+"7": "D",
+"8": "D"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "802cc5ee3575730d",
+"Manufacturer Part": "BSC0702LS-MS",
+"Supplier Part": "C51908845",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"L501": {
+"page": "P4",
+"symbol": "FCH1365-220M",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "e7c5916748783dda",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C506": {
+"page": "P4",
+"symbol": "50PZJ220M10X15",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "de1e3961e89a1e0d",
+"Manufacturer Part": "PA50V220M10x12",
+"Supplier Part": "C46550451",
+"Footprint": null,
+"Value": "220uF",
+"Add into BOM": "yes"
+}
+},
+"C507": {
+"page": "P4",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C508": {
+"page": "P4",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C509": {
+"page": "P4",
+"symbol": "CC0805KRX7R9BB104",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "ca9d2a31bd4f3fc9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R501": {
+"page": "P4",
+"symbol": "GX2512-2W-5MR-1%",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "f1ae4b55fbe4ffe9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"Q504": {
+"page": "P4",
+"symbol": "BSC0702LS-MS",
+"pins": {
+"5": "D",
+"4": "G",
+"1": "S",
+"2": "S",
+"3": "S"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "a468b0c6253fffc1",
+"Manufacturer Part": "BSC0702LS-MS",
+"Supplier Part": "C51908845",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"C519": {
+"page": "P4",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C510": {
+"page": "P4",
+"symbol": "CL21B105KBFNNNE",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "b672ec9cc15438ab",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C511": {
+"page": "P4",
+"symbol": "CL21B105KBFNNNE",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "b672ec9cc15438ab",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R506": {
+"page": "P4",
+"symbol": "0805W8F220JT5E",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6b661472aa751353",
+"Manufacturer Part": "ERJP06J2R2V",
+"Supplier Part": "C543414",
+"Footprint": null,
+"Value": "2.2Ω",
+"Add into BOM": "yes"
+}
+},
+"C512": {
+"page": "P4",
+"symbol": "CC0805KRX7R9BB104",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "ca9d2a31bd4f3fc9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C513": {
+"page": "P4",
+"symbol": "CC0805KRX7R9BB104",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "ca9d2a31bd4f3fc9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C522": {
+"page": "P4",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C515": {
+"page": "P4",
+"symbol": "CC0805KRX7R9BB222",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "732aac2571aae11a",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R503": {
+"page": "P4",
+"symbol": "RC0805FR-0720KL",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "e96c5a5e340c692a",
+"Manufacturer Part": "0805W8F2002T5E",
+"Supplier Part": "C4328",
+"Footprint": null,
+"Value": "20kΩ",
+"Add into BOM": "yes"
+}
+},
+"C516": {
+"page": "P4",
+"symbol": "CC0805JRNPO9BN101",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "a136c53f2382ff24",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R504": {
+"page": "P4",
+"symbol": "RC0805FR-072KL",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "9d0e9f48e7d8f401",
+"Manufacturer Part": "0805W8F2001T5E",
+"Supplier Part": "C17604",
+"Footprint": null,
+"Value": "2kΩ",
+"Add into BOM": "yes"
+}
+},
+"RT501": {
+"page": "P4",
+"symbol": "QN0805X103F3435FA",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "bae00f410ee06285",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R507": {
+"page": "P4",
+"symbol": "0805W8F2200T5E",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "ca0c4228f53d26a3",
+"Manufacturer Part": "FRC0805F2200TS",
+"Supplier Part": "C2933369",
+"Footprint": null,
+"Value": "220Ω",
+"Add into BOM": "yes"
+}
+},
+"R505": {
+"page": "P4",
+"symbol": "0805W8F220JT5E",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6b661472aa751353",
+"Manufacturer Part": "ERJP06J2R2V",
+"Supplier Part": "C543414",
+"Footprint": null,
+"Value": "2.2Ω",
+"Add into BOM": "yes"
+}
+},
+"C523": {
+"page": "P4",
+"symbol": "CC0805KRX7R0BB102",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "0f21cd6c8793672a",
+"Manufacturer Part": "TCC0805X7R102K101DT",
+"Supplier Part": "C282718",
+"Footprint": null,
+"Value": "1nF",
+"Add into BOM": "yes"
+}
+},
+"U501": {
+"page": "P4",
+"symbol": "SW3516",
+"pins": {
+"29": "EP",
+"28": "DMA",
+"27": "DPA",
+"26": "IDA",
+"25": "COMP",
+"24": "NTC",
+"23": "GATEA",
+"22": "GATEC",
+"21": "SCK",
+"20": "SDA",
+"19": "VIN",
+"18": "SW",
+"17": "HGATE",
+"16": "LGATE",
+"15": "BST",
+"14": "VDRV",
+"13": "DGND",
+"12": "VDD",
+"11": "VBUSA",
+"10": "VBUSC",
+"9": "CSPA",
+"8": "CSNA",
+"7": "CSNC",
+"6": "CSPC",
+"5": "IDC/FLED",
+"4": "DMC",
+"3": "DPC",
+"2": "CC1",
+"1": "CC2"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "be7dbf7a586844ba",
+"Manufacturer Part": "SW3516H",
+"Supplier Part": "C406808",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"D501": {
+"page": "P4",
+"symbol": "USBLC6-2SC6_C2687116",
+"pins": {
+"1": "I/O1",
+"2": "GND",
+"3": "I/O2",
+"4": "I/O2",
+"5": "VBUS",
+"6": "I/O1"
+},
+"attrs": {
+"Name": null,
+"Device": "44c4d6736d283fc0",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"J501": {
+"page": "P4",
+"symbol": "USB-125-W-CU-5A",
+"pins": {
+"6": "6",
+"5": "5",
+"4": "GND",
+"3": "D+",
+"2": "D-",
+"1": "VCC"
+},
+"attrs": {
+"Name": "USB-125-W-CU-5A",
+"Device": "c9d987d1a80832d6",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C601": {
+"page": "P4",
+"symbol": "50PZJ220M10X15",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "de1e3961e89a1e0d",
+"Manufacturer Part": "PA50V220M10x12",
+"Supplier Part": "C46550451",
+"Footprint": null,
+"Value": "220uF",
+"Add into BOM": "yes"
+}
+},
+"C603": {
+"page": "P4",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C604": {
+"page": "P4",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C605": {
+"page": "P4",
+"symbol": "CC0805KRX7R9BB104",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "ca9d2a31bd4f3fc9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"Q601": {
+"page": "P4",
+"symbol": "CSD18540Q5B",
+"pins": {
+"1": "S",
+"2": "S",
+"3": "S",
+"4": "G",
+"5": "D",
+"6": "D",
+"7": "D",
+"8": "D"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "802cc5ee3575730d",
+"Manufacturer Part": "BSC0702LS-MS",
+"Supplier Part": "C51908845",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"Q602": {
+"page": "P4",
+"symbol": "CSD18540Q5B",
+"pins": {
+"1": "S",
+"2": "S",
+"3": "S",
+"4": "G",
+"5": "D",
+"6": "D",
+"7": "D",
+"8": "D"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "802cc5ee3575730d",
+"Manufacturer Part": "BSC0702LS-MS",
+"Supplier Part": "C51908845",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"L601": {
+"page": "P4",
+"symbol": "FCH1365-220M",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "e7c5916748783dda",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C606": {
+"page": "P4",
+"symbol": "50PZJ220M10X15",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "de1e3961e89a1e0d",
+"Manufacturer Part": "PA50V220M10x12",
+"Supplier Part": "C46550451",
+"Footprint": null,
+"Value": "220uF",
+"Add into BOM": "yes"
+}
+},
+"C607": {
+"page": "P4",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C608": {
+"page": "P4",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C609": {
+"page": "P4",
+"symbol": "CC0805KRX7R9BB104",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "ca9d2a31bd4f3fc9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R601": {
+"page": "P4",
+"symbol": "GX2512-2W-5MR-1%",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "f1ae4b55fbe4ffe9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"Q604": {
+"page": "P4",
+"symbol": "BSC0702LS-MS",
+"pins": {
+"5": "D",
+"4": "G",
+"1": "S",
+"2": "S",
+"3": "S"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "a468b0c6253fffc1",
+"Manufacturer Part": "BSC0702LS-MS",
+"Supplier Part": "C51908845",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"C619": {
+"page": "P4",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C610": {
+"page": "P4",
+"symbol": "CL21B105KBFNNNE",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "b672ec9cc15438ab",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C611": {
+"page": "P4",
+"symbol": "CL21B105KBFNNNE",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "b672ec9cc15438ab",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R606": {
+"page": "P4",
+"symbol": "0805W8F220JT5E",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6b661472aa751353",
+"Manufacturer Part": "ERJP06J2R2V",
+"Supplier Part": "C543414",
+"Footprint": null,
+"Value": "2.2Ω",
+"Add into BOM": "yes"
+}
+},
+"C612": {
+"page": "P4",
+"symbol": "CC0805KRX7R9BB104",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "ca9d2a31bd4f3fc9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C613": {
+"page": "P4",
+"symbol": "CC0805KRX7R9BB104",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "ca9d2a31bd4f3fc9",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C622": {
+"page": "P4",
+"symbol": "TCC1210X7R106K500MT",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6be2056f106b12a3",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C615": {
+"page": "P4",
+"symbol": "CC0805KRX7R9BB222",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "732aac2571aae11a",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R603": {
+"page": "P4",
+"symbol": "RC0805FR-0720KL",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "e96c5a5e340c692a",
+"Manufacturer Part": "0805W8F2002T5E",
+"Supplier Part": "C4328",
+"Footprint": null,
+"Value": "20kΩ",
+"Add into BOM": "yes"
+}
+},
+"C616": {
+"page": "P4",
+"symbol": "CC0805JRNPO9BN101",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "a136c53f2382ff24",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R604": {
+"page": "P4",
+"symbol": "RC0805FR-072KL",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "9d0e9f48e7d8f401",
+"Manufacturer Part": "0805W8F2001T5E",
+"Supplier Part": "C17604",
+"Footprint": null,
+"Value": "2kΩ",
+"Add into BOM": "yes"
+}
+},
+"RT601": {
+"page": "P4",
+"symbol": "QN0805X103F3435FA",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "bae00f410ee06285",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R607": {
+"page": "P4",
+"symbol": "0805W8F2200T5E",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "ca0c4228f53d26a3",
+"Manufacturer Part": "FRC0805F2200TS",
+"Supplier Part": "C2933369",
+"Footprint": null,
+"Value": "220Ω",
+"Add into BOM": "yes"
+}
+},
+"R605": {
+"page": "P4",
+"symbol": "0805W8F220JT5E",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "6b661472aa751353",
+"Manufacturer Part": "ERJP06J2R2V",
+"Supplier Part": "C543414",
+"Footprint": null,
+"Value": "2.2Ω",
+"Add into BOM": "yes"
+}
+},
+"C623": {
+"page": "P4",
+"symbol": "CC0805KRX7R0BB102",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "0f21cd6c8793672a",
+"Manufacturer Part": "TCC0805X7R102K101DT",
+"Supplier Part": "C282718",
+"Footprint": null,
+"Value": "1nF",
+"Add into BOM": "yes"
+}
+},
+"U601": {
+"page": "P4",
+"symbol": "SW3516",
+"pins": {
+"29": "EP",
+"28": "DMA",
+"27": "DPA",
+"26": "IDA",
+"25": "COMP",
+"24": "NTC",
+"23": "GATEA",
+"22": "GATEC",
+"21": "SCK",
+"20": "SDA",
+"19": "VIN",
+"18": "SW",
+"17": "HGATE",
+"16": "LGATE",
+"15": "BST",
+"14": "VDRV",
+"13": "DGND",
+"12": "VDD",
+"11": "VBUSA",
+"10": "VBUSC",
+"9": "CSPA",
+"8": "CSNA",
+"7": "CSNC",
+"6": "CSPC",
+"5": "IDC/FLED",
+"4": "DMC",
+"3": "DPC",
+"2": "CC1",
+"1": "CC2"
+},
+"attrs": {
+"Name": "={Manufacturer Part}",
+"Device": "be7dbf7a586844ba",
+"Manufacturer Part": "SW3516H",
+"Supplier Part": "C406808",
+"Footprint": null,
+"Value": null,
+"Add into BOM": "yes"
+}
+},
+"D601": {
+"page": "P4",
+"symbol": "USBLC6-2SC6_C2687116",
+"pins": {
+"1": "I/O1",
+"2": "GND",
+"3": "I/O2",
+"4": "I/O2",
+"5": "VBUS",
+"6": "I/O1"
+},
+"attrs": {
+"Name": null,
+"Device": "44c4d6736d283fc0",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"J601": {
+"page": "P4",
+"symbol": "USB-125-W-CU-5A",
+"pins": {
+"6": "6",
+"5": "5",
+"4": "GND",
+"3": "D+",
+"2": "D-",
+"1": "VCC"
+},
+"attrs": {
+"Name": "USB-125-W-CU-5A",
+"Device": "c9d987d1a80832d6",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"U701": {
+"page": "P5",
+"symbol": "LM5163DDAR",
+"pins": {
+"1": "GND",
+"2": "VIN",
+"3": "EN/UVLO",
+"4": "RON",
+"5": "FB",
+"6": "PGOOD",
+"7": "BST",
+"8": "SW",
+"9": "EP"
+},
+"attrs": {
+"Name": null,
+"Device": "5b1c99c10e25bba0",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C701": {
+"page": "P5",
+"symbol": "TCC1210X7R225K101MTM",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "f555d2700ec27b94",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C702": {
+"page": "P5",
+"symbol": "TCC1210X7R225K101MTM",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "f555d2700ec27b94",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"R701": {
+"page": "P5",
+"symbol": "RC0805FR-0760K4L",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "37c7d7a86aef12de",
+"Manufacturer Part": "0805W8F6042T5E",
+"Supplier Part": "C48806",
+"Footprint": null,
+"Value": "60.4kΩ",
+"Add into BOM": "yes"
+}
+},
+"C705": {
+"page": "P5",
+"symbol": "CC0805KRX7R9BB222",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "732aac2571aae11a",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"L701": {
+"page": "P5",
+"symbol": "SMNR6045-470MT",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "712f734626170953",
+"Manufacturer Part": "SMNR6028-330MT",
+"Supplier Part": "C266431",
+"Footprint": null,
+"Value": "33uH",
+"Add into BOM": "yes"
+}
+},
+"C703": {
+"page": "P5",
+"symbol": "CC1210X7R25V226KN",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "dd8e5dd55ab2ad2e",
+"Manufacturer Part": "CS3225X7R226K250NRL",
+"Supplier Part": "C2918511",
+"Footprint": null,
+"Value": "22uF",
+"Add into BOM": "yes"
+}
+},
+"C704": {
+"page": "P5",
+"symbol": "CC1210X7R25V226KN",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "dd8e5dd55ab2ad2e",
+"Manufacturer Part": "CS3225X7R226K250NRL",
+"Supplier Part": "C2918511",
+"Footprint": null,
+"Value": "22uF",
+"Add into BOM": "yes"
+}
+},
+"R702": {
+"page": "P5",
+"symbol": "RC0805FR-07453KL",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "d2eccbc35062eab1",
+"Manufacturer Part": "0805W8F4533T5E",
+"Supplier Part": "C17702",
+"Footprint": null,
+"Value": "453kΩ",
+"Add into BOM": "yes"
+}
+},
+"R703": {
+"page": "P5",
+"symbol": "RC0805FR-0749K9L",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "83e17ecf68fe38bd",
+"Manufacturer Part": "0805W8F4992T5E",
+"Supplier Part": "C17719",
+"Footprint": null,
+"Value": "49.9kΩ",
+"Add into BOM": "yes"
+}
+},
+"R704": {
+"page": "P5",
+"symbol": "RC0805FR-07220KL",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": "={Value}",
+"Device": "11d23835bdbb235a",
+"Manufacturer Part": "0805W8F2203T5E",
+"Supplier Part": "C17556",
+"Footprint": null,
+"Value": "220kΩ",
+"Add into BOM": "yes"
+}
+},
+"C706": {
+"page": "P5",
+"symbol": "CC0805KRX7R9BB332",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "3fb6a131d04d1c05",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"C707": {
+"page": "P5",
+"symbol": "CC0805JRNPO9BN560",
+"pins": {
+"2": "2",
+"1": "1"
+},
+"attrs": {
+"Name": null,
+"Device": "51a2ac0c4e9f3b58",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+},
+"J701": {
+"page": "P5",
+"symbol": "B2B-PH-K-S(LF)(SN)",
+"pins": {
+"1": "1",
+"2": "2"
+},
+"attrs": {
+"Name": null,
+"Device": "fed490a59ad30139",
+"Manufacturer Part": null,
+"Supplier Part": null,
+"Footprint": null,
+"Value": null,
+"Add into BOM": null
+}
+}
+},
+"nets": [
+{
+"names": [
+"MAIN_IN_RAW",
+[]
+],
+"pins": [
+"F1401.1",
+"J1401.2"
+]
+},
+{
+"names": [
+"BUS_32V_FUSED",
+[]
+],
+"pins": [
+"C1402.1",
+"C1403.1",
+"C1404.1",
+"C1405.1",
+"C701.1",
+"C702.1",
+"D1401.1",
+"F1001.1",
+"F1101.1",
+"F1201.1",
+"F1301.1",
+"F1401.2",
+"F801.1",
+"F901.1",
+"R1401.1",
+"U701.2",
+"U701.3"
+]
+},
+{
+"names": [
+"GND",
+[]
+],
+"pins": [
+"C101.2",
+"C103.2",
+"C104.2",
+"C105.2",
+"C106.2",
+"C107.2",
+"C108.2",
+"C109.2",
+"C110.2",
+"C111.2",
+"C116.2",
+"C117.2",
+"C118.2",
+"C121.2",
+"C123.2",
+"C1402.2",
+"C1403.2",
+"C1404.2",
+"C1405.2",
+"C201.2",
+"C203.2",
+"C204.2",
+"C205.2",
+"C206.2",
+"C207.2",
+"C208.2",
+"C209.2",
+"C210.2",
+"C211.2",
+"C216.2",
+"C217.2",
+"C218.2",
+"C221.2",
+"C223.2",
+"C301.2",
+"C303.2",
+"C304.2",
+"C305.2",
+"C306.2",
+"C307.2",
+"C308.2",
+"C309.2",
+"C310.2",
+"C311.2",
+"C316.2",
+"C317.2",
+"C318.2",
+"C321.2",
+"C323.2",
+"C401.2",
+"C403.2",
+"C404.2",
+"C405.2",
+"C406.2",
+"C407.2",
+"C408.2",
+"C409.2",
+"C410.2",
+"C411.2",
+"C416.2",
+"C417.2",
+"C418.2",
+"C421.2",
+"C423.2",
+"C501.2",
+"C503.2",
+"C504.2",
+"C505.2",
+"C506.2",
+"C507.2",
+"C508.2",
+"C509.2",
+"C510.2",
+"C511.2",
+"C516.2",
+"C519.2",
+"C522.2",
+"C523.2",
+"C601.2",
+"C603.2",
+"C604.2",
+"C605.2",
+"C606.2",
+"C607.2",
+"C608.2",
+"C609.2",
+"C610.2",
+"C611.2",
+"C616.2",
+"C619.2",
+"C622.2",
+"C623.2",
+"C701.2",
+"C702.2",
+"C703.2",
+"C704.2",
+"D101.2",
+"D102.3",
+"D1401.2",
+"D201.2",
+"D202.3",
+"D301.2",
+"D302.3",
+"D401.2",
+"D402.3",
+"D501.2",
+"D601.2",
+"J101.0",
+"J101.A1",
+"J101.A12",
+"J101.B1",
+"J101.B12",
+"J1401.1",
+"J201.0",
+"J201.A1",
+"J201.A12",
+"J201.B1",
+"J201.B12",
+"J301.0",
+"J301.A1",
+"J301.A12",
+"J301.B1",
+"J301.B12",
+"J401.0",
+"J401.A1",
+"J401.A12",
+"J401.B1",
+"J401.B12",
+"J501.4",
+"J501.5",
+"J501.6",
+"J601.4",
+"J601.5",
+"J601.6",
+"J701.1",
+"Q102.1",
+"Q102.2",
+"Q102.3",
+"Q202.1",
+"Q202.2",
+"Q202.3",
+"Q302.1",
+"Q302.2",
+"Q302.3",
+"Q402.1",
+"Q402.2",
+"Q402.3",
+"Q502.1",
+"Q502.2",
+"Q502.3",
+"Q602.1",
+"Q602.2",
+"Q602.3",
+"R103.2",
+"R1402.2",
+"R203.2",
+"R303.2",
+"R403.2",
+"R503.2",
+"R603.2",
+"R701.2",
+"R703.2",
+"RT101.2",
+"RT201.2",
+"RT301.2",
+"RT401.2",
+"RT501.2",
+"RT601.2",
+"TP105.1",
+"TP205.1",
+"TP305.1",
+"TP405.1",
+"U101.33",
+"U201.33",
+"U301.33",
+"U401.33",
+"U501.13",
+"U501.26",
+"U501.29",
+"U601.13",
+"U601.26",
+"U601.29",
+"U701.1",
+"U701.9"
+]
+},
+{
+"names": [
+"MAIN_BLEED_MID",
+[]
+],
+"pins": [
+"R1401.2",
+"R1402.1"
+]
+},
+{
+"names": [
+"C1_VIN",
+[]
+],
+"pins": [
+"C101.1",
+"C103.1",
+"C104.1",
+"C105.1",
+"F801.2",
+"Q101.5",
+"Q101.6",
+"Q101.7",
+"Q101.8",
+"U101.22"
+]
+},
+{
+"names": [
+"C2_VIN",
+[]
+],
+"pins": [
+"C201.1",
+"C203.1",
+"C204.1",
+"C205.1",
+"F901.2",
+"Q201.5",
+"Q201.6",
+"Q201.7",
+"Q201.8",
+"U201.22"
+]
+},
+{
+"names": [
+"C3_VIN",
+[]
+],
+"pins": [
+"C301.1",
+"C303.1",
+"C304.1",
+"C305.1",
+"F1001.2",
+"Q301.5",
+"Q301.6",
+"Q301.7",
+"Q301.8",
+"U301.22"
+]
+},
+{
+"names": [
+"C4_VIN",
+[]
+],
+"pins": [
+"C401.1",
+"C403.1",
+"C404.1",
+"C405.1",
+"F1101.2",
+"Q401.5",
+"Q401.6",
+"Q401.7",
+"Q401.8",
+"U401.22"
+]
+},
+{
+"names": [
+"A1_VIN",
+[]
+],
+"pins": [
+"C501.1",
+"C503.1",
+"C504.1",
+"C505.1",
+"F1201.2",
+"Q501.5",
+"Q501.6",
+"Q501.7",
+"Q501.8",
+"U501.19"
+]
+},
+{
+"names": [
+"A2_VIN",
+[]
+],
+"pins": [
+"C601.1",
+"C603.1",
+"C604.1",
+"C605.1",
+"F1301.2",
+"Q601.5",
+"Q601.6",
+"Q601.7",
+"Q601.8",
+"U601.19"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"J1401.3"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"J1401.4"
+]
+},
+{
+"names": [
+"C1_SW",
+[]
+],
+"pins": [
+"C112.2",
+"L101.1",
+"Q101.1",
+"Q101.2",
+"Q101.3",
+"Q102.5",
+"Q102.6",
+"Q102.7",
+"Q102.8",
+"R105.1",
+"U101.20"
+]
+},
+{
+"names": [
+"C1_HG",
+[]
+],
+"pins": [
+"Q101.4",
+"U101.21"
+]
+},
+{
+"names": [
+"C1_LG",
+[]
+],
+"pins": [
+"Q102.4",
+"U101.18"
+]
+},
+{
+"names": [
+"C1_VOUT",
+[]
+],
+"pins": [
+"C106.1",
+"C107.1",
+"C108.1",
+"C109.1",
+"C113.1",
+"L101.2",
+"R101.1",
+"U101.26",
+"U101.27",
+"U101.28",
+"U101.29"
+]
+},
+{
+"names": [
+"C1_CSN",
+[]
+],
+"pins": [
+"C113.2",
+"Q103.5",
+"R101.2",
+"U101.25"
+]
+},
+{
+"names": [
+"C1_GATE",
+[]
+],
+"pins": [
+"Q103.4",
+"U101.23"
+]
+},
+{
+"names": [
+"C1_VBUS",
+[]
+],
+"pins": [
+"C121.1",
+"J101.A4",
+"J101.A9",
+"J101.B4",
+"J101.B9",
+"Q103.1",
+"Q103.2",
+"Q103.3",
+"R104.1"
+]
+},
+{
+"names": [
+"C1_VBUS_SENSE",
+[]
+],
+"pins": [
+"R104.2",
+"U101.24"
+]
+},
+{
+"names": [
+"C1_VDD3V3",
+[]
+],
+"pins": [
+"C110.1",
+"U101.17"
+]
+},
+{
+"names": [
+"C1_VDD5",
+[]
+],
+"pins": [
+"C111.1",
+"U101.15"
+]
+},
+{
+"names": [
+"C1_BST",
+[]
+],
+"pins": [
+"C112.1",
+"U101.19"
+]
+},
+{
+"names": [
+"C1_COMP",
+[]
+],
+"pins": [
+"C115.1",
+"C116.1",
+"U101.8"
+]
+},
+{
+"names": [
+"C1_COMP_RC",
+[]
+],
+"pins": [
+"C115.2",
+"R103.1"
+]
+},
+{
+"names": [
+"C1_NTC",
+[]
+],
+"pins": [
+"RT101.1",
+"U101.9"
+]
+},
+{
+"names": [
+"C1_CC1",
+[]
+],
+"pins": [
+"C117.1",
+"D102.1",
+"J101.A5",
+"U101.2"
+]
+},
+{
+"names": [
+"C1_CC2",
+[]
+],
+"pins": [
+"C118.1",
+"D102.2",
+"J101.B5",
+"U101.3"
+]
+},
+{
+"names": [
+"C1_SNUB",
+[]
+],
+"pins": [
+"C123.1",
+"R105.2"
+]
+},
+{
+"names": [
+"C1_GPIO6",
+[]
+],
+"pins": [
+"TP101.1",
+"U101.13"
+]
+},
+{
+"names": [
+"C1_GPIO7",
+[]
+],
+"pins": [
+"TP102.1",
+"U101.14"
+]
+},
+{
+"names": [
+"C1_GPIO2",
+[]
+],
+"pins": [
+"TP103.1",
+"U101.11"
+]
+},
+{
+"names": [
+"C1_GPIO3",
+[]
+],
+"pins": [
+"TP104.1",
+"U101.12"
+]
+},
+{
+"names": [
+"C1_DM",
+[]
+],
+"pins": [
+"D101.3",
+"D101.4",
+"J101.A7",
+"J101.B7",
+"U101.1"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U101.4"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U101.5"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U101.6"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U101.7"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U101.10"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U101.16"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U101.30"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U101.31"
+]
+},
+{
+"names": [
+"C1_DP",
+[]
+],
+"pins": [
+"D101.1",
+"D101.6",
+"J101.A6",
+"J101.B6",
+"U101.32"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"D101.5"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"J101.B8"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"J101.A8"
+]
+},
+{
+"names": [
+"C2_SW",
+[]
+],
+"pins": [
+"C212.2",
+"L201.1",
+"Q201.1",
+"Q201.2",
+"Q201.3",
+"Q202.5",
+"Q202.6",
+"Q202.7",
+"Q202.8",
+"R205.1",
+"U201.20"
+]
+},
+{
+"names": [
+"C2_HG",
+[]
+],
+"pins": [
+"Q201.4",
+"U201.21"
+]
+},
+{
+"names": [
+"C2_LG",
+[]
+],
+"pins": [
+"Q202.4",
+"U201.18"
+]
+},
+{
+"names": [
+"C2_VOUT",
+[]
+],
+"pins": [
+"C206.1",
+"C207.1",
+"C208.1",
+"C209.1",
+"C213.1",
+"L201.2",
+"R201.1",
+"U201.26",
+"U201.27",
+"U201.28",
+"U201.29"
+]
+},
+{
+"names": [
+"C2_CSN",
+[]
+],
+"pins": [
+"C213.2",
+"Q203.5",
+"R201.2",
+"U201.25"
+]
+},
+{
+"names": [
+"C2_GATE",
+[]
+],
+"pins": [
+"Q203.4",
+"U201.23"
+]
+},
+{
+"names": [
+"C2_VBUS",
+[]
+],
+"pins": [
+"C221.1",
+"J201.A4",
+"J201.A9",
+"J201.B4",
+"J201.B9",
+"Q203.1",
+"Q203.2",
+"Q203.3",
+"R204.1"
+]
+},
+{
+"names": [
+"C2_VBUS_SENSE",
+[]
+],
+"pins": [
+"R204.2",
+"U201.24"
+]
+},
+{
+"names": [
+"C2_VDD3V3",
+[]
+],
+"pins": [
+"C210.1",
+"U201.17"
+]
+},
+{
+"names": [
+"C2_VDD5",
+[]
+],
+"pins": [
+"C211.1",
+"U201.15"
+]
+},
+{
+"names": [
+"C2_BST",
+[]
+],
+"pins": [
+"C212.1",
+"U201.19"
+]
+},
+{
+"names": [
+"C2_COMP",
+[]
+],
+"pins": [
+"C215.1",
+"C216.1",
+"U201.8"
+]
+},
+{
+"names": [
+"C2_COMP_RC",
+[]
+],
+"pins": [
+"C215.2",
+"R203.1"
+]
+},
+{
+"names": [
+"C2_NTC",
+[]
+],
+"pins": [
+"RT201.1",
+"U201.9"
+]
+},
+{
+"names": [
+"C2_CC1",
+[]
+],
+"pins": [
+"C217.1",
+"D202.1",
+"J201.A5",
+"U201.2"
+]
+},
+{
+"names": [
+"C2_CC2",
+[]
+],
+"pins": [
+"C218.1",
+"D202.2",
+"J201.B5",
+"U201.3"
+]
+},
+{
+"names": [
+"C2_SNUB",
+[]
+],
+"pins": [
+"C223.1",
+"R205.2"
+]
+},
+{
+"names": [
+"C2_GPIO6",
+[]
+],
+"pins": [
+"TP201.1",
+"U201.13"
+]
+},
+{
+"names": [
+"C2_GPIO7",
+[]
+],
+"pins": [
+"TP202.1",
+"U201.14"
+]
+},
+{
+"names": [
+"C2_GPIO2",
+[]
+],
+"pins": [
+"TP203.1",
+"U201.11"
+]
+},
+{
+"names": [
+"C2_GPIO3",
+[]
+],
+"pins": [
+"TP204.1",
+"U201.12"
+]
+},
+{
+"names": [
+"C2_DM",
+[]
+],
+"pins": [
+"D201.3",
+"D201.4",
+"J201.A7",
+"J201.B7",
+"U201.1"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U201.4"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U201.5"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U201.6"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U201.7"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U201.10"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U201.16"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U201.30"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U201.31"
+]
+},
+{
+"names": [
+"C2_DP",
+[]
+],
+"pins": [
+"D201.1",
+"D201.6",
+"J201.A6",
+"J201.B6",
+"U201.32"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"D201.5"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"J201.B8"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"J201.A8"
+]
+},
+{
+"names": [
+"C3_SW",
+[]
+],
+"pins": [
+"C312.2",
+"L301.1",
+"Q301.1",
+"Q301.2",
+"Q301.3",
+"Q302.5",
+"Q302.6",
+"Q302.7",
+"Q302.8",
+"R305.1",
+"U301.20"
+]
+},
+{
+"names": [
+"C3_HG",
+[]
+],
+"pins": [
+"Q301.4",
+"U301.21"
+]
+},
+{
+"names": [
+"C3_LG",
+[]
+],
+"pins": [
+"Q302.4",
+"U301.18"
+]
+},
+{
+"names": [
+"C3_VOUT",
+[]
+],
+"pins": [
+"C306.1",
+"C307.1",
+"C308.1",
+"C309.1",
+"C313.1",
+"L301.2",
+"R301.1",
+"U301.26",
+"U301.27",
+"U301.28",
+"U301.29"
+]
+},
+{
+"names": [
+"C3_CSN",
+[]
+],
+"pins": [
+"C313.2",
+"Q303.5",
+"R301.2",
+"U301.25"
+]
+},
+{
+"names": [
+"C3_GATE",
+[]
+],
+"pins": [
+"Q303.4",
+"U301.23"
+]
+},
+{
+"names": [
+"C3_VBUS",
+[]
+],
+"pins": [
+"C321.1",
+"J301.A4",
+"J301.A9",
+"J301.B4",
+"J301.B9",
+"Q303.1",
+"Q303.2",
+"Q303.3",
+"R304.1"
+]
+},
+{
+"names": [
+"C3_VBUS_SENSE",
+[]
+],
+"pins": [
+"R304.2",
+"U301.24"
+]
+},
+{
+"names": [
+"C3_VDD3V3",
+[]
+],
+"pins": [
+"C310.1",
+"U301.17"
+]
+},
+{
+"names": [
+"C3_VDD5",
+[]
+],
+"pins": [
+"C311.1",
+"U301.15"
+]
+},
+{
+"names": [
+"C3_BST",
+[]
+],
+"pins": [
+"C312.1",
+"U301.19"
+]
+},
+{
+"names": [
+"C3_COMP",
+[]
+],
+"pins": [
+"C315.1",
+"C316.1",
+"U301.8"
+]
+},
+{
+"names": [
+"C3_COMP_RC",
+[]
+],
+"pins": [
+"C315.2",
+"R303.1"
+]
+},
+{
+"names": [
+"C3_NTC",
+[]
+],
+"pins": [
+"RT301.1",
+"U301.9"
+]
+},
+{
+"names": [
+"C3_CC1",
+[]
+],
+"pins": [
+"C317.1",
+"D302.1",
+"J301.A5",
+"U301.2"
+]
+},
+{
+"names": [
+"C3_CC2",
+[]
+],
+"pins": [
+"C318.1",
+"D302.2",
+"J301.B5",
+"U301.3"
+]
+},
+{
+"names": [
+"C3_SNUB",
+[]
+],
+"pins": [
+"C323.1",
+"R305.2"
+]
+},
+{
+"names": [
+"C3_GPIO6",
+[]
+],
+"pins": [
+"TP301.1",
+"U301.13"
+]
+},
+{
+"names": [
+"C3_GPIO7",
+[]
+],
+"pins": [
+"TP302.1",
+"U301.14"
+]
+},
+{
+"names": [
+"C3_GPIO2",
+[]
+],
+"pins": [
+"TP303.1",
+"U301.11"
+]
+},
+{
+"names": [
+"C3_GPIO3",
+[]
+],
+"pins": [
+"TP304.1",
+"U301.12"
+]
+},
+{
+"names": [
+"C3_DM",
+[]
+],
+"pins": [
+"D301.3",
+"D301.4",
+"J301.A7",
+"J301.B7",
+"U301.1"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U301.4"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U301.5"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U301.6"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U301.7"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U301.10"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U301.16"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U301.30"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U301.31"
+]
+},
+{
+"names": [
+"C3_DP",
+[]
+],
+"pins": [
+"D301.1",
+"D301.6",
+"J301.A6",
+"J301.B6",
+"U301.32"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"D301.5"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"J301.B8"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"J301.A8"
+]
+},
+{
+"names": [
+"C4_SW",
+[]
+],
+"pins": [
+"C412.2",
+"L401.1",
+"Q401.1",
+"Q401.2",
+"Q401.3",
+"Q402.5",
+"Q402.6",
+"Q402.7",
+"Q402.8",
+"R405.1",
+"U401.20"
+]
+},
+{
+"names": [
+"C4_HG",
+[]
+],
+"pins": [
+"Q401.4",
+"U401.21"
+]
+},
+{
+"names": [
+"C4_LG",
+[]
+],
+"pins": [
+"Q402.4",
+"U401.18"
+]
+},
+{
+"names": [
+"C4_VOUT",
+[]
+],
+"pins": [
+"C406.1",
+"C407.1",
+"C408.1",
+"C409.1",
+"C413.1",
+"L401.2",
+"R401.1",
+"U401.26",
+"U401.27",
+"U401.28",
+"U401.29"
+]
+},
+{
+"names": [
+"C4_CSN",
+[]
+],
+"pins": [
+"C413.2",
+"Q403.5",
+"R401.2",
+"U401.25"
+]
+},
+{
+"names": [
+"C4_GATE",
+[]
+],
+"pins": [
+"Q403.4",
+"U401.23"
+]
+},
+{
+"names": [
+"C4_VBUS",
+[]
+],
+"pins": [
+"C421.1",
+"J401.A4",
+"J401.A9",
+"J401.B4",
+"J401.B9",
+"Q403.1",
+"Q403.2",
+"Q403.3",
+"R404.1"
+]
+},
+{
+"names": [
+"C4_VBUS_SENSE",
+[]
+],
+"pins": [
+"R404.2",
+"U401.24"
+]
+},
+{
+"names": [
+"C4_VDD3V3",
+[]
+],
+"pins": [
+"C410.1",
+"U401.17"
+]
+},
+{
+"names": [
+"C4_VDD5",
+[]
+],
+"pins": [
+"C411.1",
+"U401.15"
+]
+},
+{
+"names": [
+"C4_BST",
+[]
+],
+"pins": [
+"C412.1",
+"U401.19"
+]
+},
+{
+"names": [
+"C4_COMP",
+[]
+],
+"pins": [
+"C415.1",
+"C416.1",
+"U401.8"
+]
+},
+{
+"names": [
+"C4_COMP_RC",
+[]
+],
+"pins": [
+"C415.2",
+"R403.1"
+]
+},
+{
+"names": [
+"C4_NTC",
+[]
+],
+"pins": [
+"RT401.1",
+"U401.9"
+]
+},
+{
+"names": [
+"C4_CC1",
+[]
+],
+"pins": [
+"C417.1",
+"D402.1",
+"J401.A5",
+"U401.2"
+]
+},
+{
+"names": [
+"C4_CC2",
+[]
+],
+"pins": [
+"C418.1",
+"D402.2",
+"J401.B5",
+"U401.3"
+]
+},
+{
+"names": [
+"C4_SNUB",
+[]
+],
+"pins": [
+"C423.1",
+"R405.2"
+]
+},
+{
+"names": [
+"C4_GPIO6",
+[]
+],
+"pins": [
+"TP401.1",
+"U401.13"
+]
+},
+{
+"names": [
+"C4_GPIO7",
+[]
+],
+"pins": [
+"TP402.1",
+"U401.14"
+]
+},
+{
+"names": [
+"C4_GPIO2",
+[]
+],
+"pins": [
+"TP403.1",
+"U401.11"
+]
+},
+{
+"names": [
+"C4_GPIO3",
+[]
+],
+"pins": [
+"TP404.1",
+"U401.12"
+]
+},
+{
+"names": [
+"C4_DM",
+[]
+],
+"pins": [
+"D401.3",
+"D401.4",
+"J401.A7",
+"J401.B7",
+"U401.1"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U401.4"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U401.5"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U401.6"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U401.7"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U401.10"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U401.16"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U401.30"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U401.31"
+]
+},
+{
+"names": [
+"C4_DP",
+[]
+],
+"pins": [
+"D401.1",
+"D401.6",
+"J401.A6",
+"J401.B6",
+"U401.32"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"D401.5"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"J401.B8"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"J401.A8"
+]
+},
+{
+"names": [
+"A1_SW",
+[]
+],
+"pins": [
+"C512.2",
+"L501.1",
+"Q501.1",
+"Q501.2",
+"Q501.3",
+"Q502.5",
+"Q502.6",
+"Q502.7",
+"Q502.8",
+"R505.1",
+"U501.18"
+]
+},
+{
+"names": [
+"A1_HG",
+[]
+],
+"pins": [
+"Q501.4",
+"U501.17"
+]
+},
+{
+"names": [
+"A1_LG",
+[]
+],
+"pins": [
+"Q502.4",
+"U501.16"
+]
+},
+{
+"names": [
+"A1_VOUT",
+[]
+],
+"pins": [
+"C506.1",
+"C507.1",
+"C508.1",
+"C509.1",
+"C513.1",
+"L501.2",
+"R501.1",
+"U501.6",
+"U501.7",
+"U501.9"
+]
+},
+{
+"names": [
+"A1_CSNA",
+[]
+],
+"pins": [
+"C513.2",
+"C522.1",
+"Q504.5",
+"R501.2",
+"U501.8"
+]
+},
+{
+"names": [
+"A1_GATE",
+[]
+],
+"pins": [
+"Q504.4",
+"U501.23"
+]
+},
+{
+"names": [
+"A1_VBUS",
+[]
+],
+"pins": [
+"C519.1",
+"J501.1",
+"Q504.1",
+"Q504.2",
+"Q504.3",
+"R507.1"
+]
+},
+{
+"names": [
+"A1_VDD",
+[]
+],
+"pins": [
+"C510.1",
+"U501.12"
+]
+},
+{
+"names": [
+"A1_VDRV",
+[]
+],
+"pins": [
+"C511.1",
+"U501.14"
+]
+},
+{
+"names": [
+"A1_BST_CAP",
+[]
+],
+"pins": [
+"C512.1",
+"R506.2"
+]
+},
+{
+"names": [
+"A1_BST",
+[]
+],
+"pins": [
+"R506.1",
+"U501.15"
+]
+},
+{
+"names": [
+"A1_COMP",
+[]
+],
+"pins": [
+"C515.1",
+"C516.1",
+"U501.25"
+]
+},
+{
+"names": [
+"A1_COMP_RC",
+[]
+],
+"pins": [
+"C515.2",
+"R503.1"
+]
+},
+{
+"names": [
+"A1_NTC_SERIES",
+[]
+],
+"pins": [
+"R504.2",
+"RT501.1"
+]
+},
+{
+"names": [
+"A1_NTC",
+[]
+],
+"pins": [
+"R504.1",
+"U501.24"
+]
+},
+{
+"names": [
+"A1_VBUS_SENSE",
+[]
+],
+"pins": [
+"R507.2",
+"U501.11"
+]
+},
+{
+"names": [
+"A1_SNUB",
+[]
+],
+"pins": [
+"C523.1",
+"R505.2"
+]
+},
+{
+"names": [
+"A1_DM",
+[]
+],
+"pins": [
+"D501.3",
+"D501.4",
+"J501.2",
+"U501.28"
+]
+},
+{
+"names": [
+"A1_DP",
+[]
+],
+"pins": [
+"D501.1",
+"D501.6",
+"J501.3",
+"U501.27"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U501.22"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U501.21"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U501.20"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U501.10"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U501.5"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U501.4"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U501.3"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U501.2"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U501.1"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"D501.5"
+]
+},
+{
+"names": [
+"A2_SW",
+[]
+],
+"pins": [
+"C612.2",
+"L601.1",
+"Q601.1",
+"Q601.2",
+"Q601.3",
+"Q602.5",
+"Q602.6",
+"Q602.7",
+"Q602.8",
+"R605.1",
+"U601.18"
+]
+},
+{
+"names": [
+"A2_HG",
+[]
+],
+"pins": [
+"Q601.4",
+"U601.17"
+]
+},
+{
+"names": [
+"A2_LG",
+[]
+],
+"pins": [
+"Q602.4",
+"U601.16"
+]
+},
+{
+"names": [
+"A2_VOUT",
+[]
+],
+"pins": [
+"C606.1",
+"C607.1",
+"C608.1",
+"C609.1",
+"C613.1",
+"L601.2",
+"R601.1",
+"U601.6",
+"U601.7",
+"U601.9"
+]
+},
+{
+"names": [
+"A2_CSNA",
+[]
+],
+"pins": [
+"C613.2",
+"C622.1",
+"Q604.5",
+"R601.2",
+"U601.8"
+]
+},
+{
+"names": [
+"A2_GATE",
+[]
+],
+"pins": [
+"Q604.4",
+"U601.23"
+]
+},
+{
+"names": [
+"A2_VBUS",
+[]
+],
+"pins": [
+"C619.1",
+"J601.1",
+"Q604.1",
+"Q604.2",
+"Q604.3",
+"R607.1"
+]
+},
+{
+"names": [
+"A2_VDD",
+[]
+],
+"pins": [
+"C610.1",
+"U601.12"
+]
+},
+{
+"names": [
+"A2_VDRV",
+[]
+],
+"pins": [
+"C611.1",
+"U601.14"
+]
+},
+{
+"names": [
+"A2_BST_CAP",
+[]
+],
+"pins": [
+"C612.1",
+"R606.2"
+]
+},
+{
+"names": [
+"A2_BST",
+[]
+],
+"pins": [
+"R606.1",
+"U601.15"
+]
+},
+{
+"names": [
+"A2_COMP",
+[]
+],
+"pins": [
+"C615.1",
+"C616.1",
+"U601.25"
+]
+},
+{
+"names": [
+"A2_COMP_RC",
+[]
+],
+"pins": [
+"C615.2",
+"R603.1"
+]
+},
+{
+"names": [
+"A2_NTC_SERIES",
+[]
+],
+"pins": [
+"R604.2",
+"RT601.1"
+]
+},
+{
+"names": [
+"A2_NTC",
+[]
+],
+"pins": [
+"R604.1",
+"U601.24"
+]
+},
+{
+"names": [
+"A2_VBUS_SENSE",
+[]
+],
+"pins": [
+"R607.2",
+"U601.11"
+]
+},
+{
+"names": [
+"A2_SNUB",
+[]
+],
+"pins": [
+"C623.1",
+"R605.2"
+]
+},
+{
+"names": [
+"A2_DM",
+[]
+],
+"pins": [
+"D601.3",
+"D601.4",
+"J601.2",
+"U601.28"
+]
+},
+{
+"names": [
+"A2_DP",
+[]
+],
+"pins": [
+"D601.1",
+"D601.6",
+"J601.3",
+"U601.27"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U601.22"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U601.21"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U601.20"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U601.10"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U601.5"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U601.4"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U601.3"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U601.2"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U601.1"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"D601.5"
+]
+},
+{
+"names": [
+"AUX_RON",
+[]
+],
+"pins": [
+"R701.1",
+"U701.4"
+]
+},
+{
+"names": [
+"AUX_FB",
+[]
+],
+"pins": [
+"C707.2",
+"R702.2",
+"R703.1",
+"U701.5"
+]
+},
+{
+"names": [
+"?"
+],
+"pins": [
+"U701.6"
+]
+},
+{
+"names": [
+"AUX_BST",
+[]
+],
+"pins": [
+"C705.2",
+"U701.7"
+]
+},
+{
+"names": [
+"AUX_SW",
+[]
+],
+"pins": [
+"C705.1",
+"L701.1",
+"R704.1",
+"U701.8"
+]
+},
+{
+"names": [
+"FAN_12V",
+[]
+],
+"pins": [
+"C703.1",
+"C704.1",
+"C706.2",
+"J701.2",
+"L701.2",
+"R702.1"
+]
+},
+{
+"names": [
+"AUX_RIPPLE",
+[]
+],
+"pins": [
+"C706.1",
+"C707.1",
+"R704.2"
+]
+}
+],
+"unconnected": [
+[
+"P1",
+"J1401",
+"3",
+"3"
+],
+[
+"P1",
+"J1401",
+"4",
+"4"
+],
+[
+"P2",
+"U101",
+"4",
+"DP2"
+],
+[
+"P2",
+"U101",
+"5",
+"DM2"
+],
+[
+"P2",
+"U101",
+"6",
+"CC12"
+],
+[
+"P2",
+"U101",
+"7",
+"CC22"
+],
+[
+"P2",
+"U101",
+"10",
+"GPIO1"
+],
+[
+"P2",
+"U101",
+"16",
+"VD"
+],
+[
+"P2",
+"U101",
+"30",
+"GATE2"
+],
+[
+"P2",
+"U101",
+"31",
+"VBUS2"
+],
+[
+"P2",
+"D101",
+"5",
+"VBUS"
+],
+[
+"P2",
+"J101",
+"B8",
+"SBU2"
+],
+[
+"P2",
+"J101",
+"A8",
+"SBU1"
+],
+[
+"P2",
+"U201",
+"4",
+"DP2"
+],
+[
+"P2",
+"U201",
+"5",
+"DM2"
+],
+[
+"P2",
+"U201",
+"6",
+"CC12"
+],
+[
+"P2",
+"U201",
+"7",
+"CC22"
+],
+[
+"P2",
+"U201",
+"10",
+"GPIO1"
+],
+[
+"P2",
+"U201",
+"16",
+"VD"
+],
+[
+"P2",
+"U201",
+"30",
+"GATE2"
+],
+[
+"P2",
+"U201",
+"31",
+"VBUS2"
+],
+[
+"P2",
+"D201",
+"5",
+"VBUS"
+],
+[
+"P2",
+"J201",
+"B8",
+"SBU2"
+],
+[
+"P2",
+"J201",
+"A8",
+"SBU1"
+],
+[
+"P3",
+"U301",
+"4",
+"DP2"
+],
+[
+"P3",
+"U301",
+"5",
+"DM2"
+],
+[
+"P3",
+"U301",
+"6",
+"CC12"
+],
+[
+"P3",
+"U301",
+"7",
+"CC22"
+],
+[
+"P3",
+"U301",
+"10",
+"GPIO1"
+],
+[
+"P3",
+"U301",
+"16",
+"VD"
+],
+[
+"P3",
+"U301",
+"30",
+"GATE2"
+],
+[
+"P3",
+"U301",
+"31",
+"VBUS2"
+],
+[
+"P3",
+"D301",
+"5",
+"VBUS"
+],
+[
+"P3",
+"J301",
+"B8",
+"SBU2"
+],
+[
+"P3",
+"J301",
+"A8",
+"SBU1"
+],
+[
+"P3",
+"U401",
+"4",
+"DP2"
+],
+[
+"P3",
+"U401",
+"5",
+"DM2"
+],
+[
+"P3",
+"U401",
+"6",
+"CC12"
+],
+[
+"P3",
+"U401",
+"7",
+"CC22"
+],
+[
+"P3",
+"U401",
+"10",
+"GPIO1"
+],
+[
+"P3",
+"U401",
+"16",
+"VD"
+],
+[
+"P3",
+"U401",
+"30",
+"GATE2"
+],
+[
+"P3",
+"U401",
+"31",
+"VBUS2"
+],
+[
+"P3",
+"D401",
+"5",
+"VBUS"
+],
+[
+"P3",
+"J401",
+"B8",
+"SBU2"
+],
+[
+"P3",
+"J401",
+"A8",
+"SBU1"
+],
+[
+"P4",
+"U501",
+"22",
+"GATEC"
+],
+[
+"P4",
+"U501",
+"21",
+"SCK"
+],
+[
+"P4",
+"U501",
+"20",
+"SDA"
+],
+[
+"P4",
+"U501",
+"10",
+"VBUSC"
+],
+[
+"P4",
+"U501",
+"5",
+"IDC/FLED"
+],
+[
+"P4",
+"U501",
+"4",
+"DMC"
+],
+[
+"P4",
+"U501",
+"3",
+"DPC"
+],
+[
+"P4",
+"U501",
+"2",
+"CC1"
+],
+[
+"P4",
+"U501",
+"1",
+"CC2"
+],
+[
+"P4",
+"D501",
+"5",
+"VBUS"
+],
+[
+"P4",
+"U601",
+"22",
+"GATEC"
+],
+[
+"P4",
+"U601",
+"21",
+"SCK"
+],
+[
+"P4",
+"U601",
+"20",
+"SDA"
+],
+[
+"P4",
+"U601",
+"10",
+"VBUSC"
+],
+[
+"P4",
+"U601",
+"5",
+"IDC/FLED"
+],
+[
+"P4",
+"U601",
+"4",
+"DMC"
+],
+[
+"P4",
+"U601",
+"3",
+"DPC"
+],
+[
+"P4",
+"U601",
+"2",
+"CC1"
+],
+[
+"P4",
+"U601",
+"1",
+"CC2"
+],
+[
+"P4",
+"D601",
+"5",
+"VBUS"
+],
+[
+"P5",
+"U701",
+"6",
+"PGOOD"
+]
+]
+}

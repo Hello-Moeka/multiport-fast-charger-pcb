@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "result": {
+    "ports": [
+      "A1_VIN",
+      "A2_VIN"
+    ]
+  },
+  "windowId": "c4732cb2-0088-47c3-9070-6021b70a3e99"
+}

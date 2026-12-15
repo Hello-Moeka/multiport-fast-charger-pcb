@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "result": [
+    {
+      "des": "RT101",
+      "id": "8505f3ef497dcbc1",
+      "uniqueId": "gge153"
+    },
+    {
+      "des": "RT201",
+      "id": "5d99308eb22272f9",
+      "uniqueId": "gge376"
+    },
+    {
+      "des": "RT301",
+      "id": "bd02e2d00c51a9b7",
+      "uniqueId": "gge411"
+    },
+    {
+      "des": "RT401",
+      "id": "e607512c7e2d60d6",
+      "uniqueId": "gge446"
+    },
+    {
+      "des": "RT501",
+      "id": "fd151a0a3a8bd80f",
+      "uniqueId": "gge456"
+    },
+    {
+      "des": "RT601",
+      "id": "3bdc34454366f968",
+      "uniqueId": "gge300"
+    }
+  ],
+  "windowId": "6ec4eb38-982a-4f68-8d5d-365120e5e903"
+}

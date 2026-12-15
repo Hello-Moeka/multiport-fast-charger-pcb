@@ -1,0 +1,22 @@
+
+* Sim4 Output Cap Bank 200kHz Ripple Sharing: rated_27A_850W
+B_sr 0 vout I = 42.4115 * abs(sin(6.2831853e5 * time))
+I_load vout 0 DC 27.0000
+V_ip1 vout p1_a 0
+R_p1 p1_a p1_b 0.020
+L_p1 p1_b p1_c 10n
+C_p1 p1_c 0 220u IC=31.5
+R_p4 vout p4_b 0.005
+L_p4 p4_b p4_c 2.5n
+C_p4 p4_c 0 880u IC=31.5
+V_ie vout e_a 0
+R_e e_a e_b 0.045
+L_e e_b e_c 15n
+C_e e_c 0 1000u IC=31.5
+V_im vout m_a 0
+R_m m_a m_b 0.000833
+L_m m_b m_c 0.25n
+C_m m_c 0 27u IC=31.5
+.options method=gear reltol=0.002
+.tran 20n 200u 150u uic
+.end

@@ -1,0 +1,295 @@
+{
+  "success": true,
+  "result": [
+    {
+      "query": "XGL1010-223MED",
+      "matches": [
+        {
+          "uuid": "cf5ecaccae45486d8aff17688150061c",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [],
+          "ordinal": 0,
+          "name": "XGL1010-223MED",
+          "symbolName": "XGL1010-223MED",
+          "symbolUuid": "e5144795751f4e7295eaf503422e8ab2",
+          "footprintName": "IND-SMD_2P-L11.3-W10.0-XAL1010-153MED",
+          "footprintUuid": "0c34b3593a454609a4c0688857133e25",
+          "model3DName": "IND-SMD_2P-L11.3-W10.0-XAL1010-153MED",
+          "model3DUuid": "7da4abc7d3d843e5b9d2e49c0676af1e",
+          "description": "",
+          "manufacturer": "",
+          "manufacturerId": "XGL1010-223MED",
+          "supplier": "LCSC",
+          "supplierId": "C43243838",
+          "otherProperty": {
+            "LCSC Part Name": "XGL1010-223MED",
+            "Supplier Part": "C43243838",
+            "Manufacturer": "",
+            "Manufacturer Part": "XGL1010-223MED",
+            "Supplier Footprint": "-",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://www.coilcraft.com/getmedia/74cadb58-6b9c-48c4-bb79-ee1c2fd50028/xgl1010.pdf",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "e5144795751f4e7295eaf503422e8ab2",
+            "Designator": "U?",
+            "Footprint": "0c34b3593a454609a4c0688857133e25",
+            "3D Model": "7da4abc7d3d843e5b9d2e49c0676af1e",
+            "3D Model Title": "IND-SMD_2P-L11.3-W10.0-XAL1010-153MED",
+            "3D Model Transform": "393.7,444.881,0,0,0,0,0,0,0",
+            "Name": "={Manufacturer Part}",
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "query": "XAL8080-223MED",
+      "matches": [
+        {
+          "uuid": "a3b669a38ef9481d9e815d1e29410359",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [
+            "电感/线圈/变压器",
+            "功率电感"
+          ],
+          "ordinal": 0,
+          "name": "XAL8080-223MED",
+          "symbolName": "XAL8080-223MED",
+          "symbolUuid": "1a5541ddd65f4c7dbfd3a2fa8c8609d6",
+          "footprintName": "IND-SMD_L8.6-W8.1-P1.78_XAL8080-473MEB",
+          "footprintUuid": "c27b2c5541274cb99374051e919db795",
+          "model3DName": "IND-SMD_L8.6-W8.1-P1.78_XAL8080-473MEB",
+          "model3DUuid": "f0caaea6a7174c6a81e205cd408e1482",
+          "description": "电感值:22uH;精度:±20%;额定电流:5.6A;饱和电流(Isat):6.4A;",
+          "manufacturer": "Coilcraft(线艺)",
+          "manufacturerId": "XAL8080-223MED",
+          "supplier": "LCSC",
+          "supplierId": "C40897141",
+          "otherProperty": {
+            "LCSC Part Name": "22uH ±20% 6.4A",
+            "Supplier Part": "C40897141",
+            "Manufacturer": "Coilcraft(线艺)",
+            "Manufacturer Part": "XAL8080-223MED",
+            "Supplier Footprint": "SMD,8.6x8.1mm",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://www.coilcraft.com/getmedia/345e50d6-a804-4ecb-9a92-5185221faf3e/xal8080.pdf",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "1a5541ddd65f4c7dbfd3a2fa8c8609d6",
+            "Designator": "L?",
+            "Footprint": "c27b2c5541274cb99374051e919db795",
+            "3D Model": "f0caaea6a7174c6a81e205cd408e1482",
+            "3D Model Title": "IND-SMD_L8.6-W8.1-P1.78_XAL8080-473MEB",
+            "3D Model Transform": "318.897,338.976,0,0,0,0,0,0,0",
+            "Value": "22uH",
+            "Tolerance": "±20%",
+            "Current Rating": "5.6A",
+            "Current - Saturation(Isat)": "6.4A",
+            "DC Resistance(DCR)": "29.6mΩ",
+            "Name": "={Value}",
+            "Description": "电感值:22uH;精度:±20%;额定电流:5.6A;饱和电流(Isat):6.4A;"
+          }
+        }
+      ]
+    },
+    {
+      "query": "FXL1050-220-M",
+      "matches": [
+        {
+          "uuid": "088ac9ac10c94297a3ebb725e52e1dd9",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [
+            "电感/线圈/变压器",
+            "一体成型电感"
+          ],
+          "ordinal": 0,
+          "name": "FXL1050-220-M",
+          "symbolName": "FXL1050-220-M",
+          "symbolUuid": "9ce9a0d54bc3460584f2ef106549b985",
+          "footprintName": "IND-SMD_L11.5-W10.0_FXL1040",
+          "footprintUuid": "fed1ab1c78b94d4cb4f64d58a7c5e689",
+          "model3DName": "IND-SMD_L11.5-W10.0-H3.8_FXL1040",
+          "model3DUuid": "c9cd86c9f1ef4d748cb9537bf0f24325",
+          "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230414/D6E97BA583FD621A0A829EDAC7161ACC.jpg",
+          "description": "SMD，11.5x10x4.8mm   合金电感，一体成型电感，大电流",
+          "manufacturer": "cjiang(长江微电)",
+          "manufacturerId": "FXL1050-220-M",
+          "supplier": "LCSC",
+          "supplierId": "C5359266",
+          "otherProperty": {
+            "LCSC Part Name": "22uH ±20% 6A",
+            "Supplier Part": "C5359266",
+            "Manufacturer": "cjiang(长江微电)",
+            "Manufacturer Part": "FXL1050-220-M",
+            "Supplier Footprint": "SMD,11.5x10mm",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/FXL1050-220-M/6172042.html",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "9ce9a0d54bc3460584f2ef106549b985",
+            "Designator": "L?",
+            "Footprint": "fed1ab1c78b94d4cb4f64d58a7c5e689",
+            "3D Model": "c9cd86c9f1ef4d748cb9537bf0f24325",
+            "3D Model Title": "IND-SMD_L11.5-W10.0-H3.8_FXL1040",
+            "3D Model Transform": "452.755,393.7,0,0,0,0,0,0,0",
+            "Name": "={Manufacturer Part}",
+            "Description": "SMD，11.5x10x4.8mm   合金电感，一体成型电感，大电流"
+          }
+        }
+      ]
+    },
+    {
+      "query": "FXC1040-220M",
+      "matches": [
+        {
+          "uuid": "cae10d727e354f7e889ff916fa7aabfc",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [
+            "电感/线圈/变压器",
+            "功率电感"
+          ],
+          "ordinal": 0,
+          "name": "FXC1040-220M",
+          "symbolName": "FXC1040-220M",
+          "symbolUuid": "6e91443599fe44699fecd3ff9f5f14f4",
+          "footprintName": "IND-SMD_L11.8-W10.8",
+          "footprintUuid": "4d820ad894bb4605b421b49b5d986eb0",
+          "model3DName": "IND-SMD_L11.8-W10.8-H4.0",
+          "model3DUuid": "ca0dd4d1ee74474b8ccb410ae30c529f",
+          "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230108/A53BA29BC007FDB5B5A50C4B4FBF9210.jpg",
+          "description": "电感值:22uH;精度:±20%;额定电流:5A;饱和电流(Isat):7A;类型:一体成型电感;",
+          "manufacturer": "cjiang(长江微电)",
+          "manufacturerId": "FXC1040-220M",
+          "supplier": "LCSC",
+          "supplierId": "C208108",
+          "otherProperty": {
+            "LCSC Part Name": "22uH ±20% 7A",
+            "Supplier Part": "C208108",
+            "Manufacturer": "cjiang(长江微电)",
+            "Manufacturer Part": "FXC1040-220M",
+            "Supplier Footprint": "SMD,11x10x3.8mm",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20230516/39CD3EE0459A3E7196EAF902868F3DA4.pdf",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "6e91443599fe44699fecd3ff9f5f14f4",
+            "Designator": "L?",
+            "Footprint": "4d820ad894bb4605b421b49b5d986eb0",
+            "3D Model": "ca0dd4d1ee74474b8ccb410ae30c529f",
+            "3D Model Title": "IND-SMD_L11.8-W10.8-H4.0",
+            "3D Model Transform": "464.566,425.196,0,0,0,0,0,0,0",
+            "Value": "22uH",
+            "Tolerance": "±20%",
+            "Rated Current": "5A",
+            "Saturation Current (Isat)": "7A",
+            "DC Resistance (DCR)": "74mΩ",
+            "Type": "一体成型电感",
+            "Name": "={Value}",
+            "Description": "电感值:22uH;精度:±20%;额定电流:5A;饱和电流(Isat):7A;类型:一体成型电感;"
+          }
+        },
+        {
+          "uuid": "0130672642ca45ea86197bd308c4924f",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [
+            "电感/线圈/变压器",
+            "一体成型电感"
+          ],
+          "ordinal": 1,
+          "name": "FXC1040-220M_C961624",
+          "symbolName": "FXC1040-220M_C961624",
+          "symbolUuid": "8fdbac73d80e47d19ff283a29134bd6a",
+          "footprintName": "IND-SMD_L11.0-W10.0",
+          "footprintUuid": "dba3cf1ba8444961bdb2d6ef024cdd14",
+          "model3DName": "IND-SMD_L11.0-W10.0-H4.0",
+          "model3DUuid": "ace82c4a2fd2489881d6a760dfc5f25c",
+          "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20230104/09888D3E99904755F2D8F1F6F9A4276F.jpg",
+          "description": "SMD，11x10x3.8mm   羰基，一体成型电感",
+          "manufacturer": "cjiang(长江微电)",
+          "manufacturerId": "FXC1040-220M",
+          "supplier": "LCSC",
+          "supplierId": "C961624",
+          "otherProperty": {
+            "LCSC Part Name": "22uH ±20% 7A",
+            "Supplier Part": "C961624",
+            "Manufacturer": "cjiang(长江微电)",
+            "Manufacturer Part": "FXC1040-220M",
+            "Supplier Footprint": "SMD,11x10mm",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/FXC1040-220M/1042329.html",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "8fdbac73d80e47d19ff283a29134bd6a",
+            "Designator": "U?",
+            "Footprint": "dba3cf1ba8444961bdb2d6ef024cdd14",
+            "3D Model": "ace82c4a2fd2489881d6a760dfc5f25c",
+            "3D Model Title": "IND-SMD_L11.0-W10.0-H4.0",
+            "3D Model Transform": "433.07,393.704,0,0,0,0,0,0,0",
+            "Name": "={Manufacturer Part}",
+            "Description": "SMD，11x10x3.8mm   羰基，一体成型电感"
+          }
+        }
+      ]
+    },
+    {
+      "query": "FCH1365-220M",
+      "matches": [
+        {
+          "uuid": "6245f2f926c34a3d9bdd742239f9a78b",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [
+            "电感/线圈/变压器",
+            "一体成型电感"
+          ],
+          "ordinal": 0,
+          "name": "FCH1365-220M",
+          "symbolName": "FCH1365-220M",
+          "symbolUuid": "52c1aef7963845b4a84d7c5136d7db98",
+          "footprintName": "IND-SMD_L13.8-W12.8",
+          "footprintUuid": "9772127929db4296bfd98600383fe33f",
+          "model3DName": "IND-SMD_L13.8-W12.8",
+          "model3DUuid": "113f76f4c9e147fa97b622d38307045f",
+          "imageUuid": "https://alimg.szlcsc.com/upload/public/product/middle/20240110/06C104773DD1F820681669A7FD73DABC.jpg",
+          "description": "一体成型合金电感，大电流应用",
+          "manufacturer": "FC(方成)",
+          "manufacturerId": "FCH1365-220M",
+          "supplier": "LCSC",
+          "supplierId": "C20415555",
+          "otherProperty": {
+            "LCSC Part Name": "22uH ±20% 10A",
+            "Supplier Part": "C20415555",
+            "Manufacturer": "FC(方成)",
+            "Manufacturer Part": "FCH1365-220M",
+            "Supplier Footprint": "SMD,13.7x12.8mm",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://item.szlcsc.com/datasheet/FCH1365-220M/21741366.html",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "52c1aef7963845b4a84d7c5136d7db98",
+            "Designator": "U?",
+            "Footprint": "9772127929db4296bfd98600383fe33f",
+            "3D Model": "113f76f4c9e147fa97b622d38307045f",
+            "3D Model Title": "IND-SMD_L13.8-W12.8",
+            "3D Model Transform": "543.306,503.936,0,0,0,0,0,0,0",
+            "Value": "22uH",
+            "Tolerance": "±20%",
+            "Current Rating": "6.5A",
+            "Current - Saturation(Isat)": "10A",
+            "DC Resistance(DCR)": "32mΩ",
+            "Type": "一体成型电感",
+            "Name": "={Value}",
+            "Description": "一体成型合金电感，大电流应用"
+          }
+        }
+      ]
+    }
+  ],
+  "windowId": "f1586a78-76c9-4a08-a9b9-725e204a5321"
+}

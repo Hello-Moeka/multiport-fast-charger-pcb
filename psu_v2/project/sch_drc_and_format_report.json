@@ -1,0 +1,92 @@
+{
+  "drcResult": [
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "015178db586aefc1",
+          "sheet": "98aa56cb72331ffc",
+          "name": "F101($1I995)"
+        },
+        {
+          "primitiveId": "f6a44a2c55215de6",
+          "sheet": "98aa56cb72331ffc",
+          "name": "RV101($1I997)"
+        },
+        {
+          "primitiveId": "af32ab57c5d426ea",
+          "sheet": "98aa56cb72331ffc",
+          "name": "C201($1I1033)"
+        },
+        {
+          "primitiveId": "70184dcea4735f43",
+          "sheet": "98aa56cb72331ffc",
+          "name": "C202($1I1034)"
+        },
+        {
+          "primitiveId": "54bc876d6707cefa",
+          "sheet": "09f9e997a75aec3f",
+          "name": "C613($4I791)"
+        }
+      ]
+    }
+  ],
+  "drcCount": 1,
+  "componentCount": 238,
+  "formatResults": [
+    {
+      "page": "P1_EMI_PFC",
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 5,
+        "info": 1,
+        "byCode": {
+          "SCHEMA_REQUIRED": 4,
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    },
+    {
+      "page": "P2_LLC_Power",
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    },
+    {
+      "page": "P3_SR_Output_OVP",
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    },
+    {
+      "page": "P4_Aux_Fan_Ctrl",
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    }
+  ]
+}

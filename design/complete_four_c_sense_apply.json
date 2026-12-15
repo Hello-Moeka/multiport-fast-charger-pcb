@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "result": {
+    "complete_C_VBUS_sense": [
+      "C1_VBUS_SENSE",
+      "C2_VBUS_SENSE",
+      "C3_VBUS_SENSE",
+      "C4_VBUS_SENSE"
+    ],
+    "gate_paths_shortened": 2
+  },
+  "windowId": "1db12f06-8db3-4fbd-a86c-68a037a275b4"
+}

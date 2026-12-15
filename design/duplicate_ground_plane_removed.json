@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "result": {
+    "borders": [
+      {
+        "id": "2d5140e93d92172f",
+        "name": "GND_L2_98X96",
+        "layer": 15
+      }
+    ]
+  },
+  "windowId": "def9a17e-45a5-4c1c-884b-450009cb46a2"
+}

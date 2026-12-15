@@ -1,0 +1,42 @@
+* sim1_worst_1p5uH_nodamp
+.options reltol=1e-3 abstol=1e-9 vntol=1e-5 method=gear
+Vsup vin_src 0 PWL(0 0 1u 32.0)
+Rcab vin_src n_cab 15m
+Lcab n_cab n_xt 1.5u IC=0
+Rxt n_xt n_f14 1m
+Rf14 n_f14 bus_fused 1.2m
+
+* Main input bulk: 2x 470uF/63V (ESR 27m, ESL 5n each -> lumped 940u, 13.5m, 2.5n) + 2x 2.2uF (4.4u, 2.5m)
+Rbulk bus_fused n_b1 13.5m
+Lbulk n_b1 n_b2 2.5n IC=0
+Cbulk n_b2 0 940u IC=0
+Rmlcc bus_fused n_m1 2.5m
+Cmlcc n_m1 0 4.4u IC=0
+
+* 4x C-port branch banks (4 x [10m fuse+trace + 440u solid ESR 10m + 20u MLCC ESR 2m])
+RbrC bus_fused brC_cap 2.5m
+CbrC_solid brC_cap brC_g 1760u IC=0
+RbrC_esr brC_g 0 2.5m
+CbrC_mlcc brC_cap brC_mg 80u IC=0
+RbrC_mesr brC_mg 0 0.5m
+
+* 2x A-port branch banks (2 x [12m fuse+trace + 440u solid + 20u MLCC])
+RbrA bus_fused brA_cap 6m
+CbrA_solid brA_cap brA_g 880u IC=0
+RbrA_esr brA_g 0 5m
+CbrA_mlcc brA_cap brA_mg 40u IC=0
+RbrA_mesr brA_mg 0 1m
+
+* Auxiliary LM5164 input cap (2x 2.2uF)
+Raux bus_fused n_aux 2.5m
+Caux n_aux 0 4.4u IC=0
+
+
+* Behavioral SMCJ33A TVS (Vbr=36.7V, Rd=0.55 Ohm smooth diode)
+Btvs bus_fused 0 I = (v(bus_fused) > 36.7) ? ((v(bus_fused)-36.7)/0.55) : 0
+
+* Bleed resistor 20k
+Rbleed bus_fused 0 20k
+
+.tran 200n 2.5m UIC
+.end

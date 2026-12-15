@@ -1,0 +1,91 @@
+﻿designator,branch,value,manufacturer_part,lcsc,footprint,status
+U801,C1,TPS26631PWPR,TPS26631PWPR,C2866319,HTSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL-EP,draft_not_procurement_approved
+Q801,C1,CSD18540Q5B,CSD18540Q5B,C86513,VSON-CLIP-8_L5.0-W6.0-P1.27-BL,draft_not_procurement_approved
+Q802,C1,2N7002BK,"2N7002BK,215",C282405,SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR,draft_not_procurement_approved
+J801,C1,RESET normally open,,C124375,HDR-TH_2P-P2.54-V-M-1,draft_not_procurement_approved
+R801,C1,475k 0.1%,RT0805BRD07475KL,C865513,R0805,draft_not_procurement_approved
+R802,C1,20.5k 0.1%,RT0805BRD0720K5L,C865292,R0805,draft_not_procurement_approved
+R803,C1,619k 0.1%,RT0805BRD07619KL,C865588,R0805,draft_not_procurement_approved
+R804,C1,22.1k 0.1%,RT0805BRD0722K1L,C865310,R0805,draft_not_procurement_approved
+R805,C1,475k 0.1%,RT0805BRD07475KL,C865513,R0805,draft_not_procurement_approved
+R806,C1,20.5k 0.1%,RT0805BRD0720K5L,C865292,R0805,draft_not_procurement_approved
+R807,C1,3.16k 1%,RC0805FR-073K16L,C273906,R0805,draft_not_procurement_approved
+C801,C1,22nF 50V,CC0805KRX7R9BB223,C107147,C0805,draft_not_procurement_approved
+C802,C1,2.2uF 100V,CGA6N3X7R2A225K230AB,C6112656,C1210,draft_not_procurement_approved
+C803,C1,100uF 50V,EEUFR1H101,C178702,CAP-TH_BD8.0-P3.50-D0.6-FD_1,draft_not_procurement_approved
+C804,C1,2.2uF 100V,CGA6N3X7R2A225K230AB,C6112656,C1210,draft_not_procurement_approved
+U901,C2,TPS26631PWPR,TPS26631PWPR,C2866319,HTSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL-EP,draft_not_procurement_approved
+Q901,C2,CSD18540Q5B,CSD18540Q5B,C86513,VSON-CLIP-8_L5.0-W6.0-P1.27-BL,draft_not_procurement_approved
+Q902,C2,2N7002BK,"2N7002BK,215",C282405,SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR,draft_not_procurement_approved
+J901,C2,RESET normally open,,C124375,HDR-TH_2P-P2.54-V-M-1,draft_not_procurement_approved
+R901,C2,475k 0.1%,RT0805BRD07475KL,C865513,R0805,draft_not_procurement_approved
+R902,C2,20.5k 0.1%,RT0805BRD0720K5L,C865292,R0805,draft_not_procurement_approved
+R903,C2,619k 0.1%,RT0805BRD07619KL,C865588,R0805,draft_not_procurement_approved
+R904,C2,22.1k 0.1%,RT0805BRD0722K1L,C865310,R0805,draft_not_procurement_approved
+R905,C2,475k 0.1%,RT0805BRD07475KL,C865513,R0805,draft_not_procurement_approved
+R906,C2,20.5k 0.1%,RT0805BRD0720K5L,C865292,R0805,draft_not_procurement_approved
+R907,C2,3.16k 1%,RC0805FR-073K16L,C273906,R0805,draft_not_procurement_approved
+C901,C2,22nF 50V,CC0805KRX7R9BB223,C107147,C0805,draft_not_procurement_approved
+C902,C2,2.2uF 100V,CGA6N3X7R2A225K230AB,C6112656,C1210,draft_not_procurement_approved
+C903,C2,100uF 50V,EEUFR1H101,C178702,CAP-TH_BD8.0-P3.50-D0.6-FD_1,draft_not_procurement_approved
+C904,C2,2.2uF 100V,CGA6N3X7R2A225K230AB,C6112656,C1210,draft_not_procurement_approved
+U1001,C3,TPS26631PWPR,TPS26631PWPR,C2866319,HTSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL-EP,draft_not_procurement_approved
+Q1001,C3,CSD18540Q5B,CSD18540Q5B,C86513,VSON-CLIP-8_L5.0-W6.0-P1.27-BL,draft_not_procurement_approved
+Q1002,C3,2N7002BK,"2N7002BK,215",C282405,SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR,draft_not_procurement_approved
+J1001,C3,RESET normally open,,C124375,HDR-TH_2P-P2.54-V-M-1,draft_not_procurement_approved
+R1001,C3,475k 0.1%,RT0805BRD07475KL,C865513,R0805,draft_not_procurement_approved
+R1002,C3,20.5k 0.1%,RT0805BRD0720K5L,C865292,R0805,draft_not_procurement_approved
+R1003,C3,619k 0.1%,RT0805BRD07619KL,C865588,R0805,draft_not_procurement_approved
+R1004,C3,22.1k 0.1%,RT0805BRD0722K1L,C865310,R0805,draft_not_procurement_approved
+R1005,C3,475k 0.1%,RT0805BRD07475KL,C865513,R0805,draft_not_procurement_approved
+R1006,C3,20.5k 0.1%,RT0805BRD0720K5L,C865292,R0805,draft_not_procurement_approved
+R1007,C3,3.16k 1%,RC0805FR-073K16L,C273906,R0805,draft_not_procurement_approved
+C1001,C3,22nF 50V,CC0805KRX7R9BB223,C107147,C0805,draft_not_procurement_approved
+C1002,C3,2.2uF 100V,CGA6N3X7R2A225K230AB,C6112656,C1210,draft_not_procurement_approved
+C1003,C3,100uF 50V,EEUFR1H101,C178702,CAP-TH_BD8.0-P3.50-D0.6-FD_1,draft_not_procurement_approved
+C1004,C3,2.2uF 100V,CGA6N3X7R2A225K230AB,C6112656,C1210,draft_not_procurement_approved
+U1101,C4,TPS26631PWPR,TPS26631PWPR,C2866319,HTSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL-EP,draft_not_procurement_approved
+Q1101,C4,CSD18540Q5B,CSD18540Q5B,C86513,VSON-CLIP-8_L5.0-W6.0-P1.27-BL,draft_not_procurement_approved
+Q1102,C4,2N7002BK,"2N7002BK,215",C282405,SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR,draft_not_procurement_approved
+J1101,C4,RESET normally open,,C124375,HDR-TH_2P-P2.54-V-M-1,draft_not_procurement_approved
+R1101,C4,475k 0.1%,RT0805BRD07475KL,C865513,R0805,draft_not_procurement_approved
+R1102,C4,20.5k 0.1%,RT0805BRD0720K5L,C865292,R0805,draft_not_procurement_approved
+R1103,C4,619k 0.1%,RT0805BRD07619KL,C865588,R0805,draft_not_procurement_approved
+R1104,C4,22.1k 0.1%,RT0805BRD0722K1L,C865310,R0805,draft_not_procurement_approved
+R1105,C4,475k 0.1%,RT0805BRD07475KL,C865513,R0805,draft_not_procurement_approved
+R1106,C4,20.5k 0.1%,RT0805BRD0720K5L,C865292,R0805,draft_not_procurement_approved
+R1107,C4,3.16k 1%,RC0805FR-073K16L,C273906,R0805,draft_not_procurement_approved
+C1101,C4,22nF 50V,CC0805KRX7R9BB223,C107147,C0805,draft_not_procurement_approved
+C1102,C4,2.2uF 100V,CGA6N3X7R2A225K230AB,C6112656,C1210,draft_not_procurement_approved
+C1103,C4,100uF 50V,EEUFR1H101,C178702,CAP-TH_BD8.0-P3.50-D0.6-FD_1,draft_not_procurement_approved
+C1104,C4,2.2uF 100V,CGA6N3X7R2A225K230AB,C6112656,C1210,draft_not_procurement_approved
+U1201,A1,TPS26631PWPR,TPS26631PWPR,C2866319,HTSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL-EP,draft_not_procurement_approved
+Q1201,A1,CSD18540Q5B,CSD18540Q5B,C86513,VSON-CLIP-8_L5.0-W6.0-P1.27-BL,draft_not_procurement_approved
+Q1202,A1,2N7002BK,"2N7002BK,215",C282405,SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR,draft_not_procurement_approved
+J1201,A1,RESET normally open,,C124375,HDR-TH_2P-P2.54-V-M-1,draft_not_procurement_approved
+R1201,A1,475k 0.1%,RT0805BRD07475KL,C865513,R0805,draft_not_procurement_approved
+R1202,A1,20.5k 0.1%,RT0805BRD0720K5L,C865292,R0805,draft_not_procurement_approved
+R1203,A1,619k 0.1%,RT0805BRD07619KL,C865588,R0805,draft_not_procurement_approved
+R1204,A1,22.1k 0.1%,RT0805BRD0722K1L,C865310,R0805,draft_not_procurement_approved
+R1205,A1,475k 0.1%,RT0805BRD07475KL,C865513,R0805,draft_not_procurement_approved
+R1206,A1,20.5k 0.1%,RT0805BRD0720K5L,C865292,R0805,draft_not_procurement_approved
+R1207,A1,4.22k 1%,RC0805FR-074K22L,C273912,R0805,draft_not_procurement_approved
+C1201,A1,22nF 50V,CC0805KRX7R9BB223,C107147,C0805,draft_not_procurement_approved
+C1202,A1,2.2uF 100V,CGA6N3X7R2A225K230AB,C6112656,C1210,draft_not_procurement_approved
+C1203,A1,100uF 50V,EEUFR1H101,C178702,CAP-TH_BD8.0-P3.50-D0.6-FD_1,draft_not_procurement_approved
+C1204,A1,2.2uF 100V,CGA6N3X7R2A225K230AB,C6112656,C1210,draft_not_procurement_approved
+U1301,A2,TPS26631PWPR,TPS26631PWPR,C2866319,HTSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL-EP,draft_not_procurement_approved
+Q1301,A2,CSD18540Q5B,CSD18540Q5B,C86513,VSON-CLIP-8_L5.0-W6.0-P1.27-BL,draft_not_procurement_approved
+Q1302,A2,2N7002BK,"2N7002BK,215",C282405,SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR,draft_not_procurement_approved
+J1301,A2,RESET normally open,,C124375,HDR-TH_2P-P2.54-V-M-1,draft_not_procurement_approved
+R1301,A2,475k 0.1%,RT0805BRD07475KL,C865513,R0805,draft_not_procurement_approved
+R1302,A2,20.5k 0.1%,RT0805BRD0720K5L,C865292,R0805,draft_not_procurement_approved
+R1303,A2,619k 0.1%,RT0805BRD07619KL,C865588,R0805,draft_not_procurement_approved
+R1304,A2,22.1k 0.1%,RT0805BRD0722K1L,C865310,R0805,draft_not_procurement_approved
+R1305,A2,475k 0.1%,RT0805BRD07475KL,C865513,R0805,draft_not_procurement_approved
+R1306,A2,20.5k 0.1%,RT0805BRD0720K5L,C865292,R0805,draft_not_procurement_approved
+R1307,A2,4.22k 1%,RC0805FR-074K22L,C273912,R0805,draft_not_procurement_approved
+C1301,A2,22nF 50V,CC0805KRX7R9BB223,C107147,C0805,draft_not_procurement_approved
+C1302,A2,2.2uF 100V,CGA6N3X7R2A225K230AB,C6112656,C1210,draft_not_procurement_approved
+C1303,A2,100uF 50V,EEUFR1H101,C178702,CAP-TH_BD8.0-P3.50-D0.6-FD_1,draft_not_procurement_approved
+C1304,A2,2.2uF 100V,CGA6N3X7R2A225K230AB,C6112656,C1210,draft_not_procurement_approved

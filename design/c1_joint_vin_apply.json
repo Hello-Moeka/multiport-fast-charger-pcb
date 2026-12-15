@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "result": {
+    "cap": "C112",
+    "connected_VIN": "U101.22",
+    "replanned": [
+      "C1_HG",
+      "C1_GATE",
+      "C1_VIN"
+    ]
+  },
+  "windowId": "c4732cb2-0088-47c3-9070-6021b70a3e99"
+}

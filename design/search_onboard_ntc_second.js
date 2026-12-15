@@ -1,0 +1,1 @@
+const queries=['0805 100k 4665','0805 100k 4700','SDNT2012X104','QN0805X104','NCP21XH103','NTCG203NH104'];const result=[];for(const q of queries)result.push({query:q,devices:await eda.lib_Device.search(q,undefined,undefined,undefined,12,1)});return result;

@@ -1,0 +1,12 @@
+* Sim-1B: 180VAC 850W Full-Load CCM PFC 100Hz Bus Ripple (Cbulk=450uF)
+.options reltol=1e-3 abstol=1e-8 vntol=1e-4 method=gear
+* Ideal unity-PF rectified input power into 400V bus via PFC boost stage (eff=97.3%)
+V_ac_ref vac_abs 0 SIN(0 254.56 50)
+* Boost power transfer current into 400V bulk bus: P_in(t) = 2*P_dc*sin^2(wt), with slow voltage loop regulating avg to 400V
+B_pfc 0 vpfc I = (2.0 * 885.0 * (sin(2*3.14159265*50*time))^2) / max(300, v(vpfc))
+R_esr vpfc n_c 120.0m
+C_bulk n_c 0 450.0u IC=400
+* Constant 885W LLC primary load
+B_load vpfc 0 I = 885.0 / max(300, v(vpfc))
+.tran 50u 80m UIC
+.end

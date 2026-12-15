@@ -1,0 +1,8 @@
+{
+  "plans": [],
+  "failures": [
+    1,
+    2
+  ],
+  "status": "OFFLINE_NOT_APPLIED"
+}

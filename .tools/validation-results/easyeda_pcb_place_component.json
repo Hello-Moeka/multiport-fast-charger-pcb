@@ -1,0 +1,18 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": false,\n  \"not_available\": true,\n  \"error\": \"Direct PCB component creation is not supported by the verified EasyEDA Pro runtime.\",\n  \"remediation\": \"Place the component in the schematic with addIntoPcb enabled, run easyeda_schematic_sync_to_pcb, confirm the native import dialog, then reposition it with easyeda_pcb_modify_component.\"\n}"
+      }
+    ],
+    "structuredContent": {
+      "success": false,
+      "not_available": true,
+      "error": "Direct PCB component creation is not supported by the verified EasyEDA Pro runtime.",
+      "remediation": "Place the component in the schematic with addIntoPcb enabled, run easyeda_schematic_sync_to_pcb, confirm the native import dialog, then reposition it with easyeda_pcb_modify_component."
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

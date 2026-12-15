@@ -1,0 +1,58 @@
+{
+  "success": true,
+  "result": {
+    "component": {
+      "async": true,
+      "primitiveType": "Component",
+      "primitiveId": "f5ce41396bbabf82",
+      "componentType": "part",
+      "x": 140,
+      "y": 220,
+      "subPartName": "XT60PW-F_C428722.1",
+      "rotation": 0,
+      "mirror": false,
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "net": "",
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "uuid": "704d16e1892e798f",
+        "name": "XT60PW-F"
+      },
+      "symbol": {
+        "uuid": "9c91807d740c0723",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "XT60PW-F_C428722"
+      },
+      "footprint": {
+        "uuid": "c98a0b63ef002e12",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "TH_2P-XT60PW-F"
+      },
+      "designator": "J1401",
+      "name": "XT60PW-F / 卧式输入",
+      "uniqueId": "gge323",
+      "manufacturer": "AMASS(艾迈斯)",
+      "manufacturerId": "XT60PW-F",
+      "supplier": "LCSC",
+      "supplierId": "C428722",
+      "otherProperty": {
+        "PCB Layer": "Default",
+        "LCSC Part Name": "AMASS(艾迈斯)插头锂电池组充电接头 线到板连接器大电流30A连接器 航模电调卧式焊板 母头XT60PW-F.G.Y",
+        "Supplier Footprint": "-",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/XT60PW-F/423834.html",
+        "colour": "黄色",
+        "Connector type": "卧式插头",
+        "interface form": "母头",
+        "Description": ""
+      }
+    },
+    "personalLibrary": "9d12505a4e644070825fc7292186f23f",
+    "projectLibrary": "project",
+    "sourceAPI": "undefined",
+    "updateSourceAPI": "function",
+    "copyAPI": "function"
+  },
+  "windowId": "c95c4a12-8cf5-42cc-98af-5db8a961968b"
+}

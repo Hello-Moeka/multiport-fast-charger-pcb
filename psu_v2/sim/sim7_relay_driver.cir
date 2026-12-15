@@ -1,0 +1,29 @@
+* Sim-7 v2 (P0-4): K101 Relay Driver Q601=2N7002 (C8545, SOT-23 pin-compatible) vs v1 Broken
+.options reltol=1e-3 abstol=1e-9 vntol=1e-5 method=gear
+Vvcc vcc 0 PWL(0 0 5m 14.5 1.0 14.5)
+* v2 Fixed Driver: R610=33k, C610=4.7uF, R611=10k, R614=47k, Q601=2N7002 (Vth=2.1V, Rds_on~1.5 Ohm)
+R610 vcc rc_dly 33k
+C610 rc_dly 0 4.7u IC=0
+R611 rc_dly qg 10k
+R614 qg 0 47k
+C612 qg 0 100n IC=0
+R612_613 vcc coil_pos 80
+Rk101 coil_pos coil_drv 360
+D604 coil_drv coil_pos D1N4148
+M601 coil_drv qg 0 0 M2N7002
+.model M2N7002 NMOS(LEVEL=1 VTO=2.1 KP=0.35 RD=0.8 RS=0.4 LAMBDA=0.02)
+
+* v1 Broken Driver for direct comparison: R610=100k, C610=2.2uF, R611=100k, R614=10k, MMBT3904
+R610_v1 vcc rc_v1 100k
+C610_v1 rc_v1 0 2.2u IC=0
+R611_v1 rc_v1 qb_v1 100k
+R614_v1 qb_v1 0 10k
+C612_v1 qb_v1 0 100n IC=0
+R612_v1 vcc cpos_v1 80
+Rk_v1 cpos_v1 cdrv_v1 360
+Q601_v1 cdrv_v1 qb_v1 0 Q3904
+
+.model D1N4148 D(IS=2.52e-9 RS=0.568 N=1.752 BV=100 IBV=100u)
+.model Q3904 NPN(IS=6.734f XTI=3 EG=1.11 VAF=74.03 BF=200 NE=1.259 ISE=6.734f IKF=66.78m XTB=1.5 BR=6.092 NC=2 ISC=0 IKR=0 RC=1 CJC=3.638p MJC=0.3085 VJC=0.75 FC=0.5 CJE=4.493p MJE=0.2593 VJE=0.75 TR=239.5n TF=301.2p)
+.tran 1m 0.6 UIC
+.end

@@ -1,0 +1,100 @@
+{
+  "assumptions": {
+    "vin_min_V": 30.4,
+    "dc_efficiency": 0.92,
+    "aux_input_budget_W": 12,
+    "efuse_hot_max_ohm": 0.053,
+    "blocking_fet_hot_budget_ohm": 0.0044,
+    "resistor_tolerance": 0.01,
+    "limit_accuracy_for_all_current_limits_above_1A": 0.07,
+    "pulse_multiplier": 2,
+    "pulse_time_max_ms": 31,
+    "A_hardware_budget_W_per_port": 100,
+    "A_budget_is_not_protocol_rating": true
+  },
+  "branches": [
+    {
+      "port": "C1",
+      "output_W": 140,
+      "RILIM_kohm": 3.16,
+      "nominal_limit_A": 5.69620253164557,
+      "min_limit_A": 5.245018172703346,
+      "max_limit_A": 6.15650172612198,
+      "full_load_at_30_4V_A": 5.053948907171349,
+      "path_loss_W": 1.4661337345315322,
+      "normal_margin_A": 0.191069265531997,
+      "single_overload_total_A": 35.0695574143547
+    },
+    {
+      "port": "C2",
+      "output_W": 140,
+      "RILIM_kohm": 3.16,
+      "nominal_limit_A": 5.69620253164557,
+      "min_limit_A": 5.245018172703346,
+      "max_limit_A": 6.15650172612198,
+      "full_load_at_30_4V_A": 5.053948907171349,
+      "path_loss_W": 1.4661337345315322,
+      "normal_margin_A": 0.191069265531997,
+      "single_overload_total_A": 35.0695574143547
+    },
+    {
+      "port": "C3",
+      "output_W": 140,
+      "RILIM_kohm": 3.16,
+      "nominal_limit_A": 5.69620253164557,
+      "min_limit_A": 5.245018172703346,
+      "max_limit_A": 6.15650172612198,
+      "full_load_at_30_4V_A": 5.053948907171349,
+      "path_loss_W": 1.4661337345315322,
+      "normal_margin_A": 0.191069265531997,
+      "single_overload_total_A": 35.0695574143547
+    },
+    {
+      "port": "C4",
+      "output_W": 140,
+      "RILIM_kohm": 3.16,
+      "nominal_limit_A": 5.69620253164557,
+      "min_limit_A": 5.245018172703346,
+      "max_limit_A": 6.15650172612198,
+      "full_load_at_30_4V_A": 5.053948907171349,
+      "path_loss_W": 1.4661337345315322,
+      "normal_margin_A": 0.191069265531997,
+      "single_overload_total_A": 35.0695574143547
+    },
+    {
+      "port": "A1",
+      "output_W": 100,
+      "RILIM_kohm": 4.22,
+      "nominal_limit_A": 4.265402843601896,
+      "min_limit_A": 3.927549153019567,
+      "max_limit_A": 4.610081861266695,
+      "full_load_at_30_4V_A": 3.5999851992457144,
+      "path_loss_W": 0.743897883156843,
+      "normal_margin_A": 0.32756395377385283,
+      "single_overload_total_A": 33.43068139256976
+    },
+    {
+      "port": "A2",
+      "output_W": 100,
+      "RILIM_kohm": 4.22,
+      "nominal_limit_A": 4.265402843601896,
+      "min_limit_A": 3.927549153019567,
+      "max_limit_A": 4.610081861266695,
+      "full_load_at_30_4V_A": 3.5999851992457144,
+      "path_loss_W": 0.743897883156843,
+      "normal_margin_A": 0.32756395377385283,
+      "single_overload_total_A": 33.43068139256976
+    }
+  ],
+  "normal_full_load_A": 27.810502869282086,
+  "single_overload_max_A": 35.0695574143547,
+  "provisional_supply": "32V / 40A for 760W conservative hardware envelope; no foldback below 36A for >=31ms single-branch overload; measure microsecond peaks",
+  "not_included": [
+    "main input path losses",
+    "measured MOS temperature dependence",
+    "USB buck startup/load sequencing",
+    "hard-short sub-microsecond current peak",
+    "all six simultaneous faults",
+    "supply control-loop and cable impedance"
+  ]
+}

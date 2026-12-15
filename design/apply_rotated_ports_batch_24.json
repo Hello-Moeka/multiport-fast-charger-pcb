@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "result": {
+    "updated": [
+      "R703",
+      "R704",
+      "R1401",
+      "R1402"
+    ],
+    "status": "rotated_ports_compaction_trial"
+  },
+  "windowId": "def9a17e-45a5-4c1c-884b-450009cb46a2"
+}

@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "result": {
+    "updated": [
+      "C222",
+      "R203",
+      "R204",
+      "R205",
+      "C305",
+      "C310"
+    ],
+    "status": "electrical_core_back_orientation_corrected_unrouted"
+  },
+  "windowId": "f5ee321a-4ee8-40ec-b5eb-4ea9ae11fdb7"
+}

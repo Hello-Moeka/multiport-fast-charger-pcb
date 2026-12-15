@@ -1,0 +1,3047 @@
+{
+  "stage": "four_c_sense_complete",
+  "entries_by_net": {
+    "A1_VOUT": 6,
+    "A2_VOUT": 6,
+    "FAN_12V": 6,
+    "C1_VOUT": 5,
+    "C2_VOUT": 5,
+    "BUS_32V_FUSED": 5,
+    "C1_UNUSED_VBUS": 5,
+    "A2_UNUSED_CSN": 5,
+    "A2_UNUSED_VBUS": 5,
+    "C2_UNUSED_VBUS": 5,
+    "C3_UNUSED_VBUS": 5,
+    "C4_UNUSED_CSN": 5,
+    "C4_UNUSED_VBUS": 5,
+    "A1_UNUSED_CSN": 5,
+    "A1_UNUSED_VBUS": 5,
+    "GND": 4,
+    "C3_VOUT": 4,
+    "C1_UNUSED_CSN": 4,
+    "C2_UNUSED_CSN": 4,
+    "C3_UNUSED_CSN": 4,
+    "AUX_SW": 4,
+    "AUX_FB": 4,
+    "C4_VOUT": 3,
+    "C1_COMP": 3,
+    "C1_CC1": 3,
+    "C1_CC2": 3,
+    "A2_COMP": 3,
+    "C1_DP": 3,
+    "C1_DM": 3,
+    "C2_COMP": 3,
+    "C2_CC1": 3,
+    "C2_CC2": 3,
+    "C3_COMP": 3,
+    "C3_CC1": 3,
+    "C3_CC2": 3,
+    "C4_COMP": 3,
+    "C4_CC1": 3,
+    "C4_CC2": 3,
+    "A1_COMP": 3,
+    "AUX_RIPPLE": 3,
+    "C2_DP": 3,
+    "C2_DM": 3,
+    "C3_DP": 3,
+    "C3_DM": 3,
+    "C4_DP": 3,
+    "C4_DM": 3,
+    "A1_CSNA": 2,
+    "A2_CSNA": 2,
+    "C1_COMP_RC": 2,
+    "C1_UNUSED_CC1": 2,
+    "C1_UNUSED_CC2": 2,
+    "A2_COMP_RC": 2,
+    "A2_UNUSED_CC1": 2,
+    "A2_UNUSED_CC2": 2,
+    "A2_DM": 2,
+    "A2_DP": 2,
+    "C1_UNUSED_GATE": 2,
+    "A2_UNUSED_GATE": 2,
+    "C1_UNUSED_VBUS_SENSE": 2,
+    "A2_NTC": 2,
+    "A2_NTC_SERIES": 2,
+    "C1_NTC": 2,
+    "C2_COMP_RC": 2,
+    "C2_UNUSED_CC1": 2,
+    "C2_UNUSED_CC2": 2,
+    "C3_COMP_RC": 2,
+    "C3_UNUSED_CC1": 2,
+    "C3_UNUSED_CC2": 2,
+    "C4_COMP_RC": 2,
+    "C4_UNUSED_CC1": 2,
+    "C4_UNUSED_CC2": 2,
+    "A1_COMP_RC": 2,
+    "A1_UNUSED_CC1": 2,
+    "A1_UNUSED_CC2": 2,
+    "AUX_BST": 2,
+    "A1_DM": 2,
+    "A1_DP": 2,
+    "C2_UNUSED_GATE": 2,
+    "C3_UNUSED_GATE": 2,
+    "C4_UNUSED_GATE": 2,
+    "A1_UNUSED_GATE": 2,
+    "C2_UNUSED_VBUS_SENSE": 2,
+    "C3_UNUSED_VBUS_SENSE": 2,
+    "C4_UNUSED_VBUS_SENSE": 2,
+    "A1_NTC": 2,
+    "A1_NTC_SERIES": 2,
+    "AUX_RON": 2,
+    "MAIN_BLEED_MID": 2,
+    "C2_NTC": 2,
+    "C3_NTC": 2,
+    "C4_NTC": 2
+  },
+  "entries": [
+    {
+      "net": "GND",
+      "objects": [
+        "976205de7863b979"
+      ],
+      "position_drc_units": {
+        "x": 303.93559,
+        "y": 163.38961
+      },
+      "object_type": "Via"
+    },
+    {
+      "net": "GND",
+      "objects": [
+        "782f05a26ffe52bce15"
+      ],
+      "position_drc_units": {
+        "x": 305.9055,
+        "y": 171.85039999999998
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "GND",
+      "objects": [
+        "053ff08bd29167de"
+      ],
+      "position_drc_units": {
+        "x": 303.93559,
+        "y": 323.61961
+      },
+      "object_type": "Via"
+    },
+    {
+      "net": "GND",
+      "objects": [
+        "c48dd4f241308550e15"
+      ],
+      "position_drc_units": {
+        "x": 305.9055,
+        "y": 332.08662
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_VOUT",
+      "objects": [
+        "31b8a6ec4054fa2de16"
+      ],
+      "position_drc_units": {
+        "x": 65.15747999999999,
+        "y": 98.0315
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_VOUT",
+      "objects": [
+        "e61aef947828e757e16"
+      ],
+      "position_drc_units": {
+        "x": 66.14173,
+        "y": 99.99999
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_VOUT",
+      "objects": [
+        "0c0ab85f6976b713e59"
+      ],
+      "position_drc_units": {
+        "x": 53.54370999999999,
+        "y": 106.88963
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_VOUT",
+      "objects": [
+        "761d845e7c7afe31e8"
+      ],
+      "position_drc_units": {
+        "x": 6.8256400000000035,
+        "y": 165.35433
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_VOUT",
+      "objects": [
+        "bd9c04f4d6d2f31a"
+      ],
+      "position_drc_units": {
+        "x": 80.612325,
+        "y": 149.331925
+      },
+      "object_type": "Fill Region"
+    },
+    {
+      "net": "C2_VOUT",
+      "objects": [
+        "442eebd14d35d6ace16"
+      ],
+      "position_drc_units": {
+        "x": 188.38583000000003,
+        "y": 98.0315
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_VOUT",
+      "objects": [
+        "9dfd652da370e568e16"
+      ],
+      "position_drc_units": {
+        "x": 189.37008,
+        "y": 99.99999000000003
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_VOUT",
+      "objects": [
+        "ed6d3a93595d9d94e59"
+      ],
+      "position_drc_units": {
+        "x": 176.77205999999998,
+        "y": 106.88963
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_VOUT",
+      "objects": [
+        "ab71c1890fe5d4f5e8"
+      ],
+      "position_drc_units": {
+        "x": 130.05398,
+        "y": 165.35433
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_VOUT",
+      "objects": [
+        "a010bb16b38f87f9"
+      ],
+      "position_drc_units": {
+        "x": 203.83531499999998,
+        "y": 149.331925
+      },
+      "object_type": "Fill Region"
+    },
+    {
+      "net": "C3_VOUT",
+      "objects": [
+        "7c7dc5806cb42458e16"
+      ],
+      "position_drc_units": {
+        "x": 57.08661000000001,
+        "y": 235.23621
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_VOUT",
+      "objects": [
+        "9d89f7460170d41fe16"
+      ],
+      "position_drc_units": {
+        "x": 65.15747999999999,
+        "y": 232.87402000000003
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_VOUT",
+      "objects": [
+        "e3e406f106d59b49e8"
+      ],
+      "position_drc_units": {
+        "x": 6.8256400000000035,
+        "y": 300.19685
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_VOUT",
+      "objects": [
+        "ddc9b9f9e76eca96"
+      ],
+      "position_drc_units": {
+        "x": 80.612325,
+        "y": 284.171925
+      },
+      "object_type": "Fill Region"
+    },
+    {
+      "net": "C4_VOUT",
+      "objects": [
+        "7401dfc187ad7650e16"
+      ],
+      "position_drc_units": {
+        "x": 180.31495999999999,
+        "y": 235.23621
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_VOUT",
+      "objects": [
+        "4a53072735a8d56ce16"
+      ],
+      "position_drc_units": {
+        "x": 188.38583000000003,
+        "y": 232.87401999999997
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_VOUT",
+      "objects": [
+        "99753f229c3b603fe8"
+      ],
+      "position_drc_units": {
+        "x": 213.91225000000003,
+        "y": 216.53543
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_VOUT",
+      "objects": [
+        "d7ac4aba4fffbbcbe70"
+      ],
+      "position_drc_units": {
+        "x": 303.9373999999999,
+        "y": 167.74622
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_VOUT",
+      "objects": [
+        "d7ac4aba4fffbbcbe67"
+      ],
+      "position_drc_units": {
+        "x": 308.2974,
+        "y": 163.38622
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_VOUT",
+      "objects": [
+        "2a91599579ee45c4e16"
+      ],
+      "position_drc_units": {
+        "x": 295.07874000000004,
+        "y": 188.58267
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_VOUT",
+      "objects": [
+        "92889646b42297ce"
+      ],
+      "position_drc_units": {
+        "x": 342.017755,
+        "y": 165.42444999999998
+      },
+      "object_type": "Fill Region"
+    },
+    {
+      "net": "A1_VOUT",
+      "objects": [
+        "bc496e606c331092"
+      ],
+      "position_drc_units": {
+        "x": 355.90681000000006,
+        "y": 165.74645
+      },
+      "object_type": "Fill Region"
+    },
+    {
+      "net": "A1_VOUT",
+      "objects": [
+        "2ab0381e146ddca4e8"
+      ],
+      "position_drc_units": {
+        "x": 339.5028,
+        "y": 81.88976
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_VOUT",
+      "objects": [
+        "0286bbeb832447ffe70"
+      ],
+      "position_drc_units": {
+        "x": 303.9374,
+        "y": 327.98244
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_VOUT",
+      "objects": [
+        "0286bbeb832447ffe67"
+      ],
+      "position_drc_units": {
+        "x": 308.29740000000004,
+        "y": 323.62244
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_VOUT",
+      "objects": [
+        "ac319ceb160440d4e16"
+      ],
+      "position_drc_units": {
+        "x": 295.07874000000004,
+        "y": 348.81889
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_VOUT",
+      "objects": [
+        "355361ad6b902f7f"
+      ],
+      "position_drc_units": {
+        "x": 342.017755,
+        "y": 325.65945
+      },
+      "object_type": "Fill Region"
+    },
+    {
+      "net": "A2_VOUT",
+      "objects": [
+        "cd107b9c3aba1197"
+      ],
+      "position_drc_units": {
+        "x": 355.90681000000006,
+        "y": 325.98645
+      },
+      "object_type": "Fill Region"
+    },
+    {
+      "net": "A2_VOUT",
+      "objects": [
+        "2776f2e3c6012089e8"
+      ],
+      "position_drc_units": {
+        "x": 339.5028,
+        "y": 242.12597999999997
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_CSNA",
+      "objects": [
+        "2a91599579ee45c4e15"
+      ],
+      "position_drc_units": {
+        "x": 295.07874000000004,
+        "y": 180.70866999999998
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_CSNA",
+      "objects": [
+        "d7ac4aba4fffbbcbe69"
+      ],
+      "position_drc_units": {
+        "x": 305.5114,
+        "y": 167.74622
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_CSNA",
+      "objects": [
+        "ac319ceb160440d4e15"
+      ],
+      "position_drc_units": {
+        "x": 295.07874000000004,
+        "y": 340.94489
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_CSNA",
+      "objects": [
+        "0286bbeb832447ffe69"
+      ],
+      "position_drc_units": {
+        "x": 305.5114,
+        "y": 327.98244
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "BUS_32V_FUSED",
+      "objects": [
+        "4e744279d665d50ce33"
+      ],
+      "position_drc_units": {
+        "x": 298.09045000000003,
+        "y": 41.338460000000005
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "BUS_32V_FUSED",
+      "objects": [
+        "4e744279d665d50ce32"
+      ],
+      "position_drc_units": {
+        "x": 303.09045000000003,
+        "y": 41.338460000000005
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "BUS_32V_FUSED",
+      "objects": [
+        "1f0e0ecde7b15a38"
+      ],
+      "position_drc_units": {
+        "x": 302.83353999999997,
+        "y": 47.83252
+      },
+      "object_type": "Via"
+    },
+    {
+      "net": "BUS_32V_FUSED",
+      "objects": [
+        "12203e757408819fe8"
+      ],
+      "position_drc_units": {
+        "x": 274.93151,
+        "y": 7.28346
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "BUS_32V_FUSED",
+      "objects": [
+        "c082b35445c58dc8e8"
+      ],
+      "position_drc_units": {
+        "x": 306.56455,
+        "y": 7.283459999999999
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_UNUSED_CSN",
+      "objects": [
+        "0c0ab85f6976b713e60"
+      ],
+      "position_drc_units": {
+        "x": 55.11771,
+        "y": 106.88963
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_UNUSED_CSN",
+      "objects": [
+        "31b8a6ec4054fa2de15"
+      ],
+      "position_drc_units": {
+        "x": 65.15747999999999,
+        "y": 105.90549999999999
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_UNUSED_CSN",
+      "objects": [
+        "b9370710eb1fd151e24"
+      ],
+      "position_drc_units": {
+        "x": 94.48820999999998,
+        "y": 87.81096
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_UNUSED_CSN",
+      "objects": [
+        "761d845e7c7afe31e7"
+      ],
+      "position_drc_units": {
+        "x": 30.96964,
+        "y": 165.35433
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_COMP_RC",
+      "objects": [
+        "038edd8565d449bae11"
+      ],
+      "position_drc_units": {
+        "x": 51.771649999999994,
+        "y": 148.4252
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_COMP_RC",
+      "objects": [
+        "fe2512c900485be3e15"
+      ],
+      "position_drc_units": {
+        "x": 51.77166,
+        "y": 135.03937000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_COMP",
+      "objects": [
+        "fe2512c900485be3e16"
+      ],
+      "position_drc_units": {
+        "x": 59.64565999999999,
+        "y": 135.03937000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_COMP",
+      "objects": [
+        "0c0ab85f6976b713e72"
+      ],
+      "position_drc_units": {
+        "x": 62.401709999999994,
+        "y": 120.47162999999999
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_COMP",
+      "objects": [
+        "ad2c5ae29c91f10fe16"
+      ],
+      "position_drc_units": {
+        "x": 72.2441,
+        "y": 105.90551
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_CC1",
+      "objects": [
+        "0c0ab85f6976b713e66"
+      ],
+      "position_drc_units": {
+        "x": 62.40170999999998,
+        "y": 111.02262999999999
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_CC1",
+      "objects": [
+        "2915028fc875f2e4e16"
+      ],
+      "position_drc_units": {
+        "x": 72.2441,
+        "y": 98.8189
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_CC1",
+      "objects": [
+        "70ea03c3163a942ae57"
+      ],
+      "position_drc_units": {
+        "x": 17.795549999999995,
+        "y": 17.51944
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_CC2",
+      "objects": [
+        "0c0ab85f6976b713e67"
+      ],
+      "position_drc_units": {
+        "x": 62.401709999999994,
+        "y": 112.59763
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_CC2",
+      "objects": [
+        "9bc262a9aad22ec3e16"
+      ],
+      "position_drc_units": {
+        "x": 82.48030999999999,
+        "y": 112.99213000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_CC2",
+      "objects": [
+        "70ea03c3163a942ae46"
+      ],
+      "position_drc_units": {
+        "x": 29.448549999999997,
+        "y": 23.42544
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_UNUSED_CC1",
+      "objects": [
+        "0c0ab85f6976b713e70"
+      ],
+      "position_drc_units": {
+        "x": 62.401709999999994,
+        "y": 117.32262999999999
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_UNUSED_CC1",
+      "objects": [
+        "8b6b1a1b945165e5e16"
+      ],
+      "position_drc_units": {
+        "x": 82.48030999999997,
+        "y": 127.95276000000001
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_UNUSED_CC2",
+      "objects": [
+        "60d21a3afea8f8a5e16"
+      ],
+      "position_drc_units": {
+        "x": 57.28346,
+        "y": 142.12598
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_UNUSED_CC2",
+      "objects": [
+        "0c0ab85f6976b713e71"
+      ],
+      "position_drc_units": {
+        "x": 62.40171000000001,
+        "y": 118.89662999999999
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_UNUSED_VBUS",
+      "objects": [
+        "b9370710eb1fd151e16"
+      ],
+      "position_drc_units": {
+        "x": 118.11021000000001,
+        "y": 72.81896
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_UNUSED_VBUS",
+      "objects": [
+        "b9370710eb1fd151e17"
+      ],
+      "position_drc_units": {
+        "x": 118.11020999999998,
+        "y": 77.81096
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_UNUSED_VBUS",
+      "objects": [
+        "b9370710eb1fd151e18"
+      ],
+      "position_drc_units": {
+        "x": 118.11021000000001,
+        "y": 82.81896
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_UNUSED_VBUS",
+      "objects": [
+        "309d56fc99a25c7ee16"
+      ],
+      "position_drc_units": {
+        "x": 119.29133999999999,
+        "y": 91.73228
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_UNUSED_VBUS",
+      "objects": [
+        "de98019504b1ffcee11"
+      ],
+      "position_drc_units": {
+        "x": 71.45669000000001,
+        "y": 90.94487999999998
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_UNUSED_CSN",
+      "objects": [
+        "5e2de116c021895ce8"
+      ],
+      "position_drc_units": {
+        "x": 304.52755999999994,
+        "y": 341.27009000000004
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_UNUSED_CSN",
+      "objects": [
+        "0286bbeb832447ffe68"
+      ],
+      "position_drc_units": {
+        "x": 308.2974,
+        "y": 325.19644
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_UNUSED_CSN",
+      "objects": [
+        "1ca6bc3fd8b75114e15"
+      ],
+      "position_drc_units": {
+        "x": 329.72441,
+        "y": 325.19685999999996
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_UNUSED_CSN",
+      "objects": [
+        "5e55a013f410132ae20"
+      ],
+      "position_drc_units": {
+        "x": 351.22091,
+        "y": 223.22435000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_UNUSED_CSN",
+      "objects": [
+        "2776f2e3c6012089e7"
+      ],
+      "position_drc_units": {
+        "x": 363.6468,
+        "y": 242.12597999999997
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_COMP_RC",
+      "objects": [
+        "feaa52c1fd4cca31e11"
+      ],
+      "position_drc_units": {
+        "x": 288.77952,
+        "y": 293.70079000000004
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_COMP_RC",
+      "objects": [
+        "45b53bd80c1b95dfe15"
+      ],
+      "position_drc_units": {
+        "x": 295.86615000000006,
+        "y": 302.3621999999999
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_COMP",
+      "objects": [
+        "0286bbeb832447ffe86"
+      ],
+      "position_drc_units": {
+        "x": 300.78739999999993,
+        "y": 312.96244
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_COMP",
+      "objects": [
+        "45b53bd80c1b95dfe16"
+      ],
+      "position_drc_units": {
+        "x": 303.7401500000001,
+        "y": 302.3621999999999
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_COMP",
+      "objects": [
+        "0d04d9692c83d1f6e16"
+      ],
+      "position_drc_units": {
+        "x": 288.77953,
+        "y": 308.66141000000005
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_UNUSED_CC1",
+      "objects": [
+        "0286bbeb832447ffe63"
+      ],
+      "position_drc_units": {
+        "x": 308.29740000000004,
+        "y": 317.32244000000003
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_UNUSED_CC1",
+      "objects": [
+        "3c27e8beb75c47dee16"
+      ],
+      "position_drc_units": {
+        "x": 310.82678,
+        "y": 296.06299
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_UNUSED_CC2",
+      "objects": [
+        "3bfac39b57991686e16"
+      ],
+      "position_drc_units": {
+        "x": 303.7401500000001,
+        "y": 295.27558999999997
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_UNUSED_CC2",
+      "objects": [
+        "0286bbeb832447ffe62"
+      ],
+      "position_drc_units": {
+        "x": 308.2974,
+        "y": 315.74844
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_UNUSED_VBUS",
+      "objects": [
+        "5e55a013f410132ae16"
+      ],
+      "position_drc_units": {
+        "x": 364.5669099999999,
+        "y": 215.73235
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_UNUSED_VBUS",
+      "objects": [
+        "5e55a013f410132ae17"
+      ],
+      "position_drc_units": {
+        "x": 364.56691,
+        "y": 220.72435000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_UNUSED_VBUS",
+      "objects": [
+        "5e55a013f410132ae18"
+      ],
+      "position_drc_units": {
+        "x": 364.5669099999999,
+        "y": 225.73235
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_UNUSED_VBUS",
+      "objects": [
+        "0286bbeb832447ffe71"
+      ],
+      "position_drc_units": {
+        "x": 302.3624,
+        "y": 327.98244
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_UNUSED_VBUS",
+      "objects": [
+        "b37237bda29ed986e8"
+      ],
+      "position_drc_units": {
+        "x": 312.72679,
+        "y": 305.51181
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_DP",
+      "objects": [
+        "70ea03c3163a942ae59"
+      ],
+      "position_drc_units": {
+        "x": 17.795550000000002,
+        "y": 19.48844
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_DP",
+      "objects": [
+        "70ea03c3163a942ae47"
+      ],
+      "position_drc_units": {
+        "x": 29.448549999999997,
+        "y": 21.456439999999997
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_DP",
+      "objects": [
+        "0c0ab85f6976b713e63"
+      ],
+      "position_drc_units": {
+        "x": 59.84271,
+        "y": 106.88963
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_DM",
+      "objects": [
+        "70ea03c3163a942ae55"
+      ],
+      "position_drc_units": {
+        "x": 17.79555,
+        "y": 21.45644
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_DM",
+      "objects": [
+        "70ea03c3163a942ae51"
+      ],
+      "position_drc_units": {
+        "x": 29.448549999999997,
+        "y": 19.488439999999997
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_DM",
+      "objects": [
+        "0c0ab85f6976b713e65"
+      ],
+      "position_drc_units": {
+        "x": 62.401709999999994,
+        "y": 109.44863
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_DM",
+      "objects": [
+        "0cc925effbf03098e33"
+      ],
+      "position_drc_units": {
+        "x": 235.43281,
+        "y": 41.33857
+      },
+      "object_type": "TH Pad"
+    },
+    {
+      "net": "A2_DM",
+      "objects": [
+        "0286bbeb832447ffe89"
+      ],
+      "position_drc_units": {
+        "x": 305.5114,
+        "y": 312.96244
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_DP",
+      "objects": [
+        "0cc925effbf03098e34"
+      ],
+      "position_drc_units": {
+        "x": 235.43281,
+        "y": 33.46457
+      },
+      "object_type": "TH Pad"
+    },
+    {
+      "net": "A2_DP",
+      "objects": [
+        "0286bbeb832447ffe88"
+      ],
+      "position_drc_units": {
+        "x": 303.9374,
+        "y": 312.96244
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_UNUSED_GATE",
+      "objects": [
+        "0c0ab85f6976b713e61"
+      ],
+      "position_drc_units": {
+        "x": 56.69270999999999,
+        "y": 106.88963
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_UNUSED_GATE",
+      "objects": [
+        "b9370710eb1fd151e19"
+      ],
+      "position_drc_units": {
+        "x": 118.11021000000001,
+        "y": 87.81896
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_UNUSED_GATE",
+      "objects": [
+        "0286bbeb832447ffe83"
+      ],
+      "position_drc_units": {
+        "x": 296.0634,
+        "y": 312.96244
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_UNUSED_GATE",
+      "objects": [
+        "5e55a013f410132ae19"
+      ],
+      "position_drc_units": {
+        "x": 364.5669099999999,
+        "y": 230.73235
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_UNUSED_VBUS_SENSE",
+      "objects": [
+        "0c0ab85f6976b713e62"
+      ],
+      "position_drc_units": {
+        "x": 58.26770999999998,
+        "y": 106.88963
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_UNUSED_VBUS_SENSE",
+      "objects": [
+        "de98019504b1ffcee10"
+      ],
+      "position_drc_units": {
+        "x": 63.58269,
+        "y": 90.94487999999998
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_NTC",
+      "objects": [
+        "bc9e57ec4a2598c2e10"
+      ],
+      "position_drc_units": {
+        "x": 276.18109000000004,
+        "y": 329.13386
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_NTC",
+      "objects": [
+        "0286bbeb832447ffe85"
+      ],
+      "position_drc_units": {
+        "x": 299.2124,
+        "y": 312.96244
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_NTC_SERIES",
+      "objects": [
+        "3bdc34454366f968e10"
+      ],
+      "position_drc_units": {
+        "x": 254.33071,
+        "y": 331.49606
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A2_NTC_SERIES",
+      "objects": [
+        "bc9e57ec4a2598c2e11"
+      ],
+      "position_drc_units": {
+        "x": 268.30709,
+        "y": 329.13386
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_NTC",
+      "objects": [
+        "8505f3ef497dcbc1e11"
+      ],
+      "position_drc_units": {
+        "x": 6.496069999999989,
+        "y": 122.04725000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C1_NTC",
+      "objects": [
+        "0c0ab85f6976b713e48"
+      ],
+      "position_drc_units": {
+        "x": 59.84271,
+        "y": 123.03162999999999
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_UNUSED_CSN",
+      "objects": [
+        "ed6d3a93595d9d94e60"
+      ],
+      "position_drc_units": {
+        "x": 178.34606,
+        "y": 106.88963
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_UNUSED_CSN",
+      "objects": [
+        "442eebd14d35d6ace15"
+      ],
+      "position_drc_units": {
+        "x": 188.38582999999997,
+        "y": 105.90549999999999
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_UNUSED_CSN",
+      "objects": [
+        "92cc33fc1d126743e24"
+      ],
+      "position_drc_units": {
+        "x": 217.71656000000002,
+        "y": 87.81096
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_UNUSED_CSN",
+      "objects": [
+        "ab71c1890fe5d4f5e7"
+      ],
+      "position_drc_units": {
+        "x": 154.19798,
+        "y": 165.35433
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_COMP_RC",
+      "objects": [
+        "e007d817625f71fee11"
+      ],
+      "position_drc_units": {
+        "x": 175.00000000000003,
+        "y": 148.4252
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_COMP_RC",
+      "objects": [
+        "735a6835618a03d0e15"
+      ],
+      "position_drc_units": {
+        "x": 175.00001000000003,
+        "y": 135.03937000000005
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_COMP",
+      "objects": [
+        "735a6835618a03d0e16"
+      ],
+      "position_drc_units": {
+        "x": 182.87401000000006,
+        "y": 135.03937000000005
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_COMP",
+      "objects": [
+        "ed6d3a93595d9d94e72"
+      ],
+      "position_drc_units": {
+        "x": 185.63006,
+        "y": 120.47162999999999
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_COMP",
+      "objects": [
+        "603ddeed0b4781a4e16"
+      ],
+      "position_drc_units": {
+        "x": 195.47244999999998,
+        "y": 105.90551
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_CC1",
+      "objects": [
+        "ed6d3a93595d9d94e66"
+      ],
+      "position_drc_units": {
+        "x": 185.63006,
+        "y": 111.02262999999999
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_CC1",
+      "objects": [
+        "bf2a0a0d56d2df00e16"
+      ],
+      "position_drc_units": {
+        "x": 195.47244999999998,
+        "y": 98.8189
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_CC1",
+      "objects": [
+        "036e22e87ddf1fa3e57"
+      ],
+      "position_drc_units": {
+        "x": 59.134130000000006,
+        "y": 17.519439999999996
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_CC2",
+      "objects": [
+        "ed6d3a93595d9d94e67"
+      ],
+      "position_drc_units": {
+        "x": 185.63005999999996,
+        "y": 112.59763
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_CC2",
+      "objects": [
+        "1270e85a49aea32ae16"
+      ],
+      "position_drc_units": {
+        "x": 205.70865999999998,
+        "y": 112.99213000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_CC2",
+      "objects": [
+        "036e22e87ddf1fa3e46"
+      ],
+      "position_drc_units": {
+        "x": 70.78713,
+        "y": 23.425439999999995
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_UNUSED_CC1",
+      "objects": [
+        "ed6d3a93595d9d94e70"
+      ],
+      "position_drc_units": {
+        "x": 185.63006,
+        "y": 117.32262999999999
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_UNUSED_CC1",
+      "objects": [
+        "da80e9d003ce3966e16"
+      ],
+      "position_drc_units": {
+        "x": 205.70866,
+        "y": 127.95276000000001
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_UNUSED_CC2",
+      "objects": [
+        "e9c0b291abb3ef9fe16"
+      ],
+      "position_drc_units": {
+        "x": 180.51180000000005,
+        "y": 142.12597999999997
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_UNUSED_CC2",
+      "objects": [
+        "ed6d3a93595d9d94e71"
+      ],
+      "position_drc_units": {
+        "x": 185.63006,
+        "y": 118.89662999999999
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_UNUSED_VBUS",
+      "objects": [
+        "92cc33fc1d126743e16"
+      ],
+      "position_drc_units": {
+        "x": 241.33855999999997,
+        "y": 72.81896
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_UNUSED_VBUS",
+      "objects": [
+        "92cc33fc1d126743e17"
+      ],
+      "position_drc_units": {
+        "x": 241.33856000000003,
+        "y": 77.81096
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_UNUSED_VBUS",
+      "objects": [
+        "92cc33fc1d126743e18"
+      ],
+      "position_drc_units": {
+        "x": 241.33855999999997,
+        "y": 82.81896
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_UNUSED_VBUS",
+      "objects": [
+        "f87591604a8609bee16"
+      ],
+      "position_drc_units": {
+        "x": 242.12598,
+        "y": 91.73227999999997
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_UNUSED_VBUS",
+      "objects": [
+        "49a1d19f3bd1041fe11"
+      ],
+      "position_drc_units": {
+        "x": 194.68503,
+        "y": 90.94488
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_UNUSED_CSN",
+      "objects": [
+        "26dd33dc954db718e60"
+      ],
+      "position_drc_units": {
+        "x": 55.11771000000002,
+        "y": 241.73215000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_UNUSED_CSN",
+      "objects": [
+        "9d89f7460170d41fe15"
+      ],
+      "position_drc_units": {
+        "x": 65.15747999999999,
+        "y": 240.74802000000005
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_UNUSED_CSN",
+      "objects": [
+        "0a4410791ede8babe24"
+      ],
+      "position_drc_units": {
+        "x": 94.48820999999995,
+        "y": 205.33065000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_UNUSED_CSN",
+      "objects": [
+        "e3e406f106d59b49e7"
+      ],
+      "position_drc_units": {
+        "x": 30.96964,
+        "y": 300.19685
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_COMP_RC",
+      "objects": [
+        "5e8676e860836fc5e11"
+      ],
+      "position_drc_units": {
+        "x": 51.77165000000002,
+        "y": 283.26772
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_COMP_RC",
+      "objects": [
+        "b848feedd9b47600e15"
+      ],
+      "position_drc_units": {
+        "x": 51.77165999999999,
+        "y": 269.88189
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_COMP",
+      "objects": [
+        "b848feedd9b47600e16"
+      ],
+      "position_drc_units": {
+        "x": 59.645659999999985,
+        "y": 269.88189
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_COMP",
+      "objects": [
+        "26dd33dc954db718e72"
+      ],
+      "position_drc_units": {
+        "x": 62.40171000000001,
+        "y": 255.31415
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_COMP",
+      "objects": [
+        "0ff71fac52c88f0ce16"
+      ],
+      "position_drc_units": {
+        "x": 72.2441,
+        "y": 240.74803000000003
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_CC1",
+      "objects": [
+        "26dd33dc954db718e66"
+      ],
+      "position_drc_units": {
+        "x": 62.40170999999998,
+        "y": 245.86515000000003
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_CC1",
+      "objects": [
+        "2b62b8ef1fca1d54e16"
+      ],
+      "position_drc_units": {
+        "x": 72.2441,
+        "y": 233.66142
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_CC1",
+      "objects": [
+        "c83a31b50150ae54e57"
+      ],
+      "position_drc_units": {
+        "x": 144.96089999999998,
+        "y": 17.519440000000003
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_CC2",
+      "objects": [
+        "26dd33dc954db718e67"
+      ],
+      "position_drc_units": {
+        "x": 62.40170999999998,
+        "y": 247.44015000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_CC2",
+      "objects": [
+        "77a9beafb2745bcfe16"
+      ],
+      "position_drc_units": {
+        "x": 82.48031,
+        "y": 247.83465
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_CC2",
+      "objects": [
+        "c83a31b50150ae54e46"
+      ],
+      "position_drc_units": {
+        "x": 156.6139,
+        "y": 23.42544000000001
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_UNUSED_CC1",
+      "objects": [
+        "26dd33dc954db718e70"
+      ],
+      "position_drc_units": {
+        "x": 62.40171000000001,
+        "y": 252.16515
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_UNUSED_CC1",
+      "objects": [
+        "73b4f83bca8dffe6e16"
+      ],
+      "position_drc_units": {
+        "x": 82.48030999999997,
+        "y": 262.79528
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_UNUSED_CC2",
+      "objects": [
+        "fffcdc553b3d65dee16"
+      ],
+      "position_drc_units": {
+        "x": 57.283460000000005,
+        "y": 276.9685
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_UNUSED_CC2",
+      "objects": [
+        "26dd33dc954db718e71"
+      ],
+      "position_drc_units": {
+        "x": 62.40171000000001,
+        "y": 253.73915000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_UNUSED_VBUS",
+      "objects": [
+        "0a4410791ede8babe16"
+      ],
+      "position_drc_units": {
+        "x": 118.11020999999997,
+        "y": 190.33865
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_UNUSED_VBUS",
+      "objects": [
+        "0a4410791ede8babe17"
+      ],
+      "position_drc_units": {
+        "x": 118.11021000000002,
+        "y": 195.33065000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_UNUSED_VBUS",
+      "objects": [
+        "0a4410791ede8babe18"
+      ],
+      "position_drc_units": {
+        "x": 118.11020999999997,
+        "y": 200.33865
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_UNUSED_VBUS",
+      "objects": [
+        "6026be98f77688b7e16"
+      ],
+      "position_drc_units": {
+        "x": 121.06298,
+        "y": 222.63780000000006
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_UNUSED_VBUS",
+      "objects": [
+        "5903d07148bb7793e11"
+      ],
+      "position_drc_units": {
+        "x": 71.45669,
+        "y": 225.7874
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_UNUSED_CSN",
+      "objects": [
+        "65dea30f0ba726c6e60"
+      ],
+      "position_drc_units": {
+        "x": 178.34606,
+        "y": 241.73215000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_UNUSED_CSN",
+      "objects": [
+        "4a53072735a8d56ce15"
+      ],
+      "position_drc_units": {
+        "x": 188.38583000000003,
+        "y": 240.74802000000003
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_UNUSED_CSN",
+      "objects": [
+        "349f5b4e76424e63e20"
+      ],
+      "position_drc_units": {
+        "x": 227.99256000000003,
+        "y": 197.83065000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_UNUSED_CSN",
+      "objects": [
+        "99753f229c3b603fe7"
+      ],
+      "position_drc_units": {
+        "x": 238.05625000000003,
+        "y": 216.53543
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_UNUSED_CSN",
+      "objects": [
+        "349f5b4e76424e63e24"
+      ],
+      "position_drc_units": {
+        "x": 217.71656,
+        "y": 205.33065000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_COMP_RC",
+      "objects": [
+        "3db493a9c0e457eae11"
+      ],
+      "position_drc_units": {
+        "x": 175,
+        "y": 283.26772
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_COMP_RC",
+      "objects": [
+        "1b54409ce2eeda03e15"
+      ],
+      "position_drc_units": {
+        "x": 175.00001000000003,
+        "y": 269.88189
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_COMP",
+      "objects": [
+        "1b54409ce2eeda03e16"
+      ],
+      "position_drc_units": {
+        "x": 182.87401000000006,
+        "y": 269.88189
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_COMP",
+      "objects": [
+        "65dea30f0ba726c6e72"
+      ],
+      "position_drc_units": {
+        "x": 185.63006,
+        "y": 255.31415
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_COMP",
+      "objects": [
+        "23f0ba37ca73b392e16"
+      ],
+      "position_drc_units": {
+        "x": 195.47244999999998,
+        "y": 240.74803000000003
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_CC1",
+      "objects": [
+        "65dea30f0ba726c6e66"
+      ],
+      "position_drc_units": {
+        "x": 185.63006000000001,
+        "y": 245.86515000000003
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_CC1",
+      "objects": [
+        "dbacc52545545dc5e16"
+      ],
+      "position_drc_units": {
+        "x": 195.47244999999998,
+        "y": 233.66142
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_CC1",
+      "objects": [
+        "79a8e8fb10f42b15e57"
+      ],
+      "position_drc_units": {
+        "x": 186.29948000000002,
+        "y": 17.519440000000003
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_CC2",
+      "objects": [
+        "65dea30f0ba726c6e67"
+      ],
+      "position_drc_units": {
+        "x": 185.63005999999996,
+        "y": 247.44015000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_CC2",
+      "objects": [
+        "5aa70a30e5bab019e16"
+      ],
+      "position_drc_units": {
+        "x": 205.70866000000004,
+        "y": 247.83464999999998
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_CC2",
+      "objects": [
+        "79a8e8fb10f42b15e46"
+      ],
+      "position_drc_units": {
+        "x": 197.95248,
+        "y": 23.42544000000001
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_UNUSED_CC1",
+      "objects": [
+        "65dea30f0ba726c6e70"
+      ],
+      "position_drc_units": {
+        "x": 185.63006,
+        "y": 252.16515
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_UNUSED_CC1",
+      "objects": [
+        "2ca7ef9293a657a7e16"
+      ],
+      "position_drc_units": {
+        "x": 205.70866,
+        "y": 262.79528
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_UNUSED_CC2",
+      "objects": [
+        "2b2e307d270a76a0e16"
+      ],
+      "position_drc_units": {
+        "x": 180.51180000000005,
+        "y": 276.9685
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_UNUSED_CC2",
+      "objects": [
+        "65dea30f0ba726c6e71"
+      ],
+      "position_drc_units": {
+        "x": 185.63006,
+        "y": 253.73915000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_UNUSED_VBUS",
+      "objects": [
+        "349f5b4e76424e63e16"
+      ],
+      "position_drc_units": {
+        "x": 241.33855999999997,
+        "y": 190.33865
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_UNUSED_VBUS",
+      "objects": [
+        "349f5b4e76424e63e17"
+      ],
+      "position_drc_units": {
+        "x": 241.33856000000003,
+        "y": 195.33065000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_UNUSED_VBUS",
+      "objects": [
+        "349f5b4e76424e63e18"
+      ],
+      "position_drc_units": {
+        "x": 241.33855999999997,
+        "y": 200.33865
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_UNUSED_VBUS",
+      "objects": [
+        "80e8cabec34195fce16"
+      ],
+      "position_drc_units": {
+        "x": 244.29133000000002,
+        "y": 222.63780000000006
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_UNUSED_VBUS",
+      "objects": [
+        "0e15037594270280e11"
+      ],
+      "position_drc_units": {
+        "x": 194.68503000000004,
+        "y": 225.78740000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_UNUSED_CSN",
+      "objects": [
+        "40115424da1424cce8"
+      ],
+      "position_drc_units": {
+        "x": 304.52756,
+        "y": 181.03387
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_UNUSED_CSN",
+      "objects": [
+        "d7ac4aba4fffbbcbe68"
+      ],
+      "position_drc_units": {
+        "x": 308.2974,
+        "y": 164.96022
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_UNUSED_CSN",
+      "objects": [
+        "344c1be3d610b53de15"
+      ],
+      "position_drc_units": {
+        "x": 329.72441,
+        "y": 164.96064
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_UNUSED_CSN",
+      "objects": [
+        "e34af49b1fbf68c2e20"
+      ],
+      "position_drc_units": {
+        "x": 351.2209099999999,
+        "y": 62.98813000000001
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_UNUSED_CSN",
+      "objects": [
+        "2ab0381e146ddca4e7"
+      ],
+      "position_drc_units": {
+        "x": 363.6468,
+        "y": 81.88976
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_COMP_RC",
+      "objects": [
+        "a0fb49637215df6ae11"
+      ],
+      "position_drc_units": {
+        "x": 288.77952000000005,
+        "y": 133.46456999999998
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_COMP_RC",
+      "objects": [
+        "3d6fcf5433703762e15"
+      ],
+      "position_drc_units": {
+        "x": 295.86615,
+        "y": 142.12597999999997
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_COMP",
+      "objects": [
+        "d7ac4aba4fffbbcbe86"
+      ],
+      "position_drc_units": {
+        "x": 300.78739999999993,
+        "y": 152.72622
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_COMP",
+      "objects": [
+        "3d6fcf5433703762e16"
+      ],
+      "position_drc_units": {
+        "x": 303.74015,
+        "y": 142.12597999999997
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_COMP",
+      "objects": [
+        "ed9793ae467c1994e16"
+      ],
+      "position_drc_units": {
+        "x": 288.77953,
+        "y": 148.42519
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_UNUSED_CC1",
+      "objects": [
+        "d7ac4aba4fffbbcbe63"
+      ],
+      "position_drc_units": {
+        "x": 308.2974,
+        "y": 157.08622
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_UNUSED_CC1",
+      "objects": [
+        "35f533a2a2474e67e16"
+      ],
+      "position_drc_units": {
+        "x": 310.82678,
+        "y": 135.82677
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_UNUSED_CC2",
+      "objects": [
+        "de1a2e049001dc0ae16"
+      ],
+      "position_drc_units": {
+        "x": 303.74015,
+        "y": 135.03937000000005
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_UNUSED_CC2",
+      "objects": [
+        "d7ac4aba4fffbbcbe62"
+      ],
+      "position_drc_units": {
+        "x": 308.2974,
+        "y": 155.51222
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_UNUSED_VBUS",
+      "objects": [
+        "e34af49b1fbf68c2e16"
+      ],
+      "position_drc_units": {
+        "x": 364.56690999999995,
+        "y": 55.496129999999994
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_UNUSED_VBUS",
+      "objects": [
+        "e34af49b1fbf68c2e17"
+      ],
+      "position_drc_units": {
+        "x": 364.56690999999995,
+        "y": 60.48813000000001
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_UNUSED_VBUS",
+      "objects": [
+        "e34af49b1fbf68c2e18"
+      ],
+      "position_drc_units": {
+        "x": 364.5669099999999,
+        "y": 65.49613
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_UNUSED_VBUS",
+      "objects": [
+        "d7ac4aba4fffbbcbe71"
+      ],
+      "position_drc_units": {
+        "x": 302.3624,
+        "y": 167.74622
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_UNUSED_VBUS",
+      "objects": [
+        "48a484af63ceeb96e8"
+      ],
+      "position_drc_units": {
+        "x": 312.72679,
+        "y": 145.27559000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "FAN_12V",
+      "objects": [
+        "f3a0bacc5e3d2548e8"
+      ],
+      "position_drc_units": {
+        "x": 333.00238,
+        "y": 24.01575
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "FAN_12V",
+      "objects": [
+        "dc8e39695bc3afc9e8"
+      ],
+      "position_drc_units": {
+        "x": 333.00238,
+        "y": 36.61417
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "FAN_12V",
+      "objects": [
+        "f452252656702262e11"
+      ],
+      "position_drc_units": {
+        "x": 319.29134,
+        "y": 27.16536000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "FAN_12V",
+      "objects": [
+        "e7dd67ee9da46404e2"
+      ],
+      "position_drc_units": {
+        "x": 355.3148799999999,
+        "y": 25.590550000000007
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "FAN_12V",
+      "objects": [
+        "536786344354b671e15"
+      ],
+      "position_drc_units": {
+        "x": 297.2441,
+        "y": 39.76378
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "FAN_12V",
+      "objects": [
+        "00fa69834fa1597fe14"
+      ],
+      "position_drc_units": {
+        "x": 251.18110000000001,
+        "y": 17.04724
+      },
+      "object_type": "TH Pad"
+    },
+    {
+      "net": "AUX_BST",
+      "objects": [
+        "4e744279d665d50ce29"
+      ],
+      "position_drc_units": {
+        "x": 303.09045000000003,
+        "y": 17.716460000000005
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "AUX_BST",
+      "objects": [
+        "36a6d6c9fcd8a791e15"
+      ],
+      "position_drc_units": {
+        "x": 312.20472000000007,
+        "y": 26.377959999999973
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "AUX_SW",
+      "objects": [
+        "4e744279d665d50ce27"
+      ],
+      "position_drc_units": {
+        "x": 308.09045000000003,
+        "y": 17.716459999999994
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "AUX_SW",
+      "objects": [
+        "0ae0b4c331807732e11"
+      ],
+      "position_drc_units": {
+        "x": 312.20473,
+        "y": 19.291339999999998
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "AUX_SW",
+      "objects": [
+        "e7dd67ee9da46404e3"
+      ],
+      "position_drc_units": {
+        "x": 321.85038,
+        "y": 25.590550000000007
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "AUX_SW",
+      "objects": [
+        "36a6d6c9fcd8a791e16"
+      ],
+      "position_drc_units": {
+        "x": 312.20472,
+        "y": 34.25196
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "AUX_RIPPLE",
+      "objects": [
+        "d97d793d7b4f35a4e16"
+      ],
+      "position_drc_units": {
+        "x": 294.8819,
+        "y": 19.291339999999998
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "AUX_RIPPLE",
+      "objects": [
+        "536786344354b671e16"
+      ],
+      "position_drc_units": {
+        "x": 305.1181,
+        "y": 39.76378
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "AUX_RIPPLE",
+      "objects": [
+        "0ae0b4c331807732e10"
+      ],
+      "position_drc_units": {
+        "x": 320.07873,
+        "y": 19.291339999999998
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "AUX_FB",
+      "objects": [
+        "d19050b13384db38e11"
+      ],
+      "position_drc_units": {
+        "x": 287.79528,
+        "y": 24.015739999999994
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "AUX_FB",
+      "objects": [
+        "4e744279d665d50ce31"
+      ],
+      "position_drc_units": {
+        "x": 293.09045000000003,
+        "y": 17.716460000000005
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "AUX_FB",
+      "objects": [
+        "d97d793d7b4f35a4e15"
+      ],
+      "position_drc_units": {
+        "x": 302.7559,
+        "y": 19.291339999999998
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "AUX_FB",
+      "objects": [
+        "f452252656702262e10"
+      ],
+      "position_drc_units": {
+        "x": 319.29134,
+        "y": 35.03935999999999
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_DP",
+      "objects": [
+        "036e22e87ddf1fa3e59"
+      ],
+      "position_drc_units": {
+        "x": 59.13413,
+        "y": 19.488440000000004
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_DP",
+      "objects": [
+        "036e22e87ddf1fa3e47"
+      ],
+      "position_drc_units": {
+        "x": 70.78713000000002,
+        "y": 21.45644
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_DP",
+      "objects": [
+        "ed6d3a93595d9d94e63"
+      ],
+      "position_drc_units": {
+        "x": 183.07106000000002,
+        "y": 106.88963
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_DM",
+      "objects": [
+        "036e22e87ddf1fa3e55"
+      ],
+      "position_drc_units": {
+        "x": 59.13413,
+        "y": 21.45644
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_DM",
+      "objects": [
+        "036e22e87ddf1fa3e51"
+      ],
+      "position_drc_units": {
+        "x": 70.78713000000002,
+        "y": 19.488439999999997
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_DM",
+      "objects": [
+        "ed6d3a93595d9d94e65"
+      ],
+      "position_drc_units": {
+        "x": 185.63005999999996,
+        "y": 109.44863
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_DP",
+      "objects": [
+        "c83a31b50150ae54e59"
+      ],
+      "position_drc_units": {
+        "x": 144.96089999999998,
+        "y": 19.488439999999997
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_DP",
+      "objects": [
+        "c83a31b50150ae54e47"
+      ],
+      "position_drc_units": {
+        "x": 156.6139,
+        "y": 21.456439999999986
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_DP",
+      "objects": [
+        "26dd33dc954db718e63"
+      ],
+      "position_drc_units": {
+        "x": 59.84270999999998,
+        "y": 241.73215000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_DM",
+      "objects": [
+        "c83a31b50150ae54e55"
+      ],
+      "position_drc_units": {
+        "x": 144.96089999999998,
+        "y": 21.45644
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_DM",
+      "objects": [
+        "c83a31b50150ae54e51"
+      ],
+      "position_drc_units": {
+        "x": 156.6139,
+        "y": 19.488439999999997
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_DM",
+      "objects": [
+        "26dd33dc954db718e65"
+      ],
+      "position_drc_units": {
+        "x": 62.40170999999998,
+        "y": 244.29115000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_DP",
+      "objects": [
+        "79a8e8fb10f42b15e59"
+      ],
+      "position_drc_units": {
+        "x": 186.29948,
+        "y": 19.488439999999997
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_DP",
+      "objects": [
+        "79a8e8fb10f42b15e47"
+      ],
+      "position_drc_units": {
+        "x": 197.95248,
+        "y": 21.456439999999986
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_DP",
+      "objects": [
+        "65dea30f0ba726c6e63"
+      ],
+      "position_drc_units": {
+        "x": 183.07106000000002,
+        "y": 241.73215000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_DM",
+      "objects": [
+        "79a8e8fb10f42b15e55"
+      ],
+      "position_drc_units": {
+        "x": 186.29948,
+        "y": 21.456440000000015
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_DM",
+      "objects": [
+        "79a8e8fb10f42b15e51"
+      ],
+      "position_drc_units": {
+        "x": 197.95248000000004,
+        "y": 19.488439999999997
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_DM",
+      "objects": [
+        "65dea30f0ba726c6e65"
+      ],
+      "position_drc_units": {
+        "x": 185.63005999999996,
+        "y": 244.29115000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_DM",
+      "objects": [
+        "dd1d4625ded7f38ce33"
+      ],
+      "position_drc_units": {
+        "x": 108.26746,
+        "y": 41.33857
+      },
+      "object_type": "TH Pad"
+    },
+    {
+      "net": "A1_DM",
+      "objects": [
+        "d7ac4aba4fffbbcbe89"
+      ],
+      "position_drc_units": {
+        "x": 305.5114,
+        "y": 152.72622
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_DP",
+      "objects": [
+        "dd1d4625ded7f38ce34"
+      ],
+      "position_drc_units": {
+        "x": 108.26746,
+        "y": 33.46457
+      },
+      "object_type": "TH Pad"
+    },
+    {
+      "net": "A1_DP",
+      "objects": [
+        "d7ac4aba4fffbbcbe88"
+      ],
+      "position_drc_units": {
+        "x": 303.9373999999999,
+        "y": 152.72622
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_UNUSED_GATE",
+      "objects": [
+        "ed6d3a93595d9d94e61"
+      ],
+      "position_drc_units": {
+        "x": 179.92105999999998,
+        "y": 106.88963
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_UNUSED_GATE",
+      "objects": [
+        "92cc33fc1d126743e19"
+      ],
+      "position_drc_units": {
+        "x": 241.33855999999997,
+        "y": 87.81896
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_UNUSED_GATE",
+      "objects": [
+        "26dd33dc954db718e61"
+      ],
+      "position_drc_units": {
+        "x": 56.692710000000005,
+        "y": 241.73215000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_UNUSED_GATE",
+      "objects": [
+        "0a4410791ede8babe19"
+      ],
+      "position_drc_units": {
+        "x": 118.11020999999997,
+        "y": 205.33865
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_UNUSED_GATE",
+      "objects": [
+        "65dea30f0ba726c6e61"
+      ],
+      "position_drc_units": {
+        "x": 179.92105999999998,
+        "y": 241.73215000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_UNUSED_GATE",
+      "objects": [
+        "349f5b4e76424e63e19"
+      ],
+      "position_drc_units": {
+        "x": 241.33855999999997,
+        "y": 205.33865
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_UNUSED_GATE",
+      "objects": [
+        "d7ac4aba4fffbbcbe83"
+      ],
+      "position_drc_units": {
+        "x": 296.0634,
+        "y": 152.72622
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_UNUSED_GATE",
+      "objects": [
+        "e34af49b1fbf68c2e19"
+      ],
+      "position_drc_units": {
+        "x": 364.5669099999999,
+        "y": 70.49613
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_UNUSED_VBUS_SENSE",
+      "objects": [
+        "ed6d3a93595d9d94e62"
+      ],
+      "position_drc_units": {
+        "x": 181.49605999999997,
+        "y": 106.88963
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_UNUSED_VBUS_SENSE",
+      "objects": [
+        "49a1d19f3bd1041fe10"
+      ],
+      "position_drc_units": {
+        "x": 186.81103,
+        "y": 90.94488
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_UNUSED_VBUS_SENSE",
+      "objects": [
+        "26dd33dc954db718e62"
+      ],
+      "position_drc_units": {
+        "x": 58.267709999999994,
+        "y": 241.73215000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_UNUSED_VBUS_SENSE",
+      "objects": [
+        "5903d07148bb7793e10"
+      ],
+      "position_drc_units": {
+        "x": 63.58269,
+        "y": 225.7874
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_UNUSED_VBUS_SENSE",
+      "objects": [
+        "65dea30f0ba726c6e62"
+      ],
+      "position_drc_units": {
+        "x": 181.49605999999997,
+        "y": 241.73215000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_UNUSED_VBUS_SENSE",
+      "objects": [
+        "0e15037594270280e10"
+      ],
+      "position_drc_units": {
+        "x": 186.81103000000002,
+        "y": 225.78740000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_NTC",
+      "objects": [
+        "fbafcd428b21dad9e10"
+      ],
+      "position_drc_units": {
+        "x": 276.18109000000004,
+        "y": 168.89764
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_NTC",
+      "objects": [
+        "d7ac4aba4fffbbcbe85"
+      ],
+      "position_drc_units": {
+        "x": 299.2124,
+        "y": 152.72622
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_NTC_SERIES",
+      "objects": [
+        "fd151a0a3a8bd80fe10"
+      ],
+      "position_drc_units": {
+        "x": 254.33069999999998,
+        "y": 171.25983000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "A1_NTC_SERIES",
+      "objects": [
+        "fbafcd428b21dad9e11"
+      ],
+      "position_drc_units": {
+        "x": 268.30709,
+        "y": 168.89764
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "AUX_RON",
+      "objects": [
+        "e7f551f5a57ba487e11"
+      ],
+      "position_drc_units": {
+        "x": 288.58268,
+        "y": 30.314970000000017
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "AUX_RON",
+      "objects": [
+        "4e744279d665d50ce34"
+      ],
+      "position_drc_units": {
+        "x": 293.09045000000003,
+        "y": 41.33846
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "MAIN_BLEED_MID",
+      "objects": [
+        "a2fba61963582313e10"
+      ],
+      "position_drc_units": {
+        "x": 80.70864999999999,
+        "y": 309.84252000000004
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "MAIN_BLEED_MID",
+      "objects": [
+        "5a569fe4c60f0300e11"
+      ],
+      "position_drc_units": {
+        "x": 80.70864999999998,
+        "y": 316.92913
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_NTC",
+      "objects": [
+        "5d99308eb22272f9e11"
+      ],
+      "position_drc_units": {
+        "x": 129.72440999999998,
+        "y": 122.04725000000002
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C2_NTC",
+      "objects": [
+        "ed6d3a93595d9d94e48"
+      ],
+      "position_drc_units": {
+        "x": 183.07105999999996,
+        "y": 123.03162999999999
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_NTC",
+      "objects": [
+        "bd02e2d00c51a9b7e11"
+      ],
+      "position_drc_units": {
+        "x": 6.49606,
+        "y": 256.88977
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C3_NTC",
+      "objects": [
+        "26dd33dc954db718e48"
+      ],
+      "position_drc_units": {
+        "x": 59.84271000000001,
+        "y": 257.87415000000004
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_NTC",
+      "objects": [
+        "e607512c7e2d60d6e11"
+      ],
+      "position_drc_units": {
+        "x": 129.72440999999998,
+        "y": 256.88977
+      },
+      "object_type": "SMD Pad"
+    },
+    {
+      "net": "C4_NTC",
+      "objects": [
+        "65dea30f0ba726c6e48"
+      ],
+      "position_drc_units": {
+        "x": 183.07106,
+        "y": 257.87415000000004
+      },
+      "object_type": "SMD Pad"
+    }
+  ],
+  "not_a_network_completion_ratio": true
+}

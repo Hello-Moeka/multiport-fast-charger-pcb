@@ -1,0 +1,80 @@
+{
+  "success": true,
+  "result": {
+    "created": [
+      {
+        "id": "e6a54c62bc8c0d7c",
+        "net": "C1_VIN"
+      },
+      {
+        "id": "5e1aa3f2063bf3ee",
+        "net": "C1_VIN"
+      },
+      {
+        "id": "23864308034e0b87",
+        "net": "C1_VIN"
+      },
+      {
+        "id": "588263d790ff54f3",
+        "net": "C2_VIN"
+      },
+      {
+        "id": "4734774024056d7b",
+        "net": "C2_VIN"
+      },
+      {
+        "id": "a9f247dad5caa133",
+        "net": "C2_VIN"
+      },
+      {
+        "id": "4b08d586ff4af93d",
+        "net": "C3_VIN"
+      },
+      {
+        "id": "3d99bc61f0ad5db0",
+        "net": "C3_VIN"
+      },
+      {
+        "id": "f36589309e998838",
+        "net": "C3_VIN"
+      },
+      {
+        "id": "6494b2dcb0622463",
+        "net": "C4_VIN"
+      },
+      {
+        "id": "216a7a002841768b",
+        "net": "C4_VIN"
+      },
+      {
+        "id": "7c66e1bec2c8874c",
+        "net": "C4_VIN"
+      },
+      {
+        "id": "350da718ac15cb83",
+        "net": "A1_VIN"
+      },
+      {
+        "id": "8687a7857f872a83",
+        "net": "A1_VIN"
+      },
+      {
+        "id": "d2c6872fdcbc1236",
+        "net": "A1_VIN"
+      },
+      {
+        "id": "7210e6fc6d31a506",
+        "net": "A2_VIN"
+      },
+      {
+        "id": "451ae0b5ad58b678",
+        "net": "A2_VIN"
+      },
+      {
+        "id": "b486148c2907e852",
+        "net": "A2_VIN"
+      }
+    ]
+  },
+  "windowId": "e1663374-1cc5-4655-b50e-d26350c4df26"
+}

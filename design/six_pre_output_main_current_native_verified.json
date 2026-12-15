@@ -1,0 +1,122 @@
+[
+  {
+    "net": "C1_VOUT",
+    "verified_connected_pads": [
+      "L101.2",
+      "R101.1",
+      "C106.1",
+      "C107.1",
+      "C108.1"
+    ],
+    "floating_power_fills": []
+  },
+  {
+    "net": "C1_CSN",
+    "verified_connected_pads": [
+      "R101.2",
+      "Q103.8",
+      "C113.2"
+    ],
+    "floating_power_fills": []
+  },
+  {
+    "net": "C2_VOUT",
+    "verified_connected_pads": [
+      "L201.2",
+      "R201.1",
+      "C206.1",
+      "C207.1",
+      "C208.1"
+    ],
+    "floating_power_fills": []
+  },
+  {
+    "net": "C2_CSN",
+    "verified_connected_pads": [
+      "R201.2",
+      "Q203.8",
+      "C213.2"
+    ],
+    "floating_power_fills": []
+  },
+  {
+    "net": "C3_VOUT",
+    "verified_connected_pads": [
+      "L301.2",
+      "R301.1",
+      "C306.1",
+      "C307.1",
+      "C308.1"
+    ],
+    "floating_power_fills": []
+  },
+  {
+    "net": "C3_CSN",
+    "verified_connected_pads": [
+      "R301.2",
+      "Q303.8",
+      "C313.2"
+    ],
+    "floating_power_fills": []
+  },
+  {
+    "net": "C4_VOUT",
+    "verified_connected_pads": [
+      "L401.2",
+      "R401.1",
+      "C406.1",
+      "C407.1",
+      "C408.1"
+    ],
+    "floating_power_fills": []
+  },
+  {
+    "net": "C4_CSN",
+    "verified_connected_pads": [
+      "R401.2",
+      "Q403.8",
+      "C413.2"
+    ],
+    "floating_power_fills": []
+  },
+  {
+    "net": "A1_VOUT",
+    "verified_connected_pads": [
+      "L501.2",
+      "R501.1",
+      "C506.1",
+      "C507.1",
+      "C508.1"
+    ],
+    "floating_power_fills": []
+  },
+  {
+    "net": "A1_CSNA",
+    "verified_connected_pads": [
+      "R501.2",
+      "Q504.8",
+      "C522.1"
+    ],
+    "floating_power_fills": []
+  },
+  {
+    "net": "A2_VOUT",
+    "verified_connected_pads": [
+      "L601.2",
+      "R601.1",
+      "C606.1",
+      "C607.1",
+      "C608.1"
+    ],
+    "floating_power_fills": []
+  },
+  {
+    "net": "A2_CSNA",
+    "verified_connected_pads": [
+      "R601.2",
+      "Q604.8",
+      "C622.1"
+    ],
+    "floating_power_fills": []
+  }
+]

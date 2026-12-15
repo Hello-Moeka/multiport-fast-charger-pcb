@@ -1,0 +1,1130 @@
+{
+  "audit_time": "2026-12-14 02:39:34",
+  "target_root": "e:\\OpenCode\\多口快充模块pcb设计\\psu_v2_2_1",
+  "version": "v2_2_1",
+  "overall_pass": false,
+  "total_failures": 2,
+  "module_summary": {
+    "item_1_hv_ratings_and_selection": {
+      "pass": true,
+      "failures_count": 0
+    },
+    "item_2_ngspice_inversion": {
+      "pass": true,
+      "failures_count": 0
+    },
+    "item_3_magnetics_and_3d_geometry": {
+      "pass": false,
+      "failures_count": 1
+    },
+    "item_4_gerber_safety_vip_silk_polarity": {
+      "pass": true,
+      "failures_count": 0
+    },
+    "item_5_p1_p3_mfg_and_timestamps": {
+      "pass": false,
+      "failures_count": 1
+    }
+  },
+  "all_failures": [
+    "[P0-6 全局 3D 碰撞/过近] 1 对 Top 器件净距 < 0.60mm: [{'c1': 'HS1B', 'c2': 'RT201', 'gap_mm': 0.493, 'overlap_mm2': 0.0}]",
+    "[P3 防膨胀失败] raw=10.804MB (<=15), active=9.513MB (<=6), tracks=2776 (<=2500)"
+  ],
+  "modules": {
+    "item_1_hv_ratings_and_selection": {
+      "pass": true,
+      "total_components_scanned": 249,
+      "details": {
+        "RV101": {
+          "pcb_lcsc": "C8852",
+          "pcb_mpn": "14D471K",
+          "pcb_desc": "压敏电压:423V~517V;钳位电压:775V;工作电压(DC):385V;工作电压(AC):300V;",
+          "eda_lcsc": "C8852",
+          "prod_lcsc": "C8852",
+          "pass": true
+        },
+        "C211": {
+          "pcb_lcsc": "C696256",
+          "pcb_mpn": "1812B104K631NT",
+          "fp": "C1812",
+          "rated_V": 630.0,
+          "rated_tag": "额定电压:630V",
+          "pad_edge_gap_mm": 3.1,
+          "eda_lcsc": "C696256",
+          "prod_lcsc": "C696256",
+          "pass": true
+        },
+        "v2_2_remediation_parts": {
+          "D202": {
+            "got": "C2848130",
+            "expected": "C2848130",
+            "pass": true
+          },
+          "C416": {
+            "got": "C46550451",
+            "expected": "C46550451",
+            "pass": true
+          },
+          "C412": {
+            "got": "C9189",
+            "expected": "C9189",
+            "pass": true
+          },
+          "C413": {
+            "got": "C9189",
+            "expected": "C9189",
+            "pass": true
+          },
+          "U506": {
+            "got": "C181103",
+            "expected": "C181103",
+            "pass": true
+          },
+          "C509": {
+            "got": "C83170",
+            "expected": "C83170",
+            "pass": true
+          },
+          "L601": {
+            "got": "C2998766",
+            "expected": "C2998766",
+            "pass": true
+          },
+          "R401": {
+            "got": "C47019",
+            "expected": "C47019",
+            "pass": true
+          },
+          "R402": {
+            "got": "C47019",
+            "expected": "C47019",
+            "pass": true
+          },
+          "U702": {
+            "got": "C74192",
+            "expected": "C74192",
+            "pass": true
+          },
+          "L701": {
+            "got": "C36414",
+            "expected": "C36414",
+            "pass": true
+          },
+          "D701": {
+            "got": "C16015",
+            "expected": "C16015",
+            "pass": true
+          },
+          "D702": {
+            "got": "C81598",
+            "expected": "C81598",
+            "pass": true
+          },
+          "D703": {
+            "got": "C81598",
+            "expected": "C81598",
+            "pass": true
+          },
+          "D704": {
+            "got": "C81598",
+            "expected": "C81598",
+            "pass": true
+          },
+          "Q703": {
+            "got": "C20526",
+            "expected": "C20526",
+            "pass": true
+          },
+          "C704": {
+            "got": "C13585",
+            "expected": "C13585",
+            "pass": true
+          },
+          "C705": {
+            "got": "C2858382",
+            "expected": [
+              "C2858382",
+              "C473422"
+            ],
+            "pass": true
+          },
+          "C706": {
+            "got": "C15850",
+            "expected": "C15850",
+            "pass": true
+          },
+          "C707": {
+            "got": "C107146",
+            "expected": "C107146",
+            "pass": true
+          },
+          "C708": {
+            "got": "C49678",
+            "expected": "C49678",
+            "pass": true
+          },
+          "D202_pad_gap_mm": 2.65
+        }
+      },
+      "hv_violations": [],
+      "warnings": [],
+      "failures": []
+    },
+    "item_2_ngspice_inversion": {
+      "pass": true,
+      "results": {
+        "p0_3_aux_v2_1_lnk305_and_ps601": {
+          "architecture": "PS601(LD05-23B12R2,C911412) + U601(LNK306DN-TL,C34318)",
+          "ps601_lcsc": "C911412",
+          "f601_lcsc": "C178772",
+          "r601_lcsc": "C1771885",
+          "u601_lcsc": "C34318",
+          "c_vcc_uF": 120.3,
+          "l601_mH": 1.0,
+          "r602_k": 18.0,
+          "t_start_ms": 10.49,
+          "vcc_steady_V": 15.075,
+          "vcc_post_start_min_V": 14.667,
+          "otp_llc_RT301_95C_V": 2.498,
+          "otp_llc_25C_mA": 0.148,
+          "otp_pfc_RT201_95C_V": 2.498,
+          "otp_pfc_25C_mA": 0.148,
+          "r210_212_mOhm": [
+            82.0,
+            82.0,
+            82.0
+          ],
+          "r523_ohm": 4700.0,
+          "r412_ohm": 10000.0,
+          "quiet_fan_vals": {
+            "R701": 10000.0,
+            "R702": 4700.0,
+            "R703": 22000.0,
+            "R704": 10000.0,
+            "R705": 10000.0,
+            "R706": 330000.0,
+            "R708": 10000.0,
+            "R709": 68000.0,
+            "R710": 10000.0,
+            "R711": 33000.0,
+            "R713": 10000.0,
+            "R714": 2200.0,
+            "R715": 47000.0,
+            "R716": 3240.0,
+            "R717": 10000.0
+          },
+          "bom_v2_1_ok": true,
+          "aux_ok": true,
+          "otp1_ok": true,
+          "otp2_ok": true,
+          "pass": true
+        },
+        "p0_4_k101_relay": {
+          "q601_part": "2N7002 (C8545)",
+          "q601_is_nmos": true,
+          "R610_k": 33.0,
+          "C610_uF": 10.0,
+          "R611_k": 10.0,
+          "R614_k": 47.0,
+          "R_coil_ser_ohm": 110.0,
+          "t_pullin_9V_ms": 79.5,
+          "v_coil_steady_V": 11.499,
+          "i_coil_steady_mA": 31.94,
+          "q601_vds_or_vce_sat_V": 0.057,
+          "pass": true
+        },
+        "p0_5a_l6599_isen": {
+          "R316_ohm": 6.8,
+          "R_filt_ohm": 100.0,
+          "C311_nF": 1.0,
+          "C312_nF": 1.0,
+          "isen_zener_des": "ZD301",
+          "D306_present": true,
+          "D306_polarity_ok": true,
+          "cases": {
+            "no_load": {
+              "v_pk_V": 0.187,
+              "v_avg_V": 0.058
+            },
+            "full_load_27A": {
+              "v_pk_V": 0.557,
+              "v_avg_V": 0.15
+            },
+            "ocp_31_4A": {
+              "v_pk_V": 0.832,
+              "v_avg_V": 0.185
+            },
+            "short_overload": {
+              "v_pk_V": 2.009,
+              "v_avg_V": 0.425
+            }
+          },
+          "pass": true
+        },
+        "p0_5b_l6599_rfmin_zvs": {
+          "R305_k": 13.7,
+          "C309_pF": 330.0,
+          "f_min_kHz": 73.73,
+          "f_zvs_ocp_boundary_kHz": 65.77,
+          "phase_at_fmin_31_4A_deg": 6.62,
+          "pass": true
+        },
+        "p0_5c_l6599_burst_noload": {
+          "R306A_k": 2.7,
+          "R306B_k": 2.0,
+          "r306a_topo_ok": true,
+          "r306b_topo_ok": true,
+          "r317_r309_removed": true,
+          "v_stby_noload_sat_V": 0.954,
+          "f_max_kHz": 269.3,
+          "noload_vo_avg_V": 31.618,
+          "noload_vo_max_V": 31.819,
+          "pass": true
+        },
+        "failsafe_regression": {
+          "rv501_open_V": 29.304,
+          "rv501_range_V": [
+            29.882,
+            33.06
+          ],
+          "rv501_wiper_tied": true,
+          "rv501_pass": true,
+          "ovp_trip_V": 34.78,
+          "ovp_r_dis_pd_ohm": 10000.0,
+          "ovp_pass": true,
+          "fan_open_vntc_V": 10.1158,
+          "fan_open_vout_V": 11.375,
+          "fan_pass": true,
+          "pass": true
+        },
+        "p1_1_ocp_precision": {
+          "u505_mpn": "RS8652XK",
+          "vsup_max_V": 32.0,
+          "vos_max_mV": 0.05,
+          "r410_mOhm": 1.0,
+          "r411_mOhm": 1.0,
+          "r_shunt_mOhm": 0.5,
+          "ocp_drift_plusminus_A": 0.1,
+          "pass": true
+        },
+        "b4_closedloop_behavioral_summary": {
+          "standard_reference": "ST L6599A Datasheet (DocID15308 Rev 8, Table 2 / Table 5 / Section 7.4)",
+          "case_a_soft_overload_hiccup_and_auto_recovery": {
+            "as_built_R308_100k": {
+              "r308_ohm": 100000.0,
+              "fault_clear_ms": 50.0,
+              "t_end_ms": 100.0,
+              "isen_peak_V": 1.341,
+              "t_first_isen_0p8V_ms": 2.0,
+              "t_delay_2p05V_pfc_stop_ms": 3.493,
+              "t_delay_3p50V_gate_off_ms": 4.673,
+              "t_hiccup_restart_ms": 28.246,
+              "hiccup_off_duration_ms": 23.573,
+              "fsw_max_kHz": 255.0,
+              "pfc_stop_pulled_low": true,
+              "vout_recovered_after_fault_clear_V": 31.403,
+              "auto_recovered": true,
+              "hiccup_cycle_verified": true
+            },
+            "recommended_comparison_R308_1M": {
+              "r308_ohm": 1000000.0,
+              "fault_clear_ms": 220.0,
+              "t_end_ms": 320.0,
+              "isen_peak_V": 1.341,
+              "t_first_isen_0p8V_ms": 2.0,
+              "t_delay_2p05V_pfc_stop_ms": 3.393,
+              "t_delay_3p50V_gate_off_ms": 4.393,
+              "t_hiccup_restart_ms": 240.815,
+              "hiccup_off_duration_ms": 236.422,
+              "fsw_max_kHz": 255.0,
+              "pfc_stop_pulled_low": true,
+              "vout_recovered_after_fault_clear_V": 31.403,
+              "auto_recovered": true,
+              "hiccup_cycle_verified": true
+            },
+            "note": "R308=100k/C308=100nF 下打嗝离线约 23.6 ms，连续软过载占空比偏高但可正常触发关断并自恢复；硬短路 (>1.5V) 则直接走工况 B 二级锁死。"
+          },
+          "case_b_hard_short_level2_latch_lm_sweep": [
+            {
+              "lm_uH": 133.0,
+              "pre_short_isen_pk_V": 1.214,
+              "pre_short_ipri_pk_A": 17.894,
+              "short_injected_at_us": 150.0,
+              "latch_triggered": true,
+              "t_latch_trip_us": 172.004,
+              "latch_delay_from_short_us": 22.004,
+              "isen_peak_during_short_V": 1.855,
+              "zd301_clamped_under_5p5V": true,
+              "ipri_peak_before_latch_A": 27.949,
+              "ipri_tail_after_latch_A": 0.0017,
+              "pfc_stop_asserted_low": true,
+              "pass": true
+            },
+            {
+              "lm_uH": 140.0,
+              "pre_short_isen_pk_V": 0.962,
+              "pre_short_ipri_pk_A": 14.182,
+              "short_injected_at_us": 150.0,
+              "latch_triggered": true,
+              "t_latch_trip_us": 171.908,
+              "latch_delay_from_short_us": 21.908,
+              "isen_peak_during_short_V": 1.88,
+              "zd301_clamped_under_5p5V": true,
+              "ipri_peak_before_latch_A": 28.303,
+              "ipri_tail_after_latch_A": 0.0018,
+              "pfc_stop_asserted_low": true,
+              "pass": true
+            },
+            {
+              "lm_uH": 147.0,
+              "pre_short_isen_pk_V": 0.751,
+              "pre_short_ipri_pk_A": 11.065,
+              "short_injected_at_us": 150.0,
+              "latch_triggered": true,
+              "t_latch_trip_us": 171.828,
+              "latch_delay_from_short_us": 21.828,
+              "isen_peak_during_short_V": 1.921,
+              "zd301_clamped_under_5p5V": true,
+              "ipri_peak_before_latch_A": 28.872,
+              "ipri_tail_after_latch_A": 0.0018,
+              "pfc_stop_asserted_low": true,
+              "pass": true
+            }
+          ],
+          "case_c_hard_short_power_cycle_recovery": {
+            "latched_during_short_at_3ms": true,
+            "stayed_latched_before_power_cycle": true,
+            "gate_disabled_before_power_cycle": true,
+            "latch_cleared_when_vcc_below_8V": true,
+            "vout_after_power_cycle_recovery_V": 31.404,
+            "recovered_cleanly": true,
+            "pass": true
+          },
+          "overall_closedloop_behavioral_pass": true,
+          "hardware_prototype_gates_remaining": [
+            "实测初级 ISEN 尖峰与前沿消隐 tLEB=250ns 抗误触发裕量",
+            "实测 Q301/Q302 在硬短路锁死脉冲下的真实 Vds 过冲与 SOA 安全余量",
+            "实测连续软短路/过载下以当前 R308=100k 打嗝周期的热平衡（如过热可改 R308=1M 延长休眠）",
+            "实测硬短路锁死后拔插 AC 电源 10 次重复性解锁恢复"
+          ]
+        }
+      },
+      "failures": []
+    },
+    "item_3_magnetics_and_3d_geometry": {
+      "pass": false,
+      "details": {
+        "T301": {
+          "row_pitch_mm": 35.5,
+          "expected_row_pitch_mm": 35.5,
+          "bobbin_pin_count": 12,
+          "litz_hole_count": 4,
+          "litz_drills_mm": [
+            3.2,
+            3.2,
+            3.2,
+            3.2
+          ],
+          "litz_pad_rings_mm": [
+            5.8,
+            5.8,
+            5.8,
+            5.8
+          ],
+          "v2_2_nc_pin_enlargement": {
+            "2": {
+              "drill_mm": 1.4,
+              "pad_od_mm": 2.2,
+              "pass": true
+            },
+            "3": {
+              "drill_mm": 1.4,
+              "pad_od_mm": 2.2,
+              "pass": true
+            },
+            "4": {
+              "drill_mm": 1.4,
+              "pad_od_mm": 2.2,
+              "pass": true
+            },
+            "6": {
+              "drill_mm": 1.4,
+              "pad_od_mm": 2.2,
+              "pass": true
+            },
+            "8": {
+              "drill_mm": 1.4,
+              "pad_od_mm": 2.2,
+              "pass": true
+            },
+            "11": {
+              "drill_mm": 1.4,
+              "pad_od_mm": 2.2,
+              "pass": true
+            }
+          },
+          "pass": true
+        },
+        "L301": {
+          "pad_count": 2,
+          "anchor_slot_count": 1,
+          "anchor_hole_mm": [
+            5.8
+          ],
+          "envelope_mm": [
+            27.0,
+            22.0
+          ],
+          "pass": true
+        },
+        "L201_clearance": {
+          "l201_bounds_mm": [
+            36.75,
+            62.3,
+            81.25,
+            81.7
+          ],
+          "gap_to_C202_mm": 8.35,
+          "overlap_C202_mm2": 0.0,
+          "gap_to_C201_mm": 1.6,
+          "gap_to_T301_mm": 4.732,
+          "overlap_T301_mm2": 0.0,
+          "pass": true
+        },
+        "heatsinks_6x_C4697": {
+          "HS1A": {
+            "lcsc": "C4697",
+            "pin_nets": [
+              "PGND"
+            ],
+            "devices": {
+              "BD101": {
+                "overlap_mm2": 0.0,
+                "gap_mm": 0.369,
+                "pass": true
+              }
+            }
+          },
+          "HS1B": {
+            "lcsc": "C4697",
+            "pin_nets": [
+              "PGND"
+            ],
+            "devices": {
+              "Q201": {
+                "overlap_mm2": 0.0,
+                "gap_mm": 0.453,
+                "pass": true
+              },
+              "D201": {
+                "overlap_mm2": 0.0,
+                "gap_mm": 0.553,
+                "pass": true
+              }
+            }
+          },
+          "HS2A": {
+            "lcsc": "C4697",
+            "pin_nets": [
+              "PGND"
+            ],
+            "devices": {
+              "Q302": {
+                "overlap_mm2": 0.0,
+                "gap_mm": 0.453,
+                "pass": true
+              }
+            }
+          },
+          "HS2B": {
+            "lcsc": "C4697",
+            "pin_nets": [
+              "PGND"
+            ],
+            "devices": {
+              "Q301": {
+                "overlap_mm2": 0.0,
+                "gap_mm": 0.453,
+                "pass": true
+              }
+            }
+          },
+          "HS3A": {
+            "lcsc": "C4697",
+            "pin_nets": [
+              "SGND"
+            ],
+            "devices": {
+              "Q401": {
+                "overlap_mm2": 0.0,
+                "gap_mm": 0.549,
+                "pass": true
+              },
+              "Q402": {
+                "overlap_mm2": 0.0,
+                "gap_mm": 0.549,
+                "pass": true
+              }
+            }
+          },
+          "HS3B": {
+            "lcsc": "C4697",
+            "pin_nets": [
+              "SGND"
+            ],
+            "devices": {
+              "Q403": {
+                "overlap_mm2": 0.0,
+                "gap_mm": 0.549,
+                "pass": true
+              },
+              "Q404": {
+                "overlap_mm2": 0.0,
+                "gap_mm": 0.549,
+                "pass": true
+              }
+            }
+          }
+        },
+        "gate_b_heatsink_pin_clearance": {
+          "min_gap_mm": 1.221,
+          "violations_count": 0,
+          "violations": [],
+          "pass": true
+        },
+        "top_tht_collisions": [
+          {
+            "c1": "HS1B",
+            "c2": "RT201",
+            "gap_mm": 0.493,
+            "overlap_mm2": 0.0
+          }
+        ],
+        "board_edge_viols": [],
+        "v2_2_p1_2_ntc_proximity": {
+          "RT201_to_HS1B": {
+            "dist_mm": 0.493,
+            "max_mm": 8.0,
+            "pass": true
+          },
+          "RT301_to_HS2B": {
+            "dist_mm": 0.873,
+            "max_mm": 8.0,
+            "pass": true
+          }
+        },
+        "v2_2_p1_4_hand_solder_tht_smd_gap": {
+          "min_gap_mm": 1.057,
+          "sub_1mm_pairs": 0,
+          "samples": [],
+          "pass": true
+        }
+      },
+      "failures": [
+        "[P0-6 全局 3D 碰撞/过近] 1 对 Top 器件净距 < 0.60mm: [{'c1': 'HS1B', 'c2': 'RT201', 'gap_mm': 0.493, 'overlap_mm2': 0.0}]"
+      ]
+    },
+    "item_4_gerber_safety_vip_silk_polarity": {
+      "pass": true,
+      "details": {
+        "p0_7_npth_drill": {
+          "file": "Drill_NPTH_Through.DRL",
+          "m3_corner_holes": 4,
+          "unexpected_npth_holes": [],
+          "slots": 0,
+          "pass": true
+        },
+        "four_layer_isolation": {
+          "epcb2": {
+            "L1_TOP": {
+              "clearance_mm": 8.702,
+              "endpoints": [
+                [
+                  100.6,
+                  9.9
+                ],
+                [
+                  109.3,
+                  9.9
+                ]
+              ],
+              "pass": true
+            },
+            "L15_INNER1": {
+              "clearance_mm": 8.262,
+              "endpoints": [
+                [
+                  100.49,
+                  67.5
+                ],
+                [
+                  108.75,
+                  67.5
+                ]
+              ],
+              "pass": true
+            },
+            "L16_INNER2": {
+              "clearance_mm": 8.643,
+              "endpoints": [
+                [
+                  100.3,
+                  30.8
+                ],
+                [
+                  108.94,
+                  30.8
+                ]
+              ],
+              "pass": true
+            },
+            "L2_BOT": {
+              "clearance_mm": 8.1,
+              "endpoints": [
+                [
+                  100.5,
+                  19.49
+                ],
+                [
+                  108.6,
+                  19.49
+                ]
+              ],
+              "pass": true
+            }
+          },
+          "gerber": {
+            "GTL": {
+              "file": "Gerber_TopLayer.GTL",
+              "clearance_mm": 8.6,
+              "endpoints": [
+                [
+                  100.6,
+                  9.9
+                ],
+                [
+                  109.2,
+                  9.9
+                ]
+              ],
+              "pass": true
+            },
+            "G1": {
+              "file": "Gerber_InnerLayer1.G1",
+              "clearance_mm": 8.16,
+              "endpoints": [
+                [
+                  100.49,
+                  67.5
+                ],
+                [
+                  108.65,
+                  67.5
+                ]
+              ],
+              "pass": true
+            },
+            "G2": {
+              "file": "Gerber_InnerLayer2.G2",
+              "clearance_mm": 8.541,
+              "endpoints": [
+                [
+                  100.4,
+                  30.8
+                ],
+                [
+                  108.94,
+                  30.8
+                ]
+              ],
+              "pass": true
+            },
+            "GBL": {
+              "file": "Gerber_BottomLayer.GBL",
+              "clearance_mm": 8.1,
+              "endpoints": [
+                [
+                  100.5,
+                  24.7
+                ],
+                [
+                  108.6,
+                  24.7
+                ]
+              ],
+              "pass": true
+            }
+          },
+          "split_x_mm": 104.55
+        },
+        "p1_3_via_in_pad": {
+          "epcb2_drill_in_smd_pad": 0,
+          "epcb2_ring_touch_smd_pad": 0,
+          "gerber_via_in_gbp_pad": 0,
+          "samples_drill": [],
+          "samples_touch": [],
+          "pass": true
+        },
+        "via_plugging_dfm": {
+          "process": "捷配 PCB 过孔塞油（0.20<=drill<0.50mm，孔边至阻焊开窗 >= 0.35mm）",
+          "plug_mask_edge_min_mm": 0.35,
+          "pcb2_drill_range_mm": [
+            0.2032,
+            0.4013
+          ],
+          "gerber_drill_range_mm": [
+            0.2032,
+            0.4013
+          ],
+          "via_count_pcb2": 322,
+          "via_count_gerber": 322,
+          "min_ring_to_pad_mm": 0.207,
+          "min_hole_to_pad_mm": 0.404,
+          "min_hole_to_busbar_opening_mm": 0.579,
+          "gerber_min_hole_edge_to_mask_opening_mm": 0.353,
+          "pcb2_violations": 0,
+          "gerber_violations": 0,
+          "samples": [],
+          "pass": true
+        },
+        "gerber_silkscreen": {
+          "TOP": {
+            "silk_file": "Gerber_TopSilkscreenLayer.GTO",
+            "text_stroke_count": 3493,
+            "text_blocks_overlapping_pads": 0,
+            "text_blocks_overlapping_extra_mask": 0,
+            "sample_hit_xy": [],
+            "pass": true
+          },
+          "BOT": {
+            "silk_file": "Gerber_BottomSilkscreenLayer.GBO",
+            "text_stroke_count": 9282,
+            "text_blocks_overlapping_pads": 0,
+            "text_blocks_overlapping_extra_mask": 0,
+            "sample_hit_xy": [],
+            "pass": true
+          }
+        },
+        "polarity_and_pinout": {
+          "errors_count": 0,
+          "errors": [],
+          "pass": true
+        },
+        "four_layer_hv_and_power_bottlenecks": {
+          "hv_primary_pe_clearances": {
+            "PRI_AC_L_to_PRI_AC_N": {
+              "min_gap_mm": 2.041,
+              "limit_mm": 2.0,
+              "worst": {
+                "layer": "L1_TOP",
+                "at_mm": [
+                  [
+                    64.26,
+                    41.79
+                  ],
+                  [
+                    63.08,
+                    43.46
+                  ]
+                ]
+              },
+              "pass": true
+            },
+            "PRI_HV_BUS_to_PRI_GND": {
+              "min_gap_mm": 2.005,
+              "limit_mm": 2.0,
+              "worst": {
+                "layer": "L1_TOP",
+                "at_mm": [
+                  [
+                    52.65,
+                    4.08
+                  ],
+                  [
+                    53.65,
+                    5.82
+                  ]
+                ]
+              },
+              "pass": true
+            },
+            "PRI_ALL_to_PE": {
+              "min_gap_mm": 2.606,
+              "limit_mm": 2.5,
+              "worst": {
+                "layer": "L2_BOT",
+                "at_mm": [
+                  [
+                    70.84,
+                    60.65
+                  ],
+                  [
+                    73.45,
+                    60.65
+                  ]
+                ]
+              },
+              "pass": true
+            },
+            "SEC_to_PE": {
+              "min_gap_mm": 18.802,
+              "limit_mm": 1.5,
+              "worst": {
+                "layer": "L15_INNER1",
+                "at_mm": [
+                  [
+                    108.5,
+                    98.0
+                  ],
+                  [
+                    89.7,
+                    98.0
+                  ]
+                ]
+              },
+              "pass": true
+            },
+            "inner_plane_hv_tht_antipad": {
+              "min_gap_mm": 2.111,
+              "violations_count": 0,
+              "violations_sample": [],
+              "pass": true
+            }
+          },
+          "hv_spacing": {
+            "PRI_AC_L_to_PRI_AC_N": {
+              "min_gap_mm": 2.041,
+              "limit_mm": 2.0,
+              "worst": {
+                "layer": "L1_TOP",
+                "at_mm": [
+                  [
+                    64.26,
+                    41.79
+                  ],
+                  [
+                    63.08,
+                    43.46
+                  ]
+                ]
+              },
+              "pass": true
+            },
+            "PRI_HV_BUS_to_PRI_GND": {
+              "min_gap_mm": 2.005,
+              "limit_mm": 2.0,
+              "worst": {
+                "layer": "L1_TOP",
+                "at_mm": [
+                  [
+                    52.65,
+                    4.08
+                  ],
+                  [
+                    53.65,
+                    5.82
+                  ]
+                ]
+              },
+              "pass": true
+            },
+            "PRI_ALL_to_PE": {
+              "min_gap_mm": 2.606,
+              "limit_mm": 2.5,
+              "worst": {
+                "layer": "L2_BOT",
+                "at_mm": [
+                  [
+                    70.84,
+                    60.65
+                  ],
+                  [
+                    73.45,
+                    60.65
+                  ]
+                ]
+              },
+              "pass": true
+            },
+            "SEC_to_PE": {
+              "min_gap_mm": 18.802,
+              "limit_mm": 1.5,
+              "worst": {
+                "layer": "L15_INNER1",
+                "at_mm": [
+                  [
+                    108.5,
+                    98.0
+                  ],
+                  [
+                    89.7,
+                    98.0
+                  ]
+                ]
+              },
+              "pass": true
+            },
+            "inner_plane_hv_tht_antipad": {
+              "min_gap_mm": 2.111,
+              "violations_count": 0,
+              "violations_sample": [],
+              "pass": true
+            }
+          },
+          "inner_antipad_violations": [],
+          "power_bottleneck_failures": [],
+          "pass": true
+        },
+        "gate_a_inter_component_pad_gap": {
+          "min_gap_mm": 0.463,
+          "violations_count": 0,
+          "violations": [],
+          "pass": true
+        },
+        "gate_c_strict_octilinear_tracks": {
+          "total_copper_tracks": 2776,
+          "non_octilinear_tracks": 0,
+          "samples": [],
+          "pass": true
+        },
+        "v2_2_p0_7_gko_slots_and_bridges": {
+          "total_slots": 6,
+          "barrier_slots": 4,
+          "overlapping_pairs": [],
+          "fr4_bridges_mm": [
+            6.0,
+            6.0,
+            6.0,
+            17.6,
+            6.2
+          ],
+          "min_bridge_mm": 6.0,
+          "pass": true
+        },
+        "v2_2_p2_1_bottom_only_busbar_mask": {
+          "top_L5_mask_openings": 0,
+          "bottom_L6_mask_openings": 12,
+          "pass": true
+        }
+      },
+      "failures": []
+    },
+    "item_5_p1_p3_mfg_and_timestamps": {
+      "pass": false,
+      "details": {
+        "p1_1_u505": {
+          "lcsc": "C5372649",
+          "mpn": "RS8652XK",
+          "fp": "SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL",
+          "desc": "",
+          "vsup_ok": true,
+          "kelvin_check": {
+            "R518": {
+              "min_dist_to_shunt_mm": 3.84,
+              "kelvin_trace_near_shunt": true
+            },
+            "R520": {
+              "min_dist_to_shunt_mm": 3.86,
+              "kelvin_trace_near_shunt": true
+            }
+          },
+          "pass": true
+        },
+        "p1_2_bulk_caps": {
+          "C201": {
+            "lcsc": "C3724881",
+            "mpn": "450MXG270MEFCSN25X45",
+            "ripple_120Hz_A": 1.62,
+            "pass": true
+          },
+          "C202": {
+            "lcsc": "C3724881",
+            "mpn": "450MXG270MEFCSN25X45",
+            "ripple_120Hz_A": 1.62,
+            "pass": true
+          }
+        },
+        "bom_production_csv": {
+          "utf8_bom": true,
+          "rows": 112,
+          "unique_designators": 249,
+          "range_syntax_rows": [],
+          "basic_smd_rows": [],
+          "c601_c602_separate": true,
+          "missing_vs_pcb2": [],
+          "bad_lcsc_rows": [],
+          "unresolved_template_hits": [],
+          "l301_lcsc_id": "TAOBAO_XGY_PQ2620_22UH",
+          "pass": true
+        },
+        "bom_eda_xlsx": {
+          "valid_xlsx": true,
+          "issues": [],
+          "pass": true
+        },
+        "cpl_standard_csv": {
+          "rows": 247,
+          "dnp_leaked": [],
+          "pass": true
+        },
+        "cpl_bottom_smt_csv": {
+          "rows": 194,
+          "pcb_bot_smd_count": 194,
+          "missing": [],
+          "extra": [],
+          "non_bottom_rows": [],
+          "pass": true
+        },
+        "p3_anti_bloat_and_timestamps": {
+          "epcb2_raw_MB": 10.804,
+          "epcb2_active_MB": 9.513,
+          "epcb2_tracks": 2776,
+          "epcb2_tombstones": 22552,
+          "epcb2_mtime": "2026-12-14 02:38:14",
+          "anti_bloat_pass": false,
+          "output_timestamps": {
+            "Gerber_PSU_V2_2_1_850W_4L.zip": {
+              "mtime": "2026-12-14 02:39:06",
+              "delta_vs_epcb2_sec": 51.99,
+              "pass": true
+            },
+            "BOM_PSU_V2_2_1_850W_EDA.xlsx": {
+              "mtime": "2026-12-14 02:39:06",
+              "delta_vs_epcb2_sec": 51.99,
+              "pass": true
+            },
+            "BOM_PSU_V2_2_1_850W_Production.csv": {
+              "mtime": "2026-12-14 02:39:10",
+              "delta_vs_epcb2_sec": 56.13,
+              "pass": true
+            },
+            "CPL_PickAndPlace_PSU_V2_2_1_850W_RAW.xlsx": {
+              "mtime": "2026-12-14 02:39:06",
+              "delta_vs_epcb2_sec": 51.99,
+              "pass": true
+            },
+            "CPL_PickAndPlace_PSU_V2_2_1_850W.csv": {
+              "mtime": "2026-12-14 02:39:10",
+              "delta_vs_epcb2_sec": 56.13,
+              "pass": true
+            },
+            "CPL_PickAndPlace_PSU_V2_2_1_850W_Bottom_SMT.csv": {
+              "mtime": "2026-12-14 02:39:10",
+              "delta_vs_epcb2_sec": 56.13,
+              "pass": true
+            },
+            "PSU_V2_2_1_850W_4L_3D_OBJ.zip": {
+              "mtime": "2026-12-14 02:39:10",
+              "delta_vs_epcb2_sec": 56.11,
+              "pass": true
+            }
+          },
+          "timestamp_pass": true
+        }
+      },
+      "failures": [
+        "[P3 防膨胀失败] raw=10.804MB (<=15), active=9.513MB (<=6), tracks=2776 (<=2500)"
+      ]
+    }
+  }
+}

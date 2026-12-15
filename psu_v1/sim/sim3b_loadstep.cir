@@ -1,0 +1,31 @@
+* Sim-3B: 10% (2.7A) <-> 100% (27.0A) Load Step Transient Response
+.options reltol=1e-3 abstol=1e-8 vntol=1e-4 method=gear
+Vref v_ref 0 2.495
+B_fb v_fb 0 V = v(vout) * 0.0792063
+B_ea 0 v_comp I = min(8.0m, max(-8.0m, (v(v_ref) - v(v_fb)) * 20.0m))
+R_ea v_comp n_rc 6k
+C_ea n_rc 0 33n IC=0.30
+C_hf v_comp 0 2.2n IC=0.30
+R_leak v_comp 0 1Meg
+B_clamp v_comp 0 I = (v(v_comp) > 5.0) ? (v(v_comp)-5.0)*0.2 : ((v(v_comp) < 0) ? v(v_comp)*0.2 : 0)
+
+B_cmd cmd_raw 0 V = min(31.2, max(0.0, v(v_comp) * 9.0))
+R_bw cmd_raw cmd_filt 100
+C_bw cmd_filt 0 100n IC=2.7
+B_pwr 0 vout I = v(cmd_filt)
+
+C_sol vout n_cs 880u IC=31.5
+R_sol n_cs 0 5m
+C_ele vout n_ce 1000u IC=31.5
+R_ele n_ce 0 25m
+C_mlc vout n_cm 60u IC=31.5
+R_mlc n_cm 0 1m
+R_cab vout n_v2l 15m
+L_cab n_v2l v2_bus 0.5u IC=2.7
+C_v2 v2_bus n_v2c 2260u IC=31.5
+R_v2e n_v2c 0 8m
+
+* Load step: 2.7A -> 27.0A at t=4ms (50us edge), back to 2.7A at t=14ms (50us edge)
+Iload v2_bus 0 PWL(0 2.7 3.95m 2.7 4.00m 27.0 13.95m 27.0 14.00m 2.7 22m 2.7)
+.tran 20u 22m UIC
+.end

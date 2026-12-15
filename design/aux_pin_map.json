@@ -1,0 +1,67 @@
+{
+  "U701": {
+    "1": "GND",
+    "2": "BUS_32V_PROTECTED",
+    "3": "BUS_32V_PROTECTED",
+    "4": "AUX_RON",
+    "5": "AUX_FB",
+    "6": null,
+    "7": "AUX_BST",
+    "8": "AUX_SW",
+    "9": "GND"
+  },
+  "L701": {
+    "1": "AUX_SW",
+    "2": "FAN_12V"
+  },
+  "C701": {
+    "1": "BUS_32V_PROTECTED",
+    "2": "GND"
+  },
+  "C702": {
+    "1": "BUS_32V_PROTECTED",
+    "2": "GND"
+  },
+  "C703": {
+    "1": "FAN_12V",
+    "2": "GND"
+  },
+  "C704": {
+    "1": "FAN_12V",
+    "2": "GND"
+  },
+  "C705": {
+    "1": "AUX_SW",
+    "2": "AUX_BST"
+  },
+  "C706": {
+    "1": "AUX_RIPPLE",
+    "2": "FAN_12V"
+  },
+  "C707": {
+    "1": "AUX_RIPPLE",
+    "2": "AUX_FB"
+  },
+  "R701": {
+    "1": "AUX_RON",
+    "2": "GND"
+  },
+  "R702": {
+    "1": "FAN_12V",
+    "2": "AUX_FB"
+  },
+  "R703": {
+    "1": "AUX_FB",
+    "2": "GND"
+  },
+  "R704": {
+    "1": "AUX_SW",
+    "2": "AUX_RIPPLE"
+  },
+  "J701": {
+    "1": "GND",
+    "2": "FAN_12V",
+    "3": null,
+    "4": null
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "result": {
+    "updated": [
+      "C603",
+      "C604",
+      "U601",
+      "C605",
+      "C610",
+      "C611"
+    ],
+    "status": "two_sided_edge_ports_initial_placement_unrouted"
+  },
+  "windowId": "5d419e59-a197-4ede-9212-ddd4d9ca9b2d"
+}

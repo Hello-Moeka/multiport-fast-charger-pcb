@@ -1,0 +1,17 @@
+* Sim-4C v2 Regression: 34.78V Hardware OVP with R315=10kOhm
+.options reltol=1e-3 abstol=1e-9 vntol=1e-5 method=gear
+R510 vout ovp_ref 129.4k
+R512 ovp_ref 0 10.0k
+B_opto 0 n_dis_raw I = (v(ovp_ref) > 2.495) ? min(15m, (v(ovp_ref) - 2.495)*500m) : 0
+R315 n_dis_raw 0 10k
+C314 n_dis_raw 0 2.2n IC=0
+R_dly n_dis_raw dis_pin 100
+C_dly dis_pin 0 10n IC=0
+B_lat 0 lat_node I = (v(dis_pin) > 1.85 || v(lat_node) > 1.0) ? (10.0 - v(lat_node))*10m : -v(lat_node)*10m
+C_lat lat_node 0 10n IC=0
+Vflt_en flt_en 0 PWL(0 0 0.49m 0 0.50m 1 4.0m 1)
+B_llc 0 vout I = (v(lat_node) > 1.85) ? 0.0 : ( (v(flt_en) > 0.5) ? 31.2 : min(31.2, max(0.0, (31.5 - v(vout))*50.0 + 2.7)) )
+C_out vout 0 4200u IC=31.5
+I_load vout 0 2.7
+.tran 5u 4.0m UIC
+.end

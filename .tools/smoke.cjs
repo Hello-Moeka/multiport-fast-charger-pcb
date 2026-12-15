@@ -1,0 +1,5 @@
+const {spawn}=require('node:child_process');
+const p=spawn('C:\\Program Files\\nodejs\\node.exe',['C:\\Users\\Moeka\\AppData\\Roaming\\npm\\node_modules\\easyeda-mcp-pro\\dist\\index.js'],{env:{...process.env,TRANSPORT:'stdio',TOOL_PROFILE:'full',BRIDGE_HOST:'127.0.0.1',BRIDGE_PORT:'49620'},stdio:['pipe','pipe','pipe']});
+let buf='';const send=x=>p.stdin.write(JSON.stringify(x)+'\n');
+p.stdout.on('data',d=>{buf+=d;let pos;while((pos=buf.indexOf('\n'))>=0){const line=buf.slice(0,pos);buf=buf.slice(pos+1);try{const r=JSON.parse(line);if(r.id===1){console.log('MCP handshake:',JSON.stringify(r.result));send({jsonrpc:'2.0',method:'notifications/initialized'});send({jsonrpc:'2.0',id:2,method:'tools/list',params:{}});}if(r.id===2){console.log('Tools:',r.result?.tools?.length);send({jsonrpc:'2.0',id:3,method:'tools/call',params:{name:'easyeda_bridge_status',arguments:{}}});}if(r.id===3){console.log('Bridge:',JSON.stringify(r.result));p.kill();}}catch{}}});
+p.stderr.on('data',()=>{});send({jsonrpc:'2.0',id:1,method:'initialize',params:{protocolVersion:'2025-11-25',capabilities:{},clientInfo:{name:'installation-smoke',version:'1'}}});setTimeout(()=>{p.kill();},15000);

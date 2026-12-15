@@ -1,0 +1,44 @@
+* sim1_worst_31p5v_1p5uH_rcdamp
+.options reltol=1e-3 abstol=1e-9 vntol=1e-5 method=gear
+Vsup vin_src 0 PWL(0 0 1u 31.5)
+Rcab vin_src n_cab 15m
+Lcab n_cab n_xt 1.5u IC=0
+Rxt n_xt n_f14 1m
+Rf14 n_f14 bus_fused 1.3m
+
+* Main input bulk: 2x AISHI ERS1JM471K20OT 470uF/63V (lumped 940u, 25m, 2.5n) + 2x 2.2uF (4.4u, 2.5m)
+Rbulk bus_fused n_b1 25m
+Lbulk n_b1 n_b2 2.5n IC=0
+Cbulk n_b2 0 940u IC=0
+Rmlcc bus_fused n_m1 2.5m
+Cmlcc n_m1 0 4.4u IC=0
+
+* 4x C-port branch banks: 4 x (7.3m JFC2410-2100TS + 2.5m trace + 220u Rubycon 50PZJ220M10X15 ESR 13m + 20u MLCC)
+RbrC bus_fused brC_cap 2.45m
+CbrC_solid brC_cap brC_g 880u IC=0
+RbrC_esr brC_g 0 3.25m
+CbrC_mlcc brC_cap brC_mg 80u IC=0
+RbrC_mesr brC_mg 0 0.5m
+
+* 2x A-port branch banks: 2 x (8.8m JFC2410-1800TS + 3m trace + 220u Rubycon 50PZJ220M10X15 ESR 13m + 20u MLCC)
+RbrA bus_fused brA_cap 5.9m
+CbrA_solid brA_cap brA_g 440u IC=0
+RbrA_esr brA_g 0 6.5m
+CbrA_mlcc brA_cap brA_mg 40u IC=0
+RbrA_mesr brA_mg 0 1m
+
+* Auxiliary LM5163 input cap (2x 2.2uF)
+Raux bus_fused n_aux 2.5m
+Caux n_aux 0 4.4u IC=0
+
+R_damp bus_fused n_damp 0.33
+C_damp n_damp 0 22u
+
+* Behavioral Liown 5.0SMDJ33A TVS (VRWM=33V, Vbr=36.7V, Vc_max=53.3V @ 93.9A -> Rd=0.177 Ohm)
+Btvs bus_fused 0 I = (v(bus_fused) > 36.7) ? ((v(bus_fused)-36.7)/0.177) : 0
+
+* Bleed resistor 20k
+Rbleed bus_fused 0 20k
+
+.tran 200n 2.5m UIC
+.end

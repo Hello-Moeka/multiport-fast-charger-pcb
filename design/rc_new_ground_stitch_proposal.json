@@ -1,0 +1,10 @@
+{
+  "rows": [],
+  "failures": [
+    100,
+    200,
+    300,
+    400
+  ],
+  "status": "OFFLINE_NOT_APPLIED"
+}

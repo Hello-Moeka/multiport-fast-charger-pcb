@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "result": {
+    "beforeParts": 233,
+    "dialogOpened": true,
+    "note": "Import dialog must be applied, then verify native PCB state"
+  },
+  "windowId": "c95c4a12-8cf5-42cc-98af-5db8a961968b"
+}

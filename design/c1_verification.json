@@ -1,0 +1,21 @@
+{
+  "status": "native_connectivity_and_package_check_only",
+  "new_C1_components": 35,
+  "project_components": 139,
+  "checked_connected_pins": 130,
+  "explicit_NC_pins": 10,
+  "C1_input_joins_protection": true,
+  "failures": [],
+  "eda_drc": [
+    {
+      "type": "warn",
+      "count": 449
+    }
+  ],
+  "limitations": [
+    "No bench or thermal validation",
+    "Default firmware and unused internal path need sample validation",
+    "Connector availability and ESD selection unresolved",
+    "PCB not implemented"
+  ]
+}

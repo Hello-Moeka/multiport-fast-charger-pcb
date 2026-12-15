@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "result": {
+    "updated": [
+      "C519",
+      "C619",
+      "C122",
+      "C222",
+      "C305",
+      "C310"
+    ],
+    "status": "rotated_ports_compaction_trial"
+  },
+  "windowId": "def9a17e-45a5-4c1c-884b-450009cb46a2"
+}

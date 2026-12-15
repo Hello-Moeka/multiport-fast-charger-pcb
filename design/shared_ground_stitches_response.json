@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "result": {
+    "created": [
+      "5deaec52d13b342b",
+      "e27a06d4302be51c"
+    ],
+    "removed": [
+      "5930826e0a349ca8",
+      "dac5ec83292773e2"
+    ]
+  },
+  "windowId": "def9a17e-45a5-4c1c-884b-450009cb46a2"
+}

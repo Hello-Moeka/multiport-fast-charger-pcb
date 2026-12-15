@@ -1,0 +1,1738 @@
+{
+  "overall_pass": true,
+  "miller_all_pass": true,
+  "ripple_all_pass": true,
+  "parasitics_mOhm_75C": {
+    "1oz_0p5oz": {
+      "MAIN_IN_RAW_mOhm": 1.634,
+      "BUS_32V_to_branch_mOhm": {
+        "C1": 1.333,
+        "C2": 0.741,
+        "C3": 0.527,
+        "C4": 1.146,
+        "A1": 1.892,
+        "A2": 3.11
+      },
+      "channels": {
+        "C1": {
+          "VIN_mOhm": 8.204,
+          "SW_mOhm": 0.353,
+          "VOUT_mOhm": 2.452,
+          "CSN_mOhm": 0.613,
+          "VBUS_mOhm": 3.005,
+          "GND_return_mOhm": 0.47,
+          "channel_pcb_sum_mOhm": 14.627
+        },
+        "C2": {
+          "VIN_mOhm": 8.087,
+          "SW_mOhm": 0.353,
+          "VOUT_mOhm": 2.469,
+          "CSN_mOhm": 0.613,
+          "VBUS_mOhm": 2.451,
+          "GND_return_mOhm": 0.423,
+          "channel_pcb_sum_mOhm": 13.973
+        },
+        "C3": {
+          "VIN_mOhm": 8.532,
+          "SW_mOhm": 0.353,
+          "VOUT_mOhm": 2.415,
+          "CSN_mOhm": 0.613,
+          "VBUS_mOhm": 2.398,
+          "GND_return_mOhm": 0.403,
+          "channel_pcb_sum_mOhm": 14.311
+        },
+        "C4": {
+          "VIN_mOhm": 8.192,
+          "SW_mOhm": 0.353,
+          "VOUT_mOhm": 2.45,
+          "CSN_mOhm": 0.613,
+          "VBUS_mOhm": 2.484,
+          "GND_return_mOhm": 0.396,
+          "channel_pcb_sum_mOhm": 14.092
+        },
+        "A1": {
+          "VIN_mOhm": 8.093,
+          "SW_mOhm": 0.953,
+          "VOUT_mOhm": 2.478,
+          "CSN_mOhm": 0.765,
+          "VBUS_mOhm": 2.255,
+          "GND_return_mOhm": 0.403,
+          "channel_pcb_sum_mOhm": 14.543
+        },
+        "A2": {
+          "VIN_mOhm": 9.248,
+          "SW_mOhm": 0.953,
+          "VOUT_mOhm": 2.435,
+          "CSN_mOhm": 0.764,
+          "VBUS_mOhm": 2.227,
+          "GND_return_mOhm": 0.448,
+          "channel_pcb_sum_mOhm": 15.627
+        }
+      }
+    },
+    "2oz_1oz": {
+      "MAIN_IN_RAW_mOhm": 0.845,
+      "BUS_32V_to_branch_mOhm": {
+        "C1": 0.735,
+        "C2": 0.426,
+        "C3": 0.315,
+        "C4": 0.625,
+        "A1": 1.0,
+        "A2": 1.614
+      },
+      "channels": {
+        "C1": {
+          "VIN_mOhm": 4.175,
+          "SW_mOhm": 0.241,
+          "VOUT_mOhm": 1.335,
+          "CSN_mOhm": 0.348,
+          "VBUS_mOhm": 1.645,
+          "GND_return_mOhm": 0.284,
+          "channel_pcb_sum_mOhm": 7.745
+        },
+        "C2": {
+          "VIN_mOhm": 4.114,
+          "SW_mOhm": 0.241,
+          "VOUT_mOhm": 1.348,
+          "CSN_mOhm": 0.348,
+          "VBUS_mOhm": 1.365,
+          "GND_return_mOhm": 0.259,
+          "channel_pcb_sum_mOhm": 7.416
+        },
+        "C3": {
+          "VIN_mOhm": 4.338,
+          "SW_mOhm": 0.241,
+          "VOUT_mOhm": 1.321,
+          "CSN_mOhm": 0.348,
+          "VBUS_mOhm": 1.339,
+          "GND_return_mOhm": 0.249,
+          "channel_pcb_sum_mOhm": 7.587
+        },
+        "C4": {
+          "VIN_mOhm": 4.168,
+          "SW_mOhm": 0.241,
+          "VOUT_mOhm": 1.336,
+          "CSN_mOhm": 0.348,
+          "VBUS_mOhm": 1.377,
+          "GND_return_mOhm": 0.246,
+          "channel_pcb_sum_mOhm": 7.47
+        },
+        "A1": {
+          "VIN_mOhm": 4.117,
+          "SW_mOhm": 0.543,
+          "VOUT_mOhm": 1.358,
+          "CSN_mOhm": 0.458,
+          "VBUS_mOhm": 1.228,
+          "GND_return_mOhm": 0.249,
+          "channel_pcb_sum_mOhm": 7.705
+        },
+        "A2": {
+          "VIN_mOhm": 4.694,
+          "SW_mOhm": 0.543,
+          "VOUT_mOhm": 1.337,
+          "CSN_mOhm": 0.458,
+          "VBUS_mOhm": 1.219,
+          "GND_return_mOhm": 0.272,
+          "channel_pcb_sum_mOhm": 8.252
+        }
+      }
+    }
+  },
+  "gate_loop_parasitics_1oz": {
+    "C1": {
+      "HG_len_mm": 10.432,
+      "HG_R_Ohm": 0.0216,
+      "HG_L_nH": 1.912,
+      "LG_len_mm": 7.314,
+      "LG_R_Ohm": 0.0294,
+      "LG_L_nH": 3.443,
+      "SW_sig_len_mm": 9.636,
+      "SW_sig_R_Ohm": 0.0257,
+      "SW_sig_L_nH": 3.175,
+      "BST_len_mm": 1.941,
+      "BST_R_Ohm": 0.0049,
+      "BST_L_nH": 0.377,
+      "HS_mutual_L_nH": 0.126,
+      "HS_loop_eff_L_nH": 4.834,
+      "LS_gnd_vias": 11,
+      "LS_gnd_ret_L_nH": 0.332,
+      "Power_loop_L_nH": 1.919
+    },
+    "C2": {
+      "HG_len_mm": 10.434,
+      "HG_R_Ohm": 0.0216,
+      "HG_L_nH": 1.912,
+      "LG_len_mm": 7.315,
+      "LG_R_Ohm": 0.0294,
+      "LG_L_nH": 3.443,
+      "SW_sig_len_mm": 9.636,
+      "SW_sig_R_Ohm": 0.0257,
+      "SW_sig_L_nH": 3.175,
+      "BST_len_mm": 1.941,
+      "BST_R_Ohm": 0.0049,
+      "BST_L_nH": 0.377,
+      "HS_mutual_L_nH": 0.127,
+      "HS_loop_eff_L_nH": 4.833,
+      "LS_gnd_vias": 11,
+      "LS_gnd_ret_L_nH": 0.332,
+      "Power_loop_L_nH": 1.919
+    },
+    "C3": {
+      "HG_len_mm": 10.432,
+      "HG_R_Ohm": 0.0216,
+      "HG_L_nH": 1.912,
+      "LG_len_mm": 7.314,
+      "LG_R_Ohm": 0.0294,
+      "LG_L_nH": 3.443,
+      "SW_sig_len_mm": 9.636,
+      "SW_sig_R_Ohm": 0.0257,
+      "SW_sig_L_nH": 3.175,
+      "BST_len_mm": 1.941,
+      "BST_R_Ohm": 0.0049,
+      "BST_L_nH": 0.377,
+      "HS_mutual_L_nH": 0.126,
+      "HS_loop_eff_L_nH": 4.834,
+      "LS_gnd_vias": 11,
+      "LS_gnd_ret_L_nH": 0.332,
+      "Power_loop_L_nH": 1.919
+    },
+    "C4": {
+      "HG_len_mm": 10.434,
+      "HG_R_Ohm": 0.0216,
+      "HG_L_nH": 1.912,
+      "LG_len_mm": 7.315,
+      "LG_R_Ohm": 0.0294,
+      "LG_L_nH": 3.443,
+      "SW_sig_len_mm": 9.637,
+      "SW_sig_R_Ohm": 0.0257,
+      "SW_sig_L_nH": 3.175,
+      "BST_len_mm": 1.94,
+      "BST_R_Ohm": 0.0049,
+      "BST_L_nH": 0.377,
+      "HS_mutual_L_nH": 0.127,
+      "HS_loop_eff_L_nH": 4.834,
+      "LS_gnd_vias": 11,
+      "LS_gnd_ret_L_nH": 0.332,
+      "Power_loop_L_nH": 1.919
+    },
+    "A1": {
+      "HG_len_mm": 10.03,
+      "HG_R_Ohm": 0.0202,
+      "HG_L_nH": 1.839,
+      "LG_len_mm": 5.76,
+      "LG_R_Ohm": 0.0245,
+      "LG_L_nH": 2.983,
+      "SW_sig_len_mm": 10.379,
+      "SW_sig_R_Ohm": 0.0245,
+      "SW_sig_L_nH": 1.904,
+      "BST_len_mm": 3.556,
+      "BST_R_Ohm": 0.0088,
+      "BST_L_nH": 0.682,
+      "HS_mutual_L_nH": 0.178,
+      "HS_loop_eff_L_nH": 3.388,
+      "LS_gnd_vias": 12,
+      "LS_gnd_ret_L_nH": 0.325,
+      "Power_loop_L_nH": 1.917
+    },
+    "A2": {
+      "HG_len_mm": 10.031,
+      "HG_R_Ohm": 0.0202,
+      "HG_L_nH": 1.839,
+      "LG_len_mm": 5.76,
+      "LG_R_Ohm": 0.0245,
+      "LG_L_nH": 2.983,
+      "SW_sig_len_mm": 10.379,
+      "SW_sig_R_Ohm": 0.0245,
+      "SW_sig_L_nH": 1.904,
+      "BST_len_mm": 3.556,
+      "BST_R_Ohm": 0.0088,
+      "BST_L_nH": 0.682,
+      "HS_mutual_L_nH": 0.177,
+      "HS_loop_eff_L_nH": 3.388,
+      "LS_gnd_vias": 12,
+      "LS_gnd_ret_L_nH": 0.325,
+      "Power_loop_L_nH": 1.917
+    }
+  },
+  "efficiency_sweeps": {
+    "C_port": {
+      "5V": [
+        [
+          0.5,
+          69.16
+        ],
+        [
+          1.0,
+          80.33
+        ],
+        [
+          1.5,
+          84.6
+        ],
+        [
+          2.0,
+          86.68
+        ],
+        [
+          2.5,
+          87.78
+        ],
+        [
+          3.0,
+          88.36
+        ],
+        [
+          3.5,
+          88.64
+        ],
+        [
+          4.0,
+          88.72
+        ],
+        [
+          4.5,
+          88.68
+        ],
+        [
+          5.0,
+          88.55
+        ]
+      ],
+      "9V": [
+        [
+          0.5,
+          78.32
+        ],
+        [
+          1.0,
+          86.91
+        ],
+        [
+          1.5,
+          90.0
+        ],
+        [
+          2.0,
+          91.49
+        ],
+        [
+          2.5,
+          92.28
+        ],
+        [
+          3.0,
+          92.71
+        ],
+        [
+          3.5,
+          92.93
+        ],
+        [
+          4.0,
+          93.01
+        ],
+        [
+          4.5,
+          93.01
+        ],
+        [
+          5.0,
+          92.95
+        ]
+      ],
+      "15V": [
+        [
+          0.5,
+          84.64
+        ],
+        [
+          1.0,
+          91.05
+        ],
+        [
+          1.5,
+          93.28
+        ],
+        [
+          2.0,
+          94.33
+        ],
+        [
+          2.5,
+          94.9
+        ],
+        [
+          3.0,
+          95.21
+        ],
+        [
+          3.5,
+          95.37
+        ],
+        [
+          4.0,
+          95.44
+        ],
+        [
+          4.5,
+          95.45
+        ],
+        [
+          5.0,
+          95.41
+        ]
+      ],
+      "20V": [
+        [
+          0.5,
+          88.39
+        ],
+        [
+          1.0,
+          93.33
+        ],
+        [
+          1.5,
+          95.0
+        ],
+        [
+          2.0,
+          95.77
+        ],
+        [
+          2.5,
+          96.18
+        ],
+        [
+          3.0,
+          96.4
+        ],
+        [
+          3.5,
+          96.5
+        ],
+        [
+          4.0,
+          96.54
+        ],
+        [
+          4.5,
+          96.54
+        ],
+        [
+          5.0,
+          96.5
+        ]
+      ],
+      "28V": [
+        [
+          0.5,
+          92.87
+        ],
+        [
+          1.0,
+          95.91
+        ],
+        [
+          1.5,
+          96.88
+        ],
+        [
+          2.0,
+          97.31
+        ],
+        [
+          2.5,
+          97.52
+        ],
+        [
+          3.0,
+          97.62
+        ],
+        [
+          3.5,
+          97.65
+        ],
+        [
+          4.0,
+          97.64
+        ],
+        [
+          4.5,
+          97.6
+        ],
+        [
+          5.0,
+          97.55
+        ]
+      ]
+    },
+    "A_port": {
+      "5V": [
+        [
+          0.5,
+          74.71
+        ],
+        [
+          1.0,
+          84.02
+        ],
+        [
+          1.5,
+          87.24
+        ],
+        [
+          2.0,
+          88.62
+        ],
+        [
+          2.5,
+          89.21
+        ],
+        [
+          3.0,
+          89.39
+        ],
+        [
+          3.5,
+          89.32
+        ],
+        [
+          4.0,
+          89.11
+        ],
+        [
+          4.5,
+          88.8
+        ],
+        [
+          5.0,
+          88.43
+        ]
+      ],
+      "9V": [
+        [
+          0.5,
+          83.54
+        ],
+        [
+          1.0,
+          90.06
+        ],
+        [
+          1.5,
+          92.2
+        ],
+        [
+          2.0,
+          93.11
+        ],
+        [
+          2.5,
+          93.49
+        ],
+        [
+          3.0,
+          93.61
+        ],
+        [
+          3.5,
+          93.58
+        ],
+        [
+          4.0,
+          93.46
+        ],
+        [
+          4.5,
+          93.27
+        ],
+        [
+          5.0,
+          93.04
+        ]
+      ],
+      "12V": [
+        [
+          0.5,
+          86.82
+        ],
+        [
+          1.0,
+          92.18
+        ],
+        [
+          1.5,
+          93.9
+        ],
+        [
+          2.0,
+          94.62
+        ],
+        [
+          2.5,
+          94.93
+        ],
+        [
+          3.0,
+          95.03
+        ],
+        [
+          3.5,
+          95.01
+        ],
+        [
+          4.0,
+          94.91
+        ],
+        [
+          4.5,
+          94.76
+        ],
+        [
+          5.0,
+          94.58
+        ]
+      ],
+      "20V": [
+        [
+          0.5,
+          91.67
+        ],
+        [
+          1.0,
+          95.14
+        ],
+        [
+          1.5,
+          96.22
+        ],
+        [
+          2.0,
+          96.66
+        ],
+        [
+          2.5,
+          96.84
+        ],
+        [
+          3.0,
+          96.89
+        ],
+        [
+          3.5,
+          96.86
+        ],
+        [
+          4.0,
+          96.78
+        ],
+        [
+          4.5,
+          96.68
+        ],
+        [
+          5.0,
+          96.55
+        ]
+      ]
+    }
+  },
+  "system_scenarios": {
+    "1oz_0p5oz": {
+      "daily_356W": {
+        "scenario": "daily_356W",
+        "vin_src_V": 31.5,
+        "v_bus_eff_V": 31.43,
+        "i_total_in_A": 11.75,
+        "p_out_usb_W": 351.0,
+        "p_out_total_W": 355.8,
+        "p_in_total_W": 370.3,
+        "p_loss_total_W": 14.5,
+        "sys_eff_pct": 96.08,
+        "main_stage_loss": {
+          "xt60_W": 0.332,
+          "f1401_W": 0.262,
+          "pcb_raw_W": 0.226,
+          "bleed_W": 0.049,
+          "aux_fan_loss_W": 0.62
+        },
+        "channels": {
+          "C1": {
+            "p_out_W": 140.0,
+            "p_in_W": 143.515,
+            "eff_pct": 97.55,
+            "eff_no_conn_pct": 97.98,
+            "i_in_A": 4.566,
+            "losses": {
+              "buck_mos_W": 1.067,
+              "hs_mos_W": 0.397,
+              "ls_mos_W": 0.375,
+              "out_sw_W": 0.125,
+              "inductor_W": 0.456,
+              "shunt_W": 0.075,
+              "fuse_W": 0.167,
+              "caps_W": 0.037,
+              "ic_q_W": 0.592,
+              "usb_contact_W": 0.625,
+              "pcb_copper_W": 0.372
+            },
+            "dI_A": 1.574,
+            "i_L_rms_A": 5.021
+          },
+          "C2": {
+            "p_out_W": 100.0,
+            "p_in_W": 103.603,
+            "eff_pct": 96.52,
+            "eff_no_conn_pct": 97.11,
+            "i_in_A": 3.296,
+            "losses": {
+              "buck_mos_W": 1.071,
+              "hs_mos_W": 0.376,
+              "ls_mos_W": 0.401,
+              "out_sw_W": 0.125,
+              "inductor_W": 0.666,
+              "shunt_W": 0.075,
+              "fuse_W": 0.087,
+              "caps_W": 0.105,
+              "ic_q_W": 0.592,
+              "usb_contact_W": 0.625,
+              "pcb_copper_W": 0.257
+            },
+            "dI_A": 3.952,
+            "i_L_rms_A": 5.129
+          },
+          "C3": {
+            "p_out_W": 60.0,
+            "p_in_W": 62.231,
+            "eff_pct": 96.42,
+            "eff_no_conn_pct": 96.77,
+            "i_in_A": 1.98,
+            "losses": {
+              "buck_mos_W": 0.763,
+              "hs_mos_W": 0.224,
+              "ls_mos_W": 0.245,
+              "out_sw_W": 0.045,
+              "inductor_W": 0.402,
+              "shunt_W": 0.027,
+              "fuse_W": 0.031,
+              "caps_W": 0.051,
+              "ic_q_W": 0.592,
+              "usb_contact_W": 0.225,
+              "pcb_copper_W": 0.095
+            },
+            "dI_A": 3.988,
+            "i_L_rms_A": 3.213
+          },
+          "C4": {
+            "p_out_W": 0.0,
+            "eff_pct": 0.0,
+            "i_in_A": 0.0,
+            "losses": {
+              "buck_mos_W": 0.0,
+              "hs_mos_W": 0.0,
+              "ls_mos_W": 0.0,
+              "out_sw_W": 0.0,
+              "inductor_W": 0.0,
+              "shunt_W": 0.0,
+              "fuse_W": 0.0,
+              "caps_W": 0.0,
+              "ic_q_W": 0.0,
+              "usb_contact_W": 0.0,
+              "pcb_copper_W": 0.0
+            }
+          },
+          "A1": {
+            "p_out_W": 36.0,
+            "p_in_W": 37.88,
+            "eff_pct": 95.04,
+            "eff_no_conn_pct": 95.49,
+            "i_in_A": 1.205,
+            "losses": {
+              "buck_mos_W": 0.539,
+              "hs_mos_W": 0.152,
+              "ls_mos_W": 0.183,
+              "out_sw_W": 0.045,
+              "inductor_W": 0.427,
+              "shunt_W": 0.045,
+              "fuse_W": 0.017,
+              "caps_W": 0.041,
+              "ic_q_W": 0.509,
+              "usb_contact_W": 0.18,
+              "pcb_copper_W": 0.078
+            },
+            "dI_A": 2.677,
+            "i_L_rms_A": 3.098
+          },
+          "A2": {
+            "p_out_W": 15.0,
+            "p_in_W": 16.78,
+            "eff_pct": 89.39,
+            "eff_no_conn_pct": 90.36,
+            "i_in_A": 0.534,
+            "losses": {
+              "buck_mos_W": 0.537,
+              "hs_mos_W": 0.144,
+              "ls_mos_W": 0.189,
+              "out_sw_W": 0.045,
+              "inductor_W": 0.374,
+              "shunt_W": 0.045,
+              "fuse_W": 0.003,
+              "caps_W": 0.021,
+              "ic_q_W": 0.509,
+              "usb_contact_W": 0.18,
+              "pcb_copper_W": 0.066
+            },
+            "dI_A": 1.52,
+            "i_L_rms_A": 3.032
+          }
+        }
+      },
+      "full_765W": {
+        "scenario": "full_765W",
+        "vin_src_V": 31.5,
+        "v_bus_eff_V": 31.352,
+        "i_total_in_A": 25.09,
+        "p_out_usb_W": 760.0,
+        "p_out_total_W": 764.8,
+        "p_in_total_W": 790.34,
+        "p_loss_total_W": 25.54,
+        "sys_eff_pct": 96.77,
+        "main_stage_loss": {
+          "xt60_W": 1.511,
+          "f1401_W": 1.196,
+          "pcb_raw_W": 1.028,
+          "bleed_W": 0.049,
+          "aux_fan_loss_W": 0.62
+        },
+        "channels": {
+          "C1": {
+            "p_out_W": 140.0,
+            "p_in_W": 143.511,
+            "eff_pct": 97.55,
+            "eff_no_conn_pct": 97.98,
+            "i_in_A": 4.577,
+            "losses": {
+              "buck_mos_W": 1.064,
+              "hs_mos_W": 0.397,
+              "ls_mos_W": 0.374,
+              "out_sw_W": 0.125,
+              "inductor_W": 0.454,
+              "shunt_W": 0.075,
+              "fuse_W": 0.168,
+              "caps_W": 0.036,
+              "ic_q_W": 0.591,
+              "usb_contact_W": 0.625,
+              "pcb_copper_W": 0.373
+            },
+            "dI_A": 1.539,
+            "i_L_rms_A": 5.02
+          },
+          "C2": {
+            "p_out_W": 140.0,
+            "p_in_W": 143.481,
+            "eff_pct": 97.57,
+            "eff_no_conn_pct": 98.0,
+            "i_in_A": 4.576,
+            "losses": {
+              "buck_mos_W": 1.064,
+              "hs_mos_W": 0.397,
+              "ls_mos_W": 0.374,
+              "out_sw_W": 0.125,
+              "inductor_W": 0.454,
+              "shunt_W": 0.075,
+              "fuse_W": 0.168,
+              "caps_W": 0.036,
+              "ic_q_W": 0.591,
+              "usb_contact_W": 0.625,
+              "pcb_copper_W": 0.343
+            },
+            "dI_A": 1.539,
+            "i_L_rms_A": 5.02
+          },
+          "C3": {
+            "p_out_W": 140.0,
+            "p_in_W": 143.483,
+            "eff_pct": 97.57,
+            "eff_no_conn_pct": 98.0,
+            "i_in_A": 4.577,
+            "losses": {
+              "buck_mos_W": 1.064,
+              "hs_mos_W": 0.397,
+              "ls_mos_W": 0.374,
+              "out_sw_W": 0.125,
+              "inductor_W": 0.454,
+              "shunt_W": 0.075,
+              "fuse_W": 0.168,
+              "caps_W": 0.036,
+              "ic_q_W": 0.591,
+              "usb_contact_W": 0.625,
+              "pcb_copper_W": 0.345
+            },
+            "dI_A": 1.539,
+            "i_L_rms_A": 5.02
+          },
+          "C4": {
+            "p_out_W": 140.0,
+            "p_in_W": 143.492,
+            "eff_pct": 97.57,
+            "eff_no_conn_pct": 97.99,
+            "i_in_A": 4.577,
+            "losses": {
+              "buck_mos_W": 1.064,
+              "hs_mos_W": 0.397,
+              "ls_mos_W": 0.374,
+              "out_sw_W": 0.125,
+              "inductor_W": 0.454,
+              "shunt_W": 0.075,
+              "fuse_W": 0.168,
+              "caps_W": 0.036,
+              "ic_q_W": 0.591,
+              "usb_contact_W": 0.625,
+              "pcb_copper_W": 0.354
+            },
+            "dI_A": 1.539,
+            "i_L_rms_A": 5.02
+          },
+          "A1": {
+            "p_out_W": 100.0,
+            "p_in_W": 103.573,
+            "eff_pct": 96.55,
+            "eff_no_conn_pct": 97.02,
+            "i_in_A": 3.304,
+            "losses": {
+              "buck_mos_W": 0.769,
+              "hs_mos_W": 0.278,
+              "ls_mos_W": 0.288,
+              "out_sw_W": 0.125,
+              "inductor_W": 1.044,
+              "shunt_W": 0.125,
+              "fuse_W": 0.126,
+              "caps_W": 0.094,
+              "ic_q_W": 0.508,
+              "usb_contact_W": 0.5,
+              "pcb_copper_W": 0.282
+            },
+            "dI_A": 2.575,
+            "i_L_rms_A": 5.055
+          },
+          "A2": {
+            "p_out_W": 100.0,
+            "p_in_W": 103.598,
+            "eff_pct": 96.53,
+            "eff_no_conn_pct": 96.99,
+            "i_in_A": 3.304,
+            "losses": {
+              "buck_mos_W": 0.769,
+              "hs_mos_W": 0.278,
+              "ls_mos_W": 0.288,
+              "out_sw_W": 0.125,
+              "inductor_W": 1.044,
+              "shunt_W": 0.125,
+              "fuse_W": 0.126,
+              "caps_W": 0.094,
+              "ic_q_W": 0.508,
+              "usb_contact_W": 0.5,
+              "pcb_copper_W": 0.307
+            },
+            "dI_A": 2.575,
+            "i_L_rms_A": 5.055
+          }
+        }
+      },
+      "mid_485W": {
+        "scenario": "mid_485W",
+        "vin_src_V": 31.5,
+        "v_bus_eff_V": 31.405,
+        "i_total_in_A": 16.14,
+        "p_out_usb_W": 480.0,
+        "p_out_total_W": 484.8,
+        "p_in_total_W": 508.47,
+        "p_loss_total_W": 23.67,
+        "sys_eff_pct": 95.34,
+        "main_stage_loss": {
+          "xt60_W": 0.625,
+          "f1401_W": 0.495,
+          "pcb_raw_W": 0.426,
+          "bleed_W": 0.049,
+          "aux_fan_loss_W": 0.62
+        },
+        "channels": {
+          "C1": {
+            "p_out_W": 80.0,
+            "p_in_W": 83.617,
+            "eff_pct": 95.67,
+            "eff_no_conn_pct": 96.39,
+            "i_in_A": 2.663,
+            "losses": {
+              "buck_mos_W": 1.071,
+              "hs_mos_W": 0.363,
+              "ls_mos_W": 0.414,
+              "out_sw_W": 0.125,
+              "inductor_W": 0.712,
+              "shunt_W": 0.075,
+              "fuse_W": 0.057,
+              "caps_W": 0.117,
+              "ic_q_W": 0.591,
+              "usb_contact_W": 0.625,
+              "pcb_copper_W": 0.244
+            },
+            "dI_A": 4.289,
+            "i_L_rms_A": 5.151
+          },
+          "C2": {
+            "p_out_W": 80.0,
+            "p_in_W": 83.597,
+            "eff_pct": 95.7,
+            "eff_no_conn_pct": 96.42,
+            "i_in_A": 2.662,
+            "losses": {
+              "buck_mos_W": 1.071,
+              "hs_mos_W": 0.363,
+              "ls_mos_W": 0.414,
+              "out_sw_W": 0.125,
+              "inductor_W": 0.712,
+              "shunt_W": 0.075,
+              "fuse_W": 0.057,
+              "caps_W": 0.117,
+              "ic_q_W": 0.591,
+              "usb_contact_W": 0.625,
+              "pcb_copper_W": 0.225
+            },
+            "dI_A": 4.289,
+            "i_L_rms_A": 5.151
+          },
+          "C3": {
+            "p_out_W": 80.0,
+            "p_in_W": 83.596,
+            "eff_pct": 95.7,
+            "eff_no_conn_pct": 96.42,
+            "i_in_A": 2.662,
+            "losses": {
+              "buck_mos_W": 1.071,
+              "hs_mos_W": 0.363,
+              "ls_mos_W": 0.414,
+              "out_sw_W": 0.125,
+              "inductor_W": 0.712,
+              "shunt_W": 0.075,
+              "fuse_W": 0.057,
+              "caps_W": 0.117,
+              "ic_q_W": 0.591,
+              "usb_contact_W": 0.625,
+              "pcb_copper_W": 0.223
+            },
+            "dI_A": 4.289,
+            "i_L_rms_A": 5.151
+          },
+          "C4": {
+            "p_out_W": 80.0,
+            "p_in_W": 83.601,
+            "eff_pct": 95.69,
+            "eff_no_conn_pct": 96.41,
+            "i_in_A": 2.662,
+            "losses": {
+              "buck_mos_W": 1.071,
+              "hs_mos_W": 0.363,
+              "ls_mos_W": 0.414,
+              "out_sw_W": 0.125,
+              "inductor_W": 0.712,
+              "shunt_W": 0.075,
+              "fuse_W": 0.057,
+              "caps_W": 0.117,
+              "ic_q_W": 0.591,
+              "usb_contact_W": 0.625,
+              "pcb_copper_W": 0.228
+            },
+            "dI_A": 4.289,
+            "i_L_rms_A": 5.151
+          },
+          "A1": {
+            "p_out_W": 80.0,
+            "p_in_W": 83.516,
+            "eff_pct": 95.79,
+            "eff_no_conn_pct": 96.37,
+            "i_in_A": 2.659,
+            "losses": {
+              "buck_mos_W": 0.771,
+              "hs_mos_W": 0.266,
+              "ls_mos_W": 0.3,
+              "out_sw_W": 0.125,
+              "inductor_W": 1.058,
+              "shunt_W": 0.125,
+              "fuse_W": 0.081,
+              "caps_W": 0.103,
+              "ic_q_W": 0.508,
+              "usb_contact_W": 0.5,
+              "pcb_copper_W": 0.244
+            },
+            "dI_A": 2.808,
+            "i_L_rms_A": 5.065
+          },
+          "A2": {
+            "p_out_W": 80.0,
+            "p_in_W": 83.532,
+            "eff_pct": 95.77,
+            "eff_no_conn_pct": 96.35,
+            "i_in_A": 2.66,
+            "losses": {
+              "buck_mos_W": 0.771,
+              "hs_mos_W": 0.266,
+              "ls_mos_W": 0.3,
+              "out_sw_W": 0.125,
+              "inductor_W": 1.058,
+              "shunt_W": 0.125,
+              "fuse_W": 0.081,
+              "caps_W": 0.103,
+              "ic_q_W": 0.508,
+              "usb_contact_W": 0.5,
+              "pcb_copper_W": 0.26
+            },
+            "dI_A": 2.808,
+            "i_L_rms_A": 5.065
+          }
+        }
+      }
+    },
+    "2oz_1oz": {
+      "daily_356W": {
+        "scenario": "daily_356W",
+        "vin_src_V": 31.5,
+        "v_bus_eff_V": 31.44,
+        "i_total_in_A": 11.74,
+        "p_out_usb_W": 351.0,
+        "p_out_total_W": 355.8,
+        "p_in_total_W": 369.79,
+        "p_loss_total_W": 13.99,
+        "sys_eff_pct": 96.22,
+        "main_stage_loss": {
+          "xt60_W": 0.331,
+          "f1401_W": 0.262,
+          "pcb_raw_W": 0.116,
+          "bleed_W": 0.049,
+          "aux_fan_loss_W": 0.62
+        },
+        "channels": {
+          "C1": {
+            "p_out_W": 140.0,
+            "p_in_W": 143.342,
+            "eff_pct": 97.67,
+            "eff_no_conn_pct": 98.1,
+            "i_in_A": 4.559,
+            "losses": {
+              "buck_mos_W": 1.067,
+              "hs_mos_W": 0.397,
+              "ls_mos_W": 0.376,
+              "out_sw_W": 0.125,
+              "inductor_W": 0.456,
+              "shunt_W": 0.075,
+              "fuse_W": 0.166,
+              "caps_W": 0.037,
+              "ic_q_W": 0.592,
+              "usb_contact_W": 0.625,
+              "pcb_copper_W": 0.199
+            },
+            "dI_A": 1.578,
+            "i_L_rms_A": 5.021
+          },
+          "C2": {
+            "p_out_W": 100.0,
+            "p_in_W": 103.487,
+            "eff_pct": 96.63,
+            "eff_no_conn_pct": 97.22,
+            "i_in_A": 3.292,
+            "losses": {
+              "buck_mos_W": 1.071,
+              "hs_mos_W": 0.376,
+              "ls_mos_W": 0.401,
+              "out_sw_W": 0.125,
+              "inductor_W": 0.666,
+              "shunt_W": 0.075,
+              "fuse_W": 0.087,
+              "caps_W": 0.106,
+              "ic_q_W": 0.592,
+              "usb_contact_W": 0.625,
+              "pcb_copper_W": 0.14
+            },
+            "dI_A": 3.955,
+            "i_L_rms_A": 5.129
+          },
+          "C3": {
+            "p_out_W": 60.0,
+            "p_in_W": 62.188,
+            "eff_pct": 96.48,
+            "eff_no_conn_pct": 96.83,
+            "i_in_A": 1.978,
+            "losses": {
+              "buck_mos_W": 0.763,
+              "hs_mos_W": 0.224,
+              "ls_mos_W": 0.245,
+              "out_sw_W": 0.045,
+              "inductor_W": 0.403,
+              "shunt_W": 0.027,
+              "fuse_W": 0.031,
+              "caps_W": 0.051,
+              "ic_q_W": 0.592,
+              "usb_contact_W": 0.225,
+              "pcb_copper_W": 0.052
+            },
+            "dI_A": 3.99,
+            "i_L_rms_A": 3.214
+          },
+          "C4": {
+            "p_out_W": 0.0,
+            "eff_pct": 0.0,
+            "i_in_A": 0.0,
+            "losses": {
+              "buck_mos_W": 0.0,
+              "hs_mos_W": 0.0,
+              "ls_mos_W": 0.0,
+              "out_sw_W": 0.0,
+              "inductor_W": 0.0,
+              "shunt_W": 0.0,
+              "fuse_W": 0.0,
+              "caps_W": 0.0,
+              "ic_q_W": 0.0,
+              "usb_contact_W": 0.0,
+              "pcb_copper_W": 0.0
+            }
+          },
+          "A1": {
+            "p_out_W": 36.0,
+            "p_in_W": 37.845,
+            "eff_pct": 95.12,
+            "eff_no_conn_pct": 95.58,
+            "i_in_A": 1.204,
+            "losses": {
+              "buck_mos_W": 0.539,
+              "hs_mos_W": 0.152,
+              "ls_mos_W": 0.183,
+              "out_sw_W": 0.045,
+              "inductor_W": 0.427,
+              "shunt_W": 0.045,
+              "fuse_W": 0.017,
+              "caps_W": 0.041,
+              "ic_q_W": 0.509,
+              "usb_contact_W": 0.18,
+              "pcb_copper_W": 0.043
+            },
+            "dI_A": 2.677,
+            "i_L_rms_A": 3.098
+          },
+          "A2": {
+            "p_out_W": 15.0,
+            "p_in_W": 16.751,
+            "eff_pct": 89.54,
+            "eff_no_conn_pct": 90.52,
+            "i_in_A": 0.533,
+            "losses": {
+              "buck_mos_W": 0.537,
+              "hs_mos_W": 0.144,
+              "ls_mos_W": 0.189,
+              "out_sw_W": 0.045,
+              "inductor_W": 0.374,
+              "shunt_W": 0.045,
+              "fuse_W": 0.003,
+              "caps_W": 0.021,
+              "ic_q_W": 0.509,
+              "usb_contact_W": 0.18,
+              "pcb_copper_W": 0.037
+            },
+            "dI_A": 1.52,
+            "i_L_rms_A": 3.032
+          }
+        }
+      },
+      "full_765W": {
+        "scenario": "full_765W",
+        "vin_src_V": 31.5,
+        "v_bus_eff_V": 31.372,
+        "i_total_in_A": 25.04,
+        "p_out_usb_W": 760.0,
+        "p_out_total_W": 764.8,
+        "p_in_total_W": 788.91,
+        "p_loss_total_W": 24.11,
+        "sys_eff_pct": 96.94,
+        "main_stage_loss": {
+          "xt60_W": 1.505,
+          "f1401_W": 1.192,
+          "pcb_raw_W": 0.53,
+          "bleed_W": 0.049,
+          "aux_fan_loss_W": 0.62
+        },
+        "channels": {
+          "C1": {
+            "p_out_W": 140.0,
+            "p_in_W": 143.338,
+            "eff_pct": 97.67,
+            "eff_no_conn_pct": 98.1,
+            "i_in_A": 4.569,
+            "losses": {
+              "buck_mos_W": 1.065,
+              "hs_mos_W": 0.397,
+              "ls_mos_W": 0.375,
+              "out_sw_W": 0.125,
+              "inductor_W": 0.454,
+              "shunt_W": 0.075,
+              "fuse_W": 0.167,
+              "caps_W": 0.037,
+              "ic_q_W": 0.591,
+              "usb_contact_W": 0.625,
+              "pcb_copper_W": 0.199
+            },
+            "dI_A": 1.548,
+            "i_L_rms_A": 5.02
+          },
+          "C2": {
+            "p_out_W": 140.0,
+            "p_in_W": 143.323,
+            "eff_pct": 97.68,
+            "eff_no_conn_pct": 98.11,
+            "i_in_A": 4.569,
+            "losses": {
+              "buck_mos_W": 1.065,
+              "hs_mos_W": 0.397,
+              "ls_mos_W": 0.375,
+              "out_sw_W": 0.125,
+              "inductor_W": 0.454,
+              "shunt_W": 0.075,
+              "fuse_W": 0.167,
+              "caps_W": 0.037,
+              "ic_q_W": 0.591,
+              "usb_contact_W": 0.625,
+              "pcb_copper_W": 0.184
+            },
+            "dI_A": 1.548,
+            "i_L_rms_A": 5.02
+          },
+          "C3": {
+            "p_out_W": 140.0,
+            "p_in_W": 143.324,
+            "eff_pct": 97.68,
+            "eff_no_conn_pct": 98.11,
+            "i_in_A": 4.569,
+            "losses": {
+              "buck_mos_W": 1.065,
+              "hs_mos_W": 0.397,
+              "ls_mos_W": 0.375,
+              "out_sw_W": 0.125,
+              "inductor_W": 0.454,
+              "shunt_W": 0.075,
+              "fuse_W": 0.167,
+              "caps_W": 0.037,
+              "ic_q_W": 0.591,
+              "usb_contact_W": 0.625,
+              "pcb_copper_W": 0.185
+            },
+            "dI_A": 1.548,
+            "i_L_rms_A": 5.02
+          },
+          "C4": {
+            "p_out_W": 140.0,
+            "p_in_W": 143.328,
+            "eff_pct": 97.68,
+            "eff_no_conn_pct": 98.11,
+            "i_in_A": 4.569,
+            "losses": {
+              "buck_mos_W": 1.065,
+              "hs_mos_W": 0.397,
+              "ls_mos_W": 0.375,
+              "out_sw_W": 0.125,
+              "inductor_W": 0.454,
+              "shunt_W": 0.075,
+              "fuse_W": 0.167,
+              "caps_W": 0.037,
+              "ic_q_W": 0.591,
+              "usb_contact_W": 0.625,
+              "pcb_copper_W": 0.189
+            },
+            "dI_A": 1.548,
+            "i_L_rms_A": 5.02
+          },
+          "A1": {
+            "p_out_W": 100.0,
+            "p_in_W": 103.444,
+            "eff_pct": 96.67,
+            "eff_no_conn_pct": 97.14,
+            "i_in_A": 3.297,
+            "losses": {
+              "buck_mos_W": 0.77,
+              "hs_mos_W": 0.278,
+              "ls_mos_W": 0.288,
+              "out_sw_W": 0.125,
+              "inductor_W": 1.044,
+              "shunt_W": 0.125,
+              "fuse_W": 0.125,
+              "caps_W": 0.094,
+              "ic_q_W": 0.508,
+              "usb_contact_W": 0.5,
+              "pcb_copper_W": 0.153
+            },
+            "dI_A": 2.578,
+            "i_L_rms_A": 5.055
+          },
+          "A2": {
+            "p_out_W": 100.0,
+            "p_in_W": 103.457,
+            "eff_pct": 96.66,
+            "eff_no_conn_pct": 97.13,
+            "i_in_A": 3.298,
+            "losses": {
+              "buck_mos_W": 0.77,
+              "hs_mos_W": 0.278,
+              "ls_mos_W": 0.288,
+              "out_sw_W": 0.125,
+              "inductor_W": 1.044,
+              "shunt_W": 0.125,
+              "fuse_W": 0.125,
+              "caps_W": 0.094,
+              "ic_q_W": 0.508,
+              "usb_contact_W": 0.5,
+              "pcb_copper_W": 0.165
+            },
+            "dI_A": 2.578,
+            "i_L_rms_A": 5.055
+          }
+        }
+      },
+      "mid_485W": {
+        "scenario": "mid_485W",
+        "vin_src_V": 31.5,
+        "v_bus_eff_V": 31.417,
+        "i_total_in_A": 16.11,
+        "p_out_usb_W": 480.0,
+        "p_out_total_W": 484.8,
+        "p_in_total_W": 507.62,
+        "p_loss_total_W": 22.82,
+        "sys_eff_pct": 95.5,
+        "main_stage_loss": {
+          "xt60_W": 0.623,
+          "f1401_W": 0.493,
+          "pcb_raw_W": 0.219,
+          "bleed_W": 0.049,
+          "aux_fan_loss_W": 0.62
+        },
+        "channels": {
+          "C1": {
+            "p_out_W": 80.0,
+            "p_in_W": 83.507,
+            "eff_pct": 95.8,
+            "eff_no_conn_pct": 96.52,
+            "i_in_A": 2.658,
+            "losses": {
+              "buck_mos_W": 1.071,
+              "hs_mos_W": 0.363,
+              "ls_mos_W": 0.414,
+              "out_sw_W": 0.125,
+              "inductor_W": 0.713,
+              "shunt_W": 0.075,
+              "fuse_W": 0.057,
+              "caps_W": 0.117,
+              "ic_q_W": 0.591,
+              "usb_contact_W": 0.625,
+              "pcb_copper_W": 0.133
+            },
+            "dI_A": 4.291,
+            "i_L_rms_A": 5.151
+          },
+          "C2": {
+            "p_out_W": 80.0,
+            "p_in_W": 83.497,
+            "eff_pct": 95.81,
+            "eff_no_conn_pct": 96.53,
+            "i_in_A": 2.658,
+            "losses": {
+              "buck_mos_W": 1.071,
+              "hs_mos_W": 0.363,
+              "ls_mos_W": 0.414,
+              "out_sw_W": 0.125,
+              "inductor_W": 0.713,
+              "shunt_W": 0.075,
+              "fuse_W": 0.057,
+              "caps_W": 0.117,
+              "ic_q_W": 0.591,
+              "usb_contact_W": 0.625,
+              "pcb_copper_W": 0.124
+            },
+            "dI_A": 4.291,
+            "i_L_rms_A": 5.151
+          },
+          "C3": {
+            "p_out_W": 80.0,
+            "p_in_W": 83.496,
+            "eff_pct": 95.81,
+            "eff_no_conn_pct": 96.54,
+            "i_in_A": 2.658,
+            "losses": {
+              "buck_mos_W": 1.071,
+              "hs_mos_W": 0.363,
+              "ls_mos_W": 0.414,
+              "out_sw_W": 0.125,
+              "inductor_W": 0.713,
+              "shunt_W": 0.075,
+              "fuse_W": 0.057,
+              "caps_W": 0.117,
+              "ic_q_W": 0.591,
+              "usb_contact_W": 0.625,
+              "pcb_copper_W": 0.123
+            },
+            "dI_A": 4.291,
+            "i_L_rms_A": 5.151
+          },
+          "C4": {
+            "p_out_W": 80.0,
+            "p_in_W": 83.498,
+            "eff_pct": 95.81,
+            "eff_no_conn_pct": 96.53,
+            "i_in_A": 2.658,
+            "losses": {
+              "buck_mos_W": 1.071,
+              "hs_mos_W": 0.363,
+              "ls_mos_W": 0.414,
+              "out_sw_W": 0.125,
+              "inductor_W": 0.713,
+              "shunt_W": 0.075,
+              "fuse_W": 0.057,
+              "caps_W": 0.117,
+              "ic_q_W": 0.591,
+              "usb_contact_W": 0.625,
+              "pcb_copper_W": 0.125
+            },
+            "dI_A": 4.291,
+            "i_L_rms_A": 5.151
+          },
+          "A1": {
+            "p_out_W": 80.0,
+            "p_in_W": 83.405,
+            "eff_pct": 95.92,
+            "eff_no_conn_pct": 96.5,
+            "i_in_A": 2.655,
+            "losses": {
+              "buck_mos_W": 0.771,
+              "hs_mos_W": 0.266,
+              "ls_mos_W": 0.301,
+              "out_sw_W": 0.125,
+              "inductor_W": 1.058,
+              "shunt_W": 0.125,
+              "fuse_W": 0.081,
+              "caps_W": 0.104,
+              "ic_q_W": 0.509,
+              "usb_contact_W": 0.5,
+              "pcb_copper_W": 0.133
+            },
+            "dI_A": 2.809,
+            "i_L_rms_A": 5.065
+          },
+          "A2": {
+            "p_out_W": 80.0,
+            "p_in_W": 83.413,
+            "eff_pct": 95.91,
+            "eff_no_conn_pct": 96.49,
+            "i_in_A": 2.655,
+            "losses": {
+              "buck_mos_W": 0.771,
+              "hs_mos_W": 0.266,
+              "ls_mos_W": 0.301,
+              "out_sw_W": 0.125,
+              "inductor_W": 1.058,
+              "shunt_W": 0.125,
+              "fuse_W": 0.081,
+              "caps_W": 0.104,
+              "ic_q_W": 0.509,
+              "usb_contact_W": 0.5,
+              "pcb_copper_W": 0.141
+            },
+            "dI_A": 2.809,
+            "i_L_rms_A": 5.065
+          }
+        }
+      }
+    }
+  },
+  "ngspice_ripple_ringing": {
+    "single_channel": {
+      "C1_28V_5A": {
+        "vout_target_V": 28.0,
+        "vbus_avg_V": 27.168,
+        "vbus_pp_mV": 64.54,
+        "vbus_pp_limit_mV": 220.0,
+        "vbus_pp_pct": 0.23,
+        "sw_peak_V": 32.73,
+        "sw_limit_V": 38.0,
+        "sw_overshoot_V": 1.23,
+        "vin_pp_mV": 5569.8,
+        "iL_peak_A": 5.73,
+        "pass": true
+      },
+      "C1_20V_5A": {
+        "vout_target_V": 20.0,
+        "vbus_avg_V": 19.515,
+        "vbus_pp_mV": 99.0,
+        "vbus_pp_limit_mV": 220.0,
+        "vbus_pp_pct": 0.49,
+        "sw_peak_V": 32.8,
+        "sw_limit_V": 38.0,
+        "sw_overshoot_V": 1.3,
+        "vin_pp_mV": 5756.7,
+        "iL_peak_A": 7.28,
+        "pass": true
+      },
+      "C1_16V_5A": {
+        "vout_target_V": 16.0,
+        "vbus_avg_V": 15.661,
+        "vbus_pp_mV": 97.36,
+        "vbus_pp_limit_mV": 220.0,
+        "vbus_pp_pct": 0.61,
+        "sw_peak_V": 32.87,
+        "sw_limit_V": 38.0,
+        "sw_overshoot_V": 1.37,
+        "vin_pp_mV": 5781.6,
+        "iL_peak_A": 7.56,
+        "pass": true
+      },
+      "C1_5V_5A": {
+        "vout_target_V": 5.0,
+        "vbus_avg_V": 4.964,
+        "vbus_pp_mV": 52.15,
+        "vbus_pp_limit_mV": 150.0,
+        "vbus_pp_pct": 1.04,
+        "sw_peak_V": 33.1,
+        "sw_limit_V": 38.0,
+        "sw_overshoot_V": 1.6,
+        "vin_pp_mV": 5649.9,
+        "iL_peak_A": 6.48,
+        "pass": true
+      },
+      "A1_20V_5A": {
+        "vout_target_V": 20.0,
+        "vbus_avg_V": 19.392,
+        "vbus_pp_mV": 55.49,
+        "vbus_pp_limit_mV": 240.0,
+        "vbus_pp_pct": 0.28,
+        "sw_peak_V": 32.74,
+        "sw_limit_V": 38.0,
+        "sw_overshoot_V": 1.24,
+        "vin_pp_mV": 5661.4,
+        "iL_peak_A": 6.47,
+        "pass": true
+      },
+      "A1_12V_5A": {
+        "vout_target_V": 12.0,
+        "vbus_avg_V": 11.683,
+        "vbus_pp_mV": 51.88,
+        "vbus_pp_limit_mV": 240.0,
+        "vbus_pp_pct": 0.43,
+        "sw_peak_V": 32.95,
+        "sw_limit_V": 38.0,
+        "sw_overshoot_V": 1.45,
+        "vin_pp_mV": 5618.9,
+        "iL_peak_A": 6.62,
+        "pass": true
+      },
+      "A1_5V_5A": {
+        "vout_target_V": 5.0,
+        "vbus_avg_V": 4.866,
+        "vbus_pp_mV": 29.51,
+        "vbus_pp_limit_mV": 150.0,
+        "vbus_pp_pct": 0.59,
+        "sw_peak_V": 33.1,
+        "sw_limit_V": 38.0,
+        "sw_overshoot_V": 1.6,
+        "vin_pp_mV": 5589.8,
+        "iL_peak_A": 5.88,
+        "pass": true
+      }
+    },
+    "full_bus_coupled": {
+      "1oz_0p5oz": {
+        "bus_avg_V": 31.106,
+        "bus_pp_mV": 74.96,
+        "c1_vin_avg_V": 31.026,
+        "a2_vin_avg_V": 31.03,
+        "c1_vs_a2_droop_mV": -3.8,
+        "c1404_rms_A": 0.58
+      },
+      "2oz_1oz": {
+        "bus_avg_V": 31.125,
+        "bus_pp_mV": 78.05,
+        "c1_vin_avg_V": 31.067,
+        "a2_vin_avg_V": 31.069,
+        "c1_vs_a2_droop_mV": -2.0,
+        "c1404_rms_A": 0.605
+      }
+    }
+  },
+  "ngspice_miller_ringing": {
+    "C1": {
+      "gate_tracks_routed": true,
+      "ls_miller_peak_V": 0.695,
+      "ls_vth_hot_V": 1.1,
+      "ls_miller_limit_V": 0.85,
+      "zero_shoot_through": true,
+      "sw_peak_V": 34.27,
+      "sw_limit_V": 38.0,
+      "sw_peak_pass": true,
+      "hs_vgs_peak_V": 3.65,
+      "dv_sw_dt_max_V_per_ns": 18.65
+    },
+    "C2": {
+      "gate_tracks_routed": true,
+      "ls_miller_peak_V": 0.695,
+      "ls_vth_hot_V": 1.1,
+      "ls_miller_limit_V": 0.85,
+      "zero_shoot_through": true,
+      "sw_peak_V": 34.27,
+      "sw_limit_V": 38.0,
+      "sw_peak_pass": true,
+      "hs_vgs_peak_V": 3.65,
+      "dv_sw_dt_max_V_per_ns": 18.65
+    },
+    "C3": {
+      "gate_tracks_routed": true,
+      "ls_miller_peak_V": 0.695,
+      "ls_vth_hot_V": 1.1,
+      "ls_miller_limit_V": 0.85,
+      "zero_shoot_through": true,
+      "sw_peak_V": 34.27,
+      "sw_limit_V": 38.0,
+      "sw_peak_pass": true,
+      "hs_vgs_peak_V": 3.65,
+      "dv_sw_dt_max_V_per_ns": 18.65
+    },
+    "C4": {
+      "gate_tracks_routed": true,
+      "ls_miller_peak_V": 0.695,
+      "ls_vth_hot_V": 1.1,
+      "ls_miller_limit_V": 0.85,
+      "zero_shoot_through": true,
+      "sw_peak_V": 34.27,
+      "sw_limit_V": 38.0,
+      "sw_peak_pass": true,
+      "hs_vgs_peak_V": 3.65,
+      "dv_sw_dt_max_V_per_ns": 18.65
+    },
+    "A1": {
+      "gate_tracks_routed": true,
+      "ls_miller_peak_V": 0.679,
+      "ls_vth_hot_V": 1.1,
+      "ls_miller_limit_V": 0.85,
+      "zero_shoot_through": true,
+      "sw_peak_V": 33.87,
+      "sw_limit_V": 38.0,
+      "sw_peak_pass": true,
+      "hs_vgs_peak_V": 3.64,
+      "dv_sw_dt_max_V_per_ns": 18.1
+    },
+    "A2": {
+      "gate_tracks_routed": true,
+      "ls_miller_peak_V": 0.679,
+      "ls_vth_hot_V": 1.1,
+      "ls_miller_limit_V": 0.85,
+      "zero_shoot_through": true,
+      "sw_peak_V": 33.87,
+      "sw_limit_V": 38.0,
+      "sw_peak_pass": true,
+      "hs_vgs_peak_V": 3.64,
+      "dv_sw_dt_max_V_per_ns": 18.1
+    }
+  }
+}

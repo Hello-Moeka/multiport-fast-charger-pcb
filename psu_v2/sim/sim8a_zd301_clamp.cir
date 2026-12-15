@@ -1,0 +1,9 @@
+* Sim-8A-Clamp: Extreme 100A Fault Surge Clamping by R319=100R + ZD301=BZT52C5V1
+I_surge 0 isen_sense PULSE(0 1.0 1u 50n 50n 3u 10u)
+R316 isen_sense 0 8.2
+R319 isen_sense isen 100
+C312 isen 0 1n
+D_zd301 0 isen DZ5V1
+.model DZ5V1 D(IS=1e-12 N=1.0 BV=5.10 IBV=5m RS=15)
+.tran 20n 8u UIC
+.end

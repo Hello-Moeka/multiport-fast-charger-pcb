@@ -1,0 +1,19 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"primitiveId\": \"b7ccff613debf597\",\n  \"primitiveIds\": [\n    \"b7ccff613debf597\"\n  ]\n}"
+      }
+    ],
+    "structuredContent": {
+      "success": true,
+      "primitiveId": "b7ccff613debf597",
+      "primitiveIds": [
+        "b7ccff613debf597"
+      ]
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

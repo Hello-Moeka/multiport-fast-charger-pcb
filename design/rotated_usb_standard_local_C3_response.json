@@ -1,0 +1,103 @@
+{
+  "success": true,
+  "result": {
+    "removed": [
+      "5f22802a686231a9",
+      "9fd016ca8c16c940",
+      "576356fcd4ed133c"
+    ],
+    "created": [
+      {
+        "net": "C3_BST",
+        "type": "via",
+        "id": "432e78abb4e62041"
+      },
+      {
+        "net": "C3_BST",
+        "type": "line",
+        "id": "9654e73752f8b769"
+      },
+      {
+        "net": "C3_BST",
+        "type": "line",
+        "id": "0c5bc910c140a428"
+      },
+      {
+        "net": "C3_VDD3V3",
+        "type": "via",
+        "id": "039188f47bd51c6f"
+      },
+      {
+        "net": "C3_VDD3V3",
+        "type": "line",
+        "id": "ac3898dab02d73aa"
+      },
+      {
+        "net": "C3_VDD3V3",
+        "type": "line",
+        "id": "fec8e26d87dd7cec"
+      },
+      {
+        "net": "C3_VDD5",
+        "type": "via",
+        "id": "3cad01410d6b73a3"
+      },
+      {
+        "net": "C3_VDD5",
+        "type": "line",
+        "id": "bc4e1f0b564160e8"
+      },
+      {
+        "net": "C3_VDD5",
+        "type": "line",
+        "id": "e9e4e998e86acf03"
+      },
+      {
+        "net": "C3_HG",
+        "type": "via",
+        "id": "963dd1644c8cbc0c"
+      },
+      {
+        "net": "C3_HG",
+        "type": "via",
+        "id": "6b5ba73e8479292d"
+      },
+      {
+        "net": "C3_HG",
+        "type": "line",
+        "id": "ac8f33add6ae3dc8"
+      },
+      {
+        "net": "C3_HG",
+        "type": "line",
+        "id": "e84050009ad6a3b7"
+      },
+      {
+        "net": "C3_HG",
+        "type": "line",
+        "id": "aa27fd06115b0108"
+      },
+      {
+        "net": "C3_HG",
+        "type": "line",
+        "id": "c7c4ca302f7c4608"
+      },
+      {
+        "net": "C3_HG",
+        "type": "line",
+        "id": "8d4c792d625d33a9"
+      },
+      {
+        "net": "C3_HG",
+        "type": "line",
+        "id": "fc226898c62d21cc"
+      },
+      {
+        "net": "C3_HG",
+        "type": "line",
+        "id": "5730312fad512d01"
+      }
+    ]
+  },
+  "windowId": "def9a17e-45a5-4c1c-884b-450009cb46a2"
+}

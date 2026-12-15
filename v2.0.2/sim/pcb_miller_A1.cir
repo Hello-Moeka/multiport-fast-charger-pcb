@@ -1,0 +1,47 @@
+* pcb_miller_A1 (MSKSEMI BSC0702LS-MS 60V MOSFET Cgd Miller Coupling & Gate Ringing @ 31.5V, 5A, Unsnubbed)
+.options reltol=2e-4 abstol=1e-10 vntol=1e-6 method=gear maxstep=0.15n
+Vbus vin_bus 0 31.5
+Cmlcc_in vin_hs 0 10u IC=31.5
+Rmlcc_in vin_bus vin_hs 4m
+Rpwr_ac vin_hs pwr_mid 0.18
+Lpwr_loop pwr_mid d_hs 1.912n IC=0
+
+* Inductor current load (5A continuous)
+Iload sw_node 0 5.0
+
+* SW3566H/SW3516H internal 5V gate driver (~1.2A source, Ron_pullup ~ 2.8 Ohm, tr=10ns)
+Vdrv_hs g_drv_hs sw_ref PULSE(0 5 20n 10n 10n 150n 500n)
+Rdrv_hs g_drv_hs hg_pad 2.8
+R_hg_pcb hg_pad hg_l 0.0325
+L_hg_pcb hg_l g_hs_ext 2.249n IC=0
+R_g_hs_int g_hs_ext g_hs_int 1.2
+C_gs_hs g_hs_int sw_node 4544p IC=0
+R_sw_ret sw_node sw_ret_l 0.0838
+L_sw_ret sw_ret_l sw_ref 8.758n IC=0
+
+* High-side MOSFET channel + nonlinear Coss/Cgd (BSC0702LS-MS: Ciss=4.61nF, Crss=66pF@30V, Coss=2.19nF, Ron_hot=4.35m, Vth_hot=1.25V)
+B_hs d_hs sw_node I = (v(d_hs) - v(sw_node)) / (0.00435 + 2e4 * (1.0 / (1.0 + exp((v(g_hs_int, sw_node) - 2.1) * 7.0))))
+D_cgd_hs g_hs_int d_hs D_CGD
+D_cds_hs sw_node d_hs D_CDS
+
+* Low-side MOSFET OFF-state Miller clamping path: G_ls_int -> Rg_int(1.2) -> LG trace -> IC pulldown(1.0 Ohm) -> GND
+Vdrv_ls g_drv_ls 0 0
+Rdrv_ls g_drv_ls lg_pad 1.0
+R_lg_pcb lg_pad lg_l 0.0364
+L_lg_pcb lg_l g_ls_ext 4.000n IC=0
+R_g_ls_int g_ls_ext g_ls_int 1.2
+C_gs_ls g_ls_int s_ls 4544p IC=0
+R_gnd_ret s_ls gnd_l 3m
+L_gnd_ret gnd_l 0 0.325n IC=0
+
+* Low-side body diode + Coss + Cgd (BSC0702LS-MS: Ciss=4610pF, Crss=66pF -> Cjo_cgd~320p, Coss=2188p -> Cjo_cds~3200p)
+D_body_ls s_ls sw_node D_BODY
+D_cds_ls s_ls sw_node D_CDS
+D_cgd_ls g_ls_int sw_node D_CGD
+
+.model D_CGD D(Is=1e-14 Cjo=320p Vj=0.7 M=0.42 Rs=0.25)
+.model D_CDS D(Is=1e-14 Cjo=3200p Vj=0.8 M=0.20 Rs=0.18)
+.model D_BODY D(Vfwd=0.75 Ron=25m Cjo=50p)
+
+.tran 0.15n 140n 0 UIC
+.end

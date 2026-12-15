@@ -1,0 +1,126 @@
+{
+  "plans": [
+    {
+      "net": "C1_VIN",
+      "des": "C104",
+      "layer": 1,
+      "a": [
+        10.93216,
+        23.749
+      ],
+      "b": [
+        9.786200899999999,
+        23.749
+      ],
+      "width_mm": 1.2,
+      "length_mm": 1.1459591000000007,
+      "target": "F801"
+    },
+    {
+      "net": "C2_VIN",
+      "des": "C204",
+      "layer": 1,
+      "a": [
+        42.23258,
+        23.749
+      ],
+      "b": [
+        41.084080900000004,
+        23.749
+      ],
+      "width_mm": 1.2,
+      "length_mm": 1.148499099999995,
+      "target": "F901"
+    },
+    {
+      "net": "C3_VIN",
+      "des": "C304",
+      "layer": 1,
+      "a": [
+        11.998959999999999,
+        56.33212
+      ],
+      "b": [
+        9.786200899999999,
+        56.33212
+      ],
+      "width_mm": 1.2,
+      "length_mm": 2.2127590999999995,
+      "target": "F1001"
+    },
+    {
+      "net": "C4_VIN",
+      "des": "C404",
+      "layer": 1,
+      "a": [
+        43.29938,
+        56.33212
+      ],
+      "b": [
+        41.084080900000004,
+        56.33212
+      ],
+      "width_mm": 1.2,
+      "length_mm": 2.2152990999999957,
+      "target": "F1101"
+    }
+  ],
+  "report": [
+    {
+      "des": "C103",
+      "status": "already touches power copper"
+    },
+    {
+      "des": "C104",
+      "status": "planned",
+      "length_mm": 1.1459591000000007,
+      "width_mm": 1.2
+    },
+    {
+      "des": "C203",
+      "status": "already touches power copper"
+    },
+    {
+      "des": "C204",
+      "status": "planned",
+      "length_mm": 1.148499099999995,
+      "width_mm": 1.2
+    },
+    {
+      "des": "C303",
+      "status": "already touches power copper"
+    },
+    {
+      "des": "C304",
+      "status": "planned",
+      "length_mm": 2.2127590999999995,
+      "width_mm": 1.2
+    },
+    {
+      "des": "C403",
+      "status": "already touches power copper"
+    },
+    {
+      "des": "C404",
+      "status": "planned",
+      "length_mm": 2.2152990999999957,
+      "width_mm": 1.2
+    },
+    {
+      "des": "C503",
+      "status": "already touches power copper"
+    },
+    {
+      "des": "C504",
+      "status": "no safe direct power connection"
+    },
+    {
+      "des": "C603",
+      "status": "already touches power copper"
+    },
+    {
+      "des": "C604",
+      "status": "no safe direct power connection"
+    }
+  ]
+}

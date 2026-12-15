@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "result": {
+    "created": [
+      {
+        "net": "C4_HG",
+        "id": "34d7a2aa9aca989d"
+      },
+      {
+        "net": "C4_HG",
+        "id": "d489593458362527"
+      },
+      {
+        "net": "C4_HG",
+        "id": "c6365141b3a150a0"
+      },
+      {
+        "net": "C4_LG",
+        "id": "36233423ea4871a6"
+      },
+      {
+        "net": "C4_LG",
+        "id": "fa22552787810150"
+      },
+      {
+        "net": "C4_LG",
+        "id": "7ac9e0beb7e8d318"
+      }
+    ]
+  },
+  "windowId": "def9a17e-45a5-4c1c-884b-450009cb46a2"
+}

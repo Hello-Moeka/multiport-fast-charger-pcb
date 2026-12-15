@@ -1,0 +1,49 @@
+{
+  "fp_stats": {
+    "stop_idx": 3573,
+    "q_silk_fixed": 2,
+    "fp_heads_bumped": 24
+  },
+  "mod_a_removed_lines": 373,
+  "mod_a_shifted_vias": 35,
+  "mod_a_removed_vias": 81,
+  "mod_b_removed_vias": 147,
+  "mod_b_added_vias": 134,
+  "ar_resized": {
+    "0.25/0.50->0.20/0.50": 335,
+    "drain_0.30/0.60->0.25/0.55": 54,
+    "0.30/0.55->0.25/0.55": 27,
+    "0.20/0.44->0.20/0.50": 18
+  },
+  "candidates_initial": 118,
+  "moved_count": 118,
+  "unmoved_count": 0,
+  "unmoved": [],
+  "sch_synced": {
+    "P1.esch2": {
+      "stop_idx": 812,
+      "q_silk_fixed": 0,
+      "fp_heads_bumped": 7
+    },
+    "P2.esch2": {
+      "stop_idx": 1994,
+      "q_silk_fixed": 2,
+      "fp_heads_bumped": 13
+    },
+    "P3.esch2": {
+      "stop_idx": 1994,
+      "q_silk_fixed": 2,
+      "fp_heads_bumped": 13
+    },
+    "P4.esch2": {
+      "stop_idx": 1723,
+      "q_silk_fixed": 2,
+      "fp_heads_bumped": 11
+    },
+    "P5.esch2": {
+      "stop_idx": 796,
+      "q_silk_fixed": 0,
+      "fp_heads_bumped": 6
+    }
+  }
+}

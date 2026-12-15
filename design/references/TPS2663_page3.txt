@@ -1,0 +1,204 @@
+5 Pin Configuration and Functions
+PowerPadTM
+1
+2IN
+5
+B_GATE
+IN
+3
+DRV 4
+IN_SYS
+6
+7
+UVLO
+8
+9
+10
+11
+12
+18
+15
+17
+16
+14
+13
+MODE
+dVdT
+GND
+OVP
+ILIM
+PGOOD
+OUT
+IMON
+PGTH
+SHDN
+FLT
+N.C
+24
+23
+22
+21
+20
+19
+OUT
+N.C
+N.C
+N.C
+N.C
+N.C
+Figure 5-1. TPS26630, TPS26631 RGE Package; 24-
+Pin VQFN (Top View) 
+3RZHU3$'
+1
+2
+3
+4
+5
+6
+7
+8
+10
+9
+16
+15
+14
+13
+12
+11
+OVP
+B_GATE
+IN
+IN_SYS
+IN
+SHDN
+OUT
+OUT
+GND
+PGTH
+ILIMdVdT
+PGOOD
+MODE
+IN
+DRV
+UVLO IMON
+FLT
+OUT
+20
+19
+18
+17
+Figure 5-2. TPS26631 PWP Package, 20-Pin 
+HTSSOP (Top View) 
+PowerPadTM
+1
+2IN
+5
+B_GATE
+IN
+3
+DRV 4
+IN_SYS
+6
+7
+UVLO
+8
+9
+10
+11
+12
+18
+15
+17
+16
+14
+13
+MODE
+dVdT
+GND
+PLIM
+ILIM
+PGOOD
+OUT
+IMON
+PGTH
+SHDN
+FLT
+N.C
+24
+23
+22
+21
+20
+19
+OUT
+N.C
+N.C
+N.C
+N.C
+N.C
+Figure 5-3. TPS26632, TPS26633, TPS26635, 
+TPS26637 RGE Package; 24-Pin VQFN (Top View) 
+3RZHU3$'
+1
+2
+3
+4
+5
+6
+7
+8
+10
+9
+16
+15
+14
+13
+12
+11
+PLIM
+B_GATE
+IN
+IN_SYS
+IN
+SHDN
+OUT
+OUT
+GND
+PGTH
+ILIMdVdT
+PGOOD
+MODE
+IN
+DRV
+UVLO IMON
+FLT
+OUT
+20
+19
+18
+17
+Figure 5-4. TPS26633, TPS26636, TPS26637 PWP 
+Package; 20-Pin HTSSOP (Top View) 
+Table 5-1. Pin Configuration and Functions
+PIN
+TYPE(1) DESCRIPTION
+NAME VQFN HTSSOP
+IN
+1 1
+P Power input. Connects to the DRAIN of the internal FET.2 2
+— 3
+B_GATE 3 4 O
+Blocking FET gate driver output. Connect B_GATE to GATE of the external 
+NFET. If external FET is not used then leave B_GATE pin floating. See the Input 
+Reverse Polarity Protection (B_GATE, DRV) section.
+DRV 4 5 O Blocking FET fast pulldown switch drive. Connect DRV to the GATE of external 
+pulldown switch. Leave this pin floating if external N-FET is not used.
+IN_SYS 5 6 P
+Power input and supply voltage of the device. When an external Blocking FET 
+is used then connect IN_SYS to source of the FET. Short IN_SYS to IN in case 
+blocking FET is not used.
+www.ti.com
+TPS2663
+SLVSE94G – SEPTEMBER 2018 – REVISED JUNE 2024
+Copyright © 2024 Texas Instruments Incorporated Submit Document Feedback 3
+Product Folder Links: TPS2663

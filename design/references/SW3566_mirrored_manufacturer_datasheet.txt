@@ -1,0 +1,699 @@
+=== PAGE 1 ===
+ 
+Mode: SW3566 数据手册_V0.1                                                                  www.ismartware.com 
+ 
+第 1 页 共 14 页 
+珠海智融科技股份有限公司 
+ZHUHAI ISMARTW ARE TECHNOLOGY CO., LTD. 
+SW3566 双口充电解决方案 
+1. 概述 
+SW3566是一款高集成度的多快充协议双口充电SOC芯片， 支持C+C/A+C/A+A口任意口快充输出，
+支持双口独立限流。其集成了 7A 高效率同步降压变换器，支持 PD3.1/QC/SCP/UFCS 等多种快充协
+议， 最大支持140W输出功率， 集成CC/CV模式、双口管理逻辑以及母线电压检测， 并且内置Cortex-M0 
+CPU 满足快充协议定制需求。外围只需少量的器件，即可组成完整的高性能多快充协议双口充电解
+决方案。 
+2. 应用领域 
+• 车充 
+• 适配器 
+• 插排 
+3. 规格 
+• 同步降压变换器 
+ 输出电流高达7A 
+ 输出电压3~32V 
+ 工作电压范围5~36V 
+ 支持CC/CV模式 
+ 支持双口独立限流 
+ 支持线损补偿 
+ 支持温度控制 
+• 快充协议 
+ 支持PD3.1 With PPS 
+ 支持QC3.0/QC2.0 
+ 支持SCP 
+ 支持UFCS 
+• System 
+ Cortex-M0 CPU，25MHz 
+ I2C Master/Slave 
+ UART 
+ GPIO 
+ 
+ 
+ 
+ 
+• Type-C接口 
+ 内置 USB Type-C 接口逻辑 
+ 支持 DFP/Source角色 
+• BC1.2模块 
+ 支持 BC1.2 DCP 模式 
+ 支持苹果/三星大电流充电模式 
+• 保护机制 
+ 软启动 
+ 输入过压/欠压保护 
+ 输出过压/欠压保护 
+ 输出过流/短路保护 
+ DP/DM/CC 过压保护 
+ DP/DM 弱短路保护 
+ 芯片过温/NTC 过温保护 
+ LPS 保护 
+• QFN-32(4x4mm) 封装 
+ 
+曹泉13510833624
+深 圳 市 睿 立 科 技 有 限 公 司
+
+=== PAGE 2 ===
+ 
+Mode: SW3566数据手册_V0.1                                                                    www.ismartware.com 
+ 
+第 2 页 共 14 页 
+珠海智融科技股份有限公司 
+ZHUHAI ISMARTW ARE TECHNOLOGY CO., LTD. 
+4. 功能框图 
+ADC
+OTP
+ABN Power7~2BTM PDC-TypeUFCSSCPQCDPDMPlug Detect
+1BTM0BTM1ATM0ATMControllerC2IControllerUART
+GPIO
+APB Bus
+控制器SPI Nor Flash
+V LDO3.3V LDO8.1V LDO5
+WDG
+时钟和复位
+RC OSC
+RCC
+SRAMKB 4控制器SRAM
+NVICMHz25=  HCLKF CPU0 M-Cortex串行线调试
+ 
+ 
+曹泉13510833624
+深 圳 市 睿 立 科 技 有 限 公 司
+
+=== PAGE 3 ===
+ 
+Mode: SW3566数据手册_V0.1                                                                    www.ismartware.com 
+ 
+第 3 页 共 14 页 
+珠海智融科技股份有限公司 
+ZHUHAI ISMARTW ARE TECHNOLOGY CO., LTD. 
+5. 引脚定义及功能描述 
+5.1 引脚定义 
+3566SW
+1DP1 GPIO
+0GPIO
+2GATE
+2526272829303132
+1718192021222324
+161514131211109
+87654321
+GNDEPAD
+1CSN1CSP2CSN2CSPDSC1VBUS2VBUSV5VDD3V3VDDVD5 GPIO4 GPIO3 GPIO2 GPIO
+COMPBSTLGHGSWVIN1GATE
+22CC12CC21CC11CC2DM2DP1DM
+ 
+ 
+5.2 引脚描述 
+Pin Name Function Description 
+1 DM1 1口 DM信号 
+2 DP2 2口 DP信号 
+3 DM2 2口 DM信号 
+4 CC11 1口 CC1信号，可复用成GPIO 
+5 CC21 1口 CC2信号，可复用成GPIO 
+6 CC12 2口 CC1信号，可复用成GPIO 
+7 CC22 2口 CC2信号，可复用成GPIO 
+8 GPIO0 通用GPIO 
+9 GPIO1 通用GPIO 
+10 GPIO2 通用GPIO 
+11 GPIO3 通用GPIO 
+12 GPIO4 通用GPIO 
+13 GPIO5 通用GPIO 
+14 VD 母线电压检测，可复用成GPIO 
+15 VDD3V3 芯片3.3V电源 
+16 VDD5V 芯片5V电源 
+17 COMP 外部补偿 
+18 BST 上N 管驱动Bootstrap 
+19 LG 下N 管驱动 
+20 HG 上N 管驱动 
+21 SW 开关节点电压检测 
+曹泉13510833624
+深 圳 市 睿 立 科 技 有 限 公 司
+
+=== PAGE 4 ===
+ 
+Mode: SW3566数据手册_V0.1                                                                    www.ismartware.com 
+ 
+第 4 页 共 14 页 
+珠海智融科技股份有限公司 
+ZHUHAI ISMARTW ARE TECHNOLOGY CO., LTD. 
+22 VIN 电源输入 
+23 GATE1 2口通路控制 
+24 GATE2 2口通路控制 
+25 VBUS2 1口 VBUS放电以及插入检测 
+26 VBUS1 2口 VBUS放电以及插入检测 
+27 DSC VOUT放电 
+28 CPS2 1口检流正端输入 
+29 CSN2 1口检流负端输入 
+30 CSP1 2口检流正端输入 
+31 CSN1 2口检流负端输入 
+32 DP1 1口 DP信号 
+ EPAD 散热PAD，接地。 
+ 
+6. 极限参数 
+Parameters Symbol MIN MAX UNIT 
+输入电压 VIN -0.3 45 V 
+输出电压 CSP1/CSN1/CSP2/ 
+CSN2/VBUS1/VBUS2 -0.3 45 V 
+SW管脚电压 SW -0.3 SW V 
+BST/HGATE管脚电压 BST/HGATE-SW -0.3 6 V 
+通路控制电压 GATE1/GATE2 -0.3 40 V 
+接口通信管脚电压 DP1/DM1/CC11/CC21/ 
+DP2/DM2/CC12/CC22 -0.3 32 V 
+其它管脚电压  -0.3 6 V 
+结温  -40 +150 °C 
+存储温度  -60 +150 °C 
+ESD（HBM）  -4 +4 KV 
+ 
+   【备注】超过此范围的电压电流及温度等条件可能导致器件永久损坏。 
+ 
+7. 推荐参数 
+Parameters Symbol MIN Typical MAX UNIT 
+输入电压 VIN 5  36 V 
+节温  -40  125 ℃ 
+8. 电气特性 
+ （VIN = 12V, TA = 25°C, 除特别说明。） 
+Parameters Symbol Test Conditions Min Typ Max Unit 
+Power Supply 
+曹泉13510833624
+深 圳 市 睿 立 科 技 有 限 公 司
+
+=== PAGE 5 ===
+ 
+Mode: SW3566数据手册_V0.1                                                                    www.ismartware.com 
+ 
+第 5 页 共 14 页 
+珠海智融科技股份有限公司 
+ZHUHAI ISMARTW ARE TECHNOLOGY CO., LTD. 
+VIN Input Voltage  VIN  5  36 V 
+VDD5V Output Voltage VDD5V VIN=12V 4.9 5 5.1 V 
+VDD5V Output Current IDD5V VIN=12V  100  mA 
+VDD3V3 Output Voltage VDD3V3 VIN=12V 3.2 3.3 3.4 V 
+VDD3V3 Output Current IDD3V3 VIN=12V  20  mA 
+Quiescent Current IQ VIN=12V, IOUT=0mA  1 1.5 mA 
+Synchronous Buck 
+Switching Frequency FCHG VIN=12V 171 180 189 kHz 
+Maximum Duty Ratio DMAX  97   % 
+Frequency Jitter FCHG_JIT  3 5 7 % 
+Output Voltage Range VOUT  3.0  28 V 
+Output Voltage Accuracy VOUT_ACR  -2  +2 % 
+CC Current Limited Range ICC  0.3  7.5 A 
+CC Current Limited Accuracy ICC_ACR RCS=3mΩ -130  +130 mA 
+Wire Drop Compensation VOUT_WDC RCS=3mΩ 
+00 45 65 85 mV/A 
+01 80 100 120 mV/A 
+Thermal Regulation Threshold TREG  105 120 135 ℃ 
+Thermal Regulation Voltage VREG  
+00 5 10 15 ℃/V 
+01 15 20 25 ℃/V 
+10 25 30 35 ℃/V 
+11 35 40 45 ℃/V 
+Protection 
+VIN Input UVLO Threshold VIN_UVLO VIN Voltage Falling 
+000 26.5 27 27.5 V 
+001 19.5 20 20.5 V 
+010 18.5 19 19.5 V 
+011 14.5 15 15.5 V 
+100 13.5 14 14.5 V 
+101 10.5 11 11.5 V 
+110 7.5 8 8.5 V 
+111 4.5 5 5.5 V 
+VIN Input UVLO Hysteresis VIN_UVLO_HYS VIN Voltage Rising 0.8 1.0 1.2 V 
+VIN Input OVP Threshold VIN_OVP VIN Voltage Rising 
+000 40.5 42 43.5 V 
+001 38.5 40 41.5 V 
+010 36.5 38 39.5 V 
+011 34.5 36 37.5 V 
+100 32.5 34 35.5 V 
+曹泉13510833624
+深 圳 市 睿 立 科 技 有 限 公 司
+
+=== PAGE 6 ===
+ 
+Mode: SW3566数据手册_V0.1                                                                    www.ismartware.com 
+ 
+第 6 页 共 14 页 
+珠海智融科技股份有限公司 
+ZHUHAI ISMARTW ARE TECHNOLOGY CO., LTD. 
+101 30.5 32 33.5 V 
+110 24.5 26 27.5 V 
+111 22.5 24 25.5 V 
+VIN Input OVP Hysteresis VIN_OVP_HYS VIN Voltage Falling 1.8 2 2.2 V 
+Output UVP Threshold VOUT_UVP VOUT_UVP / VOUT_SET 
+00 78 80 82 % 
+01 68 70 72 % 
+10 58 60 62 % 
+11 3.0 3.1 3.2 V 
+Output Fast OVP Threshold VOUT_FOVP VOUT_FOVP / VOUT_SET 
+00 110 115 120 % 
+01 115 120 125 % 
+10 125 130 135 % 
+11 135 140 145 % 
+Output Fast OVP Debounce Time TOUT_FOVP  30 50 70 μs 
+Output Slow OVP Threshold VOUT_SOVP VOUT_SOVP / VOUT_SET 
+00 108 110 112 % 
+01 113 115 117 % 
+10 118 120 122 % 
+11 123 125 137 % 
+Output Slow OVP Debounce Time TOUT_SOVP  
+00 3 4 5 ms 
+01 7 8 9 ms 
+Output Short Protection 
+Threshold VOUT_SCP  
+00 2.6 2.7 2.8 V 
+01 2.9 3.0 3.0 V 
+Output Short Protection 
+Debounce Time TOUT_SCP   1  ms 
+LPS MOS Current ILPS_MOS  
+00 2 3 4 A 
+01 3 4 5 A 
+10 4 5 6 A 
+11 5 6 7 A 
+LPS ADC Current ILPS_ADC  
+00 0.8 1.0 1.2 A 
+01 1.8 2.0 2.2 A 
+10 2.8 3.0 3.2 A 
+11 3.8 4.0 4.2 A 
+MOS Rdson RDSON_H  
+000  3  mΩ 
+001  4  mΩ 
+010  5  mΩ 
+011  6  mΩ 
+100  7  mΩ 
+101  8  mΩ 
+曹泉13510833624
+深 圳 市 睿 立 科 技 有 限 公 司
+
+=== PAGE 7 ===
+ 
+Mode: SW3566数据手册_V0.1                                                                    www.ismartware.com 
+ 
+第 7 页 共 14 页 
+珠海智融科技股份有限公司 
+ZHUHAI ISMARTW ARE TECHNOLOGY CO., LTD. 
+110  9  mΩ 
+111  10  mΩ 
+MOS Peak Current IPEAK  
+00 6 8 10 A 
+01 8 10 12 A 
+10 10 12 14 A 
+11 13 15 17 A 
+Thermal Shutdown Threshold TSHDT Temperature Rising 
+00 120 130 140 ℃ 
+01 130 140 150 ℃ 
+10 140 150 160 ℃ 
+11 150 160 170 ℃ 
+Thermal Shutdown Hysteresis TSHDT_HYS Temperature Falling 30 40 50 ℃ 
+D+,D-Section 
+Pull-Low Resistance RPULL_LW Disable/enable by firmware 16 20 24 kΩ 
+D+ Line Leakage Resistance RDP_LKG Disable/enable by firmware 800 900 1000 kΩ 
+Output High Voltage VOH_DPDM RL=15kΩ 3.2 3.3 3.4 V 
+Output Low Voltage VOL_DPDM RL=15kΩ   0.2 V 
+D+/D- Unplug  
+Detect Threshold 
+VDPDM_TH  
+00  0.375  V 
+01  0.400  V 
+10  0.425  V 
+11  0.450  V 
+D+/D- High Pulse Trip Voltage VDPDM_HI_TH   2.0  V 
+D+/D- Input High Threshold VDPDM_VIH  1.3   V 
+D+/D- Input Low Threshold VDPDM_VIL    1.0 V 
+D+/D- Switch On-Resistance RSHORT    40 Ω 
+OVP Voltage on D+/D- VDPDM_OVP  5.8 6.0 6.2 V 
+Debounce Time for D+/D- OVP TD_DPDM_OVP   50  μs 
+CC1,CC2 Section 
+Output High Voltage VOH_CC  1.05 1.125 1.2 V 
+Output Low Voltage VOL_CC 
+ 
+0 0.037
+5 
+0.07
+5 V 
+Rise-Time TR_CC CL=470pF 300  700 ns 
+Fall-Time TF_CC CL=470pF 300  700 ns 
+Sourcing Current 
+ 
+ICC_SRC 
+ 00 304 330 356 μA 
+01 166 180 194 
+10 72 80 88 
+11 High Impedance 
+CC Open Voltage VCC_OPEN  3.2 3.3 3.4 V 
+曹泉13510833624
+深 圳 市 睿 立 科 技 有 限 公 司
+
+=== PAGE 8 ===
+ 
+Mode: SW3566数据手册_V0.1                                                                    www.ismartware.com 
+ 
+第 8 页 共 14 页 
+珠海智融科技股份有限公司 
+ZHUHAI ISMARTW ARE TECHNOLOGY CO., LTD. 
+CC1/CC2 Comparison Threshold 
+for Cable Detection 
+VCC_DET_TH 
+ 2.5 2.6 2.7 V 
+OVP Voltage on CC1/CC2 VCC_OVP  5.8 6.0 6.2 V 
+Debounce Time for CC1/CC2 OVP TD_CC_OVP   50  μs 
+VCONN 
+VCONN Voltage Supply VVCONN  4.9 5.0 5.1 V 
+OVP Voltage on VCONN VVCONN_OVP  5.8 6.0 6.2 V 
+Debounce Time for VCONN OVP  TD_VCN_OVP   50  μs 
+VCONN OCP Threshold  IVCONN_OCP   50  mA 
+Debounce Time for VCONN OCP TD_VCN_OCP   4  ms 
+ADC 
+Resolution for ADC RESADC   12  bits 
+VOUT Sense Voltage VOUT_RANGE    32 V 
+IOUT Sense Current IOUT_RANGE    8 A 
+GPIO Voltage Range VGPIO_RANGE 
+ 
+  3.27
+6 V 
+ADC Data Convert Rate F_IADC   1  kHz 
+GPIO 
+Input Low Voltage VIL    0.8 V 
+Input High Voltage VIH  2.5   V 
+Pull Up Resistor RUP   30  kΩ 
+Pull Down Resistor RDOWM   30  kΩ 
+Output Low Voltage VOL ISINK=5mA   0.4 V 
+Output High Voltage VOH ISRC=5mA 2.9   V 
+Current Source for NTC INTC 
+ 000 Disable 
+μA 
+001  5  
+010  10  
+011  20  
+100  40  
+101  60  
+110  80  
+111  100  
+VD 
+VD Internal Resistance for Low 
+Side RVD_LW 
+  
+ 2.4  kΩ 
+VD Internal Resistance for 
+High Side RVD_HI 
+  
+ 4.8  kΩ 
+曹泉13510833624
+深 圳 市 睿 立 科 技 有 限 公 司
+
+=== PAGE 9 ===
+ 
+Mode: SW3566数据手册_V0.1                                                                    www.ismartware.com 
+ 
+第 9 页 共 14 页 
+珠海智融科技股份有限公司 
+ZHUHAI ISMARTW ARE TECHNOLOGY CO., LTD. 
+VD Peak Blacking Time TVD_B Programmable 25  3200 ns 
+VD Peak Sample Time TVD_S Programmable 25  400 ns 
+VD Low Side  
+Comparator Threshold VVD_LW_TH 
+ 000  0.525  V 
+001  0.600  V 
+010  0.675  V 
+011  0.750  V 
+100  0.825  V 
+101  0.900  V 
+110  0.975  V 
+111  1.050  V 
+VD High Side  
+Comparator Threshold VVD_HI_TH 
+ 000  1.300  V 
+001  1.375  V 
+010  1.450  V 
+011  1.525  V 
+100  1.600  V 
+101  1.675  V 
+110  1.750  V 
+111  1.825  V 
+ 
+9. 功能描述 
+9.1 降压变换器 
+SW3566 集成了高效率的开关降压变换器。采用外置双 N 功率管，负载能力可达 7A，效率>95%
+（VIN=12V，VOUT=5V，IOUT=5A）。 
+降压变换器开关频率 180KHz。采用 PFM/PWM自动切换模式，轻载时工作在 PFM 模式，中载及重载
+时工作在 PWM 模式。 
+降压变换器支持 CC/CV 模式。输出电压支持 3.0~32V，限流范围支持0.3~7.5A，当负载电流小于CC
+限流时，降压电路输出设定电压。当负载达到CC 限流值时，将限定输出电流在CC 限流值，输出电压将
+下降。 
+降压变换器支持线损补偿。输出补偿电压根据负载电流线性增加，增加电压为 65mV/A。 
+降压变换器支持温度控制， 当芯片温度超过120℃时， 输出电压开始下降； 如果继续过温超过150℃，
+则芯片进入过温关机模式。进入过温关机模式后，温度降低到过温门限迟滞以下，芯片自动开机，降压
+变换器启动回到默认状态。 
+降压变换器包含了输入过压/输入欠压/输出过压/输出欠压/输出过流/输出短路等保护。 
+ 
+曹泉13510833624
+深 圳 市 睿 立 科 技 有 限 公 司
+
+=== PAGE 10 ===
+ 
+Mode: SW3566数据手册_V0.1                                                                    www.ismartware.com 
+ 
+第 10 页 共 14 页 
+珠海智融科技股份有限公司 
+ZHUHAI ISMARTW ARE TECHNOLOGY CO., LTD. 
+9.2 通路控制 
+SW3566 支持双 Type-C 口输出，任意口支持快充输出。 每个 Type-C 口均支持 PD3.1 
+/PPS/QC3.0/QC2.0/AFC/ SCP/UFCS 等快充协议。 
+默认状态下，双Type-C 口无输出。单口输出时，支持快充输出。双口输出时，支持5V 输出，同时
+各口单独限流。 
+UFP 设备接入打开Type-C 口对外放电，UFP设备移出关闭 Type-C 口，同时Type-C 口空载时也会关
+闭 Type-C 口通路。空载检测电流门限约 10mA。 
+ 
+9.3 Type-C 接口 
+SW3566 集成了 Type-C 接口控制器，支持 DFP/Source 角色，当 UFP 设备接入时自动对其放电，UFP
+设备移出时自动关闭通路。 
+ 当 UFP设备连接时，SW3566 将会在 CC 引脚上广播3A/1.5A/0.5A 电流能力。 
+ 
+9.4 PD 快充 
+SW3566 集成了PD3.1 PHY 可以支持 SPR/EPR/PPS 等类型的 PDO，最大支持 140W 输出功率 （28V@5A）。 
+ 
+9.5 QC 快充 
+SW3566 集成了 QC 快充协议，支持 QC3.0/QC2.0，支持 Class A/Class B 。QC2.0 输出支持
+5V/9V/12V/20V。QC3.0 输出支持 3.6V~20V，200mV/Step。 
+QC2.0/QC3.0 根据 DP/DM 电压请求相应的输出电压，如下表： 
+接入设备 SW3566 
+DP DM VOUT Note 
+3.3V 3.3V 20V  
+0.6V 0.6V 12V  
+3.3V 0.6V 9V  
+0.6V 3.3V 连续模式 0.2V/Step 
+0.6V GND 5V  
+ 
+曹泉13510833624
+深 圳 市 睿 立 科 技 有 限 公 司
+
+=== PAGE 11 ===
+ 
+Mode: SW3566数据手册_V0.1                                                                    www.ismartware.com 
+ 
+第 11 页 共 14 页 
+珠海智融科技股份有限公司 
+ZHUHAI ISMARTW ARE TECHNOLOGY CO., LTD. 
+ 
+9.6 SCP 快充 
+SW3566 集成了SCP PHY，可通过软件实现 SCP 快充协议。  
+9.7 UFCS 快充 
+ SW3566 集成了UFCS PHY，可通过软件实现 UFCS 快充协议。 
+ 
+9.8 BC1.2 功能 
+SW3566 包含了USB 智能自适应功能模块，其不仅支持BC1.2 功能，以及中国手机充电器标准，还能
+很好的兼容苹果和三星的大电流输出识别： 
+Apple 2.4A mode: DP=2.7V, DM=2.7V;  
+Samsung 2A mode: DP=1.2V, DM=1.2V; 
+ 
+9.9 ADC 
+SW3566 内部集成了 12 bit ADC，内部支持 VIN/VOUT/IOUT1/IOUT2/Tdie/GPIO0~GPIO3 等 9 个通道
+数据采样其中 GPADC0 ~ GPADC3支持可配置的输出电流源，输出电流可以各自独立配置成0、5uA、10uA、20uA、40uA、
+60uA、80uA和 100uA。 
+ 
+曹泉13510833624
+深 圳 市 睿 立 科 技 有 限 公 司
+
+=== PAGE 12 ===
+ 
+Mode: SW3566数据手册_V0.1                                                                    www.ismartware.com 
+ 
+第 12 页 共 14 页 
+珠海智融科技股份有限公司 
+ZHUHAI ISMARTW ARE TECHNOLOGY CO., LTD. 
+10. 典型应用电路图 
+DP1
+DM1
+DP2
+DM2
+CC11
+CC21
+NTC1/GPIO0
+NTC2/GPIO1
+HG
+SW
+LG
+BST
+VD
+CC12
+CSP1
+CSN1
+CSN2
+CSP2
+GATE1
+VBUS1
+GATE2
+VBUS2
+VBUS
+D-
+D+
+GND
+VBUS2
+DM2
+DP2
+VBUS
+CC1
+D-
+D+
+CC2
+GND
+VBUS1
+CC1
+DM1
+DP1
+CC2
+VIN
+VIN
+COMP
+220uF/35V
+1uF/50V
+1uF/35V
+1uF/35V
+10uH
+0.1uF/50V0.1uF/16V
+0.1uF/50V
+0.1uF/50V
+3mΩ
+3mΩ
+2.2nF/10V 100pF/10V
+20K
+VDD3V3 VDD5V
+100uF/50V
+1uF/10V
+1uF/10V
+DP1
+DM1
+DP2
+DM2
+CC11
+CC21
+NTC1
+GPIO4
+EPAD
+VD
+CC12
+330pF/35V
+NTC2
+GPIO4
+TL431
+10K
+2.2nF/50V
+20K
+39K
+PC817
+4.7K
+1.2K
+GPIO5GPIO5
+330pF/35V
+DSC
+RT104
+RT104
+GPIO2GPIO2
+GPIO3GPIO3
+CC22CC22
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+曹泉13510833624
+深 圳 市 睿 立 科 技 有 限 公 司
+
+=== PAGE 13 ===
+ 
+Mode: SW3566数据手册_V0.1                                                                    www.ismartware.com 
+ 
+第 13 页 共 14 页 
+珠海智融科技股份有限公司 
+ZHUHAI ISMARTW ARE TECHNOLOGY CO., LTD. 
+11. 机械尺寸 
+11.1 封装图 
+ 
+ 
+11.2 封装尺寸 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Symbol Dimension in Millimeters 
+MIN NOM MAX 
+A 0.70 0.75 0.80 
+A1 0 0.02 0.05 
+b 0.15 0.20 0.25 
+c 0.18 0.20 0.25 
+D 3.90 4.00 4.10 
+D2 2.60 2.65 2.70 
+e 0.40BSC 
+Nd 2.80BSC 
+E 3.90 4.00 4.10 
+E2 2.60 2.65 2.70 
+Ne 2.80BSC 
+K 0.20 - - 
+L 0.35 0.40 0.45 
+L1 0.30 0.35 0.40 
+L2 0.15 0.20 0.25 
+h 0.30 0.35 0.40 
+曹泉13510833624
+深 圳 市 睿 立 科 技 有 限 公 司
+
+=== PAGE 14 ===
+ 
+Mode: SW3566数据手册_V0.1                                                                    www.ismartware.com 
+ 
+第 14 页 共 14 页 
+珠海智融科技股份有限公司 
+ZHUHAI ISMARTW ARE TECHNOLOGY CO., LTD. 
+ 
+12. 版本历史 
+V0.1  初始版本； 
+ 
+ 
+曹泉13510833624
+深 圳 市 睿 立 科 技 有 限 公 司

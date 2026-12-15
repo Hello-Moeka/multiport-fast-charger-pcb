@@ -1,0 +1,44 @@
+* pcb_C1_28V_5A
+.options reltol=5e-4 abstol=1e-9 vntol=1e-5 method=gear maxstep=4n
+Vsrc bus_in 0 31.5
+Rbus bus_in vin_b 0.01660
+Lbus_loop vin_b vin_hs 2.2n IC=4.496
+
+Lcin_sol vin_hs cin_s1 4.5n IC=0
+Rcin_sol cin_s1 cin_s2 13m
+Ccin_sol cin_s2 0 220u IC=31.5
+Lcin_mlcc vin_hs cin_m1 0.45n IC=0
+Rcin_mlcc cin_m1 cin_m2 2.0m
+Ccin_mlcc cin_m2 0 11u IC=31.5
+Ccin_hf vin_hs gnd_s 100n IC=31.5
+Rcin_hf vin_hs gnd_s 2k
+
+Vhs g_hs sw_raw PULSE(0 5 0 1.800000000e-08 1.800000000e-08 4.977590829e-06 5.555555556e-06)
+Vls g_ls gnd_s PULSE(0 5 5.048590829e-06 1.800000000e-08 1.800000000e-08 4.359647266e-07 5.555555556e-06)
+B_hs vin_hs sw_raw I = (v(vin_hs) - v(sw_raw)) / (0.00435 + 1e5 * (1.0 / (1.0 + exp((v(g_hs, sw_raw) - 2.2) * 8.0))))
+B_ls sw_raw gnd_s I = (v(sw_raw) - v(gnd_s)) / (0.00435 + 1e5 * (1.0 / (1.0 + exp((v(g_ls, gnd_s) - 2.2) * 8.0))))
+R_sw_pcb sw_raw ind_in 0.00245
+L_sw_par sw_raw gnd_sw 1.8n IC=0
+C_sw_par gnd_sw gnd_s 550p IC=15.75
+R_sw_damp gnd_sw gnd_s 0.65
+R_gnd_ret gnd_s 0 0.00077
+D_body gnd_s sw_raw D_B
+.model D_B D(Vfwd=0.75 Ron=25m)
+
+L_main ind_in ind_mid 8.000000000e-06 IC=5.0
+R_ind ind_mid vo_pcb 0.02350
+R_vo_pcb vo_pcb vout_node 0.00242
+
+Lco_sol vout_node co_s1 4.5n IC=0
+Rco_sol co_s1 co_s2 18m
+Cco_sol co_s2 0 220u IC=28.0
+Lco_mlcc vout_node co_m1 0.45n IC=0
+Rco_mlcc co_m1 co_m2 1.8m
+Cco_mlcc co_m2 0 10.5u IC=28.0
+
+R_vbus_path vout_node vbus_port 0.01461
+C_usb vbus_port 0 1.1u IC=28.0
+R_load vbus_port 0 5.60000
+
+.tran 8n 900u 850u UIC
+.end

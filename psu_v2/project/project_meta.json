@@ -1,0 +1,41 @@
+{
+  "projectUuid": "1dd4eced51f5b75cd3015dde1cb26e9cfd2ee47fc8fc3df303e3a11afe4b733d",
+  "projectName": "高压功率板_850W_v2",
+  "projectPath": "e:\\OpenCode\\多口快充模块pcb设计\\psu_v2\\project\\高压功率板_850W_v2\\高压功率板_850W_v2.eprj3",
+  "sessionId": "67ba1567-416b-4bb5-ac2e-41d428321ca2",
+  "boardName": "Board2",
+  "schematic": {
+    "uuid": "6acdde8cccb61c23",
+    "name": "Schematic2",
+    "pages": [
+      {
+        "uuid": "98aa56cb72331ffc",
+        "name": "P1_EMI_PFC",
+        "width": 1655,
+        "height": 1170
+      },
+      {
+        "uuid": "9423a8f11b5c4342",
+        "name": "P2_LLC_Power",
+        "width": 1655,
+        "height": 1170
+      },
+      {
+        "uuid": "68e64f5c8d73aaf3",
+        "name": "P3_SR_Output_OVP",
+        "width": 1655,
+        "height": 1170
+      },
+      {
+        "uuid": "09f9e997a75aec3f",
+        "name": "P4_Aux_Fan_Ctrl",
+        "width": 1655,
+        "height": 1170
+      }
+    ]
+  },
+  "pcb": {
+    "uuid": "075f3ef0b3d65f91",
+    "name": "PCB2"
+  }
+}

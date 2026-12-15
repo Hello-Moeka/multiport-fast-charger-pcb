@@ -1,0 +1,27 @@
+* Sim-1A v2: 264VAC Peak Inrush with MF72-5D15 (5 Ohm) + K101 Bypass @ 150ms (Cbulk=540uF)
+.options reltol=1e-3 abstol=1e-8 vntol=1e-4 method=gear
+Vac ac_l ac_n SIN(0 373.35 50 0 0 90)
+R_iso ac_n 0 10Meg
+Rline ac_l ac_l1 0.25
+Lline ac_l1 ac_l2 85u IC=0
+Rntc ac_l2 ac_l_sw 5.0
+Vrel r_ctl 0 PWL(0 0 149.5m 0 150.0m 12 200m 12)
+S_k101 ac_l2 ac_l_sw r_ctl 0 SW_REL
+.model SW_REL SW(Ron=15m Roff=1e7 Vt=6.0 Vh=0.5)
+D1 ac_l_sw rect_p D_GBJ
+D2 ac_n rect_p D_GBJ
+D3 rect_n ac_l_sw D_GBJ
+D4 rect_n ac_n D_GBJ
+.model D_GBJ D(IS=1e-7 N=1.4 RS=20m)
+Rret rect_n 0 33.3m
+Lpfc rect_p n_lp 380u IC=0
+Rpfc n_lp vpfc_d 92.1m
+D_sic vpfc_d vpfc D_SIC
+D_byp rect_p vpfc D_S3M
+.model D_SIC D(IS=1e-10 N=1.8 RS=60m)
+.model D_S3M D(IS=1e-7 N=1.5 RS=40m)
+Rbulk vpfc n_cb 100.0m
+Cbulk n_cb 0 540.0u IC=0
+Rstby vpfc 0 12k
+.tran 50u 190m UIC
+.end

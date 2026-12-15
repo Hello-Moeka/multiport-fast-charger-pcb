@@ -1,0 +1,97 @@
+{
+  "sim1": {
+    "sim1_nom_0p5uH": {
+      "vin_V": 32.0,
+      "L_cable_uH": 0.5,
+      "rc_damping": false,
+      "v_bus_peak_V": 32.177,
+      "v_branch_c_peak_V": 32.173,
+      "i_inrush_peak_A": 1120.76,
+      "main_fuse_I2t_A2s": 95.4479,
+      "c_branch_fuse_I2t_A2s": 1.4823
+    },
+    "sim1_worst_1p5uH_nodamp": {
+      "vin_V": 32.0,
+      "L_cable_uH": 1.5,
+      "rc_damping": false,
+      "v_bus_peak_V": 37.395,
+      "v_branch_c_peak_V": 37.363,
+      "i_inrush_peak_A": 873.8,
+      "main_fuse_I2t_A2s": 95.4267,
+      "c_branch_fuse_I2t_A2s": 1.4739
+    },
+    "sim1_worst_1p5uH_rcdamp": {
+      "vin_V": 32.0,
+      "L_cable_uH": 1.5,
+      "rc_damping": true,
+      "v_bus_peak_V": 37.37,
+      "v_branch_c_peak_V": 37.339,
+      "i_inrush_peak_A": 875.59,
+      "main_fuse_I2t_A2s": 96.0914,
+      "c_branch_fuse_I2t_A2s": 1.4666
+    }
+  },
+  "sim2": {
+    "sim2_28v_5a": {
+      "vin_V": 31.5,
+      "vout_target_V": 28.0,
+      "vout_avg_V": 27.89,
+      "vout_pp_mV": 66.59,
+      "i_L_peak_A": 6.219,
+      "i_L_min_A": 3.75,
+      "i_L_rms_A": 5.05,
+      "i_solid_cap_rms_A": 0.607,
+      "p_inductor_dcr_W": 0.352,
+      "p_shunt_plus_outsw_W": 0.15
+    },
+    "sim2_16v_5a_worst_ripple": {
+      "vin_V": 32.0,
+      "vout_target_V": 16.0,
+      "vout_avg_V": 15.889,
+      "vout_pp_mV": 150.83,
+      "i_L_peak_A": 8.216,
+      "i_L_min_A": 1.75,
+      "i_L_rms_A": 5.322,
+      "i_solid_cap_rms_A": 1.665,
+      "p_inductor_dcr_W": 0.391,
+      "p_shunt_plus_outsw_W": 0.15
+    },
+    "sim2_5v_5a": {
+      "vin_V": 31.5,
+      "vout_target_V": 5.0,
+      "vout_avg_V": 4.895,
+      "vout_pp_mV": 60.77,
+      "i_L_peak_A": 6.603,
+      "i_L_min_A": 3.194,
+      "i_L_rms_A": 4.996,
+      "i_solid_cap_rms_A": 0.872,
+      "p_inductor_dcr_W": 0.344,
+      "p_shunt_plus_outsw_W": 0.15
+    }
+  },
+  "sim3": {
+    "fsw_design_kHz": 500.6,
+    "L_min_uH": 26.4,
+    "v12_avg_0p1A_V": 12.084,
+    "v12_avg_1A_V": 12.09,
+    "v12_ripple_1A_mVpp": 3.7,
+    "v12_step_min_V": 12.054,
+    "i_L_peak_1A_A": 1.145,
+    "i_L_rms_1A_A": 1.004,
+    "L701_Isat_limit_A": 1.6,
+    "p_dcr_1A_W": 0.171
+  },
+  "sim4": {
+    "normal_hotplug_4A": {
+      "v_bus_min_V": 31.213,
+      "v_bus_max_V": 31.3,
+      "dip_mV": 286.6
+    },
+    "branch_short_4B": {
+      "v_bus_min_before_melt_V": 1.624,
+      "f801_peak_current_A": 1187.6,
+      "f801_est_melt_time_ms": 0.021,
+      "f801_I2t_by_1p2ms_A2s": 80.98
+    }
+  }
+}

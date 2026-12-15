@@ -1,0 +1,10 @@
+* Sim-6B Primary OTP @ 105C (RT301=6064.2 Ohm)
+Vvcc vcc 0 14.5
+Rntc vcc div 6064.2
+R318 div 0 1.8k
+D306 div dis D1N4148
+R315 dis 0 10k
+.model D1N4148 D(IS=2.52e-9 RS=0.568 N=1.752 BV=100 IBV=100u)
+.op
+.tran 1u 10u
+.end

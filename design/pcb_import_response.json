@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "result": {
+    "imported": true,
+    "components": 0,
+    "document": {
+      "documentType": 3,
+      "uuid": "fbf1394b3f9c5b81",
+      "tabId": "fbf1394b3f9c5b81@90cd93fd22eb4eec8737e57b1e9c960c",
+      "parentProjectUuid": "90cd93fd22eb4eec8737e57b1e9c960c"
+    }
+  },
+  "windowId": "f362189c-f45f-443c-bb9a-7a5e52642977"
+}

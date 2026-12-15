@@ -1,0 +1,12 @@
+{
+  "plans": [],
+  "failed_caps": [
+    "C113",
+    "C213",
+    "C313",
+    "C413",
+    "C513",
+    "C613"
+  ],
+  "status": "OFFLINE_NOT_APPLIED"
+}

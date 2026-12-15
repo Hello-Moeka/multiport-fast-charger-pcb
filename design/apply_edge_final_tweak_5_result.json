@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "result": {
+    "updated": [
+      "R604",
+      "R1401",
+      "R1402"
+    ],
+    "status": "two_sided_edge_ports_initial_placement_unrouted"
+  },
+  "windowId": "5d419e59-a197-4ede-9212-ddd4d9ca9b2d"
+}

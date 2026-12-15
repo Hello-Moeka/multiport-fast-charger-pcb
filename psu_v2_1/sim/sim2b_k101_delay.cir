@@ -1,0 +1,17 @@
+
+* Sim2b K101 2N7002 Relay Delay (R610=33k, C610=10uF->4.8uF eff, R612||R613=50R)
+V_pri vcc 0 PWL(0 0 2m 13.460 250m 13.460)
+R_610 vcc rc_dly 33k
+C_610 rc_dly 0 4.8u IC=0
+R_611 rc_dly g_q601 10k
+R_614 g_q601 0 47k
+C_612 g_q601 0 100n IC=0
+M_q601 d_coil g_q601 0 0 NMOS_2N7002
+.model NMOS_2N7002 NMOS(Vto=2.0 Kp=0.25 Rd=1.5 Rs=0.5)
+R_612 vcc c_pos 100
+R_613 vcc c_pos 100
+R_coil c_pos d_coil 360
+D_604 d_coil c_pos D_4148
+.model D_4148 D(Is=2.5e-9 Rs=0.5 N=1.75)
+.tran 100u 250m 0 uic
+.end

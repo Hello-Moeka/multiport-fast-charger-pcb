@@ -1,0 +1,196 @@
+{
+  "overall_pass": true,
+  "sim1_pfc_157125_62mR": {
+    "vbus_target_V": 396.64,
+    "r_shunt_mOhm": 20.667,
+    "cases": {
+      "220VAC_850W_nom": {
+        "vac_V": 220.0,
+        "L_pk_uH": 296.8,
+        "L_avg_uH": 371.5,
+        "i_pk_A": 7.02,
+        "v_ret_min_mV": -145.2,
+        "v_isense_min_mV": -144.2,
+        "vsoc_limit_mV": -259.0,
+        "margin_mV": 114.8,
+        "pass": true
+      },
+      "180VAC_850W_lowline": {
+        "vac_V": 180.0,
+        "L_pk_uH": 257.0,
+        "L_avg_uH": 341.5,
+        "i_pk_A": 9.04,
+        "v_ret_min_mV": -186.7,
+        "v_isense_min_mV": -185.5,
+        "vsoc_limit_mV": -259.0,
+        "margin_mV": 73.5,
+        "pass": true
+      },
+      "180VAC_989W_OCP_31p4A": {
+        "vac_V": 180.0,
+        "L_pk_uH": 221.5,
+        "L_avg_uH": 311.3,
+        "i_pk_A": 10.68,
+        "v_ret_min_mV": -220.7,
+        "v_isense_min_mV": -219.2,
+        "vsoc_limit_mV": -259.0,
+        "margin_mV": 39.8,
+        "pass": true
+      },
+      "264VAC_850W_highline": {
+        "vac_V": 264.0,
+        "L_pk_uH": 330.0,
+        "L_avg_uH": 394.1,
+        "i_pk_A": 5.15,
+        "v_ret_min_mV": -106.3,
+        "v_isense_min_mV": -105.9,
+        "vsoc_limit_mV": -259.0,
+        "margin_mV": 153.1,
+        "pass": true
+      }
+    },
+    "pass": true
+  },
+  "sim2_lnk305_buck_and_k101": {
+    "v_pri_avg_V": 13.46,
+    "v_pri_ripple_mV": 32.0,
+    "i_l601_pk_mA": 300.2,
+    "l601_isat_mA": 400.0,
+    "v_coil_steady_V": 11.735,
+    "q601_vgs_steady_V": 6.416,
+    "k101_pickup_9V_ms": 45.7,
+    "pass": true
+  },
+  "sim3_dual_primary_95C_otp": {
+    "v_pri_V": 13.46,
+    "cases": {
+      "both_85C_no_trig": {
+        "T_hs1_C": 85.0,
+        "T_hs2_C": 85.0,
+        "v_dis_lat_V": 1.4988,
+        "threshold_V": 1.85,
+        "pass": true
+      },
+      "hs1_95C_hs2_50C": {
+        "T_hs1_C": 95.0,
+        "T_hs2_C": 50.0,
+        "v_dis_lat_V": 1.8698,
+        "threshold_V": 1.85,
+        "pass": true
+      },
+      "hs1_50C_hs2_95C": {
+        "T_hs1_C": 50.0,
+        "T_hs2_C": 95.0,
+        "v_dis_lat_V": 1.8698,
+        "threshold_V": 1.85,
+        "pass": true
+      },
+      "both_25C_room": {
+        "T_hs1_C": 25.0,
+        "T_hs2_C": 25.0,
+        "v_dis_lat_V": 0.0125,
+        "threshold_V": 1.85,
+        "pass": true
+      }
+    },
+    "pass": true
+  },
+  "sim4_sec_otp_r523_and_ocp": {
+    "u505p7_peak_current_mA": 2.399,
+    "v2_baseline_current_mA": 65.0,
+    "latch_saturated_V": 0.018,
+    "ocp_nom_A": 31.38,
+    "rs8652_vos_err_A": 0.04,
+    "pass": true
+  },
+  "sim5_llc_22uh_tol_and_coldstart": {
+    "tolerance_sweep": {
+      "min_-20pct": {
+        "Lext_uH": 17.6,
+        "Lr_uH": 21.6,
+        "fr_kHz": 108.84,
+        "f_pk_OCP_kHz": 58.0,
+        "M_73p7k_Full": 1.1426,
+        "M_73p7k_OCP": 1.118,
+        "Z_phase_73p7k_OCP_deg": 2.85,
+        "pass": true
+      },
+      "nom": {
+        "Lext_uH": 22.0,
+        "Lr_uH": 26.0,
+        "fr_kHz": 99.2,
+        "f_pk_OCP_kHz": 55.8,
+        "M_73p7k_Full": 1.1266,
+        "M_73p7k_OCP": 1.1103,
+        "Z_phase_73p7k_OCP_deg": 7.29,
+        "pass": true
+      },
+      "max_+20pct": {
+        "Lext_uH": 26.4,
+        "Lr_uH": 30.4,
+        "fr_kHz": 91.74,
+        "f_pk_OCP_kHz": 53.8,
+        "M_73p7k_Full": 1.106,
+        "M_73p7k_OCP": 1.0962,
+        "Z_phase_73p7k_OCP_deg": 11.66,
+        "pass": true
+      }
+    },
+    "ngspice_zvs_inductive_turnon": true,
+    "coldstart_4200uF_avg_A": 3.78,
+    "pass": true
+  },
+  "sim6_quiet_fan_r701_2p7k": {
+    "r701_ohm": 2700,
+    "r705_ohm": 100000,
+    "r706_ohm": 1240,
+    "r709_ohm": 47000,
+    "r710_ohm": 15000,
+    "r715_ohm": 20000,
+    "v_aux_sec_V": 12.0,
+    "curve": {
+      "25C": {
+        "v_ntc_V": 2.307,
+        "v_cmd_V": 2.179,
+        "v_fan_V": 0.01
+      },
+      "40C": {
+        "v_ntc_V": 3.714,
+        "v_cmd_V": 3.572,
+        "v_fan_V": 0.01
+      },
+      "45C": {
+        "v_ntc_V": 4.239,
+        "v_cmd_V": 4.094,
+        "v_fan_V": 0.01
+      },
+      "52C": {
+        "v_ntc_V": 4.996,
+        "v_cmd_V": 4.847,
+        "v_fan_V": 3.23
+      },
+      "55C": {
+        "v_ntc_V": 5.322,
+        "v_cmd_V": 5.171,
+        "v_fan_V": 5.33
+      },
+      "62C": {
+        "v_ntc_V": 6.073,
+        "v_cmd_V": 5.918,
+        "v_fan_V": 10.18
+      },
+      "65C": {
+        "v_ntc_V": 6.385,
+        "v_cmd_V": 6.229,
+        "v_fan_V": 11.95
+      },
+      "70C": {
+        "v_ntc_V": 6.89,
+        "v_cmd_V": 6.731,
+        "v_fan_V": 11.95
+      }
+    },
+    "open_failsafe_V": 11.95,
+    "pass": true
+  }
+}

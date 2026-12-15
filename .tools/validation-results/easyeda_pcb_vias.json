@@ -1,0 +1,27 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"project_id\": \"c8f62e331c9741eca0f22495b865afb5\",\n  \"vias\": [\n    {\n      \"primitiveId\": \"b2ee0799e5902bd4\",\n      \"net\": \"TEST_NET\",\n      \"x\": 200,\n      \"y\": 0,\n      \"holeDiameter\": 12,\n      \"diameter\": 24,\n      \"locked\": false\n    }\n  ],\n  \"total\": 1\n}"
+      }
+    ],
+    "structuredContent": {
+      "project_id": "c8f62e331c9741eca0f22495b865afb5",
+      "vias": [
+        {
+          "primitiveId": "b2ee0799e5902bd4",
+          "net": "TEST_NET",
+          "x": 200,
+          "y": 0,
+          "holeDiameter": 12,
+          "diameter": 24,
+          "locked": false
+        }
+      ],
+      "total": 1
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

@@ -1,0 +1,18 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"project_id\": \"c8f62e331c9741eca0f22495b865afb5\",\n  \"artifact_path\": \"C:\\\\Users\\\\Moeka\\\\.easyeda-mcp-pro\\\\artifacts\\\\test-gerbers.zip\",\n  \"byte_length\": 5592,\n  \"exported\": true\n}"
+      }
+    ],
+    "structuredContent": {
+      "project_id": "c8f62e331c9741eca0f22495b865afb5",
+      "artifact_path": "C:\\Users\\Moeka\\.easyeda-mcp-pro\\artifacts\\test-gerbers.zip",
+      "byte_length": 5592,
+      "exported": true
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

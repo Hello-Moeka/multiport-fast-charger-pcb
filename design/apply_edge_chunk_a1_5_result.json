@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "result": {
+    "updated": [
+      "C518",
+      "R503",
+      "R504"
+    ],
+    "status": "two_sided_edge_ports_initial_placement_unrouted"
+  },
+  "windowId": "5d419e59-a197-4ede-9212-ddd4d9ca9b2d"
+}

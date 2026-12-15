@@ -1,0 +1,252 @@
+{
+  "overall_pass": true,
+  "spec_locked": true,
+  "summary": {
+    "total_components": 238,
+    "total_named_nets": 111,
+    "duplicate_designators": 0,
+    "unnamed_dollar_nets": 0,
+    "single_pin_nets": 0,
+    "unlisted_nc_pins": 0,
+    "isolation_barrier_components": 9,
+    "illegal_isolation_crossings": 0,
+    "pin_assertion_errors": 0,
+    "failures_count": 0,
+    "warnings_count": 0
+  },
+  "barrier_components": [
+    {
+      "des": "CY101",
+      "domains": [
+        "PE",
+        "PRIMARY"
+      ],
+      "pins": {
+        "PRIMARY": [
+          "1:AC_L_FILT"
+        ],
+        "PE": [
+          "2:PE"
+        ]
+      }
+    },
+    {
+      "des": "CY102",
+      "domains": [
+        "PE",
+        "PRIMARY"
+      ],
+      "pins": {
+        "PRIMARY": [
+          "1:AC_N_FILT"
+        ],
+        "PE": [
+          "2:PE"
+        ]
+      }
+    },
+    {
+      "des": "CY301",
+      "domains": [
+        "PRIMARY",
+        "SECONDARY"
+      ],
+      "pins": {
+        "PRIMARY": [
+          "1:PGND"
+        ],
+        "SECONDARY": [
+          "2:SGND"
+        ]
+      }
+    },
+    {
+      "des": "J101",
+      "domains": [
+        "PE",
+        "PRIMARY"
+      ],
+      "pins": {
+        "PE": [
+          "1:PE"
+        ],
+        "PRIMARY": [
+          "2:AC_L_IN",
+          "3:AC_N_IN"
+        ]
+      }
+    },
+    {
+      "des": "T301",
+      "domains": [
+        "PRIMARY",
+        "SECONDARY"
+      ],
+      "pins": {
+        "PRIMARY": [
+          "1:LLC_RES_NODE",
+          "5:LLC_CR_RET",
+          "6:PGND"
+        ],
+        "SECONDARY": [
+          "7:SR_DRAIN_B",
+          "9:VOUT_31V5",
+          "10:VOUT_31V5",
+          "12:SR_DRAIN_A"
+        ]
+      }
+    },
+    {
+      "des": "T601",
+      "domains": [
+        "PRIMARY",
+        "SECONDARY"
+      ],
+      "pins": {
+        "PRIMARY": [
+          "1:V_PFC_400V",
+          "2:AUX_DRAIN",
+          "3:AUX_PRI_AC",
+          "4:PGND"
+        ],
+        "SECONDARY": [
+          "6:AUX_SEC_AC",
+          "10:SGND"
+        ]
+      }
+    },
+    {
+      "des": "U502",
+      "domains": [
+        "PRIMARY",
+        "SECONDARY"
+      ],
+      "pins": {
+        "SECONDARY": [
+          "1:FB_OPTO_AN",
+          "2:FB_COMP"
+        ],
+        "PRIMARY": [
+          "3:PGND",
+          "4:LLC_FB_OPTO"
+        ]
+      }
+    },
+    {
+      "des": "U504",
+      "domains": [
+        "PRIMARY",
+        "SECONDARY"
+      ],
+      "pins": {
+        "SECONDARY": [
+          "1:OVP_OPTO_AN",
+          "2:OVP_K_SEC"
+        ],
+        "PRIMARY": [
+          "3:LLC_DIS_LAT",
+          "4:OVP_PRI_COL"
+        ]
+      }
+    },
+    {
+      "des": "U603",
+      "domains": [
+        "PRIMARY",
+        "SECONDARY"
+      ],
+      "pins": {
+        "SECONDARY": [
+          "1:AUX_12V_OPTO_A",
+          "2:AUX_12V_OPTO_K"
+        ],
+        "PRIMARY": [
+          "3:AUX_FB_PRI",
+          "4:VDD_VIPER"
+        ]
+      }
+    }
+  ],
+  "illegal_isolation_crossings": [],
+  "unnamed_nets": [],
+  "single_pin_nets": [],
+  "unlisted_nc_pins": [],
+  "vout_trim_failsafe": {
+    "enabled": true,
+    "pass": true,
+    "pot_des": "RV501",
+    "wiper_net": "SGND",
+    "end_nets": [
+      "TRIM_POT_TOP",
+      "SGND"
+    ],
+    "wiper_tied_rheostat": true,
+    "vout_pot_min_V": 33.06,
+    "vout_pot_max_V": 29.882,
+    "vout_pot_open_V": 29.304,
+    "max_open_limit_V": 35.0,
+    "open_failsafe_ok": true
+  },
+  "independent_ovp": {
+    "enabled": true,
+    "pass": true,
+    "ovp_op_distinct_from_fb": true,
+    "ovp_ref_distinct_from_fb": true,
+    "shutdown_net_linked_to_llc": true
+  },
+  "fan_ntc_failsafe": {
+    "enabled": true,
+    "pass": true,
+    "ntc_des": "RT701",
+    "pull_resistor_des": "R701",
+    "sense_net": "FAN_NTC_NODE",
+    "open_pull_rail": "SGND"
+  },
+  "deep_circuit_assertions": {
+    "enabled": true,
+    "checks": {
+      "viper22a_fb_opto": {
+        "col": "VDD_VIPER",
+        "em": "AUX_FB_PRI",
+        "pass": true
+      },
+      "l6599_stby_pullup": {
+        "stby_net": "LLC_STBY",
+        "resistor_other_ends": [
+          "LLC_RFMIN",
+          "LLC_FB_OPTO"
+        ],
+        "pass": true
+      },
+      "ovp_dis_pulldown_min_ohm": {
+        "dis_net": "LLC_DIS_LAT",
+        "pulldown_resistors": [
+          {
+            "des": "R315",
+            "ohm": 10000.0
+          }
+        ],
+        "r_eq_ohm": 10000.0,
+        "min_ohm": 500.0,
+        "pass": true
+      },
+      "ocp_inverting_sense": {
+        "in_neg_net": "OCP_IN_NEG",
+        "shunt_net": "VOUT_RET_NEG",
+        "pass": true
+      },
+      "custom_magnetics_clean_lcsc": {
+        "supplier_parts": {
+          "T301": "",
+          "L301": "",
+          "L201": "",
+          "T601": ""
+        },
+        "pass": true
+      }
+    },
+    "pass": true
+  },
+  "failures": [],
+  "warnings": []
+}

@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "result": {
+    "applied": [
+      {
+        "des": "U101",
+        "y_mm": 29.1
+      },
+      {
+        "des": "C112",
+        "y_mm": 25.725
+      }
+    ]
+  },
+  "windowId": "f52226be-82ab-4c84-abab-9474c4c83537"
+}

@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "lines": 452,
+    "vias": 534,
+    "fills": 102
+  },
+  "DRC_categories": [
+    "Clearance Error",
+    "Connection Error"
+  ],
+  "native_drc_entries": 360,
+  "manufactured_NPTH_mm": 0.71,
+  "manufactured_hole_count": 8,
+  "fill_roundtrip_differences": []
+}

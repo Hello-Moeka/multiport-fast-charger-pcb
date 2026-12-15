@@ -1,0 +1,1201 @@
+{
+  "success": true,
+  "result": {
+    "page": "1de01243998cbe88",
+    "tab": "1de01243998cbe88@90cd93fd22eb4eec8737e57b1e9c960c",
+    "saved": true,
+    "placed": [
+      {
+        "designator": "U301",
+        "id": "bc4ddf0ddc83e289",
+        "pins": [
+          {
+            "number": "1",
+            "name": "DM1",
+            "x": 395,
+            "y": 660,
+            "rotation": 180
+          },
+          {
+            "number": "2",
+            "name": "CC11",
+            "x": 395,
+            "y": 650,
+            "rotation": 180
+          },
+          {
+            "number": "3",
+            "name": "CC21",
+            "x": 395,
+            "y": 640,
+            "rotation": 180
+          },
+          {
+            "number": "4",
+            "name": "DP2",
+            "x": 395,
+            "y": 630,
+            "rotation": 180
+          },
+          {
+            "number": "5",
+            "name": "DM2",
+            "x": 395,
+            "y": 620,
+            "rotation": 180
+          },
+          {
+            "number": "6",
+            "name": "CC12",
+            "x": 395,
+            "y": 610,
+            "rotation": 180
+          },
+          {
+            "number": "7",
+            "name": "CC22",
+            "x": 395,
+            "y": 600,
+            "rotation": 180
+          },
+          {
+            "number": "8",
+            "name": "COMP",
+            "x": 395,
+            "y": 590,
+            "rotation": 180
+          },
+          {
+            "number": "9",
+            "name": "GPIO0",
+            "x": 395,
+            "y": 580,
+            "rotation": 180
+          },
+          {
+            "number": "10",
+            "name": "GPIO1",
+            "x": 395,
+            "y": 570,
+            "rotation": 180
+          },
+          {
+            "number": "11",
+            "name": "GPIO2",
+            "x": 395,
+            "y": 560,
+            "rotation": 180
+          },
+          {
+            "number": "12",
+            "name": "GPIO3",
+            "x": 395,
+            "y": 550,
+            "rotation": 180
+          },
+          {
+            "number": "13",
+            "name": "GPIO6",
+            "x": 395,
+            "y": 540,
+            "rotation": 180
+          },
+          {
+            "number": "14",
+            "name": "GPIO7",
+            "x": 395,
+            "y": 530,
+            "rotation": 180
+          },
+          {
+            "number": "15",
+            "name": "VDD5V",
+            "x": 395,
+            "y": 520,
+            "rotation": 180
+          },
+          {
+            "number": "16",
+            "name": "VD",
+            "x": 395,
+            "y": 510,
+            "rotation": 180
+          },
+          {
+            "number": "17",
+            "name": "VDD3V3",
+            "x": 395,
+            "y": 500,
+            "rotation": 180
+          },
+          {
+            "number": "18",
+            "name": "LG",
+            "x": 505,
+            "y": 505,
+            "rotation": 0
+          },
+          {
+            "number": "19",
+            "name": "BST",
+            "x": 505,
+            "y": 515,
+            "rotation": 0
+          },
+          {
+            "number": "20",
+            "name": "SW",
+            "x": 505,
+            "y": 525,
+            "rotation": 0
+          },
+          {
+            "number": "21",
+            "name": "HG",
+            "x": 505,
+            "y": 535,
+            "rotation": 0
+          },
+          {
+            "number": "22",
+            "name": "VIN",
+            "x": 505,
+            "y": 545,
+            "rotation": 0
+          },
+          {
+            "number": "23",
+            "name": "GATE1",
+            "x": 505,
+            "y": 555,
+            "rotation": 0
+          },
+          {
+            "number": "24",
+            "name": "VBUS1",
+            "x": 505,
+            "y": 565,
+            "rotation": 0
+          },
+          {
+            "number": "25",
+            "name": "CSN1",
+            "x": 505,
+            "y": 575,
+            "rotation": 0
+          },
+          {
+            "number": "26",
+            "name": "CSP1",
+            "x": 505,
+            "y": 585,
+            "rotation": 0
+          },
+          {
+            "number": "27",
+            "name": "DSC",
+            "x": 505,
+            "y": 595,
+            "rotation": 0
+          },
+          {
+            "number": "28",
+            "name": "CSP2",
+            "x": 505,
+            "y": 605,
+            "rotation": 0
+          },
+          {
+            "number": "29",
+            "name": "CSN2",
+            "x": 505,
+            "y": 615,
+            "rotation": 0
+          },
+          {
+            "number": "30",
+            "name": "GATE2",
+            "x": 505,
+            "y": 625,
+            "rotation": 0
+          },
+          {
+            "number": "31",
+            "name": "VBUS2",
+            "x": 505,
+            "y": 635,
+            "rotation": 0
+          },
+          {
+            "number": "32",
+            "name": "DP1",
+            "x": 505,
+            "y": 645,
+            "rotation": 0
+          },
+          {
+            "number": "33",
+            "name": "EPAD",
+            "x": 505,
+            "y": 655,
+            "rotation": 0
+          }
+        ]
+      },
+      {
+        "designator": "Q301",
+        "id": "4ee5121d0421869a",
+        "pins": [
+          {
+            "number": "1",
+            "name": "S",
+            "x": 820,
+            "y": 275,
+            "rotation": 180
+          },
+          {
+            "number": "2",
+            "name": "S",
+            "x": 820,
+            "y": 265,
+            "rotation": 180
+          },
+          {
+            "number": "3",
+            "name": "S",
+            "x": 820,
+            "y": 255,
+            "rotation": 180
+          },
+          {
+            "number": "4",
+            "name": "G",
+            "x": 820,
+            "y": 245,
+            "rotation": 180
+          },
+          {
+            "number": "5",
+            "name": "D",
+            "x": 880,
+            "y": 245,
+            "rotation": 0
+          },
+          {
+            "number": "6",
+            "name": "D",
+            "x": 880,
+            "y": 255,
+            "rotation": 0
+          },
+          {
+            "number": "7",
+            "name": "D",
+            "x": 880,
+            "y": 265,
+            "rotation": 0
+          },
+          {
+            "number": "8",
+            "name": "D",
+            "x": 880,
+            "y": 275,
+            "rotation": 0
+          }
+        ]
+      },
+      {
+        "designator": "Q302",
+        "id": "d24acb1539bc5a60",
+        "pins": [
+          {
+            "number": "1",
+            "name": "S",
+            "x": 820,
+            "y": 505,
+            "rotation": 180
+          },
+          {
+            "number": "2",
+            "name": "S",
+            "x": 820,
+            "y": 495,
+            "rotation": 180
+          },
+          {
+            "number": "3",
+            "name": "S",
+            "x": 820,
+            "y": 485,
+            "rotation": 180
+          },
+          {
+            "number": "4",
+            "name": "G",
+            "x": 820,
+            "y": 475,
+            "rotation": 180
+          },
+          {
+            "number": "5",
+            "name": "D",
+            "x": 880,
+            "y": 475,
+            "rotation": 0
+          },
+          {
+            "number": "6",
+            "name": "D",
+            "x": 880,
+            "y": 485,
+            "rotation": 0
+          },
+          {
+            "number": "7",
+            "name": "D",
+            "x": 880,
+            "y": 495,
+            "rotation": 0
+          },
+          {
+            "number": "8",
+            "name": "D",
+            "x": 880,
+            "y": 505,
+            "rotation": 0
+          }
+        ]
+      },
+      {
+        "designator": "L301",
+        "id": "501d50df0eb4be42",
+        "pins": [
+          {
+            "number": "2",
+            "name": "2",
+            "x": 1210,
+            "y": 390,
+            "rotation": 0
+          },
+          {
+            "number": "1",
+            "name": "1",
+            "x": 1170,
+            "y": 390,
+            "rotation": 180
+          }
+        ]
+      },
+      {
+        "designator": "Q303",
+        "id": "23e78c1274cfb695",
+        "pins": [
+          {
+            "number": "1",
+            "name": "S",
+            "x": 1670,
+            "y": 475,
+            "rotation": 180
+          },
+          {
+            "number": "2",
+            "name": "S",
+            "x": 1670,
+            "y": 465,
+            "rotation": 180
+          },
+          {
+            "number": "3",
+            "name": "S",
+            "x": 1670,
+            "y": 455,
+            "rotation": 180
+          },
+          {
+            "number": "4",
+            "name": "G",
+            "x": 1670,
+            "y": 445,
+            "rotation": 180
+          },
+          {
+            "number": "5",
+            "name": "D",
+            "x": 1730,
+            "y": 445,
+            "rotation": 0
+          },
+          {
+            "number": "6",
+            "name": "D",
+            "x": 1730,
+            "y": 455,
+            "rotation": 0
+          },
+          {
+            "number": "7",
+            "name": "D",
+            "x": 1730,
+            "y": 465,
+            "rotation": 0
+          },
+          {
+            "number": "8",
+            "name": "D",
+            "x": 1730,
+            "y": 475,
+            "rotation": 0
+          }
+        ]
+      },
+      {
+        "designator": "Q304",
+        "id": "ed0d5434ff35efa2",
+        "pins": [
+          {
+            "number": "1",
+            "name": "S",
+            "x": 1670,
+            "y": 815,
+            "rotation": 180
+          },
+          {
+            "number": "2",
+            "name": "S",
+            "x": 1670,
+            "y": 805,
+            "rotation": 180
+          },
+          {
+            "number": "3",
+            "name": "S",
+            "x": 1670,
+            "y": 795,
+            "rotation": 180
+          },
+          {
+            "number": "4",
+            "name": "G",
+            "x": 1670,
+            "y": 785,
+            "rotation": 180
+          },
+          {
+            "number": "5",
+            "name": "D",
+            "x": 1730,
+            "y": 785,
+            "rotation": 0
+          },
+          {
+            "number": "6",
+            "name": "D",
+            "x": 1730,
+            "y": 795,
+            "rotation": 0
+          },
+          {
+            "number": "7",
+            "name": "D",
+            "x": 1730,
+            "y": 805,
+            "rotation": 0
+          },
+          {
+            "number": "8",
+            "name": "D",
+            "x": 1730,
+            "y": 815,
+            "rotation": 0
+          }
+        ]
+      },
+      {
+        "designator": "R301",
+        "id": "9688417a55086118",
+        "pins": [
+          {
+            "number": "2",
+            "name": "2",
+            "x": 1480,
+            "y": 280,
+            "rotation": 0
+          },
+          {
+            "number": "1",
+            "name": "1",
+            "x": 1440,
+            "y": 280,
+            "rotation": 180
+          }
+        ]
+      },
+      {
+        "designator": "R302",
+        "id": "08589c9a81911bce",
+        "pins": [
+          {
+            "number": "2",
+            "name": "2",
+            "x": 1480,
+            "y": 750,
+            "rotation": 0
+          },
+          {
+            "number": "1",
+            "name": "1",
+            "x": 1440,
+            "y": 750,
+            "rotation": 180
+          }
+        ]
+      },
+      {
+        "designator": "R303",
+        "id": "67fc1c287cc2ae0d",
+        "pins": [
+          {
+            "number": "2",
+            "name": "2",
+            "x": 639.9999999999999,
+            "y": 1080,
+            "rotation": 90
+          },
+          {
+            "number": "1",
+            "name": "1",
+            "x": 639.9999999999999,
+            "y": 1040,
+            "rotation": 270
+          }
+        ]
+      },
+      {
+        "designator": "R304",
+        "id": "67385914ff05dc98",
+        "pins": [
+          {
+            "number": "2",
+            "name": "2",
+            "x": 1830,
+            "y": 210,
+            "rotation": 0
+          },
+          {
+            "number": "1",
+            "name": "1",
+            "x": 1790,
+            "y": 210,
+            "rotation": 180
+          }
+        ]
+      },
+      {
+        "designator": "R305",
+        "id": "6160093885cd1063",
+        "pins": [
+          {
+            "number": "2",
+            "name": "2",
+            "x": 1830,
+            "y": 1050,
+            "rotation": 0
+          },
+          {
+            "number": "1",
+            "name": "1",
+            "x": 1790,
+            "y": 1050,
+            "rotation": 180
+          }
+        ]
+      },
+      {
+        "designator": "C301",
+        "id": "95d42ea2d6adc4f1",
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "x": 80,
+            "y": 160.00000000000003,
+            "rotation": 270
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "x": 80.00000000000001,
+            "y": 200.00000000000003,
+            "rotation": 90
+          }
+        ]
+      },
+      {
+        "designator": "C302",
+        "id": "eaa4e4f0a7a161bd",
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "x": 199.99999999999997,
+            "y": 160.00000000000006,
+            "rotation": 270
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "x": 199.99999999999997,
+            "y": 200.00000000000006,
+            "rotation": 90
+          }
+        ]
+      },
+      {
+        "designator": "C303",
+        "id": "d4b20804a67d8664",
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "x": 320,
+            "y": 165.00000000000003,
+            "rotation": 270
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "x": 320,
+            "y": 195.00000000000003,
+            "rotation": 90
+          }
+        ]
+      },
+      {
+        "designator": "C304",
+        "id": "494bff30b275dc1f",
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "x": 440,
+            "y": 165.00000000000006,
+            "rotation": 270
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "x": 440,
+            "y": 195.00000000000006,
+            "rotation": 90
+          }
+        ]
+      },
+      {
+        "designator": "C305",
+        "id": "e9dd634eb0b97f0a",
+        "pins": [
+          {
+            "number": "2",
+            "name": "2",
+            "x": 560,
+            "y": 200,
+            "rotation": 90
+          },
+          {
+            "number": "1",
+            "name": "1",
+            "x": 560,
+            "y": 160,
+            "rotation": 270
+          }
+        ]
+      },
+      {
+        "designator": "C306",
+        "id": "8204921ed977b71e",
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "x": 1060,
+            "y": 610.0000000000001,
+            "rotation": 270
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "x": 1060,
+            "y": 650.0000000000001,
+            "rotation": 90
+          }
+        ]
+      },
+      {
+        "designator": "C307",
+        "id": "4e932b79bc125501",
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "x": 1180,
+            "y": 615.0000000000001,
+            "rotation": 270
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "x": 1180,
+            "y": 645.0000000000001,
+            "rotation": 90
+          }
+        ]
+      },
+      {
+        "designator": "C308",
+        "id": "8e61551cc34de4a7",
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "x": 1300,
+            "y": 615.0000000000001,
+            "rotation": 270
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "x": 1300,
+            "y": 645.0000000000001,
+            "rotation": 90
+          }
+        ]
+      },
+      {
+        "designator": "C309",
+        "id": "85e309213d6ead6b",
+        "pins": [
+          {
+            "number": "2",
+            "name": "2",
+            "x": 1420,
+            "y": 650.0000000000002,
+            "rotation": 90
+          },
+          {
+            "number": "1",
+            "name": "1",
+            "x": 1420,
+            "y": 610.0000000000002,
+            "rotation": 270
+          }
+        ]
+      },
+      {
+        "designator": "C310",
+        "id": "5479b8383e0d0d95",
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "x": 100.00000000000001,
+            "y": 835,
+            "rotation": 270
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "x": 100.00000000000001,
+            "y": 865,
+            "rotation": 90
+          }
+        ]
+      },
+      {
+        "designator": "C311",
+        "id": "5c354e555da08352",
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "x": 220,
+            "y": 834.9999999999999,
+            "rotation": 270
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "x": 220,
+            "y": 864.9999999999999,
+            "rotation": 90
+          }
+        ]
+      },
+      {
+        "designator": "C312",
+        "id": "18321083c23d505b",
+        "pins": [
+          {
+            "number": "2",
+            "name": "2",
+            "x": 840,
+            "y": 80,
+            "rotation": 0
+          },
+          {
+            "number": "1",
+            "name": "1",
+            "x": 800,
+            "y": 80,
+            "rotation": 180
+          }
+        ]
+      },
+      {
+        "designator": "C313",
+        "id": "415aa72ff4962f77",
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "x": 1445,
+            "y": 140,
+            "rotation": 180
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "x": 1475,
+            "y": 140,
+            "rotation": 0
+          }
+        ]
+      },
+      {
+        "designator": "C314",
+        "id": "500e63751ae04121",
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "x": 1445,
+            "y": 550,
+            "rotation": 180
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "x": 1475,
+            "y": 550,
+            "rotation": 0
+          }
+        ]
+      },
+      {
+        "designator": "C315",
+        "id": "5d53399c8903cb85",
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "x": 639.9999999999999,
+            "y": 875.0000000000002,
+            "rotation": 270
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "x": 639.9999999999999,
+            "y": 905.0000000000002,
+            "rotation": 90
+          }
+        ]
+      },
+      {
+        "designator": "C316",
+        "id": "452fafd1f014bd18",
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "x": 789.9999999999999,
+            "y": 920.0000000000001,
+            "rotation": 270
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "x": 789.9999999999999,
+            "y": 960.0000000000001,
+            "rotation": 90
+          }
+        ]
+      },
+      {
+        "designator": "C317",
+        "id": "7eb2e59f71d0354f",
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "x": 2010,
+            "y": 85.00000000000001,
+            "rotation": 270
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "x": 2010,
+            "y": 115.00000000000001,
+            "rotation": 90
+          }
+        ]
+      },
+      {
+        "designator": "C318",
+        "id": "750f94f2336434f5",
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "x": 2130,
+            "y": 85,
+            "rotation": 270
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "x": 2130,
+            "y": 115,
+            "rotation": 90
+          }
+        ]
+      },
+      {
+        "designator": "C319",
+        "id": "83e09cfb23b214de",
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "x": 100,
+            "y": 1115,
+            "rotation": 270
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "x": 100,
+            "y": 1145,
+            "rotation": 90
+          }
+        ]
+      },
+      {
+        "designator": "C320",
+        "id": "ecc67d036708860b",
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "x": 219.99999999999997,
+            "y": 1115,
+            "rotation": 270
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "x": 219.99999999999997,
+            "y": 1145,
+            "rotation": 90
+          }
+        ]
+      },
+      {
+        "designator": "C321",
+        "id": "ffb326a50a180d89",
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "x": 2060,
+            "y": 685,
+            "rotation": 270
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "x": 2060,
+            "y": 715,
+            "rotation": 90
+          }
+        ]
+      },
+      {
+        "designator": "C322",
+        "id": "3bebb127e497e3d9",
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "x": 1939.9999999999998,
+            "y": 925.0000000000002,
+            "rotation": 270
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "x": 1940,
+            "y": 955.0000000000002,
+            "rotation": 90
+          }
+        ]
+      },
+      {
+        "designator": "J301",
+        "id": "a6ad66e57fdf8d6a",
+        "pins": [
+          {
+            "number": "0",
+            "name": "SHELL",
+            "x": 2180,
+            "y": 480,
+            "rotation": 90
+          },
+          {
+            "number": "B12",
+            "name": "GND",
+            "x": 2250,
+            "y": 460,
+            "rotation": 0
+          },
+          {
+            "number": "B9",
+            "name": "VBUS",
+            "x": 2250,
+            "y": 430,
+            "rotation": 0
+          },
+          {
+            "number": "B8",
+            "name": "SBU2",
+            "x": 2250,
+            "y": 420,
+            "rotation": 0
+          },
+          {
+            "number": "B7",
+            "name": "DN2",
+            "x": 2250,
+            "y": 410,
+            "rotation": 0
+          },
+          {
+            "number": "B6",
+            "name": "DP2",
+            "x": 2250,
+            "y": 400,
+            "rotation": 0
+          },
+          {
+            "number": "B5",
+            "name": "CC2",
+            "x": 2250,
+            "y": 390,
+            "rotation": 0
+          },
+          {
+            "number": "B4",
+            "name": "VBUS",
+            "x": 2250,
+            "y": 380,
+            "rotation": 0
+          },
+          {
+            "number": "B1",
+            "name": "GND",
+            "x": 2250,
+            "y": 350,
+            "rotation": 0
+          },
+          {
+            "number": "A12",
+            "name": "GND",
+            "x": 2110,
+            "y": 350,
+            "rotation": 180
+          },
+          {
+            "number": "A9",
+            "name": "VBUS",
+            "x": 2110,
+            "y": 380,
+            "rotation": 180
+          },
+          {
+            "number": "A8",
+            "name": "SBU1",
+            "x": 2110,
+            "y": 390,
+            "rotation": 180
+          },
+          {
+            "number": "A7",
+            "name": "DN1",
+            "x": 2110,
+            "y": 400,
+            "rotation": 180
+          },
+          {
+            "number": "A6",
+            "name": "DP1",
+            "x": 2110,
+            "y": 410,
+            "rotation": 180
+          },
+          {
+            "number": "A5",
+            "name": "CC1",
+            "x": 2110,
+            "y": 420,
+            "rotation": 180
+          },
+          {
+            "number": "A4",
+            "name": "VBUS",
+            "x": 2110,
+            "y": 430,
+            "rotation": 180
+          },
+          {
+            "number": "A1",
+            "name": "GND",
+            "x": 2110,
+            "y": 460,
+            "rotation": 180
+          }
+        ]
+      },
+      {
+        "designator": "J302",
+        "id": "8290ee5aac148387",
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "x": 420,
+            "y": 1065,
+            "rotation": 180
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "x": 420,
+            "y": 1055,
+            "rotation": 180
+          }
+        ]
+      }
+    ]
+  },
+  "windowId": "f362189c-f45f-443c-bb9a-7a5e52642977"
+}

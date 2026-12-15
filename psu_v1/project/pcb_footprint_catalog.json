@@ -1,0 +1,6150 @@
+{
+  "total_components": 238,
+  "tht_count": 49,
+  "smd_count": 189,
+  "footprints": {
+    "94bb056ef6c78a05": {
+      "fp_uid": "94bb056ef6c78a05",
+      "title": "DIO-BG-TH_GBJ",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -15.173,
+        -2.027,
+        15.381,
+        3.027
+      ],
+      "size_mm": [
+        30.554,
+        5.054
+      ],
+      "designators": [
+        "BD101"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -12.8,
+          "dy": 0.0,
+          "w": 3.5,
+          "h": 3.5,
+          "ang": 0.0,
+          "hole_w": 2.4,
+          "hole_h": 2.4,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": -2.6,
+          "dy": 0.0,
+          "w": 3.5,
+          "h": 3.5,
+          "ang": 0.0,
+          "hole_w": 2.4,
+          "hole_h": 2.4,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "3",
+          "dx": 5.1,
+          "dy": 0.0,
+          "w": 3.5,
+          "h": 3.5,
+          "ang": 0.0,
+          "hole_w": 2.4,
+          "hole_h": 2.4,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "4",
+          "dx": 12.8,
+          "dy": 0.0,
+          "w": 3.5,
+          "h": 3.5,
+          "ang": 0.0,
+          "hole_w": 2.4,
+          "hole_h": 2.4,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "0352ba8ec3bb52a7": {
+      "fp_uid": "0352ba8ec3bb52a7",
+      "title": "CAP-TH_CBB21-1uF-630V-P15",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -8.7,
+        -3.2,
+        8.7,
+        3.2
+      ],
+      "size_mm": [
+        17.4,
+        6.4
+      ],
+      "designators": [
+        "C101"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -7.5,
+          "dy": 0.0,
+          "w": 2.2,
+          "h": 2.2,
+          "ang": 0.0,
+          "hole_w": 1.4,
+          "hole_h": 1.4,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 7.5,
+          "dy": 0.0,
+          "w": 2.2,
+          "h": 2.2,
+          "ang": 0.0,
+          "hole_w": 1.4,
+          "hole_h": 1.4,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "0ab23452b72f387a": {
+      "fp_uid": "0ab23452b72f387a",
+      "title": "CAP-TH_BD22.0-P10.0-D2.0-FD",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -11.128,
+        -11.127,
+        11.126,
+        11.127
+      ],
+      "size_mm": [
+        22.254,
+        22.254
+      ],
+      "designators": [
+        "C201",
+        "C202",
+        "C203"
+      ],
+      "pads": [
+        {
+          "num": "2",
+          "dx": 5.0,
+          "dy": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "ang": 90.0,
+          "hole_w": 2.0,
+          "hole_h": 2.0,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "1",
+          "dx": -5.0,
+          "dy": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "ang": 90.0,
+          "hole_w": 2.0,
+          "hole_h": 2.0,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "272e0a8c00d07997": {
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -1.0,
+        -0.625,
+        1.0,
+        0.625
+      ],
+      "size_mm": [
+        2.0,
+        1.25
+      ],
+      "designators": [
+        "C204",
+        "C205",
+        "C206",
+        "C207",
+        "C208",
+        "C209",
+        "C210",
+        "C211",
+        "C304",
+        "C305",
+        "C306",
+        "C307",
+        "C308",
+        "C309",
+        "C310",
+        "C312",
+        "C313",
+        "C314",
+        "C414",
+        "C415",
+        "C501",
+        "C502",
+        "C503",
+        "C504",
+        "C505",
+        "C506",
+        "C507",
+        "C508",
+        "C604",
+        "C605",
+        "C606",
+        "C607",
+        "C608",
+        "C609",
+        "C611",
+        "C612",
+        "C701",
+        "C702",
+        "C703",
+        "C704",
+        "C705"
+      ],
+      "pads": [
+        {
+          "num": "2",
+          "dx": 1.0,
+          "dy": 0.0,
+          "w": 1.41,
+          "h": 1.35,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "1",
+          "dx": -1.0,
+          "dy": 0.0,
+          "w": 1.41,
+          "h": 1.35,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "2dbe107e1840b89b": {
+      "fp_uid": "2dbe107e1840b89b",
+      "title": "CAP-TH_L18.0-W7.5-P15.00-D1.2",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -9.127,
+        -3.877,
+        9.127,
+        3.877
+      ],
+      "size_mm": [
+        18.254,
+        7.754
+      ],
+      "designators": [
+        "C301",
+        "C302",
+        "C303"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -7.62,
+          "dy": 0.0,
+          "w": 2.0,
+          "h": 2.0,
+          "ang": 0.0,
+          "hole_w": 1.2,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 7.62,
+          "dy": 0.0,
+          "w": 2.0,
+          "h": 2.0,
+          "ang": 0.0,
+          "hole_w": 1.2,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "8469fc1978839069": {
+      "fp_uid": "8469fc1978839069",
+      "title": "C1206",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -1.6,
+        -0.8,
+        1.6,
+        0.8
+      ],
+      "size_mm": [
+        3.2,
+        1.6
+      ],
+      "designators": [
+        "C311",
+        "C315",
+        "C412",
+        "C413",
+        "C603"
+      ],
+      "pads": [
+        {
+          "num": "2",
+          "dx": 1.593,
+          "dy": 0.0,
+          "w": 1.485,
+          "h": 1.728,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "1",
+          "dx": -1.593,
+          "dy": 0.0,
+          "w": 1.485,
+          "h": 1.728,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "d41b09179ee6c04b": {
+      "fp_uid": "d41b09179ee6c04b",
+      "title": "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -5.0,
+        -4.983,
+        5.0,
+        4.983
+      ],
+      "size_mm": [
+        10.0,
+        9.966
+      ],
+      "designators": [
+        "C401",
+        "C402",
+        "C403",
+        "C404"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -2.5,
+          "dy": 0.0,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 0.0,
+          "hole_w": 1.0,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 2.5,
+          "dy": 0.0,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 0.0,
+          "hole_w": 1.0,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "ca6a592b3e63a79a": {
+      "fp_uid": "ca6a592b3e63a79a",
+      "title": "CAP-TH_BD12.5-P5.00-D0.6-FD",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -6.25,
+        -6.229,
+        6.25,
+        6.229
+      ],
+      "size_mm": [
+        12.5,
+        12.457
+      ],
+      "designators": [
+        "C405"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -2.5,
+          "dy": 0.0,
+          "w": 2.1,
+          "h": 2.1,
+          "ang": 0.0,
+          "hole_w": 1.2,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 2.5,
+          "dy": 0.0,
+          "w": 2.1,
+          "h": 2.1,
+          "ang": 0.0,
+          "hole_w": 1.2,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "5a39feb48fac13bb": {
+      "fp_uid": "5a39feb48fac13bb",
+      "title": "C1210",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -1.6,
+        -1.25,
+        1.6,
+        1.25
+      ],
+      "size_mm": [
+        3.2,
+        2.5
+      ],
+      "designators": [
+        "C406",
+        "C407",
+        "C408",
+        "C409",
+        "C410",
+        "C411",
+        "C610"
+      ],
+      "pads": [
+        {
+          "num": "2",
+          "dx": 1.517,
+          "dy": 0.0,
+          "w": 1.635,
+          "h": 2.7,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "1",
+          "dx": -1.517,
+          "dy": 0.0,
+          "w": 1.635,
+          "h": 2.7,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "ac273167beed051e": {
+      "fp_uid": "ac273167beed051e",
+      "title": "CAP-TH_BD6.3-P2.50-D1.0-FD",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -3.15,
+        -3.139,
+        3.15,
+        3.139
+      ],
+      "size_mm": [
+        6.3,
+        6.278
+      ],
+      "designators": [
+        "C601"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -1.27,
+          "dy": 0.0,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 0.0,
+          "hole_w": 1.0,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 1.27,
+          "dy": 0.0,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 0.0,
+          "hole_w": 1.0,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "c3d74c2935ca363f": {
+      "fp_uid": "c3d74c2935ca363f",
+      "title": "CAP-TH_BD8.0-P3.50-D0.5-FD_ERG25V470M8X12",
+      "mount_type": "THT",
+      "body_src": "SILK",
+      "bbox_local_mm": [
+        -3.962,
+        -3.999,
+        4.038,
+        4.0
+      ],
+      "size_mm": [
+        8.0,
+        8.0
+      ],
+      "designators": [
+        "C602"
+      ],
+      "pads": [
+        {
+          "num": "2",
+          "dx": 1.75,
+          "dy": 0.0,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 90.0,
+          "hole_w": 1.0,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "1",
+          "dx": -1.75,
+          "dy": 0.0,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 90.0,
+          "hole_w": 1.0,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "850faef9b66e9cac": {
+      "fp_uid": "850faef9b66e9cac",
+      "title": "CAP-TH_L13.0-W6.0-P10.00-D0.6",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -6.5,
+        -3.0,
+        6.5,
+        3.0
+      ],
+      "size_mm": [
+        13.0,
+        6.0
+      ],
+      "designators": [
+        "CX101",
+        "CX102"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -5.0,
+          "dy": 0.0,
+          "w": 1.8,
+          "h": 1.8,
+          "ang": 0.0,
+          "hole_w": 1.0,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 5.0,
+          "dy": 0.0,
+          "w": 1.8,
+          "h": 1.8,
+          "ang": 0.0,
+          "hole_w": 1.0,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "8872497ceabff538": {
+      "fp_uid": "8872497ceabff538",
+      "title": "CAP-TH_L8.0-W4.4-P10.00-D3.80-D0.6",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -4.0,
+        -2.2,
+        4.0,
+        2.2
+      ],
+      "size_mm": [
+        8.0,
+        4.4
+      ],
+      "designators": [
+        "CY101",
+        "CY102",
+        "CY301"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -5.0,
+          "dy": 1.9,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 0.0,
+          "hole_w": 0.9,
+          "hole_h": 0.9,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 5.0,
+          "dy": -1.9,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 0.0,
+          "hole_w": 0.9,
+          "hole_h": 0.9,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "f635354af1e6a280": {
+      "fp_uid": "f635354af1e6a280",
+      "title": "TO-220-2L_L10.2-W4.6-P5.08-L",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -5.1,
+        -1.52,
+        5.1,
+        3.08
+      ],
+      "size_mm": [
+        10.2,
+        4.6
+      ],
+      "designators": [
+        "D201"
+      ],
+      "pads": [
+        {
+          "num": "2",
+          "dx": 2.54,
+          "dy": 0.0,
+          "w": 2.0,
+          "h": 2.5,
+          "ang": 90.0,
+          "hole_w": 1.4,
+          "hole_h": 1.4,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "1",
+          "dx": -2.54,
+          "dy": 0.0,
+          "w": 2.0,
+          "h": 2.5,
+          "ang": 90.0,
+          "hole_w": 1.4,
+          "hole_h": 1.4,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "b18854928810346f": {
+      "fp_uid": "b18854928810346f",
+      "title": "SMB_L4.3-W3.6-LS5.3-RD",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -2.158,
+        -1.81,
+        2.158,
+        1.81
+      ],
+      "size_mm": [
+        4.315,
+        3.62
+      ],
+      "designators": [
+        "D202"
+      ],
+      "pads": [
+        {
+          "num": "2",
+          "dx": 2.15,
+          "dy": 0.0,
+          "w": 2.5,
+          "h": 2.3,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "1",
+          "dx": -2.15,
+          "dy": 0.0,
+          "w": 2.5,
+          "h": 2.3,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "6e488d12fef650bf": {
+      "fp_uid": "6e488d12fef650bf",
+      "title": "SOD-123_L2.8-W1.8-LS3.7-RD",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -1.4,
+        -0.9,
+        1.4,
+        0.9
+      ],
+      "size_mm": [
+        2.8,
+        1.8
+      ],
+      "designators": [
+        "D203",
+        "D302",
+        "D303",
+        "D304",
+        "D305",
+        "D306",
+        "D501",
+        "D502",
+        "D503",
+        "D504",
+        "D604",
+        "D701",
+        "D702",
+        "D703"
+      ],
+      "pads": [
+        {
+          "num": "2",
+          "dx": 1.692,
+          "dy": 0.0,
+          "w": 0.95,
+          "h": 1.15,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "1",
+          "dx": -1.692,
+          "dy": 0.0,
+          "w": 0.95,
+          "h": 1.15,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "e9d753a3cdb6d019": {
+      "fp_uid": "e9d753a3cdb6d019",
+      "title": "SMA_L4.4-W2.6-LS5.4-RD",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -2.175,
+        -1.3,
+        2.175,
+        1.3
+      ],
+      "size_mm": [
+        4.35,
+        2.6
+      ],
+      "designators": [
+        "D301",
+        "D601"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -2.286,
+          "dy": 0.0,
+          "w": 1.85,
+          "h": 1.8,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "2",
+          "dx": 2.286,
+          "dy": 0.0,
+          "w": 1.85,
+          "h": 1.8,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "6a2867a5788313d3": {
+      "fp_uid": "6a2867a5788313d3",
+      "title": "SMA_L4.4-W2.6-LS5.0-RD",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -2.15,
+        -1.25,
+        2.15,
+        1.25
+      ],
+      "size_mm": [
+        4.3,
+        2.5
+      ],
+      "designators": [
+        "D602"
+      ],
+      "pads": [
+        {
+          "num": "2",
+          "dx": 2.193,
+          "dy": 0.0,
+          "w": 1.8,
+          "h": 1.7,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "1",
+          "dx": -2.193,
+          "dy": 0.0,
+          "w": 1.8,
+          "h": 1.7,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "58debbe306a7b5d1": {
+      "fp_uid": "58debbe306a7b5d1",
+      "title": "SMA_L4.3-W2.6-LS5.2-RD",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -2.16,
+        -1.3,
+        2.16,
+        1.3
+      ],
+      "size_mm": [
+        4.32,
+        2.6
+      ],
+      "designators": [
+        "D603"
+      ],
+      "pads": [
+        {
+          "num": "2",
+          "dx": 2.2,
+          "dy": 0.0,
+          "w": 2.0,
+          "h": 2.0,
+          "ang": 180.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "1",
+          "dx": -2.2,
+          "dy": 0.0,
+          "w": 2.0,
+          "h": 2.0,
+          "ang": 180.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "8c78da35d69d4f3a": {
+      "fp_uid": "8c78da35d69d4f3a",
+      "title": "FUSE-TH_5x20-BLX-A",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -14.2,
+        -4.75,
+        14.2,
+        4.75
+      ],
+      "size_mm": [
+        28.4,
+        9.5
+      ],
+      "designators": [
+        "F101"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -11.0,
+          "dy": 0.0,
+          "w": 1.1,
+          "h": 2.3,
+          "ang": 90.0,
+          "hole_w": 1.8,
+          "hole_h": 0.7,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 11.0,
+          "dy": 0.0,
+          "w": 1.1,
+          "h": 2.3,
+          "ang": 90.0,
+          "hole_w": 1.8,
+          "hole_h": 0.7,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "68b7f553b2246205": {
+      "fp_uid": "68b7f553b2246205",
+      "title": "HS-BAR-50.0x2.2mm",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -25.0,
+        -1.1,
+        25.0,
+        1.1
+      ],
+      "size_mm": [
+        50.0,
+        2.2
+      ],
+      "designators": [
+        "HS1"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -22.0,
+          "dy": 0.0,
+          "w": 2.4,
+          "h": 1.8,
+          "ang": 0.0,
+          "hole_w": 1.4,
+          "hole_h": 1.4,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 22.0,
+          "dy": 0.0,
+          "w": 2.4,
+          "h": 1.8,
+          "ang": 0.0,
+          "hole_w": 1.4,
+          "hole_h": 1.4,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "68b7f553b2246204": {
+      "fp_uid": "68b7f553b2246204",
+      "title": "HS-BAR-20.4x2.2mm",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -10.2,
+        -1.1,
+        10.2,
+        1.1
+      ],
+      "size_mm": [
+        20.4,
+        2.2
+      ],
+      "designators": [
+        "HS2",
+        "HS3"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -8.5,
+          "dy": 0.0,
+          "w": 2.4,
+          "h": 1.8,
+          "ang": 0.0,
+          "hole_w": 1.4,
+          "hole_h": 1.4,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 8.5,
+          "dy": 0.0,
+          "w": 2.4,
+          "h": 1.8,
+          "ang": 0.0,
+          "hole_w": 1.4,
+          "hole_h": 1.4,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "a0e9ee73c6403391": {
+      "fp_uid": "a0e9ee73c6403391",
+      "title": "CONN-TH_WJ45C-A-9.5-3P",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -14.0,
+        -4.7,
+        14.0,
+        4.7
+      ],
+      "size_mm": [
+        28.0,
+        9.4
+      ],
+      "designators": [
+        "J101"
+      ],
+      "pads": [
+        {
+          "num": "3",
+          "dx": 9.5,
+          "dy": 0.0,
+          "w": 3.2,
+          "h": 3.2,
+          "ang": 0.0,
+          "hole_w": 2.0,
+          "hole_h": 2.0,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 0.0,
+          "dy": 0.0,
+          "w": 3.2,
+          "h": 3.2,
+          "ang": 0.0,
+          "hole_w": 2.0,
+          "hole_h": 2.0,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "1",
+          "dx": -9.5,
+          "dy": 0.0,
+          "w": 3.21,
+          "h": 3.2,
+          "ang": 0.0,
+          "hole_w": 2.0,
+          "hole_h": 2.0,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "59288ccb9c6e236f": {
+      "fp_uid": "59288ccb9c6e236f",
+      "title": "CONN-TH_4P-P9.50_WJ45C-B-4P",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -18.5,
+        -4.8,
+        18.5,
+        4.8
+      ],
+      "size_mm": [
+        37.0,
+        9.6
+      ],
+      "designators": [
+        "J401"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -14.249,
+          "dy": 0.0,
+          "w": 3.2,
+          "h": 2.2,
+          "ang": 0.0,
+          "hole_w": 2.0,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": -4.75,
+          "dy": 0.0,
+          "w": 3.2,
+          "h": 2.2,
+          "ang": 0.0,
+          "hole_w": 2.0,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "3",
+          "dx": 4.75,
+          "dy": 0.0,
+          "w": 3.2,
+          "h": 2.2,
+          "ang": 0.0,
+          "hole_w": 2.0,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "4",
+          "dx": 14.249,
+          "dy": 0.0,
+          "w": 3.2,
+          "h": 2.2,
+          "ang": 0.0,
+          "hole_w": 2.0,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "90e4f104bdbce18a": {
+      "fp_uid": "90e4f104bdbce18a",
+      "title": "CONN-TH_B2B-XH-A-2PZZ",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -3.75,
+        -3.5,
+        3.75,
+        2.4
+      ],
+      "size_mm": [
+        7.5,
+        5.9
+      ],
+      "designators": [
+        "J701"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -1.27,
+          "dy": 0.0,
+          "w": 1.5,
+          "h": 1.5,
+          "ang": 0.0,
+          "hole_w": 0.9,
+          "hole_h": 0.9,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 1.27,
+          "dy": 0.0,
+          "w": 1.5,
+          "h": 1.5,
+          "ang": 0.0,
+          "hole_w": 0.9,
+          "hole_h": 0.9,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "22c8808c1c9c81ca": {
+      "fp_uid": "22c8808c1c9c81ca",
+      "title": "CONN-TH_B4B-XH-A-LF-SN",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -6.2,
+        -2.35,
+        6.2,
+        3.4
+      ],
+      "size_mm": [
+        12.4,
+        5.75
+      ],
+      "designators": [
+        "J702"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": 3.75,
+          "dy": 0.0,
+          "w": 1.7,
+          "h": 1.7,
+          "ang": 0.0,
+          "hole_w": 1.0,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 1.25,
+          "dy": 0.0,
+          "w": 1.7,
+          "h": 1.7,
+          "ang": 0.0,
+          "hole_w": 1.0,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "3",
+          "dx": -1.25,
+          "dy": 0.0,
+          "w": 1.7,
+          "h": 1.7,
+          "ang": 0.0,
+          "hole_w": 1.0,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "4",
+          "dx": -3.75,
+          "dy": 0.0,
+          "w": 1.7,
+          "h": 1.7,
+          "ang": 0.0,
+          "hole_w": 1.0,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "20a09af06e7e4746": {
+      "fp_uid": "20a09af06e7e4746",
+      "title": "RELAY-TH_HF115F-XXX-1HS3",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -15.2,
+        -6.35,
+        13.8,
+        6.35
+      ],
+      "size_mm": [
+        29.0,
+        12.7
+      ],
+      "designators": [
+        "K101"
+      ],
+      "pads": [
+        {
+          "num": "7",
+          "dx": 12.6,
+          "dy": 3.78,
+          "w": 2.4,
+          "h": 2.4,
+          "ang": 0.0,
+          "hole_w": 1.4,
+          "hole_h": 1.4,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "5",
+          "dx": 7.56,
+          "dy": 3.78,
+          "w": 2.4,
+          "h": 2.4,
+          "ang": 0.0,
+          "hole_w": 1.4,
+          "hole_h": 1.4,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "8",
+          "dx": 12.6,
+          "dy": -3.78,
+          "w": 2.4,
+          "h": 2.4,
+          "ang": 0.0,
+          "hole_w": 1.4,
+          "hole_h": 1.4,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "6",
+          "dx": 7.56,
+          "dy": -3.78,
+          "w": 2.4,
+          "h": 2.4,
+          "ang": 0.0,
+          "hole_w": 1.4,
+          "hole_h": 1.4,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "1",
+          "dx": -12.6,
+          "dy": 3.78,
+          "w": 2.4,
+          "h": 2.4,
+          "ang": 0.0,
+          "hole_w": 1.4,
+          "hole_h": 1.4,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": -12.6,
+          "dy": -3.78,
+          "w": 2.4,
+          "h": 2.4,
+          "ang": 0.0,
+          "hole_w": 1.4,
+          "hole_h": 1.4,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "459f185ee27eb370": {
+      "fp_uid": "459f185ee27eb370",
+      "title": "TOROID-V-33.0x15.2mm",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -16.5,
+        -7.6,
+        16.5,
+        7.6
+      ],
+      "size_mm": [
+        33.0,
+        15.2
+      ],
+      "designators": [
+        "L201"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -12.5,
+          "dy": 0.0,
+          "w": 3.8,
+          "h": 3.8,
+          "ang": 0.0,
+          "hole_w": 2.0,
+          "hole_h": 2.0,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 12.5,
+          "dy": 0.0,
+          "w": 3.8,
+          "h": 3.8,
+          "ang": 180.0,
+          "hole_w": 2.0,
+          "hole_h": 2.0,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "459f185ee27eb36f": {
+      "fp_uid": "459f185ee27eb36f",
+      "title": "PQ2620-V-25.5x18.2mm",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -12.75,
+        -9.1,
+        12.75,
+        9.1
+      ],
+      "size_mm": [
+        25.5,
+        18.2
+      ],
+      "designators": [
+        "L301"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -10.0,
+          "dy": 0.0,
+          "w": 3.4,
+          "h": 3.4,
+          "ang": 0.0,
+          "hole_w": 1.8,
+          "hole_h": 1.8,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 10.0,
+          "dy": 0.0,
+          "w": 3.4,
+          "h": 3.4,
+          "ang": 180.0,
+          "hole_w": 1.8,
+          "hole_h": 1.8,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "6b2f1f33bad8a23a": {
+      "fp_uid": "6b2f1f33bad8a23a",
+      "title": "LED0805-R-RD",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -1.0,
+        -0.625,
+        1.0,
+        0.625
+      ],
+      "size_mm": [
+        2.0,
+        1.25
+      ],
+      "designators": [
+        "LED701"
+      ],
+      "pads": [
+        {
+          "num": "2",
+          "dx": -1.05,
+          "dy": 0.0,
+          "w": 1.0,
+          "h": 1.4,
+          "ang": 270.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "1",
+          "dx": 1.05,
+          "dy": 0.0,
+          "w": 1.0,
+          "h": 1.4,
+          "ang": 270.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "8e849169252c388e": {
+      "fp_uid": "8e849169252c388e",
+      "title": "LED0805-RD_RED",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -1.0,
+        -0.625,
+        1.0,
+        0.625
+      ],
+      "size_mm": [
+        2.0,
+        1.25
+      ],
+      "designators": [
+        "LED702"
+      ],
+      "pads": [
+        {
+          "num": "2",
+          "dx": 1.0,
+          "dy": 0.0,
+          "w": 1.0,
+          "h": 1.25,
+          "ang": 270.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "1",
+          "dx": -1.0,
+          "dy": 0.0,
+          "w": 1.0,
+          "h": 1.25,
+          "ang": 270.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "630af065c53c3f47": {
+      "fp_uid": "630af065c53c3f47",
+      "title": "FILTER-TH_4P-L22.0-W14.0-TL",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -11.0,
+        -7.0,
+        11.0,
+        7.0
+      ],
+      "size_mm": [
+        22.0,
+        14.0
+      ],
+      "designators": [
+        "LF101"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -6.5,
+          "dy": 5.4,
+          "w": 2.2,
+          "h": 2.2,
+          "ang": 0.0,
+          "hole_w": 1.2,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 6.5,
+          "dy": 5.4,
+          "w": 2.2,
+          "h": 2.2,
+          "ang": 0.0,
+          "hole_w": 1.2,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "3",
+          "dx": 6.5,
+          "dy": -5.4,
+          "w": 2.2,
+          "h": 2.2,
+          "ang": 0.0,
+          "hole_w": 1.2,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "4",
+          "dx": -6.5,
+          "dy": -5.4,
+          "w": 2.2,
+          "h": 2.2,
+          "ang": 0.0,
+          "hole_w": 1.2,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "b0aadaa73ef1d2a7": {
+      "fp_uid": "b0aadaa73ef1d2a7",
+      "title": "PG-TO247-3_L15.9-W5.2-P5.44-L",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -7.95,
+        -2.3,
+        7.95,
+        2.7
+      ],
+      "size_mm": [
+        15.9,
+        5.0
+      ],
+      "designators": [
+        "Q201"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -5.44,
+          "dy": 0.0,
+          "w": 1.6,
+          "h": 2.2,
+          "ang": 180.0,
+          "hole_w": 1.6,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 0.0,
+          "dy": 0.0,
+          "w": 1.6,
+          "h": 2.2,
+          "ang": 180.0,
+          "hole_w": 1.6,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "3",
+          "dx": 5.44,
+          "dy": 0.0,
+          "w": 1.6,
+          "h": 2.2,
+          "ang": 180.0,
+          "hole_w": 1.6,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "36e38322d6ab01a7": {
+      "fp_uid": "36e38322d6ab01a7",
+      "title": "TO-220F-3_L10.2-W4.7-P2.54-L",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -5.1,
+        -1.84,
+        5.1,
+        2.86
+      ],
+      "size_mm": [
+        10.2,
+        4.7
+      ],
+      "designators": [
+        "Q301",
+        "Q302"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -2.54,
+          "dy": 0.0,
+          "w": 2.0,
+          "h": 2.0,
+          "ang": 0.0,
+          "hole_w": 1.2,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "3",
+          "dx": 2.54,
+          "dy": 0.0,
+          "w": 2.0,
+          "h": 2.0,
+          "ang": 0.0,
+          "hole_w": 1.2,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 0.0,
+          "dy": 0.0,
+          "w": 2.0,
+          "h": 2.0,
+          "ang": 0.0,
+          "hole_w": 1.2,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "2a9b5112161f2ebb": {
+      "fp_uid": "2a9b5112161f2ebb",
+      "title": "TO-220-3_L10.0-W4.5-P2.54-L",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -5.0,
+        -1.5,
+        5.0,
+        3.0
+      ],
+      "size_mm": [
+        10.0,
+        4.5
+      ],
+      "designators": [
+        "Q401",
+        "Q402",
+        "Q403",
+        "Q404"
+      ],
+      "pads": [
+        {
+          "num": "2",
+          "dx": -0.0,
+          "dy": 0.005,
+          "w": 1.8,
+          "h": 2.6,
+          "ang": 90.0,
+          "hole_w": 1.2,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "3",
+          "dx": 2.54,
+          "dy": -0.005,
+          "w": 1.8,
+          "h": 2.6,
+          "ang": 90.0,
+          "hole_w": 1.2,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "1",
+          "dx": -2.54,
+          "dy": 0.005,
+          "w": 1.8,
+          "h": 2.6,
+          "ang": 90.0,
+          "hole_w": 1.2,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "40102263e7e877ad": {
+      "fp_uid": "40102263e7e877ad",
+      "title": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -0.65,
+        -1.45,
+        0.65,
+        1.45
+      ],
+      "size_mm": [
+        1.3,
+        2.9
+      ],
+      "designators": [
+        "Q501",
+        "Q502"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": 1.0,
+          "dy": -0.95,
+          "w": 1.0,
+          "h": 0.65,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "2",
+          "dx": 1.0,
+          "dy": 0.95,
+          "w": 1.0,
+          "h": 0.65,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "3",
+          "dx": -1.0,
+          "dy": 0.0,
+          "w": 1.0,
+          "h": 0.65,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "946e5e7503050440": {
+      "fp_uid": "946e5e7503050440",
+      "title": "SOT-23_L2.9-W1.3-P1.90-LS2.4-BR",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -0.65,
+        -1.45,
+        0.65,
+        1.45
+      ],
+      "size_mm": [
+        1.3,
+        2.9
+      ],
+      "designators": [
+        "Q503",
+        "Q601",
+        "Q702"
+      ],
+      "pads": [
+        {
+          "num": "2",
+          "dx": 1.15,
+          "dy": 0.95,
+          "w": 1.0,
+          "h": 0.6,
+          "ang": 180.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "3",
+          "dx": -1.15,
+          "dy": 0.0,
+          "w": 1.0,
+          "h": 0.6,
+          "ang": 180.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "1",
+          "dx": 1.15,
+          "dy": -0.95,
+          "w": 1.0,
+          "h": 0.6,
+          "ang": 180.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "918231823319ecbe": {
+      "fp_uid": "918231823319ecbe",
+      "title": "SOT-223-3_L6.7-W3.7-P2.30-LS7.0-BR",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -1.825,
+        -3.325,
+        1.825,
+        3.325
+      ],
+      "size_mm": [
+        3.65,
+        6.65
+      ],
+      "designators": [
+        "Q701"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": 2.87,
+          "dy": -2.3,
+          "w": 2.34,
+          "h": 0.98,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "2",
+          "dx": 2.87,
+          "dy": 0.0,
+          "w": 2.34,
+          "h": 0.98,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "3",
+          "dx": 2.87,
+          "dy": 2.3,
+          "w": 2.34,
+          "h": 0.98,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "4",
+          "dx": -2.87,
+          "dy": 0.0,
+          "w": 2.34,
+          "h": 3.6,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "43cbb895233d0cac": {
+      "fp_uid": "43cbb895233d0cac",
+      "title": "R1206",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -1.55,
+        -0.788,
+        1.55,
+        0.788
+      ],
+      "size_mm": [
+        3.1,
+        1.575
+      ],
+      "designators": [
+        "R101",
+        "R102",
+        "R103",
+        "R104",
+        "R201",
+        "R202",
+        "R203",
+        "R301",
+        "R302",
+        "R303",
+        "R401",
+        "R402",
+        "R601",
+        "R602",
+        "R612",
+        "R613"
+      ],
+      "pads": [
+        {
+          "num": "2",
+          "dx": 1.479,
+          "dy": 0.0,
+          "w": 1.208,
+          "h": 1.701,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "1",
+          "dx": -1.479,
+          "dy": 0.0,
+          "w": 1.208,
+          "h": 1.701,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "cb27f68a2ee14295": {
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -1.0,
+        -0.637,
+        1.0,
+        0.637
+      ],
+      "size_mm": [
+        2.0,
+        1.275
+      ],
+      "designators": [
+        "R204",
+        "R205",
+        "R206",
+        "R207",
+        "R208",
+        "R209",
+        "R304",
+        "R305",
+        "R306",
+        "R307",
+        "R308",
+        "R309",
+        "R310",
+        "R311",
+        "R312",
+        "R313",
+        "R314",
+        "R315",
+        "R316",
+        "R317",
+        "R318",
+        "R403",
+        "R404",
+        "R405",
+        "R406",
+        "R407",
+        "R408",
+        "R409",
+        "R501",
+        "R502",
+        "R503",
+        "R504",
+        "R505",
+        "R506",
+        "R507",
+        "R508",
+        "R509",
+        "R510",
+        "R511",
+        "R512",
+        "R513",
+        "R514",
+        "R515",
+        "R516",
+        "R517",
+        "R518",
+        "R519",
+        "R520",
+        "R521",
+        "R522",
+        "R603",
+        "R604",
+        "R605",
+        "R606",
+        "R607",
+        "R608",
+        "R609",
+        "R610",
+        "R611",
+        "R614",
+        "R701",
+        "R702",
+        "R703",
+        "R704",
+        "R705",
+        "R706",
+        "R707",
+        "R708",
+        "R709",
+        "R710",
+        "R711",
+        "R712",
+        "R713",
+        "R714"
+      ],
+      "pads": [
+        {
+          "num": "2",
+          "dx": 1.0,
+          "dy": 0.0,
+          "w": 1.133,
+          "h": 1.377,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "1",
+          "dx": -1.0,
+          "dy": 0.0,
+          "w": 1.133,
+          "h": 1.377,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "f5ac0b61d5111d25": {
+      "fp_uid": "f5ac0b61d5111d25",
+      "title": "RES-SMD_L6.3-W3.2_R2512",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -3.15,
+        -1.6,
+        3.15,
+        1.6
+      ],
+      "size_mm": [
+        6.3,
+        3.2
+      ],
+      "designators": [
+        "R210",
+        "R211",
+        "R212",
+        "R410",
+        "R411"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -2.667,
+          "dy": 0.0,
+          "w": 2.0,
+          "h": 3.456,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "2",
+          "dx": 2.667,
+          "dy": 0.0,
+          "w": 2.0,
+          "h": 3.456,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "0b72c2dcbdfe99cc": {
+      "fp_uid": "0b72c2dcbdfe99cc",
+      "title": "RES-TH_L17.5-W6.0-P7.50-D0.8-S5.20",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -8.75,
+        -3.0,
+        8.75,
+        3.0
+      ],
+      "size_mm": [
+        17.5,
+        6.0
+      ],
+      "designators": [
+        "RT101"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -3.749,
+          "dy": 2.6,
+          "w": 2.0,
+          "h": 2.0,
+          "ang": 0.0,
+          "hole_w": 1.2,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 3.749,
+          "dy": -2.6,
+          "w": 2.0,
+          "h": 2.0,
+          "ang": 0.0,
+          "hole_w": 1.2,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "575bc19a6abf60f2": {
+      "fp_uid": "575bc19a6abf60f2",
+      "title": "RES-TH_L2.5-W2.5-P1.70-D0.3",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -1.25,
+        -1.251,
+        1.25,
+        1.251
+      ],
+      "size_mm": [
+        2.5,
+        2.503
+      ],
+      "designators": [
+        "RT301",
+        "RT501",
+        "RT701"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -0.85,
+          "dy": 0.0,
+          "w": 1.0,
+          "h": 1.0,
+          "ang": 0.0,
+          "hole_w": 0.55,
+          "hole_h": 0.55,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 0.85,
+          "dy": 0.0,
+          "w": 1.0,
+          "h": 1.0,
+          "ang": 0.0,
+          "hole_w": 0.55,
+          "hole_h": 0.55,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "3e134f9bb3a7b176": {
+      "fp_uid": "3e134f9bb3a7b176",
+      "title": "RES-TH_L16.5-W3.3-P7.50-D1.2-S3.30",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -8.367,
+        -1.95,
+        8.397,
+        1.95
+      ],
+      "size_mm": [
+        16.764,
+        3.9
+      ],
+      "designators": [
+        "RV101"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -3.749,
+          "dy": 0.95,
+          "w": 2.0,
+          "h": 2.0,
+          "ang": 0.0,
+          "hole_w": 1.2,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 3.749,
+          "dy": -0.95,
+          "w": 2.0,
+          "h": 2.0,
+          "ang": 0.0,
+          "hole_w": 1.2,
+          "hole_h": 1.2,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "43f286fb772436da": {
+      "fp_uid": "43f286fb772436da",
+      "title": "RES-ADJ-TH_3296W",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -2.355,
+        -4.765,
+        2.475,
+        4.765
+      ],
+      "size_mm": [
+        4.83,
+        9.53
+      ],
+      "designators": [
+        "RV501"
+      ],
+      "pads": [
+        {
+          "num": "2",
+          "dx": 0.0,
+          "dy": 0.0,
+          "w": 1.524,
+          "h": 1.524,
+          "ang": 270.0,
+          "hole_w": 0.762,
+          "hole_h": 0.762,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "1",
+          "dx": 0.0,
+          "dy": 2.54,
+          "w": 1.524,
+          "h": 1.524,
+          "ang": 270.0,
+          "hole_w": 0.762,
+          "hole_h": 0.762,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "3",
+          "dx": 0.0,
+          "dy": -2.54,
+          "w": 1.524,
+          "h": 1.524,
+          "ang": 270.0,
+          "hole_w": 0.762,
+          "hole_h": 0.762,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "8955feeb5cd135ff": {
+      "fp_uid": "8955feeb5cd135ff",
+      "title": "PQ3535-6+6-THT",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -16.25,
+        -15.9,
+        16.25,
+        15.9
+      ],
+      "size_mm": [
+        32.5,
+        31.8
+      ],
+      "designators": [
+        "T301"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": 13.75,
+          "dy": -13.91,
+          "w": 2.7,
+          "h": 2.7,
+          "ang": 0.0,
+          "hole_w": 1.5,
+          "hole_h": 1.5,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": 13.75,
+          "dy": -8.83,
+          "w": 1.5,
+          "h": 1.5,
+          "ang": 0.0,
+          "hole_w": 0.9,
+          "hole_h": 0.9,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "3",
+          "dx": 13.75,
+          "dy": -3.75,
+          "w": 1.5,
+          "h": 1.5,
+          "ang": 0.0,
+          "hole_w": 0.9,
+          "hole_h": 0.9,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "4",
+          "dx": 13.75,
+          "dy": 3.75,
+          "w": 1.5,
+          "h": 1.5,
+          "ang": 0.0,
+          "hole_w": 0.9,
+          "hole_h": 0.9,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "5",
+          "dx": 13.75,
+          "dy": 8.83,
+          "w": 2.7,
+          "h": 2.7,
+          "ang": 0.0,
+          "hole_w": 1.5,
+          "hole_h": 1.5,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "6",
+          "dx": 13.75,
+          "dy": 13.91,
+          "w": 2.0,
+          "h": 2.0,
+          "ang": 0.0,
+          "hole_w": 1.1,
+          "hole_h": 1.1,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "7",
+          "dx": -13.75,
+          "dy": 13.91,
+          "w": 2.7,
+          "h": 2.7,
+          "ang": 0.0,
+          "hole_w": 1.5,
+          "hole_h": 1.5,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "8",
+          "dx": -13.75,
+          "dy": 8.83,
+          "w": 1.5,
+          "h": 1.5,
+          "ang": 0.0,
+          "hole_w": 0.9,
+          "hole_h": 0.9,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "9",
+          "dx": -13.75,
+          "dy": 3.75,
+          "w": 2.7,
+          "h": 2.7,
+          "ang": 0.0,
+          "hole_w": 1.5,
+          "hole_h": 1.5,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "10",
+          "dx": -13.75,
+          "dy": -3.75,
+          "w": 2.7,
+          "h": 2.7,
+          "ang": 0.0,
+          "hole_w": 1.5,
+          "hole_h": 1.5,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "11",
+          "dx": -13.75,
+          "dy": -8.83,
+          "w": 1.5,
+          "h": 1.5,
+          "ang": 0.0,
+          "hole_w": 0.9,
+          "hole_h": 0.9,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "12",
+          "dx": -13.75,
+          "dy": -13.91,
+          "w": 2.7,
+          "h": 2.7,
+          "ang": 0.0,
+          "hole_w": 1.5,
+          "hole_h": 1.5,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "32760a80e069b98d": {
+      "fp_uid": "32760a80e069b98d",
+      "title": "XFMR-TH_L22.0-W15.7-EE19",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -9.4,
+        -7.85,
+        9.4,
+        7.85
+      ],
+      "size_mm": [
+        18.8,
+        15.7
+      ],
+      "designators": [
+        "T601"
+      ],
+      "pads": [
+        {
+          "num": "10",
+          "dx": -8.0,
+          "dy": 5.1,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 180.0,
+          "hole_w": 1.1,
+          "hole_h": 1.1,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "9",
+          "dx": -4.0,
+          "dy": 5.1,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 180.0,
+          "hole_w": 1.1,
+          "hole_h": 1.1,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "7",
+          "dx": 4.0,
+          "dy": 5.1,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 180.0,
+          "hole_w": 1.1,
+          "hole_h": 1.1,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "6",
+          "dx": 8.0,
+          "dy": 5.1,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 180.0,
+          "hole_w": 1.1,
+          "hole_h": 1.1,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "5",
+          "dx": 8.0,
+          "dy": -5.1,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 180.0,
+          "hole_w": 1.1,
+          "hole_h": 1.1,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "4",
+          "dx": 4.0,
+          "dy": -5.1,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 180.0,
+          "hole_w": 1.1,
+          "hole_h": 1.1,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "3",
+          "dx": 0.0,
+          "dy": -5.1,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 180.0,
+          "hole_w": 1.1,
+          "hole_h": 1.1,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": -4.0,
+          "dy": -5.1,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 180.0,
+          "hole_w": 1.1,
+          "hole_h": 1.1,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "1",
+          "dx": -8.0,
+          "dy": -5.1,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 180.0,
+          "hole_w": 1.1,
+          "hole_h": 1.1,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "8",
+          "dx": 0.0,
+          "dy": 5.1,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 180.0,
+          "hole_w": 1.1,
+          "hole_h": 1.1,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "fad7601e3e1fbcbd": {
+      "fp_uid": "fad7601e3e1fbcbd",
+      "title": "SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -2.45,
+        -1.95,
+        2.45,
+        1.95
+      ],
+      "size_mm": [
+        4.9,
+        3.9
+      ],
+      "designators": [
+        "U201"
+      ],
+      "pads": [
+        {
+          "num": "5",
+          "dx": 1.905,
+          "dy": 2.6,
+          "w": 0.588,
+          "h": 1.8,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "6",
+          "dx": 0.635,
+          "dy": 2.6,
+          "w": 0.588,
+          "h": 1.8,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "7",
+          "dx": -0.635,
+          "dy": 2.6,
+          "w": 0.588,
+          "h": 1.8,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "8",
+          "dx": -1.905,
+          "dy": 2.6,
+          "w": 0.588,
+          "h": 1.8,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "4",
+          "dx": 1.905,
+          "dy": -2.6,
+          "w": 0.588,
+          "h": 1.8,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "3",
+          "dx": 0.635,
+          "dy": -2.6,
+          "w": 0.588,
+          "h": 1.8,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "2",
+          "dx": -0.635,
+          "dy": -2.6,
+          "w": 0.588,
+          "h": 1.8,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "1",
+          "dx": -1.905,
+          "dy": -2.6,
+          "w": 0.588,
+          "h": 1.8,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "6343847eec24c385": {
+      "fp_uid": "6343847eec24c385",
+      "title": "SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -5.1,
+        -3.65,
+        5.1,
+        3.65
+      ],
+      "size_mm": [
+        10.2,
+        7.3
+      ],
+      "designators": [
+        "U301"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -4.445,
+          "dy": -2.736,
+          "w": 0.602,
+          "h": 1.971,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "2",
+          "dx": -3.175,
+          "dy": -2.736,
+          "w": 0.602,
+          "h": 1.971,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "3",
+          "dx": -1.905,
+          "dy": -2.736,
+          "w": 0.602,
+          "h": 1.971,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "4",
+          "dx": -0.635,
+          "dy": -2.736,
+          "w": 0.602,
+          "h": 1.971,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "5",
+          "dx": 0.635,
+          "dy": -2.736,
+          "w": 0.602,
+          "h": 1.971,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "6",
+          "dx": 1.905,
+          "dy": -2.736,
+          "w": 0.602,
+          "h": 1.971,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "7",
+          "dx": 3.175,
+          "dy": -2.736,
+          "w": 0.602,
+          "h": 1.971,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "8",
+          "dx": 4.445,
+          "dy": -2.736,
+          "w": 0.602,
+          "h": 1.971,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "16",
+          "dx": -4.445,
+          "dy": 2.736,
+          "w": 0.602,
+          "h": 1.971,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "15",
+          "dx": -3.175,
+          "dy": 2.736,
+          "w": 0.602,
+          "h": 1.971,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "14",
+          "dx": -1.905,
+          "dy": 2.736,
+          "w": 0.602,
+          "h": 1.971,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "13",
+          "dx": -0.635,
+          "dy": 2.736,
+          "w": 0.602,
+          "h": 1.971,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "12",
+          "dx": 0.635,
+          "dy": 2.736,
+          "w": 0.602,
+          "h": 1.971,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "11",
+          "dx": 1.905,
+          "dy": 2.736,
+          "w": 0.602,
+          "h": 1.971,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "10",
+          "dx": 3.175,
+          "dy": 2.736,
+          "w": 0.602,
+          "h": 1.971,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "9",
+          "dx": 4.445,
+          "dy": 2.736,
+          "w": 0.602,
+          "h": 1.971,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "6864dfb39cfd80c2": {
+      "fp_uid": "6864dfb39cfd80c2",
+      "title": "SOP-8_L4.9-W3.9-P1.27-LS6.0-BL",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -2.45,
+        -1.95,
+        2.45,
+        1.95
+      ],
+      "size_mm": [
+        4.9,
+        3.9
+      ],
+      "designators": [
+        "U401"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -1.905,
+          "dy": -2.682,
+          "w": 0.63,
+          "h": 1.865,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "2",
+          "dx": -0.635,
+          "dy": -2.682,
+          "w": 0.63,
+          "h": 1.865,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "3",
+          "dx": 0.635,
+          "dy": -2.682,
+          "w": 0.63,
+          "h": 1.865,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "4",
+          "dx": 1.905,
+          "dy": -2.682,
+          "w": 0.63,
+          "h": 1.865,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "8",
+          "dx": -1.905,
+          "dy": 2.682,
+          "w": 0.63,
+          "h": 1.865,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "7",
+          "dx": -0.635,
+          "dy": 2.682,
+          "w": 0.63,
+          "h": 1.865,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "6",
+          "dx": 0.635,
+          "dy": 2.682,
+          "w": 0.63,
+          "h": 1.865,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "5",
+          "dx": 1.905,
+          "dy": 2.682,
+          "w": 0.63,
+          "h": 1.865,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "5442ef63406470c0": {
+      "fp_uid": "5442ef63406470c0",
+      "title": "SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -0.8,
+        -1.46,
+        0.8,
+        1.46
+      ],
+      "size_mm": [
+        1.6,
+        2.92
+      ],
+      "designators": [
+        "U501",
+        "U503",
+        "U602"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": 1.235,
+          "dy": -0.95,
+          "w": 1.07,
+          "h": 0.6,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "2",
+          "dx": 1.235,
+          "dy": 0.95,
+          "w": 1.07,
+          "h": 0.6,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "3",
+          "dx": -1.235,
+          "dy": 0.0,
+          "w": 1.07,
+          "h": 0.6,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "8d9f0e2aa27d54ad": {
+      "fp_uid": "8d9f0e2aa27d54ad",
+      "title": "SOP-4_L7.5-W3.8-P2.54-LS10.2-TL",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -3.75,
+        -1.9,
+        3.75,
+        1.9
+      ],
+      "size_mm": [
+        7.5,
+        3.8
+      ],
+      "designators": [
+        "U502",
+        "U504",
+        "U603"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -4.9,
+          "dy": 1.27,
+          "w": 1.7,
+          "h": 0.85,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "2",
+          "dx": -4.9,
+          "dy": -1.27,
+          "w": 1.7,
+          "h": 0.85,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "3",
+          "dx": 4.9,
+          "dy": -1.27,
+          "w": 1.7,
+          "h": 0.85,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "4",
+          "dx": 4.9,
+          "dy": 1.27,
+          "w": 1.7,
+          "h": 0.85,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "4a63575b22fc7853": {
+      "fp_uid": "4a63575b22fc7853",
+      "title": "SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -2.5,
+        -2.0,
+        2.5,
+        2.0
+      ],
+      "size_mm": [
+        5.0,
+        4.0
+      ],
+      "designators": [
+        "U505",
+        "U701"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -1.905,
+          "dy": -2.705,
+          "w": 0.568,
+          "h": 1.95,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "2",
+          "dx": -0.635,
+          "dy": -2.705,
+          "w": 0.568,
+          "h": 1.95,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "3",
+          "dx": 0.635,
+          "dy": -2.705,
+          "w": 0.568,
+          "h": 1.95,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "4",
+          "dx": 1.905,
+          "dy": -2.705,
+          "w": 0.568,
+          "h": 1.95,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "8",
+          "dx": -1.905,
+          "dy": 2.705,
+          "w": 0.568,
+          "h": 1.95,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "7",
+          "dx": -0.635,
+          "dy": 2.705,
+          "w": 0.568,
+          "h": 1.95,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "6",
+          "dx": 0.635,
+          "dy": 2.705,
+          "w": 0.568,
+          "h": 1.95,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "5",
+          "dx": 1.905,
+          "dy": 2.705,
+          "w": 0.568,
+          "h": 1.95,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "c629ff7f54139c74": {
+      "fp_uid": "c629ff7f54139c74",
+      "title": "DIP-8_L10.0-W6.5-P2.54-LS7.6-BL",
+      "mount_type": "THT",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -5.0,
+        -3.25,
+        5.0,
+        3.25
+      ],
+      "size_mm": [
+        10.0,
+        6.5
+      ],
+      "designators": [
+        "U601"
+      ],
+      "pads": [
+        {
+          "num": "1",
+          "dx": -3.81,
+          "dy": -3.81,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 0.0,
+          "hole_w": 1.0,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "2",
+          "dx": -1.27,
+          "dy": -3.81,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 0.0,
+          "hole_w": 1.0,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "3",
+          "dx": 1.27,
+          "dy": -3.81,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 0.0,
+          "hole_w": 1.0,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "4",
+          "dx": 3.81,
+          "dy": -3.81,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 0.0,
+          "hole_w": 1.0,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "5",
+          "dx": 3.81,
+          "dy": 3.81,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 0.0,
+          "hole_w": 1.0,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "6",
+          "dx": 1.27,
+          "dy": 3.81,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 0.0,
+          "hole_w": 1.0,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "7",
+          "dx": -1.27,
+          "dy": 3.81,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 0.0,
+          "hole_w": 1.0,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        },
+        {
+          "num": "8",
+          "dx": -3.81,
+          "dy": 3.81,
+          "w": 1.6,
+          "h": 1.6,
+          "ang": 0.0,
+          "hole_w": 1.0,
+          "hole_h": 1.0,
+          "is_tht": true,
+          "layer": 12
+        }
+      ]
+    },
+    "678f9dbb0b84615f": {
+      "fp_uid": "678f9dbb0b84615f",
+      "title": "SOD-123_L2.7-W1.6-LS3.7-RD-1",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -1.35,
+        -0.8,
+        1.35,
+        0.8
+      ],
+      "size_mm": [
+        2.7,
+        1.6
+      ],
+      "designators": [
+        "ZD401",
+        "ZD402"
+      ],
+      "pads": [
+        {
+          "num": "2",
+          "dx": 1.7,
+          "dy": 0.0,
+          "w": 1.2,
+          "h": 0.95,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "1",
+          "dx": -1.7,
+          "dy": 0.0,
+          "w": 1.2,
+          "h": 0.95,
+          "ang": 0.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    },
+    "2c7871ca45053db6": {
+      "fp_uid": "2c7871ca45053db6",
+      "title": "SOD-123_L2.7-W1.6-LS3.7-RD",
+      "mount_type": "SMD",
+      "body_src": "L48",
+      "bbox_local_mm": [
+        -1.345,
+        -0.8,
+        1.345,
+        0.8
+      ],
+      "size_mm": [
+        2.69,
+        1.6
+      ],
+      "designators": [
+        "ZD601"
+      ],
+      "pads": [
+        {
+          "num": "2",
+          "dx": 1.635,
+          "dy": 0.0,
+          "w": 0.91,
+          "h": 1.22,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        },
+        {
+          "num": "1",
+          "dx": -1.635,
+          "dy": 0.0,
+          "w": 0.91,
+          "h": 1.22,
+          "ang": 90.0,
+          "hole_w": 0.0,
+          "hole_h": 0.0,
+          "is_tht": false,
+          "layer": 1
+        }
+      ]
+    }
+  },
+  "components": {
+    "BD101": {
+      "cid": "f74a7898da7cb187",
+      "fp_uid": "94bb056ef6c78a05",
+      "title": "DIO-BG-TH_GBJ",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "HV_RECT_POS",
+        "2": "AC_L_NTC",
+        "3": "AC_N_FILT",
+        "4": "HV_RECT_RET"
+      }
+    },
+    "C101": {
+      "cid": "bb44ba15c81241ea",
+      "fp_uid": "0352ba8ec3bb52a7",
+      "title": "CAP-TH_CBB21-1uF-630V-P15",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "HV_RECT_RET",
+        "2": "HV_RECT_POS"
+      }
+    },
+    "C201": {
+      "cid": "28c8fa9253021037",
+      "fp_uid": "0ab23452b72f387a",
+      "title": "CAP-TH_BD22.0-P10.0-D2.0-FD",
+      "mount_type": "THT",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "V_PFC_400V"
+      }
+    },
+    "C202": {
+      "cid": "1ef682f1a3f83cec",
+      "fp_uid": "0ab23452b72f387a",
+      "title": "CAP-TH_BD22.0-P10.0-D2.0-FD",
+      "mount_type": "THT",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "V_PFC_400V"
+      }
+    },
+    "C203": {
+      "cid": "9ac8aa68376c5f6f",
+      "fp_uid": "0ab23452b72f387a",
+      "title": "CAP-TH_BD22.0-P10.0-D2.0-FD",
+      "mount_type": "THT",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "V_PFC_400V"
+      }
+    },
+    "C204": {
+      "cid": "2c1e9f42bcf3e010",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "VCC_PRI_15V"
+      }
+    },
+    "C205": {
+      "cid": "cff85b563e3cafcc",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "VCC_PRI_15V"
+      }
+    },
+    "C206": {
+      "cid": "329a28731b7ccf3a",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "PFC_ISENSE"
+      }
+    },
+    "C207": {
+      "cid": "2af563c74701f392",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "PFC_ICOMP"
+      }
+    },
+    "C208": {
+      "cid": "fc369a6a1b66730c",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "PFC_VCOMP_RC"
+      }
+    },
+    "C209": {
+      "cid": "9f82ced5baaa6a8c",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "PFC_VCOMP"
+      }
+    },
+    "C210": {
+      "cid": "cadc263d6dcf513c",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "PFC_VSENSE"
+      }
+    },
+    "C211": {
+      "cid": "73a602f3581deb67",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "V_PFC_400V"
+      }
+    },
+    "C301": {
+      "cid": "a3132462c699df00",
+      "fp_uid": "2dbe107e1840b89b",
+      "title": "CAP-TH_L18.0-W7.5-P15.00-D1.2",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "PGND",
+        "2": "LLC_CR_RET"
+      }
+    },
+    "C302": {
+      "cid": "d73b74a96a3b65d0",
+      "fp_uid": "2dbe107e1840b89b",
+      "title": "CAP-TH_L18.0-W7.5-P15.00-D1.2",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "PGND",
+        "2": "LLC_CR_RET"
+      }
+    },
+    "C303": {
+      "cid": "09339d12d491f447",
+      "fp_uid": "2dbe107e1840b89b",
+      "title": "CAP-TH_L18.0-W7.5-P15.00-D1.2",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "PGND",
+        "2": "LLC_CR_RET"
+      }
+    },
+    "C304": {
+      "cid": "63b25ff029ca1ec1",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "LLC_HB_SW",
+        "1": "LLC_BOOT"
+      }
+    },
+    "C305": {
+      "cid": "48ebc406ad25b7ea",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "VCC_PRI_15V"
+      }
+    },
+    "C306": {
+      "cid": "d730cdb79a5909fe",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "VCC_PRI_15V"
+      }
+    },
+    "C307": {
+      "cid": "fba6c73a48fd03c6",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "LLC_CSS"
+      }
+    },
+    "C308": {
+      "cid": "f9d16f24dd476ed3",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "LLC_DELAY"
+      }
+    },
+    "C309": {
+      "cid": "a176dfe35523a1e8",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "LLC_CF"
+      }
+    },
+    "C310": {
+      "cid": "ba36c3f32432211a",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "LLC_STBY"
+      }
+    },
+    "C311": {
+      "cid": "85276f48bf094ed2",
+      "fp_uid": "8469fc1978839069",
+      "title": "C1206",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "LLC_CR_RET",
+        "1": "LLC_ISEN_RAW"
+      }
+    },
+    "C312": {
+      "cid": "9614f425958e32dc",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "LLC_ISEN"
+      }
+    },
+    "C313": {
+      "cid": "91ae5a2208f96e56",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "LLC_LINE"
+      }
+    },
+    "C314": {
+      "cid": "58a3fd48363763d7",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "LLC_DIS_LAT"
+      }
+    },
+    "C315": {
+      "cid": "6371fa45599d1efa",
+      "fp_uid": "8469fc1978839069",
+      "title": "C1206",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "V_PFC_400V"
+      }
+    },
+    "C401": {
+      "cid": "e69db7c171a6aa5e",
+      "fp_uid": "d41b09179ee6c04b",
+      "title": "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "VOUT_31V5",
+        "2": "SGND"
+      }
+    },
+    "C402": {
+      "cid": "718ea8659f17229d",
+      "fp_uid": "d41b09179ee6c04b",
+      "title": "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "VOUT_31V5",
+        "2": "SGND"
+      }
+    },
+    "C403": {
+      "cid": "d2ef4ce479310648",
+      "fp_uid": "d41b09179ee6c04b",
+      "title": "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "VOUT_31V5",
+        "2": "SGND"
+      }
+    },
+    "C404": {
+      "cid": "a3ffc4d15dc81638",
+      "fp_uid": "d41b09179ee6c04b",
+      "title": "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "VOUT_31V5",
+        "2": "SGND"
+      }
+    },
+    "C405": {
+      "cid": "f2aa470013dee874",
+      "fp_uid": "ca6a592b3e63a79a",
+      "title": "CAP-TH_BD12.5-P5.00-D0.6-FD",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "VOUT_31V5",
+        "2": "SGND"
+      }
+    },
+    "C406": {
+      "cid": "728ba997a8c4f1a4",
+      "fp_uid": "5a39feb48fac13bb",
+      "title": "C1210",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "VOUT_31V5"
+      }
+    },
+    "C407": {
+      "cid": "4cbbf0cfd9fba7d7",
+      "fp_uid": "5a39feb48fac13bb",
+      "title": "C1210",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "VOUT_31V5"
+      }
+    },
+    "C408": {
+      "cid": "65da1726c74b855c",
+      "fp_uid": "5a39feb48fac13bb",
+      "title": "C1210",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "VOUT_31V5"
+      }
+    },
+    "C409": {
+      "cid": "4d5ed998cb3e2e83",
+      "fp_uid": "5a39feb48fac13bb",
+      "title": "C1210",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "VOUT_31V5"
+      }
+    },
+    "C410": {
+      "cid": "8845c0a55b37aff6",
+      "fp_uid": "5a39feb48fac13bb",
+      "title": "C1210",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "VOUT_31V5"
+      }
+    },
+    "C411": {
+      "cid": "5d657bfccfed50b5",
+      "fp_uid": "5a39feb48fac13bb",
+      "title": "C1210",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "VOUT_31V5"
+      }
+    },
+    "C412": {
+      "cid": "cc02207c211c88d0",
+      "fp_uid": "8469fc1978839069",
+      "title": "C1206",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "SR_SNUB_A"
+      }
+    },
+    "C413": {
+      "cid": "1806755e017824c1",
+      "fp_uid": "8469fc1978839069",
+      "title": "C1206",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "SR_SNUB_B"
+      }
+    },
+    "C414": {
+      "cid": "4d10078337dbf23b",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "AUX_SEC_12V"
+      }
+    },
+    "C415": {
+      "cid": "f5fc6e4efcf470a6",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "AUX_SEC_12V"
+      }
+    },
+    "C501": {
+      "cid": "6bcacd6e96a59fa1",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "FB_COMP_RC",
+        "1": "FB_COMP"
+      }
+    },
+    "C502": {
+      "cid": "309331371d5532f1",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "FB_COMP",
+        "1": "FB_REF_NODE"
+      }
+    },
+    "C503": {
+      "cid": "74f634c87a60f389",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "VOUT_31V5"
+      }
+    },
+    "C504": {
+      "cid": "a27d1fb52035aff6",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "SS_RAMP_NODE"
+      }
+    },
+    "C505": {
+      "cid": "853e8fd1cd18bfca",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "OVP_SENSE_NODE"
+      }
+    },
+    "C506": {
+      "cid": "9d07c8748d2a9bef",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "FAULT_TRIG_B"
+      }
+    },
+    "C507": {
+      "cid": "ba65d7a9e0d8022e",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "OCP_IN_NEG"
+      }
+    },
+    "C508": {
+      "cid": "42c2de4e9c53e161",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "AUX_SEC_12V"
+      }
+    },
+    "C601": {
+      "cid": "75951ff3ec56c9f9",
+      "fp_uid": "ac273167beed051e",
+      "title": "CAP-TH_BD6.3-P2.50-D1.0-FD",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "VCC_PRI_15V",
+        "2": "PGND"
+      }
+    },
+    "C602": {
+      "cid": "e1f1e855ab2d7289",
+      "fp_uid": "c3d74c2935ca363f",
+      "title": "CAP-TH_BD8.0-P3.50-D0.5-FD_ERG25V470M8X12",
+      "mount_type": "THT",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "AUX_SEC_12V"
+      }
+    },
+    "C603": {
+      "cid": "6a19a02b9518f405",
+      "fp_uid": "8469fc1978839069",
+      "title": "C1206",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "AUX_RCD_CLAMP",
+        "1": "V_PFC_400V"
+      }
+    },
+    "C604": {
+      "cid": "a615b95fe7f69696",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "VCC_PRI_15V"
+      }
+    },
+    "C605": {
+      "cid": "475d14505b675622",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "AUX_FB_PRI"
+      }
+    },
+    "C606": {
+      "cid": "37f1fa40449b876f",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "AUX_SEC_12V"
+      }
+    },
+    "C607": {
+      "cid": "141f3da69943c062",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "AUX_SEC_12V"
+      }
+    },
+    "C608": {
+      "cid": "609ae33bb2a7da86",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "AUX_12V_COMP_RC",
+        "1": "AUX_12V_OPTO_K"
+      }
+    },
+    "C609": {
+      "cid": "695d9bf3fb736648",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "AUX_SEC_12V"
+      }
+    },
+    "C610": {
+      "cid": "964e3fb031949207",
+      "fp_uid": "5a39feb48fac13bb",
+      "title": "C1210",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "RELAY_RC_DLY"
+      }
+    },
+    "C611": {
+      "cid": "af5f00b994b4104f",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "RELAY_COIL_POS"
+      }
+    },
+    "C612": {
+      "cid": "c6095f3d500751a3",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "RELAY_Q601_B"
+      }
+    },
+    "C701": {
+      "cid": "e629894cb93a22b7",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "FAN_NTC_NODE"
+      }
+    },
+    "C702": {
+      "cid": "236c9d48ce696f92",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "FAN_OPEN_TH"
+      }
+    },
+    "C703": {
+      "cid": "13f4e327b7bce5ed",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "FAN_CMD_MAX"
+      }
+    },
+    "C704": {
+      "cid": "a75cdb42053fb92a",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "AUX_SEC_12V"
+      }
+    },
+    "C705": {
+      "cid": "3df654c8d6cbc016",
+      "fp_uid": "272e0a8c00d07997",
+      "title": "C0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "FAN_OUT_PWM_LIN"
+      }
+    },
+    "CX101": {
+      "cid": "cb7621236ce3cc6c",
+      "fp_uid": "850faef9b66e9cac",
+      "title": "CAP-TH_L13.0-W6.0-P10.00-D0.6",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "AC_L_FUSED",
+        "2": "AC_N_IN"
+      }
+    },
+    "CX102": {
+      "cid": "8f40fa3f9f117925",
+      "fp_uid": "850faef9b66e9cac",
+      "title": "CAP-TH_L13.0-W6.0-P10.00-D0.6",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "AC_L_FILT",
+        "2": "AC_N_FILT"
+      }
+    },
+    "CY101": {
+      "cid": "9fc67593d3a89a88",
+      "fp_uid": "8872497ceabff538",
+      "title": "CAP-TH_L8.0-W4.4-P10.00-D3.80-D0.6",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "AC_L_FILT",
+        "2": "PE"
+      }
+    },
+    "CY102": {
+      "cid": "88820d791929cb20",
+      "fp_uid": "8872497ceabff538",
+      "title": "CAP-TH_L8.0-W4.4-P10.00-D3.80-D0.6",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "AC_N_FILT",
+        "2": "PE"
+      }
+    },
+    "CY301": {
+      "cid": "9f7bc4a7b1e9ad9f",
+      "fp_uid": "8872497ceabff538",
+      "title": "CAP-TH_L8.0-W4.4-P10.00-D3.80-D0.6",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "PGND",
+        "2": "SGND"
+      }
+    },
+    "D201": {
+      "cid": "a43046faaca849b9",
+      "fp_uid": "f635354af1e6a280",
+      "title": "TO-220-2L_L10.2-W4.6-P5.08-L",
+      "mount_type": "THT",
+      "pad_nets": {
+        "2": "PFC_SW",
+        "1": "V_PFC_400V"
+      }
+    },
+    "D202": {
+      "cid": "5166d9bee1e5a49e",
+      "fp_uid": "b18854928810346f",
+      "title": "SMB_L4.3-W3.6-LS5.3-RD",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "HV_RECT_POS",
+        "1": "V_PFC_400V"
+      }
+    },
+    "D203": {
+      "cid": "eafba5c389dabaa7",
+      "fp_uid": "6e488d12fef650bf",
+      "title": "SOD-123_L2.8-W1.8-LS3.7-RD",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PFC_GATE_DRV",
+        "1": "PFC_GATE"
+      }
+    },
+    "D301": {
+      "cid": "af52d2617683524b",
+      "fp_uid": "e9d753a3cdb6d019",
+      "title": "SMA_L4.4-W2.6-LS5.4-RD",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "1": "LLC_BOOT",
+        "2": "VCC_PRI_15V"
+      }
+    },
+    "D302": {
+      "cid": "6722a707e50aa682",
+      "fp_uid": "6e488d12fef650bf",
+      "title": "SOD-123_L2.8-W1.8-LS3.7-RD",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "LLC_HVG_DRV",
+        "1": "LLC_HVG"
+      }
+    },
+    "D303": {
+      "cid": "08a1fd894d6e134e",
+      "fp_uid": "6e488d12fef650bf",
+      "title": "SOD-123_L2.8-W1.8-LS3.7-RD",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "LLC_LVG_DRV",
+        "1": "LLC_LVG"
+      }
+    },
+    "D304": {
+      "cid": "e8a7fdf5ce26a2f5",
+      "fp_uid": "6e488d12fef650bf",
+      "title": "SOD-123_L2.8-W1.8-LS3.7-RD",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "LLC_ISEN_RAW"
+      }
+    },
+    "D305": {
+      "cid": "ee6146e304710b26",
+      "fp_uid": "6e488d12fef650bf",
+      "title": "SOD-123_L2.8-W1.8-LS3.7-RD",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "LLC_ISEN_RAW",
+        "1": "LLC_ISEN"
+      }
+    },
+    "D306": {
+      "cid": "92f3acf93d6568b5",
+      "fp_uid": "6e488d12fef650bf",
+      "title": "SOD-123_L2.8-W1.8-LS3.7-RD",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PRI_OTP_DIV",
+        "1": "LLC_DIS_LAT"
+      }
+    },
+    "D501": {
+      "cid": "d167de8f4b7e3077",
+      "fp_uid": "6e488d12fef650bf",
+      "title": "SOD-123_L2.8-W1.8-LS3.7-RD",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "FB_COMP",
+        "1": "SEC_SS_EMIT"
+      }
+    },
+    "D502": {
+      "cid": "bb844f2c4911866c",
+      "fp_uid": "6e488d12fef650bf",
+      "title": "SOD-123_L2.8-W1.8-LS3.7-RD",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "FB_COMP",
+        "1": "OCP_DRV_SEC"
+      }
+    },
+    "D503": {
+      "cid": "c980b8c16087d1f9",
+      "fp_uid": "6e488d12fef650bf",
+      "title": "SOD-123_L2.8-W1.8-LS3.7-RD",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "OTP_SEC_OUT",
+        "1": "FAULT_TRIG_B"
+      }
+    },
+    "D504": {
+      "cid": "6f5fac171bcb80f6",
+      "fp_uid": "6e488d12fef650bf",
+      "title": "SOD-123_L2.8-W1.8-LS3.7-RD",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "OVP_K_SEC",
+        "1": "FAULT_LATCH_SEC"
+      }
+    },
+    "D601": {
+      "cid": "1ad91da1761c0c39",
+      "fp_uid": "e9d753a3cdb6d019",
+      "title": "SMA_L4.4-W2.6-LS5.4-RD",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "1": "AUX_RCD_CLAMP",
+        "2": "AUX_DRAIN"
+      }
+    },
+    "D602": {
+      "cid": "89e26601e8b92887",
+      "fp_uid": "6a2867a5788313d3",
+      "title": "SMA_L4.4-W2.6-LS5.0-RD",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "AUX_PRI_AC",
+        "1": "VCC_PRI_15V"
+      }
+    },
+    "D603": {
+      "cid": "a1050c13c7a1f219",
+      "fp_uid": "58debbe306a7b5d1",
+      "title": "SMA_L4.3-W2.6-LS5.2-RD",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "AUX_SEC_AC",
+        "1": "AUX_SEC_12V"
+      }
+    },
+    "D604": {
+      "cid": "eb89c04fdfc3cd81",
+      "fp_uid": "6e488d12fef650bf",
+      "title": "SOD-123_L2.8-W1.8-LS3.7-RD",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "RELAY_COIL_DRV",
+        "1": "RELAY_COIL_POS"
+      }
+    },
+    "D701": {
+      "cid": "978eab426dfdbc64",
+      "fp_uid": "6e488d12fef650bf",
+      "title": "SOD-123_L2.8-W1.8-LS3.7-RD",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "FAN_FLOOR_REF",
+        "1": "FAN_CMD_MAX"
+      }
+    },
+    "D702": {
+      "cid": "a16a18a4640608c8",
+      "fp_uid": "6e488d12fef650bf",
+      "title": "SOD-123_L2.8-W1.8-LS3.7-RD",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "FAN_NTC_NODE",
+        "1": "FAN_CMD_MAX"
+      }
+    },
+    "D703": {
+      "cid": "df2ca7a2d261668e",
+      "fp_uid": "6e488d12fef650bf",
+      "title": "SOD-123_L2.8-W1.8-LS3.7-RD",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "FAN_OPEN_CMP",
+        "1": "FAN_CMD_MAX"
+      }
+    },
+    "F101": {
+      "cid": "70e46c86bf342fc6",
+      "fp_uid": "8c78da35d69d4f3a",
+      "title": "FUSE-TH_5x20-BLX-A",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "AC_L_IN",
+        "2": "AC_L_FUSED"
+      }
+    },
+    "HS1": {
+      "cid": "5d2cd06913edc177",
+      "fp_uid": "68b7f553b2246205",
+      "title": "HS-BAR-50.0x2.2mm",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "PGND",
+        "2": "PGND"
+      }
+    },
+    "HS2": {
+      "cid": "acf278be3b15d7db",
+      "fp_uid": "68b7f553b2246204",
+      "title": "HS-BAR-20.4x2.2mm",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "PGND",
+        "2": "PGND"
+      }
+    },
+    "HS3": {
+      "cid": "09cddd6203b41bbc",
+      "fp_uid": "68b7f553b2246204",
+      "title": "HS-BAR-20.4x2.2mm",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "SGND",
+        "2": "SGND"
+      }
+    },
+    "J101": {
+      "cid": "e7d7ee9496abaad1",
+      "fp_uid": "a0e9ee73c6403391",
+      "title": "CONN-TH_WJ45C-A-9.5-3P",
+      "mount_type": "THT",
+      "pad_nets": {
+        "3": "AC_N_IN",
+        "2": "AC_L_IN",
+        "1": "PE"
+      }
+    },
+    "J401": {
+      "cid": "30d424f9a9302571",
+      "fp_uid": "59288ccb9c6e236f",
+      "title": "CONN-TH_4P-P9.50_WJ45C-B-4P",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "VOUT_31V5",
+        "2": "VOUT_31V5",
+        "3": "VOUT_RET_NEG",
+        "4": "VOUT_RET_NEG"
+      }
+    },
+    "J701": {
+      "cid": "7569cb7c6e34bd29",
+      "fp_uid": "90e4f104bdbce18a",
+      "title": "CONN-TH_B2B-XH-A-2PZZ",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "FAN_OUT_PWM_LIN",
+        "2": "SGND"
+      }
+    },
+    "J702": {
+      "cid": "cfb2abdeac38352a",
+      "fp_uid": "22c8808c1c9c81ca",
+      "title": "CONN-TH_B4B-XH-A-LF-SN",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "LED_PWROK_ANODE",
+        "2": "SGND",
+        "3": "LED_FAULT_ANODE",
+        "4": "FAULT_LATCH_SEC"
+      }
+    },
+    "K101": {
+      "cid": "4bd05f51b63825c9",
+      "fp_uid": "20a09af06e7e4746",
+      "title": "RELAY-TH_HF115F-XXX-1HS3",
+      "mount_type": "THT",
+      "pad_nets": {
+        "7": "AC_L_NTC",
+        "5": "AC_L_FILT",
+        "8": "AC_L_NTC",
+        "6": "AC_L_FILT",
+        "1": "RELAY_COIL_POS",
+        "2": "RELAY_COIL_DRV"
+      }
+    },
+    "L201": {
+      "cid": "8ce6d75575583e36",
+      "fp_uid": "459f185ee27eb370",
+      "title": "TOROID-V-33.0x15.2mm",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "HV_RECT_POS",
+        "2": "PFC_SW"
+      }
+    },
+    "L301": {
+      "cid": "717662f58f08f944",
+      "fp_uid": "459f185ee27eb36f",
+      "title": "PQ2620-V-25.5x18.2mm",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "LLC_HB_SW",
+        "2": "LLC_RES_NODE"
+      }
+    },
+    "LED701": {
+      "cid": "873fab510f7cddbc",
+      "fp_uid": "6b2f1f33bad8a23a",
+      "title": "LED0805-R-RD",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "LED_PWROK_ANODE"
+      }
+    },
+    "LED702": {
+      "cid": "4cbea691882418f1",
+      "fp_uid": "8e849169252c388e",
+      "title": "LED0805-RD_RED",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "LED_FAULT_ANODE",
+        "1": "FAULT_LATCH_SEC"
+      }
+    },
+    "LF101": {
+      "cid": "6bb78abd80862da1",
+      "fp_uid": "630af065c53c3f47",
+      "title": "FILTER-TH_4P-L22.0-W14.0-TL",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "AC_L_FUSED",
+        "2": "AC_N_IN",
+        "3": "AC_N_FILT",
+        "4": "AC_L_FILT"
+      }
+    },
+    "Q201": {
+      "cid": "cb45fd1d76daafdf",
+      "fp_uid": "b0aadaa73ef1d2a7",
+      "title": "PG-TO247-3_L15.9-W5.2-P5.44-L",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "PFC_GATE_DRV",
+        "2": "PFC_SW",
+        "3": "PGND"
+      }
+    },
+    "Q301": {
+      "cid": "4656986c4e8787f2",
+      "fp_uid": "36e38322d6ab01a7",
+      "title": "TO-220F-3_L10.2-W4.7-P2.54-L",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "LLC_HVG_DRV",
+        "3": "LLC_HB_SW",
+        "2": "V_PFC_400V"
+      }
+    },
+    "Q302": {
+      "cid": "bee46773abbb8cc4",
+      "fp_uid": "36e38322d6ab01a7",
+      "title": "TO-220F-3_L10.2-W4.7-P2.54-L",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "LLC_LVG_DRV",
+        "3": "PGND",
+        "2": "LLC_HB_SW"
+      }
+    },
+    "Q401": {
+      "cid": "835dac9753e7b538",
+      "fp_uid": "2a9b5112161f2ebb",
+      "title": "TO-220-3_L10.0-W4.5-P2.54-L",
+      "mount_type": "THT",
+      "pad_nets": {
+        "2": "SR_DRAIN_A",
+        "3": "SGND",
+        "1": "SR_GATE_A1"
+      }
+    },
+    "Q402": {
+      "cid": "a1fc323e72a3913e",
+      "fp_uid": "2a9b5112161f2ebb",
+      "title": "TO-220-3_L10.0-W4.5-P2.54-L",
+      "mount_type": "THT",
+      "pad_nets": {
+        "2": "SR_DRAIN_A",
+        "3": "SGND",
+        "1": "SR_GATE_A2"
+      }
+    },
+    "Q403": {
+      "cid": "4da9b724a1d799e9",
+      "fp_uid": "2a9b5112161f2ebb",
+      "title": "TO-220-3_L10.0-W4.5-P2.54-L",
+      "mount_type": "THT",
+      "pad_nets": {
+        "2": "SR_DRAIN_B",
+        "3": "SGND",
+        "1": "SR_GATE_B1"
+      }
+    },
+    "Q404": {
+      "cid": "e8bf20cf671ccc61",
+      "fp_uid": "2a9b5112161f2ebb",
+      "title": "TO-220-3_L10.0-W4.5-P2.54-L",
+      "mount_type": "THT",
+      "pad_nets": {
+        "2": "SR_DRAIN_B",
+        "3": "SGND",
+        "1": "SR_GATE_B2"
+      }
+    },
+    "Q501": {
+      "cid": "cfd0c859652c083f",
+      "fp_uid": "40102263e7e877ad",
+      "title": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "1": "SS_RAMP_NODE",
+        "2": "SEC_SS_EMIT",
+        "3": "SGND"
+      }
+    },
+    "Q502": {
+      "cid": "f96013a312712f38",
+      "fp_uid": "40102263e7e877ad",
+      "title": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "1": "OVP_SCR_PB",
+        "2": "AUX_SEC_12V",
+        "3": "FAULT_TRIG_B"
+      }
+    },
+    "Q503": {
+      "cid": "483fd6feb32285be",
+      "fp_uid": "946e5e7503050440",
+      "title": "SOT-23_L2.9-W1.3-P1.90-LS2.4-BR",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "3": "FAULT_LATCH_SEC",
+        "1": "FAULT_TRIG_B"
+      }
+    },
+    "Q601": {
+      "cid": "8bb96e2131114e76",
+      "fp_uid": "946e5e7503050440",
+      "title": "SOT-23_L2.9-W1.3-P1.90-LS2.4-BR",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "3": "RELAY_COIL_DRV",
+        "1": "RELAY_Q601_B"
+      }
+    },
+    "Q701": {
+      "cid": "8e0f04869dece77d",
+      "fp_uid": "918231823319ecbe",
+      "title": "SOT-223-3_L6.7-W3.7-P2.30-LS7.0-BR",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "1": "FAN_Q701_BASE",
+        "2": "FAN_OUT_PWM_LIN",
+        "3": "AUX_SEC_12V",
+        "4": "FAN_OUT_PWM_LIN"
+      }
+    },
+    "Q702": {
+      "cid": "f53eb988644f3161",
+      "fp_uid": "946e5e7503050440",
+      "title": "SOT-23_L2.9-W1.3-P1.90-LS2.4-BR",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "3": "FAN_Q702_C",
+        "1": "FAN_Q702_B"
+      }
+    },
+    "R101": {
+      "cid": "3d3ca5b5ba7e4117",
+      "fp_uid": "43cbb895233d0cac",
+      "title": "R1206",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "EMI_BLEED_M1",
+        "1": "AC_L_FUSED"
+      }
+    },
+    "R102": {
+      "cid": "1eb12c17a29fa90c",
+      "fp_uid": "43cbb895233d0cac",
+      "title": "R1206",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "AC_N_IN",
+        "1": "EMI_BLEED_M1"
+      }
+    },
+    "R103": {
+      "cid": "7bfe00fb250f673c",
+      "fp_uid": "43cbb895233d0cac",
+      "title": "R1206",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "EMI_BLEED_M2",
+        "1": "AC_L_FUSED"
+      }
+    },
+    "R104": {
+      "cid": "6938d52634b8244a",
+      "fp_uid": "43cbb895233d0cac",
+      "title": "R1206",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "AC_N_IN",
+        "1": "EMI_BLEED_M2"
+      }
+    },
+    "R201": {
+      "cid": "e5c0cefd79d6f2ac",
+      "fp_uid": "43cbb895233d0cac",
+      "title": "R1206",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PFC_VS_M1",
+        "1": "V_PFC_400V"
+      }
+    },
+    "R202": {
+      "cid": "d8bc59893f7223f1",
+      "fp_uid": "43cbb895233d0cac",
+      "title": "R1206",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PFC_VS_M2",
+        "1": "PFC_VS_M1"
+      }
+    },
+    "R203": {
+      "cid": "a72e46a569fcc582",
+      "fp_uid": "43cbb895233d0cac",
+      "title": "R1206",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PFC_VSENSE",
+        "1": "PFC_VS_M2"
+      }
+    },
+    "R204": {
+      "cid": "b9914dc705ebee01",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "PFC_VSENSE"
+      }
+    },
+    "R205": {
+      "cid": "01c41dcac9ceb44a",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PFC_ISENSE",
+        "1": "HV_RECT_RET"
+      }
+    },
+    "R206": {
+      "cid": "15b95dded2fcad5e",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "PFC_FREQ"
+      }
+    },
+    "R207": {
+      "cid": "64d4a84193276f73",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PFC_VCOMP_RC",
+        "1": "PFC_VCOMP"
+      }
+    },
+    "R208": {
+      "cid": "e429ce021f7958f2",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PFC_GATE_DRV",
+        "1": "PFC_GATE"
+      }
+    },
+    "R209": {
+      "cid": "adc96a5c0fa201ea",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "PFC_GATE_DRV"
+      }
+    },
+    "R210": {
+      "cid": "cfd73ff7610b6fc7",
+      "fp_uid": "f5ac0b61d5111d25",
+      "title": "RES-SMD_L6.3-W3.2_R2512",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "1": "HV_RECT_RET",
+        "2": "PGND"
+      }
+    },
+    "R211": {
+      "cid": "b6a997bf0956d952",
+      "fp_uid": "f5ac0b61d5111d25",
+      "title": "RES-SMD_L6.3-W3.2_R2512",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "1": "HV_RECT_RET",
+        "2": "PGND"
+      }
+    },
+    "R212": {
+      "cid": "9bbaa232ee237e85",
+      "fp_uid": "f5ac0b61d5111d25",
+      "title": "RES-SMD_L6.3-W3.2_R2512",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "1": "HV_RECT_RET",
+        "2": "PGND"
+      }
+    },
+    "R301": {
+      "cid": "f8290d6dfbed1e13",
+      "fp_uid": "43cbb895233d0cac",
+      "title": "R1206",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "LLC_LN_M1",
+        "1": "V_PFC_400V"
+      }
+    },
+    "R302": {
+      "cid": "24a5cf8ff7f8226b",
+      "fp_uid": "43cbb895233d0cac",
+      "title": "R1206",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "LLC_LN_M2",
+        "1": "LLC_LN_M1"
+      }
+    },
+    "R303": {
+      "cid": "c6006ddd85151c00",
+      "fp_uid": "43cbb895233d0cac",
+      "title": "R1206",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "LLC_LINE",
+        "1": "LLC_LN_M2"
+      }
+    },
+    "R304": {
+      "cid": "be76ecf289ce7651",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "LLC_LINE"
+      }
+    },
+    "R305": {
+      "cid": "7022d965a0e0b35e",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "LLC_RFMIN"
+      }
+    },
+    "R306": {
+      "cid": "f28bd21618c22009",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "LLC_RFMIN",
+        "1": "LLC_FB_OPTO"
+      }
+    },
+    "R307": {
+      "cid": "25fde190f141fbe3",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "LLC_RFMIN",
+        "1": "LLC_CSS"
+      }
+    },
+    "R308": {
+      "cid": "b55de422d0fe7fc9",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "LLC_DELAY"
+      }
+    },
+    "R309": {
+      "cid": "9bb0a4dbd755a470",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "LLC_STBY"
+      }
+    },
+    "R310": {
+      "cid": "565c9673df72af10",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "LLC_HVG_DRV",
+        "1": "LLC_HVG"
+      }
+    },
+    "R311": {
+      "cid": "f3fc7d288873febb",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "LLC_HB_SW",
+        "1": "LLC_HVG_DRV"
+      }
+    },
+    "R312": {
+      "cid": "f2d319c571d590e2",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "LLC_LVG_DRV",
+        "1": "LLC_LVG"
+      }
+    },
+    "R313": {
+      "cid": "a87a307f6cbc09d1",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "LLC_LVG_DRV"
+      }
+    },
+    "R314": {
+      "cid": "2a3d5315fde45449",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "VCC_PRI_15V",
+        "1": "LLC_PFC_STOP"
+      }
+    },
+    "R315": {
+      "cid": "19e5df4fe86cab42",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "LLC_DIS_LAT"
+      }
+    },
+    "R316": {
+      "cid": "ef242423e3aeefd7",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "LLC_ISEN"
+      }
+    },
+    "R317": {
+      "cid": "58b2649830406e1b",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "LLC_STBY",
+        "1": "VCC_PRI_15V"
+      }
+    },
+    "R318": {
+      "cid": "19f47a59f744d9f7",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "PRI_OTP_DIV"
+      }
+    },
+    "R401": {
+      "cid": "f1639ea9af87446e",
+      "fp_uid": "43cbb895233d0cac",
+      "title": "R1206",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SR_SNUB_A",
+        "1": "SR_DRAIN_A"
+      }
+    },
+    "R402": {
+      "cid": "8674da1601a7f4d6",
+      "fp_uid": "43cbb895233d0cac",
+      "title": "R1206",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SR_SNUB_B",
+        "1": "SR_DRAIN_B"
+      }
+    },
+    "R403": {
+      "cid": "e7faf2a4959f5376",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SR_DSA_CLAMP",
+        "1": "SR_DRAIN_A"
+      }
+    },
+    "R404": {
+      "cid": "5543bf86e94bd88f",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SR_DSB_CLAMP",
+        "1": "SR_DRAIN_B"
+      }
+    },
+    "R405": {
+      "cid": "43774f74a4fdc015",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SR_GATE_A1",
+        "1": "SR_GATE_A"
+      }
+    },
+    "R406": {
+      "cid": "42cfbd430ca27ce0",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SR_GATE_A2",
+        "1": "SR_GATE_A"
+      }
+    },
+    "R407": {
+      "cid": "e3d1505e233b0964",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SR_GATE_B1",
+        "1": "SR_GATE_B"
+      }
+    },
+    "R408": {
+      "cid": "e61bd0422a7ba35a",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SR_GATE_B2",
+        "1": "SR_GATE_B"
+      }
+    },
+    "R409": {
+      "cid": "71c6f4784ba3d1b6",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "SR_GATE_A"
+      }
+    },
+    "R410": {
+      "cid": "c72ab96857615b20",
+      "fp_uid": "f5ac0b61d5111d25",
+      "title": "RES-SMD_L6.3-W3.2_R2512",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "1": "SGND",
+        "2": "VOUT_RET_NEG"
+      }
+    },
+    "R411": {
+      "cid": "e1f9a314036047f7",
+      "fp_uid": "f5ac0b61d5111d25",
+      "title": "RES-SMD_L6.3-W3.2_R2512",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "1": "SGND",
+        "2": "VOUT_RET_NEG"
+      }
+    },
+    "R501": {
+      "cid": "523a193a4bbdbfbf",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "FB_REF_NODE",
+        "1": "VOUT_31V5"
+      }
+    },
+    "R502": {
+      "cid": "a017a134ab831e7f",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "FB_REF_NODE"
+      }
+    },
+    "R503": {
+      "cid": "d40187df7f8905c3",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "TRIM_POT_TOP",
+        "1": "FB_REF_NODE"
+      }
+    },
+    "R504": {
+      "cid": "bd2cdcb7e78ee50e",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "FB_COMP_RC",
+        "1": "FB_REF_NODE"
+      }
+    },
+    "R505": {
+      "cid": "1f90aa654194257b",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "FB_OPTO_AN",
+        "1": "VOUT_31V5"
+      }
+    },
+    "R506": {
+      "cid": "72d12309f1033de3",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "FB_COMP",
+        "1": "FB_OPTO_AN"
+      }
+    },
+    "R507": {
+      "cid": "649db4d09e9bf8f8",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "AUX_SEC_12V",
+        "1": "SEC_SS_EMIT"
+      }
+    },
+    "R508": {
+      "cid": "3644649f2460707d",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SS_RAMP_NODE",
+        "1": "AUX_SEC_12V"
+      }
+    },
+    "R509": {
+      "cid": "34ddf26287303713",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "SS_RAMP_NODE"
+      }
+    },
+    "R510": {
+      "cid": "1a7081b067fdd10c",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "OVP_DIV_MID",
+        "1": "VOUT_31V5"
+      }
+    },
+    "R511": {
+      "cid": "377e7722aab91c34",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "OVP_SENSE_NODE",
+        "1": "OVP_DIV_MID"
+      }
+    },
+    "R512": {
+      "cid": "f07a3287ce127b0f",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "OVP_SENSE_NODE"
+      }
+    },
+    "R513": {
+      "cid": "a821b4a27983ca40",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "OVP_OPTO_AN",
+        "1": "AUX_SEC_12V"
+      }
+    },
+    "R514": {
+      "cid": "218142883f4653f8",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "OVP_K_SEC",
+        "1": "OVP_SCR_PB"
+      }
+    },
+    "R515": {
+      "cid": "a905c21ef828d1d4",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "OVP_SCR_PB",
+        "1": "AUX_SEC_12V"
+      }
+    },
+    "R516": {
+      "cid": "2c8ef0ef8279f4e8",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "FAULT_TRIG_B"
+      }
+    },
+    "R517": {
+      "cid": "7958039f9a8e62cb",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "OTP_SEC_NODE",
+        "1": "AUX_SEC_12V"
+      }
+    },
+    "R518": {
+      "cid": "f17c8abf6771b85c",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "VOUT_RET_NEG",
+        "1": "OCP_IN_NEG"
+      }
+    },
+    "R519": {
+      "cid": "e7315954a54b0597",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "FB_REF_NODE",
+        "1": "OCP_IN_POS"
+      }
+    },
+    "R520": {
+      "cid": "9f81c0e276db06f2",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "OCP_IN_POS"
+      }
+    },
+    "R521": {
+      "cid": "89a7e2454d67f71b",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "OCP_OUT_SEC",
+        "1": "OCP_DRV_SEC"
+      }
+    },
+    "R522": {
+      "cid": "41453693d884b7a1",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "OVP_PRI_COL",
+        "1": "VCC_PRI_15V"
+      }
+    },
+    "R601": {
+      "cid": "98c4a0c40364ddcb",
+      "fp_uid": "43cbb895233d0cac",
+      "title": "R1206",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "AUX_RCD_CLAMP",
+        "1": "V_PFC_400V"
+      }
+    },
+    "R602": {
+      "cid": "16a4d5e5ed03f5fa",
+      "fp_uid": "43cbb895233d0cac",
+      "title": "R1206",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "AUX_RCD_CLAMP",
+        "1": "V_PFC_400V"
+      }
+    },
+    "R603": {
+      "cid": "9839a4ac9d82ba67",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "AUX_FB_PRI"
+      }
+    },
+    "R604": {
+      "cid": "e467fb70cac78ac2",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "AUX_12V_FB_REF",
+        "1": "AUX_SEC_12V"
+      }
+    },
+    "R605": {
+      "cid": "97de0238e43612ed",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "AUX_12V_FB_REF"
+      }
+    },
+    "R606": {
+      "cid": "2d1f8979e193acc8",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "AUX_12V_OPTO_A",
+        "1": "AUX_SEC_12V"
+      }
+    },
+    "R607": {
+      "cid": "9db3c31826ce5a89",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "AUX_12V_OPTO_K",
+        "1": "AUX_12V_OPTO_A"
+      }
+    },
+    "R608": {
+      "cid": "effd06cc0ecdd2c0",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "AUX_12V_COMP_RC",
+        "1": "AUX_12V_FB_REF"
+      }
+    },
+    "R609": {
+      "cid": "30f2a1ad450f2f92",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "AUX_SEC_12V"
+      }
+    },
+    "R610": {
+      "cid": "3d9a682ef4aee445",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "RELAY_RC_DLY",
+        "1": "VCC_PRI_15V"
+      }
+    },
+    "R611": {
+      "cid": "4b0a1133afd36392",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "RELAY_Q601_B",
+        "1": "RELAY_RC_DLY"
+      }
+    },
+    "R612": {
+      "cid": "cc4ec22621fc7ac0",
+      "fp_uid": "43cbb895233d0cac",
+      "title": "R1206",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "RELAY_COIL_POS",
+        "1": "VCC_PRI_15V"
+      }
+    },
+    "R613": {
+      "cid": "d90769c71c4f958c",
+      "fp_uid": "43cbb895233d0cac",
+      "title": "R1206",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "RELAY_COIL_POS",
+        "1": "VCC_PRI_15V"
+      }
+    },
+    "R614": {
+      "cid": "0e2a244848744735",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "RELAY_Q601_B"
+      }
+    },
+    "R701": {
+      "cid": "c58dcbdda5c53cc3",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "FAN_NTC_NODE"
+      }
+    },
+    "R702": {
+      "cid": "3bd56407006dc2b5",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "FAN_NTC_NODE"
+      }
+    },
+    "R703": {
+      "cid": "41c3f88216da18c3",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "FAN_OPEN_TH",
+        "1": "AUX_SEC_12V"
+      }
+    },
+    "R704": {
+      "cid": "2dda0cf861af499a",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "FAN_OPEN_TH"
+      }
+    },
+    "R705": {
+      "cid": "64d88b5e00d014ab",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "FAN_FLOOR_REF",
+        "1": "AUX_SEC_12V"
+      }
+    },
+    "R706": {
+      "cid": "e6032296ecac7f61",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "FAN_FLOOR_REF"
+      }
+    },
+    "R707": {
+      "cid": "a9873513e310be10",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "FAN_CMD_MAX"
+      }
+    },
+    "R708": {
+      "cid": "884b91160ee0d243",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "FAN_Q702_B",
+        "1": "FAN_AMP_OUT"
+      }
+    },
+    "R709": {
+      "cid": "f85092e93e504364",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "FAN_FB_HALF",
+        "1": "FAN_OUT_PWM_LIN"
+      }
+    },
+    "R710": {
+      "cid": "d8521dbc8d29793b",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "FAN_FB_HALF"
+      }
+    },
+    "R711": {
+      "cid": "fcf6ffad119763ec",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "FAN_Q702_C",
+        "1": "FAN_Q701_BASE"
+      }
+    },
+    "R712": {
+      "cid": "db64cc1ffefdb139",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "FAN_Q701_BASE",
+        "1": "AUX_SEC_12V"
+      }
+    },
+    "R713": {
+      "cid": "241da32cf9afaf7e",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "LED_PWROK_ANODE",
+        "1": "VOUT_31V5"
+      }
+    },
+    "R714": {
+      "cid": "8a8332930be054cf",
+      "fp_uid": "cb27f68a2ee14295",
+      "title": "R0805",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "LED_FAULT_ANODE",
+        "1": "AUX_SEC_12V"
+      }
+    },
+    "RT101": {
+      "cid": "4b890e4fdf142dcd",
+      "fp_uid": "0b72c2dcbdfe99cc",
+      "title": "RES-TH_L17.5-W6.0-P7.50-D0.8-S5.20",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "AC_L_FILT",
+        "2": "AC_L_NTC"
+      }
+    },
+    "RT301": {
+      "cid": "6e8d93edd4cd8c01",
+      "fp_uid": "575bc19a6abf60f2",
+      "title": "RES-TH_L2.5-W2.5-P1.70-D0.3",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "VCC_PRI_15V",
+        "2": "PRI_OTP_DIV"
+      }
+    },
+    "RT501": {
+      "cid": "c9ebbbc34c8831cf",
+      "fp_uid": "575bc19a6abf60f2",
+      "title": "RES-TH_L2.5-W2.5-P1.70-D0.3",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "OTP_SEC_NODE",
+        "2": "SGND"
+      }
+    },
+    "RT701": {
+      "cid": "d923a02e99ff49a6",
+      "fp_uid": "575bc19a6abf60f2",
+      "title": "RES-TH_L2.5-W2.5-P1.70-D0.3",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "AUX_SEC_12V",
+        "2": "FAN_NTC_NODE"
+      }
+    },
+    "RV101": {
+      "cid": "4fca7a9f59a00702",
+      "fp_uid": "3e134f9bb3a7b176",
+      "title": "RES-TH_L16.5-W3.3-P7.50-D1.2-S3.30",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "AC_L_FUSED",
+        "2": "AC_N_IN"
+      }
+    },
+    "RV501": {
+      "cid": "5edcb578c08a006d",
+      "fp_uid": "43f286fb772436da",
+      "title": "RES-ADJ-TH_3296W",
+      "mount_type": "THT",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "TRIM_POT_TOP",
+        "3": "SGND"
+      }
+    },
+    "T301": {
+      "cid": "9cfd9f587a684820",
+      "fp_uid": "8955feeb5cd135ff",
+      "title": "PQ3535-6+6-THT",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "LLC_RES_NODE",
+        "2": "",
+        "3": "",
+        "4": "",
+        "5": "LLC_CR_RET",
+        "6": "PGND",
+        "7": "SR_DRAIN_B",
+        "8": "",
+        "9": "VOUT_31V5",
+        "10": "VOUT_31V5",
+        "11": "",
+        "12": "SR_DRAIN_A"
+      }
+    },
+    "T601": {
+      "cid": "7cca96f2ddb26a92",
+      "fp_uid": "32760a80e069b98d",
+      "title": "XFMR-TH_L22.0-W15.7-EE19",
+      "mount_type": "THT",
+      "pad_nets": {
+        "10": "SGND",
+        "9": "",
+        "7": "",
+        "6": "AUX_SEC_AC",
+        "5": "",
+        "4": "PGND",
+        "3": "AUX_PRI_AC",
+        "2": "AUX_DRAIN",
+        "1": "V_PFC_400V",
+        "8": ""
+      }
+    },
+    "U201": {
+      "cid": "c9e232a6ef5564c0",
+      "fp_uid": "fad7601e3e1fbcbd",
+      "title": "SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "5": "PFC_VCOMP",
+        "6": "PFC_VSENSE",
+        "7": "VCC_PRI_15V",
+        "8": "PFC_GATE",
+        "4": "PFC_FREQ",
+        "3": "PFC_ISENSE",
+        "2": "PFC_ICOMP",
+        "1": "PGND"
+      }
+    },
+    "U301": {
+      "cid": "5b1554dffaa2e1ec",
+      "fp_uid": "6343847eec24c385",
+      "title": "SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "1": "LLC_CSS",
+        "2": "LLC_DELAY",
+        "3": "LLC_CF",
+        "4": "LLC_RFMIN",
+        "5": "LLC_STBY",
+        "6": "LLC_ISEN",
+        "7": "LLC_LINE",
+        "8": "LLC_DIS_LAT",
+        "16": "LLC_BOOT",
+        "15": "LLC_HVG",
+        "14": "LLC_HB_SW",
+        "13": "",
+        "12": "VCC_PRI_15V",
+        "11": "LLC_LVG",
+        "10": "PGND",
+        "9": "LLC_PFC_STOP"
+      }
+    },
+    "U401": {
+      "cid": "50119a99b1600aef",
+      "fp_uid": "6864dfb39cfd80c2",
+      "title": "SOP-8_L4.9-W3.9-P1.27-LS6.0-BL",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "1": "SR_GATE_B",
+        "2": "SGND",
+        "3": "SR_DSB_CLAMP",
+        "4": "SGND",
+        "8": "SR_GATE_A",
+        "7": "AUX_SEC_12V",
+        "6": "SR_DSA_CLAMP",
+        "5": "SGND"
+      }
+    },
+    "U501": {
+      "cid": "f9eb8a4bdc25e007",
+      "fp_uid": "5442ef63406470c0",
+      "title": "SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "1": "FB_COMP",
+        "2": "FB_REF_NODE",
+        "3": "SGND"
+      }
+    },
+    "U502": {
+      "cid": "ab7e175ee26dc1f9",
+      "fp_uid": "8d9f0e2aa27d54ad",
+      "title": "SOP-4_L7.5-W3.8-P2.54-LS10.2-TL",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "1": "FB_OPTO_AN",
+        "2": "FB_COMP",
+        "3": "PGND",
+        "4": "LLC_FB_OPTO"
+      }
+    },
+    "U503": {
+      "cid": "6eeb12179e2b145b",
+      "fp_uid": "5442ef63406470c0",
+      "title": "SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "1": "OVP_K_SEC",
+        "2": "OVP_SENSE_NODE",
+        "3": "SGND"
+      }
+    },
+    "U504": {
+      "cid": "4f7c0cf318d7f0df",
+      "fp_uid": "8d9f0e2aa27d54ad",
+      "title": "SOP-4_L7.5-W3.8-P2.54-LS10.2-TL",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "1": "OVP_OPTO_AN",
+        "2": "OVP_K_SEC",
+        "3": "LLC_DIS_LAT",
+        "4": "OVP_PRI_COL"
+      }
+    },
+    "U505": {
+      "cid": "c04b21bcf90e0e9e",
+      "fp_uid": "4a63575b22fc7853",
+      "title": "SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "1": "OCP_OUT_SEC",
+        "2": "OCP_IN_NEG",
+        "3": "OCP_IN_POS",
+        "4": "SGND",
+        "8": "AUX_SEC_12V",
+        "7": "OTP_SEC_OUT",
+        "6": "OTP_SEC_NODE",
+        "5": "FB_REF_NODE"
+      }
+    },
+    "U601": {
+      "cid": "44c47db2466eea9d",
+      "fp_uid": "c629ff7f54139c74",
+      "title": "DIP-8_L10.0-W6.5-P2.54-LS7.6-BL",
+      "mount_type": "THT",
+      "pad_nets": {
+        "1": "PGND",
+        "2": "PGND",
+        "3": "AUX_FB_PRI",
+        "4": "VCC_PRI_15V",
+        "5": "AUX_DRAIN",
+        "6": "AUX_DRAIN",
+        "7": "AUX_DRAIN",
+        "8": "AUX_DRAIN"
+      }
+    },
+    "U602": {
+      "cid": "77a1a822438cf74b",
+      "fp_uid": "5442ef63406470c0",
+      "title": "SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "1": "AUX_12V_OPTO_K",
+        "2": "AUX_12V_FB_REF",
+        "3": "SGND"
+      }
+    },
+    "U603": {
+      "cid": "f38ec7d0ec28c4d8",
+      "fp_uid": "8d9f0e2aa27d54ad",
+      "title": "SOP-4_L7.5-W3.8-P2.54-LS10.2-TL",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "1": "AUX_12V_OPTO_A",
+        "2": "AUX_12V_OPTO_K",
+        "3": "AUX_FB_PRI",
+        "4": "VCC_PRI_15V"
+      }
+    },
+    "U701": {
+      "cid": "64096b72f2dd4b01",
+      "fp_uid": "4a63575b22fc7853",
+      "title": "SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "1": "FAN_AMP_OUT",
+        "2": "FAN_FB_HALF",
+        "3": "FAN_CMD_MAX",
+        "4": "SGND",
+        "8": "AUX_SEC_12V",
+        "7": "FAN_OPEN_CMP",
+        "6": "FAN_NTC_NODE",
+        "5": "FAN_OPEN_TH"
+      }
+    },
+    "ZD401": {
+      "cid": "2cc2bf172ab803cb",
+      "fp_uid": "678f9dbb0b84615f",
+      "title": "SOD-123_L2.7-W1.6-LS3.7-RD-1",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "SR_DSA_CLAMP"
+      }
+    },
+    "ZD402": {
+      "cid": "62beb96a3377980c",
+      "fp_uid": "678f9dbb0b84615f",
+      "title": "SOD-123_L2.7-W1.6-LS3.7-RD-1",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "SGND",
+        "1": "SR_DSB_CLAMP"
+      }
+    },
+    "ZD601": {
+      "cid": "833a65de1a83bc09",
+      "fp_uid": "2c7871ca45053db6",
+      "title": "SOD-123_L2.7-W1.6-LS3.7-RD",
+      "mount_type": "SMD",
+      "pad_nets": {
+        "2": "PGND",
+        "1": "VCC_PRI_15V"
+      }
+    }
+  }
+}

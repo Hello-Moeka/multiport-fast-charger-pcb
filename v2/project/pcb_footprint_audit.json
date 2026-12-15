@@ -1,0 +1,1602 @@
+{
+  "unit": "mil",
+  "comp_count": 235,
+  "net_count": 293,
+  "nets": [
+    "A1_BST",
+    "A1_BST_CAP",
+    "A1_COMP",
+    "A1_COMP_RC",
+    "A1_CSNA",
+    "A1_DM",
+    "A1_DP",
+    "A1_GATE",
+    "A1_HG",
+    "A1_LG",
+    "A1_NTC",
+    "A1_NTC_SERIES",
+    "A1_SNUB",
+    "A1_SW",
+    "A1_VBUS",
+    "A1_VBUS_SENSE",
+    "A1_VDD",
+    "A1_VDRV",
+    "A1_VIN",
+    "A1_VOUT",
+    "A2_BST",
+    "A2_BST_CAP",
+    "A2_COMP",
+    "A2_COMP_RC",
+    "A2_CSNA",
+    "A2_DM",
+    "A2_DP",
+    "A2_GATE",
+    "A2_HG",
+    "A2_LG",
+    "A2_NTC",
+    "A2_NTC_SERIES",
+    "A2_SNUB",
+    "A2_SW",
+    "A2_VBUS",
+    "A2_VBUS_SENSE",
+    "A2_VDD",
+    "A2_VDRV",
+    "A2_VIN",
+    "A2_VOUT",
+    "AUX_BST",
+    "AUX_FB",
+    "AUX_RIPPLE",
+    "AUX_RON",
+    "AUX_SW",
+    "BUS_32V_FUSED",
+    "C1_BST",
+    "C1_CC1",
+    "C1_CC2",
+    "C1_COMP",
+    "C1_COMP_RC",
+    "C1_CSN",
+    "C1_DM",
+    "C1_DP",
+    "C1_GATE",
+    "C1_GPIO2",
+    "C1_GPIO3",
+    "C1_GPIO6",
+    "C1_GPIO7",
+    "C1_HG",
+    "C1_LG",
+    "C1_NTC",
+    "C1_SNUB",
+    "C1_SW",
+    "C1_VBUS",
+    "C1_VBUS_SENSE",
+    "C1_VDD3V3",
+    "C1_VDD5",
+    "C1_VIN",
+    "C1_VOUT",
+    "C2_BST",
+    "C2_CC1",
+    "C2_CC2",
+    "C2_COMP",
+    "C2_COMP_RC",
+    "C2_CSN",
+    "C2_DM",
+    "C2_DP",
+    "C2_GATE",
+    "C2_GPIO2",
+    "C2_GPIO3",
+    "C2_GPIO6",
+    "C2_GPIO7",
+    "C2_HG",
+    "C2_LG",
+    "C2_NTC",
+    "C2_SNUB",
+    "C2_SW",
+    "C2_VBUS",
+    "C2_VBUS_SENSE",
+    "C2_VDD3V3",
+    "C2_VDD5",
+    "C2_VIN",
+    "C2_VOUT",
+    "C3_BST",
+    "C3_CC1",
+    "C3_CC2",
+    "C3_COMP",
+    "C3_COMP_RC",
+    "C3_CSN",
+    "C3_DM",
+    "C3_DP",
+    "C3_GATE",
+    "C3_GPIO2",
+    "C3_GPIO3",
+    "C3_GPIO6",
+    "C3_GPIO7",
+    "C3_HG",
+    "C3_LG",
+    "C3_NTC",
+    "C3_SNUB",
+    "C3_SW",
+    "C3_VBUS",
+    "C3_VBUS_SENSE",
+    "C3_VDD3V3",
+    "C3_VDD5",
+    "C3_VIN",
+    "C3_VOUT",
+    "C4_BST",
+    "C4_CC1",
+    "C4_CC2",
+    "C4_COMP",
+    "C4_COMP_RC",
+    "C4_CSN",
+    "C4_DM",
+    "C4_DP",
+    "C4_GATE",
+    "C4_GPIO2",
+    "C4_GPIO3",
+    "C4_GPIO6",
+    "C4_GPIO7",
+    "C4_HG",
+    "C4_LG",
+    "C4_NTC",
+    "C4_SNUB",
+    "C4_SW",
+    "C4_VBUS",
+    "C4_VBUS_SENSE",
+    "C4_VDD3V3",
+    "C4_VDD5",
+    "C4_VIN",
+    "C4_VOUT",
+    "FAN_12V",
+    "GND",
+    "MAIN_BLEED_MID",
+    "MAIN_IN_RAW",
+    "[\"NET\",\"\"]",
+    "[\"NET\",\"A1_BST\"]",
+    "[\"NET\",\"A1_BST_CAP\"]",
+    "[\"NET\",\"A1_COMP\"]",
+    "[\"NET\",\"A1_COMP_RC\"]",
+    "[\"NET\",\"A1_CSNA\"]",
+    "[\"NET\",\"A1_DM\"]",
+    "[\"NET\",\"A1_DP\"]",
+    "[\"NET\",\"A1_GATE\"]",
+    "[\"NET\",\"A1_HG\"]",
+    "[\"NET\",\"A1_LG\"]",
+    "[\"NET\",\"A1_NTC\"]",
+    "[\"NET\",\"A1_NTC_SERIES\"]",
+    "[\"NET\",\"A1_SNUB\"]",
+    "[\"NET\",\"A1_SW\"]",
+    "[\"NET\",\"A1_VBUS\"]",
+    "[\"NET\",\"A1_VBUS_SENSE\"]",
+    "[\"NET\",\"A1_VDD\"]",
+    "[\"NET\",\"A1_VDRV\"]",
+    "[\"NET\",\"A1_VIN\"]",
+    "[\"NET\",\"A1_VOUT\"]",
+    "[\"NET\",\"A2_BST\"]",
+    "[\"NET\",\"A2_BST_CAP\"]",
+    "[\"NET\",\"A2_COMP\"]",
+    "[\"NET\",\"A2_COMP_RC\"]",
+    "[\"NET\",\"A2_CSNA\"]",
+    "[\"NET\",\"A2_DM\"]",
+    "[\"NET\",\"A2_DP\"]",
+    "[\"NET\",\"A2_GATE\"]",
+    "[\"NET\",\"A2_HG\"]",
+    "[\"NET\",\"A2_LG\"]",
+    "[\"NET\",\"A2_NTC\"]",
+    "[\"NET\",\"A2_NTC_SERIES\"]",
+    "[\"NET\",\"A2_SNUB\"]",
+    "[\"NET\",\"A2_SW\"]",
+    "[\"NET\",\"A2_VBUS\"]",
+    "[\"NET\",\"A2_VBUS_SENSE\"]",
+    "[\"NET\",\"A2_VDD\"]",
+    "[\"NET\",\"A2_VDRV\"]",
+    "[\"NET\",\"A2_VIN\"]",
+    "[\"NET\",\"A2_VOUT\"]",
+    "[\"NET\",\"AUX_BST\"]",
+    "[\"NET\",\"AUX_FB\"]",
+    "[\"NET\",\"AUX_RIPPLE\"]",
+    "[\"NET\",\"AUX_RON\"]",
+    "[\"NET\",\"AUX_SW\"]",
+    "[\"NET\",\"BUS_32V_FUSED\"]",
+    "[\"NET\",\"C1_BST\"]",
+    "[\"NET\",\"C1_CC1\"]",
+    "[\"NET\",\"C1_CC2\"]",
+    "[\"NET\",\"C1_COMP\"]",
+    "[\"NET\",\"C1_COMP_RC\"]",
+    "[\"NET\",\"C1_CSN\"]",
+    "[\"NET\",\"C1_DM\"]",
+    "[\"NET\",\"C1_DP\"]",
+    "[\"NET\",\"C1_GATE\"]",
+    "[\"NET\",\"C1_GPIO2\"]",
+    "[\"NET\",\"C1_GPIO3\"]",
+    "[\"NET\",\"C1_GPIO6\"]",
+    "[\"NET\",\"C1_GPIO7\"]",
+    "[\"NET\",\"C1_HG\"]",
+    "[\"NET\",\"C1_LG\"]",
+    "[\"NET\",\"C1_NTC\"]",
+    "[\"NET\",\"C1_SNUB\"]",
+    "[\"NET\",\"C1_SW\"]",
+    "[\"NET\",\"C1_VBUS\"]",
+    "[\"NET\",\"C1_VBUS_SENSE\"]",
+    "[\"NET\",\"C1_VDD3V3\"]",
+    "[\"NET\",\"C1_VDD5\"]",
+    "[\"NET\",\"C1_VIN\"]",
+    "[\"NET\",\"C1_VOUT\"]",
+    "[\"NET\",\"C2_BST\"]",
+    "[\"NET\",\"C2_CC1\"]",
+    "[\"NET\",\"C2_CC2\"]",
+    "[\"NET\",\"C2_COMP\"]",
+    "[\"NET\",\"C2_COMP_RC\"]",
+    "[\"NET\",\"C2_CSN\"]",
+    "[\"NET\",\"C2_DM\"]",
+    "[\"NET\",\"C2_DP\"]",
+    "[\"NET\",\"C2_GATE\"]",
+    "[\"NET\",\"C2_GPIO2\"]",
+    "[\"NET\",\"C2_GPIO3\"]",
+    "[\"NET\",\"C2_GPIO6\"]",
+    "[\"NET\",\"C2_GPIO7\"]",
+    "[\"NET\",\"C2_HG\"]",
+    "[\"NET\",\"C2_LG\"]",
+    "[\"NET\",\"C2_NTC\"]",
+    "[\"NET\",\"C2_SNUB\"]",
+    "[\"NET\",\"C2_SW\"]",
+    "[\"NET\",\"C2_VBUS\"]",
+    "[\"NET\",\"C2_VBUS_SENSE\"]",
+    "[\"NET\",\"C2_VDD3V3\"]",
+    "[\"NET\",\"C2_VDD5\"]",
+    "[\"NET\",\"C2_VIN\"]",
+    "[\"NET\",\"C2_VOUT\"]",
+    "[\"NET\",\"C3_BST\"]",
+    "[\"NET\",\"C3_CC1\"]",
+    "[\"NET\",\"C3_CC2\"]",
+    "[\"NET\",\"C3_COMP\"]",
+    "[\"NET\",\"C3_COMP_RC\"]",
+    "[\"NET\",\"C3_CSN\"]",
+    "[\"NET\",\"C3_DM\"]",
+    "[\"NET\",\"C3_DP\"]",
+    "[\"NET\",\"C3_GATE\"]",
+    "[\"NET\",\"C3_GPIO2\"]",
+    "[\"NET\",\"C3_GPIO3\"]",
+    "[\"NET\",\"C3_GPIO6\"]",
+    "[\"NET\",\"C3_GPIO7\"]",
+    "[\"NET\",\"C3_HG\"]",
+    "[\"NET\",\"C3_LG\"]",
+    "[\"NET\",\"C3_NTC\"]",
+    "[\"NET\",\"C3_SNUB\"]",
+    "[\"NET\",\"C3_SW\"]",
+    "[\"NET\",\"C3_VBUS\"]",
+    "[\"NET\",\"C3_VBUS_SENSE\"]",
+    "[\"NET\",\"C3_VDD3V3\"]",
+    "[\"NET\",\"C3_VDD5\"]",
+    "[\"NET\",\"C3_VIN\"]",
+    "[\"NET\",\"C3_VOUT\"]",
+    "[\"NET\",\"C4_BST\"]",
+    "[\"NET\",\"C4_CC1\"]",
+    "[\"NET\",\"C4_CC2\"]",
+    "[\"NET\",\"C4_COMP\"]",
+    "[\"NET\",\"C4_COMP_RC\"]",
+    "[\"NET\",\"C4_CSN\"]",
+    "[\"NET\",\"C4_DM\"]",
+    "[\"NET\",\"C4_DP\"]",
+    "[\"NET\",\"C4_GATE\"]",
+    "[\"NET\",\"C4_GPIO2\"]",
+    "[\"NET\",\"C4_GPIO3\"]",
+    "[\"NET\",\"C4_GPIO6\"]",
+    "[\"NET\",\"C4_GPIO7\"]",
+    "[\"NET\",\"C4_HG\"]",
+    "[\"NET\",\"C4_LG\"]",
+    "[\"NET\",\"C4_NTC\"]",
+    "[\"NET\",\"C4_SNUB\"]",
+    "[\"NET\",\"C4_SW\"]",
+    "[\"NET\",\"C4_VBUS\"]",
+    "[\"NET\",\"C4_VBUS_SENSE\"]",
+    "[\"NET\",\"C4_VDD3V3\"]",
+    "[\"NET\",\"C4_VDD5\"]",
+    "[\"NET\",\"C4_VIN\"]",
+    "[\"NET\",\"C4_VOUT\"]",
+    "[\"NET\",\"FAN_12V\"]",
+    "[\"NET\",\"GND\"]",
+    "[\"NET\",\"MAIN_BLEED_MID\"]",
+    "[\"NET\",\"MAIN_IN_RAW\"]"
+  ],
+  "unique_footprints": 24,
+  "footprints": {
+    "f761ca74abed9f0a": {
+      "title": "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+      "count": 12,
+      "sample_des": [
+        "C101",
+        "C106",
+        "C201",
+        "C206",
+        "C301",
+        "C306"
+      ],
+      "pad_count": 2,
+      "hole_count": 2,
+      "outer_bbox_mm": {
+        "min_x_mm": -5.0,
+        "max_x_mm": 5.08,
+        "min_y_mm": -5.0,
+        "max_y_mm": 5.0,
+        "w_mm": 10.08,
+        "h_mm": 10.0
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -5.0,
+        "max_x_mm": 0.0,
+        "min_y_mm": -4.572,
+        "max_y_mm": 5.0,
+        "w_mm": 5.0,
+        "h_mm": 9.572
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -3.3,
+        "max_x_mm": 3.3,
+        "min_y_mm": -0.8,
+        "max_y_mm": 0.8,
+        "w_mm": 6.6,
+        "h_mm": 1.6
+      },
+      "largest_pad_mm": [
+        1.6,
+        1.6,
+        "1"
+      ],
+      "holes": [
+        {
+          "num": "1",
+          "layerId": 12,
+          "x_mm": -2.5,
+          "y_mm": 0.0,
+          "angle": 0,
+          "plated": true,
+          "pad_w_mm": 1.6,
+          "pad_h_mm": 1.6,
+          "holeType": "ROUND",
+          "hole_w_mm": 1.0,
+          "hole_h_mm": 1.0
+        },
+        {
+          "num": "2",
+          "layerId": 12,
+          "x_mm": 2.5,
+          "y_mm": 0.0,
+          "angle": 0,
+          "plated": true,
+          "pad_w_mm": 1.6,
+          "pad_h_mm": 1.6,
+          "holeType": "ROUND",
+          "hole_w_mm": 1.0,
+          "hole_h_mm": 1.0
+        }
+      ],
+      "nonpad_cutouts": []
+    },
+    "77d746751148ebb2": {
+      "title": "C1210",
+      "count": 34,
+      "sample_des": [
+        "C103",
+        "C104",
+        "C107",
+        "C108",
+        "C1402",
+        "C1403"
+      ],
+      "pad_count": 2,
+      "hole_count": 0,
+      "outer_bbox_mm": {
+        "min_x_mm": -2.867,
+        "max_x_mm": 2.867,
+        "min_y_mm": -2.564,
+        "max_y_mm": 2.564,
+        "w_mm": 5.735,
+        "h_mm": 5.127
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -1.6,
+        "max_x_mm": 1.6,
+        "min_y_mm": -1.25,
+        "max_y_mm": 1.25,
+        "w_mm": 3.2,
+        "h_mm": 2.5
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -2.867,
+        "max_x_mm": 2.867,
+        "min_y_mm": -0.817,
+        "max_y_mm": 0.817,
+        "w_mm": 5.735,
+        "h_mm": 1.635
+      },
+      "largest_pad_mm": [
+        1.635,
+        2.7,
+        "2"
+      ],
+      "holes": [],
+      "nonpad_cutouts": []
+    },
+    "5bbb5ad6b0d27e64": {
+      "title": "C0805",
+      "count": 69,
+      "sample_des": [
+        "C105",
+        "C109",
+        "C110",
+        "C111",
+        "C112",
+        "C113"
+      ],
+      "pad_count": 2,
+      "hole_count": 0,
+      "outer_bbox_mm": {
+        "min_x_mm": -2.286,
+        "max_x_mm": 2.286,
+        "min_y_mm": -1.964,
+        "max_y_mm": 1.964,
+        "w_mm": 4.572,
+        "h_mm": 3.927
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -1.0,
+        "max_x_mm": 1.0,
+        "min_y_mm": -0.625,
+        "max_y_mm": 0.625,
+        "w_mm": 2.0,
+        "h_mm": 1.25
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -1.705,
+        "max_x_mm": 1.705,
+        "min_y_mm": -0.675,
+        "max_y_mm": 0.675,
+        "w_mm": 3.41,
+        "h_mm": 1.35
+      },
+      "largest_pad_mm": [
+        1.41,
+        1.35,
+        "2"
+      ],
+      "holes": [],
+      "nonpad_cutouts": []
+    },
+    "6f433b1db6b22770": {
+      "title": "CAP-TH_BD12.5-P5.00-D0.6-FD",
+      "count": 2,
+      "sample_des": [
+        "C1404",
+        "C1405"
+      ],
+      "pad_count": 2,
+      "hole_count": 2,
+      "outer_bbox_mm": {
+        "min_x_mm": -6.25,
+        "max_x_mm": 6.25,
+        "min_y_mm": -6.25,
+        "max_y_mm": 6.25,
+        "w_mm": 12.5,
+        "h_mm": 12.5
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -6.25,
+        "max_x_mm": 0.0,
+        "min_y_mm": -4.572,
+        "max_y_mm": 6.25,
+        "w_mm": 6.25,
+        "h_mm": 10.822
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -3.55,
+        "max_x_mm": 3.55,
+        "min_y_mm": -1.05,
+        "max_y_mm": 1.05,
+        "w_mm": 7.1,
+        "h_mm": 2.1
+      },
+      "largest_pad_mm": [
+        2.1,
+        2.1,
+        "1"
+      ],
+      "holes": [
+        {
+          "num": "1",
+          "layerId": 12,
+          "x_mm": -2.5,
+          "y_mm": 0.0,
+          "angle": 0,
+          "plated": true,
+          "pad_w_mm": 2.1,
+          "pad_h_mm": 2.1,
+          "holeType": "ROUND",
+          "hole_w_mm": 1.2,
+          "hole_h_mm": 1.2
+        },
+        {
+          "num": "2",
+          "layerId": 12,
+          "x_mm": 2.5,
+          "y_mm": 0.0,
+          "angle": 0,
+          "plated": true,
+          "pad_w_mm": 2.1,
+          "pad_h_mm": 2.1,
+          "holeType": "ROUND",
+          "hole_w_mm": 1.2,
+          "hole_h_mm": 1.2
+        }
+      ],
+      "nonpad_cutouts": []
+    },
+    "f6a36790dfb7c972": {
+      "title": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+      "count": 6,
+      "sample_des": [
+        "D101",
+        "D201",
+        "D301",
+        "D401",
+        "D501",
+        "D601"
+      ],
+      "pad_count": 6,
+      "hole_count": 0,
+      "outer_bbox_mm": {
+        "min_x_mm": -1.818,
+        "max_x_mm": 1.539,
+        "min_y_mm": -1.452,
+        "max_y_mm": 1.415,
+        "w_mm": 3.358,
+        "h_mm": 2.867
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -1.463,
+        "max_x_mm": 1.463,
+        "min_y_mm": -0.813,
+        "max_y_mm": 0.813,
+        "w_mm": 2.926,
+        "h_mm": 1.626
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -1.486,
+        "max_x_mm": 1.486,
+        "min_y_mm": -1.415,
+        "max_y_mm": 1.415,
+        "w_mm": 2.972,
+        "h_mm": 2.83
+      },
+      "largest_pad_mm": [
+        0.532,
+        1.072,
+        "1"
+      ],
+      "holes": [],
+      "nonpad_cutouts": []
+    },
+    "43185f9e930f57dd": {
+      "title": "SMC_L6.9-W5.9-LS8.0-RD",
+      "count": 1,
+      "sample_des": [
+        "D1401"
+      ],
+      "pad_count": 2,
+      "hole_count": 0,
+      "outer_bbox_mm": {
+        "min_x_mm": -5.336,
+        "max_x_mm": 5.336,
+        "min_y_mm": -3.102,
+        "max_y_mm": 3.102,
+        "w_mm": 10.673,
+        "h_mm": 6.205
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -3.45,
+        "max_x_mm": 3.45,
+        "min_y_mm": -2.921,
+        "max_y_mm": 2.979,
+        "w_mm": 6.9,
+        "h_mm": 5.9
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -5.336,
+        "max_x_mm": 5.336,
+        "min_y_mm": -1.35,
+        "max_y_mm": 1.35,
+        "w_mm": 10.673,
+        "h_mm": 2.7
+      },
+      "largest_pad_mm": [
+        2.7,
+        3.3,
+        "1"
+      ],
+      "holes": [],
+      "nonpad_cutouts": []
+    },
+    "180efcac4ebb4a3c": {
+      "title": "F2410",
+      "count": 6,
+      "sample_des": [
+        "F1001",
+        "F1101",
+        "F1201",
+        "F1301",
+        "F801",
+        "F901"
+      ],
+      "pad_count": 2,
+      "hole_count": 0,
+      "outer_bbox_mm": {
+        "min_x_mm": -4.68,
+        "max_x_mm": 4.1,
+        "min_y_mm": -1.905,
+        "max_y_mm": 1.905,
+        "w_mm": 8.78,
+        "h_mm": 3.81
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -3.05,
+        "max_x_mm": 3.05,
+        "min_y_mm": -1.3,
+        "max_y_mm": 1.3,
+        "w_mm": 6.1,
+        "h_mm": 2.6
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -4.1,
+        "max_x_mm": 4.1,
+        "min_y_mm": -1.0,
+        "max_y_mm": 1.0,
+        "w_mm": 8.2,
+        "h_mm": 2.0
+      },
+      "largest_pad_mm": [
+        2.0,
+        3.2,
+        "2"
+      ],
+      "holes": [],
+      "nonpad_cutouts": []
+    },
+    "6c3c1146dfee1c90": {
+      "title": "FUSE-SMD_L12.1-W4.5",
+      "count": 1,
+      "sample_des": [
+        "F1401"
+      ],
+      "pad_count": 2,
+      "hole_count": 0,
+      "outer_bbox_mm": {
+        "min_x_mm": -7.75,
+        "max_x_mm": 7.75,
+        "min_y_mm": -2.8,
+        "max_y_mm": 2.8,
+        "w_mm": 15.5,
+        "h_mm": 5.6
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -6.05,
+        "max_x_mm": 6.05,
+        "min_y_mm": -2.25,
+        "max_y_mm": 2.25,
+        "w_mm": 12.1,
+        "h_mm": 4.5
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -7.75,
+        "max_x_mm": 7.75,
+        "min_y_mm": -2.8,
+        "max_y_mm": 2.8,
+        "w_mm": 15.5,
+        "h_mm": 5.6
+      },
+      "largest_pad_mm": [
+        5.6,
+        4.5,
+        "1"
+      ],
+      "holes": [],
+      "nonpad_cutouts": []
+    },
+    "529dcfc24f15b363": {
+      "title": "USB-A-TH_USB-125-W-CU-5A",
+      "count": 2,
+      "sample_des": [
+        "J501",
+        "J601"
+      ],
+      "pad_count": 6,
+      "hole_count": 6,
+      "outer_bbox_mm": {
+        "min_x_mm": -7.8,
+        "max_x_mm": 10.25,
+        "min_y_mm": -2.95,
+        "max_y_mm": 4.45,
+        "w_mm": 18.05,
+        "h_mm": 7.4
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -6.55,
+        "max_x_mm": 6.55,
+        "min_y_mm": -2.95,
+        "max_y_mm": 4.45,
+        "w_mm": 13.1,
+        "h_mm": 7.4
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -7.8,
+        "max_x_mm": 7.8,
+        "min_y_mm": -1.512,
+        "max_y_mm": 1.35,
+        "w_mm": 15.6,
+        "h_mm": 2.862
+      },
+      "largest_pad_mm": [
+        1.2,
+        2.7,
+        "5"
+      ],
+      "holes": [
+        {
+          "num": "1",
+          "layerId": 12,
+          "x_mm": 3.5,
+          "y_mm": -0.75,
+          "angle": 0,
+          "plated": true,
+          "pad_w_mm": 2.0,
+          "pad_h_mm": 1.52,
+          "holeType": "SLOT",
+          "hole_w_mm": 1.4,
+          "hole_h_mm": 0.92
+        },
+        {
+          "num": "2",
+          "layerId": 12,
+          "x_mm": 1.0,
+          "y_mm": -0.75,
+          "angle": 0,
+          "plated": true,
+          "pad_w_mm": 1.524,
+          "pad_h_mm": 1.524,
+          "holeType": "ROUND",
+          "hole_w_mm": 0.914,
+          "hole_h_mm": 0.914
+        },
+        {
+          "num": "3",
+          "layerId": 12,
+          "x_mm": -1.0,
+          "y_mm": -0.75,
+          "angle": 0,
+          "plated": true,
+          "pad_w_mm": 1.524,
+          "pad_h_mm": 1.524,
+          "holeType": "ROUND",
+          "hole_w_mm": 0.914,
+          "hole_h_mm": 0.914
+        },
+        {
+          "num": "4",
+          "layerId": 12,
+          "x_mm": -3.5,
+          "y_mm": -0.75,
+          "angle": 0,
+          "plated": true,
+          "pad_w_mm": 2.0,
+          "pad_h_mm": 1.52,
+          "holeType": "SLOT",
+          "hole_w_mm": 1.4,
+          "hole_h_mm": 0.92
+        },
+        {
+          "num": "5",
+          "layerId": 12,
+          "x_mm": 6.45,
+          "y_mm": 0.75,
+          "angle": 0,
+          "plated": true,
+          "pad_w_mm": 1.2,
+          "pad_h_mm": 2.7,
+          "holeType": "SLOT",
+          "hole_w_mm": 2.1,
+          "hole_h_mm": 0.6
+        },
+        {
+          "num": "6",
+          "layerId": 12,
+          "x_mm": -6.45,
+          "y_mm": 0.75,
+          "angle": 0,
+          "plated": true,
+          "pad_w_mm": 1.2,
+          "pad_h_mm": 2.7,
+          "holeType": "SLOT",
+          "hole_w_mm": 2.1,
+          "hole_h_mm": 0.6
+        }
+      ],
+      "nonpad_cutouts": []
+    },
+    "d182a13f7cfd59a3": {
+      "title": "CONN-TH_B2B-PH-K-S",
+      "count": 1,
+      "sample_des": [
+        "J701"
+      ],
+      "pad_count": 2,
+      "hole_count": 2,
+      "outer_bbox_mm": {
+        "min_x_mm": -3.0,
+        "max_x_mm": 3.0,
+        "min_y_mm": -1.7,
+        "max_y_mm": 2.8,
+        "w_mm": 6.0,
+        "h_mm": 4.5
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -2.95,
+        "max_x_mm": 2.95,
+        "min_y_mm": -1.7,
+        "max_y_mm": 2.8,
+        "w_mm": 5.9,
+        "h_mm": 4.5
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -1.8,
+        "max_x_mm": 1.8,
+        "min_y_mm": -0.8,
+        "max_y_mm": 0.8,
+        "w_mm": 3.6,
+        "h_mm": 1.6
+      },
+      "largest_pad_mm": [
+        1.6,
+        1.6,
+        "2"
+      ],
+      "holes": [
+        {
+          "num": "2",
+          "layerId": 12,
+          "x_mm": -1.0,
+          "y_mm": 0.0,
+          "angle": 180,
+          "plated": true,
+          "pad_w_mm": 1.6,
+          "pad_h_mm": 1.6,
+          "holeType": "ROUND",
+          "hole_w_mm": 0.9,
+          "hole_h_mm": 0.9
+        },
+        {
+          "num": "1",
+          "layerId": 12,
+          "x_mm": 1.0,
+          "y_mm": 0.0,
+          "angle": 180,
+          "plated": true,
+          "pad_w_mm": 1.6,
+          "pad_h_mm": 1.6,
+          "holeType": "ROUND",
+          "hole_w_mm": 0.9,
+          "hole_h_mm": 0.9
+        }
+      ],
+      "nonpad_cutouts": []
+    },
+    "6a38a4f3238ce992": {
+      "title": "TH_2P-XT60PW-F",
+      "count": 1,
+      "sample_des": [
+        "J1401"
+      ],
+      "pad_count": 4,
+      "hole_count": 4,
+      "outer_bbox_mm": {
+        "min_x_mm": -7.75,
+        "max_x_mm": 7.75,
+        "min_y_mm": -4.9,
+        "max_y_mm": 12.525,
+        "w_mm": 15.5,
+        "h_mm": 17.425
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -7.75,
+        "max_x_mm": 7.75,
+        "min_y_mm": -4.8,
+        "max_y_mm": 12.4,
+        "w_mm": 15.5,
+        "h_mm": 17.2
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -7.5,
+        "max_x_mm": 7.5,
+        "min_y_mm": -4.9,
+        "max_y_mm": 4.3,
+        "w_mm": 15.0,
+        "h_mm": 9.2
+      },
+      "largest_pad_mm": [
+        3.8,
+        3.8,
+        "3"
+      ],
+      "holes": [
+        {
+          "num": "1",
+          "layerId": 12,
+          "x_mm": -6.75,
+          "y_mm": 3.0,
+          "angle": 90,
+          "plated": true,
+          "pad_w_mm": 2.6,
+          "pad_h_mm": 1.5,
+          "holeType": "SLOT",
+          "hole_w_mm": 1.9,
+          "hole_h_mm": 0.8
+        },
+        {
+          "num": "2",
+          "layerId": 12,
+          "x_mm": 6.75,
+          "y_mm": 3.0,
+          "angle": 90,
+          "plated": true,
+          "pad_w_mm": 2.6,
+          "pad_h_mm": 1.5,
+          "holeType": "SLOT",
+          "hole_w_mm": 1.9,
+          "hole_h_mm": 0.8
+        },
+        {
+          "num": "3",
+          "layerId": 12,
+          "x_mm": -3.6,
+          "y_mm": -3.0,
+          "angle": 0,
+          "plated": true,
+          "pad_w_mm": 3.8,
+          "pad_h_mm": 3.8,
+          "holeType": "ROUND",
+          "hole_w_mm": 2.9,
+          "hole_h_mm": 2.9
+        },
+        {
+          "num": "4",
+          "layerId": 12,
+          "x_mm": 3.6,
+          "y_mm": -3.0,
+          "angle": 0,
+          "plated": true,
+          "pad_w_mm": 3.8,
+          "pad_h_mm": 3.8,
+          "holeType": "ROUND",
+          "hole_w_mm": 2.9,
+          "hole_h_mm": 2.9
+        }
+      ],
+      "nonpad_cutouts": []
+    },
+    "87674e0a578e6881": {
+      "title": "IND-SMD_L13.8-W12.8",
+      "count": 2,
+      "sample_des": [
+        "L501",
+        "L601"
+      ],
+      "pad_count": 2,
+      "hole_count": 0,
+      "outer_bbox_mm": {
+        "min_x_mm": -8.268,
+        "max_x_mm": 8.268,
+        "min_y_mm": -6.4,
+        "max_y_mm": 6.4,
+        "w_mm": 16.535,
+        "h_mm": 12.8
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -6.9,
+        "max_x_mm": 6.9,
+        "min_y_mm": -6.4,
+        "max_y_mm": 6.4,
+        "w_mm": 13.8,
+        "h_mm": 12.8
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -8.268,
+        "max_x_mm": 8.268,
+        "min_y_mm": -1.867,
+        "max_y_mm": 1.867,
+        "w_mm": 16.535,
+        "h_mm": 3.735
+      },
+      "largest_pad_mm": [
+        3.735,
+        5.0,
+        "1"
+      ],
+      "holes": [],
+      "nonpad_cutouts": []
+    },
+    "3fe933d5ca25e15a": {
+      "title": "IND-SMD_L6.0-W6.0_SMNR6045",
+      "count": 1,
+      "sample_des": [
+        "L701"
+      ],
+      "pad_count": 2,
+      "hole_count": 0,
+      "outer_bbox_mm": {
+        "min_x_mm": -5.663,
+        "max_x_mm": 5.663,
+        "min_y_mm": -3.276,
+        "max_y_mm": 3.276,
+        "w_mm": 11.326,
+        "h_mm": 6.552
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -3.0,
+        "max_x_mm": 3.0,
+        "min_y_mm": -3.0,
+        "max_y_mm": 3.0,
+        "w_mm": 6.0,
+        "h_mm": 6.0
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -5.663,
+        "max_x_mm": 5.663,
+        "min_y_mm": -1.237,
+        "max_y_mm": 1.237,
+        "w_mm": 11.326,
+        "h_mm": 2.474
+      },
+      "largest_pad_mm": [
+        2.474,
+        6.12,
+        "1"
+      ],
+      "holes": [],
+      "nonpad_cutouts": []
+    },
+    "57a5f2612290ebfe": {
+      "title": "VSON-CLIP-8_L5.0-W6.0-P1.27-BL",
+      "count": 12,
+      "sample_des": [
+        "Q101",
+        "Q102",
+        "Q201",
+        "Q202",
+        "Q301",
+        "Q302"
+      ],
+      "pad_count": 9,
+      "hole_count": 0,
+      "outer_bbox_mm": {
+        "min_x_mm": -2.753,
+        "max_x_mm": 2.6,
+        "min_y_mm": -3.566,
+        "max_y_mm": 3.35,
+        "w_mm": 5.353,
+        "h_mm": 6.916
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -2.501,
+        "max_x_mm": 2.499,
+        "min_y_mm": -3.01,
+        "max_y_mm": 2.99,
+        "w_mm": 5.0,
+        "h_mm": 6.0
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -2.539,
+        "max_x_mm": 2.541,
+        "min_y_mm": -3.35,
+        "max_y_mm": 3.35,
+        "w_mm": 5.08,
+        "h_mm": 6.7
+      },
+      "largest_pad_mm": [
+        4.9,
+        4.5,
+        "8"
+      ],
+      "holes": [],
+      "nonpad_cutouts": []
+    },
+    "c96c6d13a5937791": {
+      "title": "TDSON-8_L5.9-W5.2-P1.27-BL-1",
+      "count": 6,
+      "sample_des": [
+        "Q103",
+        "Q203",
+        "Q303",
+        "Q403",
+        "Q504",
+        "Q604"
+      ],
+      "pad_count": 5,
+      "hole_count": 0,
+      "outer_bbox_mm": {
+        "min_x_mm": -2.75,
+        "max_x_mm": 2.66,
+        "min_y_mm": -2.46,
+        "max_y_mm": 4.055,
+        "w_mm": 5.41,
+        "h_mm": 6.515
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -2.575,
+        "max_x_mm": 2.575,
+        "min_y_mm": -1.845,
+        "max_y_mm": 4.055,
+        "w_mm": 5.15,
+        "h_mm": 5.9
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -2.355,
+        "max_x_mm": 2.355,
+        "min_y_mm": -2.025,
+        "max_y_mm": 1.775,
+        "w_mm": 4.71,
+        "h_mm": 3.8
+      },
+      "largest_pad_mm": [
+        0.5,
+        0.9,
+        "4"
+      ],
+      "holes": [],
+      "nonpad_cutouts": []
+    },
+    "fffdad6d830dbaa3": {
+      "title": "R2512",
+      "count": 6,
+      "sample_des": [
+        "R101",
+        "R201",
+        "R301",
+        "R401",
+        "R501",
+        "R601"
+      ],
+      "pad_count": 2,
+      "hole_count": 0,
+      "outer_bbox_mm": {
+        "min_x_mm": -4.794,
+        "max_x_mm": 4.794,
+        "min_y_mm": -1.957,
+        "max_y_mm": 1.957,
+        "w_mm": 9.589,
+        "h_mm": 3.913
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -3.15,
+        "max_x_mm": 3.15,
+        "min_y_mm": -1.6,
+        "max_y_mm": 1.6,
+        "w_mm": 6.3,
+        "h_mm": 3.2
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -4.794,
+        "max_x_mm": 4.794,
+        "min_y_mm": -0.641,
+        "max_y_mm": 0.641,
+        "w_mm": 9.589,
+        "h_mm": 1.283
+      },
+      "largest_pad_mm": [
+        1.283,
+        3.456,
+        "2"
+      ],
+      "holes": [],
+      "nonpad_cutouts": []
+    },
+    "59fbe992452e0a36": {
+      "title": "R0805",
+      "count": 34,
+      "sample_des": [
+        "R103",
+        "R104",
+        "R105",
+        "R1401",
+        "R1402",
+        "R203"
+      ],
+      "pad_count": 2,
+      "hole_count": 0,
+      "outer_bbox_mm": {
+        "min_x_mm": -1.761,
+        "max_x_mm": 1.761,
+        "min_y_mm": -0.917,
+        "max_y_mm": 0.917,
+        "w_mm": 3.522,
+        "h_mm": 1.834
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -1.0,
+        "max_x_mm": 1.0,
+        "min_y_mm": -0.637,
+        "max_y_mm": 0.637,
+        "w_mm": 2.0,
+        "h_mm": 1.275
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -1.689,
+        "max_x_mm": 1.689,
+        "min_y_mm": -0.566,
+        "max_y_mm": 0.566,
+        "w_mm": 3.377,
+        "h_mm": 1.133
+      },
+      "largest_pad_mm": [
+        1.133,
+        1.377,
+        "2"
+      ],
+      "holes": [],
+      "nonpad_cutouts": []
+    },
+    "bb28f188197a6ed1": {
+      "title": "QFN-28_L4.0-W4.0-P0.40-BL-EP",
+      "count": 2,
+      "sample_des": [
+        "U501",
+        "U601"
+      ],
+      "pad_count": 29,
+      "hole_count": 0,
+      "outer_bbox_mm": {
+        "min_x_mm": -2.24,
+        "max_x_mm": 2.24,
+        "min_y_mm": -2.615,
+        "max_y_mm": 2.076,
+        "w_mm": 4.48,
+        "h_mm": 4.691
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -2.0,
+        "max_x_mm": 2.0,
+        "min_y_mm": -2.0,
+        "max_y_mm": 2.0,
+        "w_mm": 4.0,
+        "h_mm": 4.0
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -2.24,
+        "max_x_mm": 2.24,
+        "min_y_mm": -2.008,
+        "max_y_mm": 2.008,
+        "w_mm": 4.48,
+        "h_mm": 4.015
+      },
+      "largest_pad_mm": [
+        2.7,
+        2.7,
+        "29"
+      ],
+      "holes": [],
+      "nonpad_cutouts": []
+    },
+    "5b36cdb30625c982": {
+      "title": "ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP2.6",
+      "count": 1,
+      "sample_des": [
+        "U701"
+      ],
+      "pad_count": 9,
+      "hole_count": 0,
+      "outer_bbox_mm": {
+        "min_x_mm": -2.805,
+        "max_x_mm": 2.805,
+        "min_y_mm": -3.072,
+        "max_y_mm": 3.072,
+        "w_mm": 5.61,
+        "h_mm": 6.145
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -2.45,
+        "max_x_mm": 2.45,
+        "min_y_mm": -1.95,
+        "max_y_mm": 1.95,
+        "w_mm": 4.9,
+        "h_mm": 3.9
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -2.805,
+        "max_x_mm": 2.805,
+        "min_y_mm": -3.072,
+        "max_y_mm": 3.072,
+        "w_mm": 5.61,
+        "h_mm": 6.145
+      },
+      "largest_pad_mm": [
+        2.6,
+        1.9,
+        "9"
+      ],
+      "holes": [],
+      "nonpad_cutouts": []
+    },
+    "ddc9f7280ec21285": {
+      "title": "SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR",
+      "count": 4,
+      "sample_des": [
+        "D102",
+        "D202",
+        "D302",
+        "D402"
+      ],
+      "pad_count": 3,
+      "hole_count": 0,
+      "outer_bbox_mm": {
+        "min_x_mm": -1.77,
+        "max_x_mm": 1.77,
+        "min_y_mm": -1.536,
+        "max_y_mm": 1.536,
+        "w_mm": 3.54,
+        "h_mm": 3.072
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -0.8,
+        "max_x_mm": 0.8,
+        "min_y_mm": -1.46,
+        "max_y_mm": 1.46,
+        "w_mm": 1.6,
+        "h_mm": 2.92
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -1.77,
+        "max_x_mm": 1.77,
+        "min_y_mm": -1.25,
+        "max_y_mm": 1.25,
+        "w_mm": 3.54,
+        "h_mm": 2.5
+      },
+      "largest_pad_mm": [
+        1.07,
+        0.6,
+        "1"
+      ],
+      "holes": [],
+      "nonpad_cutouts": []
+    },
+    "00ad96a494acf7cf": {
+      "title": "USB-C-SMD_USB4145-03-0070-C",
+      "count": 4,
+      "sample_des": [
+        "J101",
+        "J201",
+        "J301",
+        "J401"
+      ],
+      "pad_count": 20,
+      "hole_count": 4,
+      "outer_bbox_mm": {
+        "min_x_mm": -4.775,
+        "max_x_mm": 4.775,
+        "min_y_mm": -4.572,
+        "max_y_mm": 4.4,
+        "w_mm": 9.55,
+        "h_mm": 8.972
+      },
+      "courtyard_bbox_mm": null,
+      "pad_bbox_mm": {
+        "min_x_mm": -4.775,
+        "max_x_mm": 4.775,
+        "min_y_mm": -2.005,
+        "max_y_mm": 2.005,
+        "w_mm": 9.55,
+        "h_mm": 4.01
+      },
+      "largest_pad_mm": [
+        1.55,
+        1.15,
+        "0"
+      ],
+      "holes": [
+        {
+          "num": "0",
+          "layerId": 12,
+          "x_mm": -4.0,
+          "y_mm": 1.43,
+          "angle": 90,
+          "plated": true,
+          "pad_w_mm": 1.55,
+          "pad_h_mm": 1.15,
+          "holeType": "SLOT",
+          "hole_w_mm": 1.1,
+          "hole_h_mm": 0.6
+        },
+        {
+          "num": "0",
+          "layerId": 12,
+          "x_mm": -4.0,
+          "y_mm": -1.43,
+          "angle": 90,
+          "plated": true,
+          "pad_w_mm": 1.55,
+          "pad_h_mm": 1.15,
+          "holeType": "SLOT",
+          "hole_w_mm": 1.1,
+          "hole_h_mm": 0.6
+        },
+        {
+          "num": "0",
+          "layerId": 12,
+          "x_mm": 4.0,
+          "y_mm": -1.43,
+          "angle": 90,
+          "plated": true,
+          "pad_w_mm": 1.55,
+          "pad_h_mm": 1.15,
+          "holeType": "SLOT",
+          "hole_w_mm": 1.1,
+          "hole_h_mm": 0.6
+        },
+        {
+          "num": "0",
+          "layerId": 12,
+          "x_mm": 4.0,
+          "y_mm": 1.43,
+          "angle": 90,
+          "plated": true,
+          "pad_w_mm": 1.55,
+          "pad_h_mm": 1.15,
+          "holeType": "SLOT",
+          "hole_w_mm": 1.1,
+          "hole_h_mm": 0.6
+        }
+      ],
+      "nonpad_cutouts": []
+    },
+    "65ba2580169b5af4": {
+      "title": "IND-SMD_L11.9-W11.0_APS1060",
+      "count": 4,
+      "sample_des": [
+        "L101",
+        "L201",
+        "L301",
+        "L401"
+      ],
+      "pad_count": 2,
+      "hole_count": 0,
+      "outer_bbox_mm": {
+        "min_x_mm": -9.05,
+        "max_x_mm": 9.05,
+        "min_y_mm": -5.969,
+        "max_y_mm": 5.969,
+        "w_mm": 18.1,
+        "h_mm": 11.938
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -5.5,
+        "max_x_mm": 5.5,
+        "min_y_mm": -5.95,
+        "max_y_mm": 5.95,
+        "w_mm": 11.0,
+        "h_mm": 11.9
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -9.05,
+        "max_x_mm": 9.05,
+        "min_y_mm": -1.7,
+        "max_y_mm": 1.7,
+        "w_mm": 18.1,
+        "h_mm": 3.4
+      },
+      "largest_pad_mm": [
+        3.4,
+        11.0,
+        "1"
+      ],
+      "holes": [],
+      "nonpad_cutouts": []
+    },
+    "f2c4603003698f12": {
+      "title": "HDR-TH_1P-P2.54-V-M",
+      "count": 20,
+      "sample_des": [
+        "TP101",
+        "TP102",
+        "TP103",
+        "TP104",
+        "TP105",
+        "TP201"
+      ],
+      "pad_count": 1,
+      "hole_count": 1,
+      "outer_bbox_mm": {
+        "min_x_mm": -0.825,
+        "max_x_mm": 0.825,
+        "min_y_mm": -0.825,
+        "max_y_mm": 0.825,
+        "w_mm": 1.65,
+        "h_mm": 1.65
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -0.825,
+        "max_x_mm": 0.825,
+        "min_y_mm": -0.825,
+        "max_y_mm": 0.825,
+        "w_mm": 1.65,
+        "h_mm": 1.65
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -0.775,
+        "max_x_mm": 0.775,
+        "min_y_mm": -0.775,
+        "max_y_mm": 0.775,
+        "w_mm": 1.55,
+        "h_mm": 1.55
+      },
+      "largest_pad_mm": [
+        1.55,
+        1.55,
+        "1"
+      ],
+      "holes": [
+        {
+          "num": "1",
+          "layerId": 12,
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "angle": 0,
+          "plated": true,
+          "pad_w_mm": 1.55,
+          "pad_h_mm": 1.55,
+          "holeType": "ROUND",
+          "hole_w_mm": 1.0,
+          "hole_h_mm": 1.0
+        }
+      ],
+      "nonpad_cutouts": []
+    },
+    "78e02a75e382325c": {
+      "title": "QFN-32_L4.0-W4.0-P0.40-BL-EP2.8",
+      "count": 4,
+      "sample_des": [
+        "U101",
+        "U201",
+        "U301",
+        "U401"
+      ],
+      "pad_count": 33,
+      "hole_count": 0,
+      "outer_bbox_mm": {
+        "min_x_mm": -2.4,
+        "max_x_mm": 2.4,
+        "min_y_mm": -2.49,
+        "max_y_mm": 2.15,
+        "w_mm": 4.8,
+        "h_mm": 4.64
+      },
+      "courtyard_bbox_mm": {
+        "min_x_mm": -2.0,
+        "max_x_mm": 2.0,
+        "min_y_mm": -2.0,
+        "max_y_mm": 2.0,
+        "w_mm": 4.0,
+        "h_mm": 4.0
+      },
+      "pad_bbox_mm": {
+        "min_x_mm": -2.4,
+        "max_x_mm": 2.4,
+        "min_y_mm": -2.15,
+        "max_y_mm": 2.15,
+        "w_mm": 4.8,
+        "h_mm": 4.3
+      },
+      "largest_pad_mm": [
+        2.8,
+        2.8,
+        "33"
+      ],
+      "holes": [],
+      "nonpad_cutouts": []
+    }
+  }
+}

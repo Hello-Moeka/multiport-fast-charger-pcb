@@ -1,0 +1,62 @@
+
+=====PAGE 1=====
+SW3566 
+集成7A Buck 控制器与PD3.1 等多快充协议的C+C 双口SoC 
+Copyright © 2023, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                       Oct 18, 2023 – V1.0.1 
+第 - 1 - 页 共 14 页 
+集成7A Buck 控制器与PD 3.1 
+等多快充协议的C+C 双口SoC 
+1. 概述 
+SW3566 是一款集成7A Buck 控制器，支持140W（28V@5A）功率输出，且支持PD3.1 等
+多快充协议的C+C 双口SoC。SW3566 内嵌ARM Cortex-M0 内核，集成Type-C 接口逻辑，
+PD 3.1 PHY，UFCS PHY，SCP/AFC PHY，TFCP PHY 以及QC/PE/SFCP 等快充协议检测电路，
+外围只需少量的器件，即可组成完整的高性能的C+C 双口快速充电解决方案。 
+2. 规格 
+• 系统控制 
+➢ Cortex-M0 CPU，频率最高40MHz 
+➢ 1M/2Mbit Flash 
+➢ 4KB SRAM 
+➢ I2C 
+➢ UART 
+➢ 支持在线升级，固件加密 
+➢ 支持多路GPIO 和GPADC 
+➢ 支持低功耗 
+ 
+• 快充协议 
+➢ 支持PD3.1 SPR and EPR 
+➢ 支持UFCS 
+➢ 支持SCP/FCP 
+➢ 支持QC5/QC4+/QC4/QC3+/QC3.0/QC2.0 
+➢ 支持AFC 
+➢ 支持PE2.0/PE1.1 
+➢ 支持SFCP 
+➢ 支持TFCP 
+➢ 支持私有协议定制 
+ 
+• QFN-32(4mmx4mm) 封装 
+3. 应用领域 
+• 车充 
+• 适配器 
+• 插排 
+• 电动工具 
+• 电源管理 
+➢ 集成开关降压变换器 
+➢ 支持最大7A 输出电流 
+➢ 支持140W（28V@5A）功率输出 
+➢ 宽输入电压范围5~36V 
+➢ 支持CV/CC 环路 
+➢ 集成VBUS 和VOUT 快速放电 
+➢ 支持线路阻抗补偿 
+➢ 支持双口通路控制 
+ 
+• 保护机制 
+➢ 软启动 
+➢ 输出过压/欠压保护 
+➢ 输入过压/欠压保护 
+➢ 输出过流/短路保护 
+➢ 芯片/NTC 过温保护 
+➢ DP/DM/CC1/CC2 过压保护 
+➢ DP/DM 弱短路保护 
+➢ VCONN 过流保护 
+ 
+ 

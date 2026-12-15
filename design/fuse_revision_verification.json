@@ -1,0 +1,18 @@
+{
+  "status": "native_net_connectivity_only",
+  "parts": 233,
+  "connected_pins": 798,
+  "nc_pins": 57,
+  "branch_fuses": 6,
+  "main_input_parts": 9,
+  "failures": [],
+  "limitations": [
+    "Main fuse is an expensive provisional candidate; lower cost qualified stocked replacement pending",
+    "Fuse inrush, thermal derating and fault coordination unvalidated",
+    "No reverse polarity protection or rapid branch electronic isolation",
+    "XT60 corrected project holes are verified; sample mechanical fit remains untested",
+    "TVS clamp is not sufficient to guarantee buck controller input stays below 36V",
+    "No final ERC/DRC, PCB routing, six-layer physical stack-up or thermal verification",
+    "Four off-board C NTCs excluded from board BOM"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"project_id\": \"c8f62e331c9741eca0f22495b865afb5\",\n  \"components\": [\n    {\n      \"primitiveId\": \"bcee3bfae8117bb5\",\n      \"reference\": \"U1\",\n      \"value\": \"NE555\",\n      \"footprint\": \"SOP-8_L5.0-W4.0-P1.27-LS6.0-BL\",\n      \"lcsc\": \"C504549\",\n      \"manufacturerId\": \"NE555\",\n      \"deviceUuid\": \"1bd41188b6dd8f13\",\n      \"deviceLibraryUuid\": \"0819f05c4eef4c71ace90d822a990e87\",\n      \"deviceName\": \"NE555\",\n      \"symbolName\": \"NE555\",\n      \"x\": 500,\n      \"y\": 500,\n      \"rotation\": 0,\n      \"component_kind\": \"part\",\n      \"bom_eligible\": true,\n      \"electrical_eligible\": true,\n      \"annotated\": true,\n      \"symbol_source\": \"native\",\n      \"raw_value\": \"NE555\",\n      \"raw_footprint\": \"SOP-8_L5.0-W4.0-P1.27-LS6.0-BL\"\n    }\n  ],\n  \"total\": 1,\n  \"read_consistency\": {\n    \"stable\": true,\n    \"attempts\": 2\n  }\n}"
+      }
+    ],
+    "structuredContent": {
+      "project_id": "c8f62e331c9741eca0f22495b865afb5",
+      "components": [
+        {
+          "primitiveId": "bcee3bfae8117bb5",
+          "reference": "U1",
+          "value": "NE555",
+          "footprint": "SOP-8_L5.0-W4.0-P1.27-LS6.0-BL",
+          "lcsc": "C504549",
+          "manufacturerId": "NE555",
+          "deviceUuid": "1bd41188b6dd8f13",
+          "deviceLibraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "deviceName": "NE555",
+          "symbolName": "NE555",
+          "x": 500,
+          "y": 500,
+          "rotation": 0,
+          "component_kind": "part",
+          "bom_eligible": true,
+          "electrical_eligible": true,
+          "annotated": true,
+          "symbol_source": "native",
+          "raw_value": "NE555",
+          "raw_footprint": "SOP-8_L5.0-W4.0-P1.27-LS6.0-BL"
+        }
+      ],
+      "total": 1,
+      "read_consistency": {
+        "stable": true,
+        "attempts": 2
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

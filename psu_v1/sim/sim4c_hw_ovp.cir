@@ -1,0 +1,23 @@
+* Sim-4C: Independent Hardware OVP (34.78V) Latching L6599AD Pin 8 DIS under Feedback Loop Open Fault
+.options reltol=1e-3 abstol=1e-9 vntol=1e-5 method=gear
+* Independent OVP divider: R510+R511 = 129.4k, R512 = 10.0k -> V_trip = 2.495 * 13.94 = 34.780V
+R510 vout ovp_ref 129.4k
+R512 ovp_ref 0 10.0k
+* U503 TL431 + U504 EL1018 (~4us opto delay) driving L6599AD Pin 8 DIS (threshold 1.85V) + latch
+B_opto 0 n_dis_raw I = (v(ovp_ref) > 2.495) ? min(15m, (v(ovp_ref) - 2.495)*500m) : 0
+R_dis n_dis_raw 0 1k
+* 4us opto propagation filter
+R_dly n_dis_raw dis_pin 400
+C_dly dis_pin 0 10n IC=0
+* Hardware latch: once v(dis_pin) >= 1.85V, latch stays high (10V) permanently until AC power cycle
+B_lat 0 lat_node I = (v(dis_pin) > 1.85 || v(lat_node) > 1.0) ? (10.0 - v(lat_node))*10m : -v(lat_node)*10m
+C_lat lat_node 0 10n IC=0
+
+* Main LLC stage: normal 31.5V until t=0.5ms, then U502 feedback opens -> LLC runs open-loop max current 31.2A into light load 2.7A
+Vflt_en flt_en 0 PWL(0 0 0.49m 0 0.50m 1 4.0m 1)
+B_llc 0 vout I = (v(lat_node) > 1.85) ? 0.0 : ( (v(flt_en) > 0.5) ? 31.2 : min(31.2, max(0.0, (31.5 - v(vout))*50.0 + 2.7)) )
+C_out vout 0 4200u IC=31.5
+* Light load 2.7A (worst-case fastest dV/dt rise during runaway!)
+I_load vout 0 2.7
+.tran 5u 4.0m UIC
+.end

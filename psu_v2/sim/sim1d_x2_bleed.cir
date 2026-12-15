@@ -1,0 +1,5 @@
+* Sim-1D: X2 0.94uF + 330kOhm Bleed Discharge from 264VAC Peak (373.4V)
+Cx2 vx2 0 0.94u IC=373.4
+Rbleed vx2 0 330k
+.tran 2m 1.2 UIC
+.end

@@ -1,0 +1,20 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"project_id\": \"c8f62e331c9741eca0f22495b865afb5\",\n  \"format\": \"csv\",\n  \"file_path\": \"C:/Users/Moeka/.easyeda-mcp-pro/artifacts/test-bom.csv\",\n  \"exported\": false,\n  \"entry_count\": 1,\n  \"not_available\": true\n}"
+      }
+    ],
+    "structuredContent": {
+      "project_id": "c8f62e331c9741eca0f22495b865afb5",
+      "format": "csv",
+      "file_path": "C:/Users/Moeka/.easyeda-mcp-pro/artifacts/test-bom.csv",
+      "exported": false,
+      "entry_count": 1,
+      "not_available": true
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

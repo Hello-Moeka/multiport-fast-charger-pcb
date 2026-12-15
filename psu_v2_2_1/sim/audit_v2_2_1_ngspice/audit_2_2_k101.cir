@@ -1,0 +1,15 @@
+* Independent Audit 2.2: K101 Relay Delay Driver (Exact Netlist Values, Q601=2N7002)
+Vvcc vcc 0 PWL(0 0 5m 15.07 2.0 15.07)
+R610 vcc rc_dly 33000.0
+C610 rc_dly 0 1.000000e-05 IC=0
+R611 rc_dly qb 10000.0
+R614 qb 0 47000.0
+C612 qb 0 1.000000e-07 IC=0
+Rser vcc coil_pos 110.00
+Rk101 coil_pos coil_drv 360
+D604 coil_drv coil_pos D1N4148
+M601 coil_drv qb 0 0 M2N7002
+.model M2N7002 NMOS(LEVEL=1 VTO=2.0 KP=0.35 RD=0.8 RS=0.5 LAMBDA=0.01)
+.model D1N4148 D(IS=2.52e-9 RS=0.568 N=1.752 BV=100 IBV=100u)
+.tran 1m 1.2 UIC
+.end

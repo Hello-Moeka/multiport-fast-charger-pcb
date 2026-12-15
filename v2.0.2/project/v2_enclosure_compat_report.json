@@ -1,0 +1,3501 @@
+{
+  "pcb_components": 235,
+  "top_layer_count": 235,
+  "bottom_layer_count": 0,
+  "fixed_interface_checks": {
+    "J1401": {
+      "expected": [
+        12.4,
+        50.0,
+        90
+      ],
+      "actual": [
+        12.4,
+        50.0,
+        90
+      ],
+      "dx": 0.0,
+      "dy": 0.0,
+      "pass": true
+    },
+    "J101": {
+      "expected": [
+        94.3,
+        87.2,
+        0
+      ],
+      "actual": [
+        94.3,
+        87.2,
+        0
+      ],
+      "dx": 0.0,
+      "dy": 0.0,
+      "pass": true
+    },
+    "J201": {
+      "expected": [
+        94.3,
+        74.1,
+        0
+      ],
+      "actual": [
+        94.3,
+        74.1,
+        0
+      ],
+      "dx": 0.0,
+      "dy": 0.0,
+      "pass": true
+    },
+    "J301": {
+      "expected": [
+        94.3,
+        61.0,
+        0
+      ],
+      "actual": [
+        94.3,
+        61.0,
+        0
+      ],
+      "dx": 0.0,
+      "dy": 0.0,
+      "pass": true
+    },
+    "J401": {
+      "expected": [
+        94.3,
+        47.9,
+        0
+      ],
+      "actual": [
+        94.3,
+        47.9,
+        0
+      ],
+      "dx": 0.0,
+      "dy": 0.0,
+      "pass": true
+    },
+    "J501": {
+      "expected": [
+        94.2,
+        32.6,
+        270
+      ],
+      "actual": [
+        94.2,
+        32.6,
+        270
+      ],
+      "dx": 0.0,
+      "dy": 0.0,
+      "pass": true
+    },
+    "J601": {
+      "expected": [
+        94.2,
+        15.6,
+        270
+      ],
+      "actual": [
+        94.2,
+        15.6,
+        270
+      ],
+      "dx": 0.0,
+      "dy": 0.0,
+      "pass": true
+    },
+    "J701": {
+      "expected": [
+        11.8,
+        4.0,
+        0
+      ],
+      "actual": [
+        11.8,
+        4.0,
+        0
+      ],
+      "dx": 0.0,
+      "dy": 0.0,
+      "pass": true
+    },
+    "C1404": {
+      "expected": [
+        11.2,
+        81.0,
+        90
+      ],
+      "actual": [
+        11.2,
+        81.0,
+        90
+      ],
+      "dx": 0.0,
+      "dy": 0.0,
+      "pass": true
+    },
+    "C1405": {
+      "expected": [
+        11.2,
+        34.5,
+        90
+      ],
+      "actual": [
+        11.2,
+        34.5,
+        90
+      ],
+      "dx": 0.0,
+      "dy": 0.0,
+      "pass": true
+    }
+  },
+  "m3_holes_found": [
+    [
+      "M3_BL",
+      4.501,
+      4.501,
+      false
+    ],
+    [
+      "M3_BR",
+      95.499,
+      4.501,
+      false
+    ],
+    [
+      "M3_TL",
+      4.501,
+      95.499,
+      false
+    ],
+    [
+      "M3_TR",
+      95.499,
+      95.499,
+      false
+    ]
+  ],
+  "fan_zone_outliers": [],
+  "bus_corridor_17_5_to_21_4_intrusions": [],
+  "max_collision_mm3": 0.0,
+  "collision_count": 0,
+  "collisions": [],
+  "zero_collisions": true,
+  "enclosure_notes": {
+    "fan_6010_z_mm": [
+      17.5,
+      27.5
+    ],
+    "tallest_under_fan_mm": 13.0,
+    "fan_clearance_mm": 4.5,
+    "thermal_pad_xy_mm": [
+      18.0,
+      10.0,
+      90.0,
+      90.0
+    ],
+    "heatsink_xy_mm": [
+      12.0,
+      10.0,
+      92.0,
+      90.0
+    ]
+  },
+  "component_results": [
+    {
+      "designator": "C101",
+      "footprint": "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+      "bbox_mm": [
+        24.05,
+        82.2,
+        0.0,
+        34.05,
+        92.2,
+        13.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C103",
+      "footprint": "C1210",
+      "bbox_mm": [
+        36.36,
+        90.47,
+        0.0,
+        41.48,
+        93.63,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C104",
+      "footprint": "C1210",
+      "bbox_mm": [
+        36.36,
+        80.77,
+        0.0,
+        41.48,
+        83.93,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C105",
+      "footprint": "C0805",
+      "bbox_mm": [
+        41.75,
+        87.49,
+        0.0,
+        43.55,
+        91.41,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C106",
+      "footprint": "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+      "bbox_mm": [
+        64.55,
+        82.2,
+        0.0,
+        74.55,
+        92.2,
+        13.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C107",
+      "footprint": "C1210",
+      "bbox_mm": [
+        74.77,
+        87.84,
+        0.0,
+        77.93,
+        92.96,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C108",
+      "footprint": "C1210",
+      "bbox_mm": [
+        74.77,
+        81.44,
+        0.0,
+        77.93,
+        86.56,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C109",
+      "footprint": "C0805",
+      "bbox_mm": [
+        78.14,
+        91.1,
+        0.0,
+        82.06,
+        92.9,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C110",
+      "footprint": "C0805",
+      "bbox_mm": [
+        31.84,
+        91.82,
+        0.0,
+        35.76,
+        93.62,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C111",
+      "footprint": "C0805",
+      "bbox_mm": [
+        22.64,
+        80.78,
+        0.0,
+        26.56,
+        82.58,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C112",
+      "footprint": "C0805",
+      "bbox_mm": [
+        41.75,
+        82.99,
+        0.0,
+        43.55,
+        86.91,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C113",
+      "footprint": "C0805",
+      "bbox_mm": [
+        34.35,
+        87.39,
+        0.0,
+        36.15,
+        91.31,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C115",
+      "footprint": "C0805",
+      "bbox_mm": [
+        34.35,
+        83.09,
+        0.0,
+        36.15,
+        87.01,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C116",
+      "footprint": "C0805",
+      "bbox_mm": [
+        22.64,
+        91.82,
+        0.0,
+        26.56,
+        93.62,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C117",
+      "footprint": "C0805",
+      "bbox_mm": [
+        86.54,
+        82.85,
+        0.0,
+        90.46,
+        84.65,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C118",
+      "footprint": "C0805",
+      "bbox_mm": [
+        88.9,
+        89.64,
+        0.0,
+        90.7,
+        93.56,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C121",
+      "footprint": "C0805",
+      "bbox_mm": [
+        82.34,
+        82.45,
+        0.0,
+        86.26,
+        84.25,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C123",
+      "footprint": "C0805",
+      "bbox_mm": [
+        51.31,
+        83.29,
+        0.0,
+        53.11,
+        87.21,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C1402",
+      "footprint": "C1210",
+      "bbox_mm": [
+        8.94,
+        88.42,
+        0.0,
+        14.06,
+        91.58,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C1403",
+      "footprint": "C1210",
+      "bbox_mm": [
+        8.94,
+        92.42,
+        0.0,
+        14.06,
+        95.58,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C1404",
+      "footprint": "CAP-TH_BD12.5-P5.00-D0.6-FD",
+      "bbox_mm": [
+        4.95,
+        74.75,
+        0.0,
+        17.45,
+        87.25,
+        26.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C1405",
+      "footprint": "CAP-TH_BD12.5-P5.00-D0.6-FD",
+      "bbox_mm": [
+        4.95,
+        28.25,
+        0.0,
+        17.45,
+        40.75,
+        26.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C201",
+      "footprint": "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+      "bbox_mm": [
+        24.05,
+        69.1,
+        0.0,
+        34.05,
+        79.1,
+        13.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C203",
+      "footprint": "C1210",
+      "bbox_mm": [
+        36.36,
+        77.37,
+        0.0,
+        41.48,
+        80.53,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C204",
+      "footprint": "C1210",
+      "bbox_mm": [
+        36.36,
+        67.67,
+        0.0,
+        41.48,
+        70.83,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C205",
+      "footprint": "C0805",
+      "bbox_mm": [
+        41.75,
+        74.39,
+        0.0,
+        43.55,
+        78.31,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C206",
+      "footprint": "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+      "bbox_mm": [
+        64.55,
+        69.1,
+        0.0,
+        74.55,
+        79.1,
+        13.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C207",
+      "footprint": "C1210",
+      "bbox_mm": [
+        74.77,
+        74.74,
+        0.0,
+        77.93,
+        79.86,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C208",
+      "footprint": "C1210",
+      "bbox_mm": [
+        74.77,
+        68.34,
+        0.0,
+        77.93,
+        73.46,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C209",
+      "footprint": "C0805",
+      "bbox_mm": [
+        78.14,
+        78.0,
+        0.0,
+        82.06,
+        79.8,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C210",
+      "footprint": "C0805",
+      "bbox_mm": [
+        31.84,
+        78.72,
+        0.0,
+        35.76,
+        80.52,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C211",
+      "footprint": "C0805",
+      "bbox_mm": [
+        22.64,
+        67.68,
+        0.0,
+        26.56,
+        69.48,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C212",
+      "footprint": "C0805",
+      "bbox_mm": [
+        41.75,
+        69.89,
+        0.0,
+        43.55,
+        73.81,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C213",
+      "footprint": "C0805",
+      "bbox_mm": [
+        34.35,
+        74.29,
+        0.0,
+        36.15,
+        78.21,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C215",
+      "footprint": "C0805",
+      "bbox_mm": [
+        34.35,
+        69.99,
+        0.0,
+        36.15,
+        73.91,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C216",
+      "footprint": "C0805",
+      "bbox_mm": [
+        22.64,
+        78.72,
+        0.0,
+        26.56,
+        80.52,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C217",
+      "footprint": "C0805",
+      "bbox_mm": [
+        86.54,
+        69.75,
+        0.0,
+        90.46,
+        71.55,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C218",
+      "footprint": "C0805",
+      "bbox_mm": [
+        88.9,
+        76.54,
+        0.0,
+        90.7,
+        80.46,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C221",
+      "footprint": "C0805",
+      "bbox_mm": [
+        82.34,
+        69.35,
+        0.0,
+        86.26,
+        71.15,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C223",
+      "footprint": "C0805",
+      "bbox_mm": [
+        51.31,
+        70.19,
+        0.0,
+        53.11,
+        74.11,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C301",
+      "footprint": "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+      "bbox_mm": [
+        24.05,
+        56.0,
+        0.0,
+        34.05,
+        66.0,
+        13.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C303",
+      "footprint": "C1210",
+      "bbox_mm": [
+        36.36,
+        64.27,
+        0.0,
+        41.48,
+        67.43,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C304",
+      "footprint": "C1210",
+      "bbox_mm": [
+        36.36,
+        54.57,
+        0.0,
+        41.48,
+        57.73,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C305",
+      "footprint": "C0805",
+      "bbox_mm": [
+        41.75,
+        61.29,
+        0.0,
+        43.55,
+        65.21,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C306",
+      "footprint": "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+      "bbox_mm": [
+        64.55,
+        56.0,
+        0.0,
+        74.55,
+        66.0,
+        13.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C307",
+      "footprint": "C1210",
+      "bbox_mm": [
+        74.77,
+        61.64,
+        0.0,
+        77.93,
+        66.76,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C308",
+      "footprint": "C1210",
+      "bbox_mm": [
+        74.77,
+        55.24,
+        0.0,
+        77.93,
+        60.36,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C309",
+      "footprint": "C0805",
+      "bbox_mm": [
+        78.14,
+        64.9,
+        0.0,
+        82.06,
+        66.7,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C310",
+      "footprint": "C0805",
+      "bbox_mm": [
+        31.84,
+        65.62,
+        0.0,
+        35.76,
+        67.42,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C311",
+      "footprint": "C0805",
+      "bbox_mm": [
+        22.64,
+        54.58,
+        0.0,
+        26.56,
+        56.38,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C312",
+      "footprint": "C0805",
+      "bbox_mm": [
+        41.75,
+        56.79,
+        0.0,
+        43.55,
+        60.71,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C313",
+      "footprint": "C0805",
+      "bbox_mm": [
+        34.35,
+        61.19,
+        0.0,
+        36.15,
+        65.11,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C315",
+      "footprint": "C0805",
+      "bbox_mm": [
+        34.35,
+        56.89,
+        0.0,
+        36.15,
+        60.81,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C316",
+      "footprint": "C0805",
+      "bbox_mm": [
+        22.64,
+        65.62,
+        0.0,
+        26.56,
+        67.42,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C317",
+      "footprint": "C0805",
+      "bbox_mm": [
+        86.54,
+        56.65,
+        0.0,
+        90.46,
+        58.45,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C318",
+      "footprint": "C0805",
+      "bbox_mm": [
+        88.9,
+        63.44,
+        0.0,
+        90.7,
+        67.36,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C321",
+      "footprint": "C0805",
+      "bbox_mm": [
+        82.34,
+        56.25,
+        0.0,
+        86.26,
+        58.05,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C323",
+      "footprint": "C0805",
+      "bbox_mm": [
+        51.31,
+        57.09,
+        0.0,
+        53.11,
+        61.01,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C401",
+      "footprint": "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+      "bbox_mm": [
+        24.05,
+        42.9,
+        0.0,
+        34.05,
+        52.9,
+        13.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C403",
+      "footprint": "C1210",
+      "bbox_mm": [
+        36.36,
+        51.17,
+        0.0,
+        41.48,
+        54.33,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C404",
+      "footprint": "C1210",
+      "bbox_mm": [
+        36.36,
+        41.47,
+        0.0,
+        41.48,
+        44.63,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C405",
+      "footprint": "C0805",
+      "bbox_mm": [
+        41.75,
+        48.19,
+        0.0,
+        43.55,
+        52.11,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C406",
+      "footprint": "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+      "bbox_mm": [
+        64.55,
+        42.9,
+        0.0,
+        74.55,
+        52.9,
+        13.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C407",
+      "footprint": "C1210",
+      "bbox_mm": [
+        74.77,
+        48.54,
+        0.0,
+        77.93,
+        53.66,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C408",
+      "footprint": "C1210",
+      "bbox_mm": [
+        74.77,
+        42.14,
+        0.0,
+        77.93,
+        47.26,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C409",
+      "footprint": "C0805",
+      "bbox_mm": [
+        78.14,
+        51.8,
+        0.0,
+        82.06,
+        53.6,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C410",
+      "footprint": "C0805",
+      "bbox_mm": [
+        31.84,
+        52.52,
+        0.0,
+        35.76,
+        54.32,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C411",
+      "footprint": "C0805",
+      "bbox_mm": [
+        22.64,
+        41.48,
+        0.0,
+        26.56,
+        43.28,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C412",
+      "footprint": "C0805",
+      "bbox_mm": [
+        41.75,
+        43.69,
+        0.0,
+        43.55,
+        47.61,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C413",
+      "footprint": "C0805",
+      "bbox_mm": [
+        34.35,
+        48.09,
+        0.0,
+        36.15,
+        52.01,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C415",
+      "footprint": "C0805",
+      "bbox_mm": [
+        34.35,
+        43.79,
+        0.0,
+        36.15,
+        47.71,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C416",
+      "footprint": "C0805",
+      "bbox_mm": [
+        22.64,
+        52.52,
+        0.0,
+        26.56,
+        54.32,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C417",
+      "footprint": "C0805",
+      "bbox_mm": [
+        86.54,
+        43.55,
+        0.0,
+        90.46,
+        45.35,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C418",
+      "footprint": "C0805",
+      "bbox_mm": [
+        88.9,
+        50.34,
+        0.0,
+        90.7,
+        54.26,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C421",
+      "footprint": "C0805",
+      "bbox_mm": [
+        82.34,
+        43.15,
+        0.0,
+        86.26,
+        44.95,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C423",
+      "footprint": "C0805",
+      "bbox_mm": [
+        51.31,
+        43.99,
+        0.0,
+        53.11,
+        47.91,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C501",
+      "footprint": "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+      "bbox_mm": [
+        24.05,
+        27.6,
+        0.0,
+        34.05,
+        37.6,
+        13.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C503",
+      "footprint": "C1210",
+      "bbox_mm": [
+        36.36,
+        35.87,
+        0.0,
+        41.48,
+        39.03,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C504",
+      "footprint": "C1210",
+      "bbox_mm": [
+        36.36,
+        26.17,
+        0.0,
+        41.48,
+        29.33,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C505",
+      "footprint": "C0805",
+      "bbox_mm": [
+        41.75,
+        32.89,
+        0.0,
+        43.55,
+        36.81,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C506",
+      "footprint": "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+      "bbox_mm": [
+        69.15,
+        27.6,
+        0.0,
+        79.15,
+        37.6,
+        13.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C507",
+      "footprint": "C1210",
+      "bbox_mm": [
+        79.47,
+        33.24,
+        0.0,
+        82.63,
+        38.36,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C508",
+      "footprint": "C1210",
+      "bbox_mm": [
+        79.47,
+        26.84,
+        0.0,
+        82.63,
+        31.96,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C509",
+      "footprint": "C0805",
+      "bbox_mm": [
+        79.09,
+        38.6,
+        0.0,
+        83.01,
+        40.4,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C510",
+      "footprint": "C0805",
+      "bbox_mm": [
+        25.04,
+        24.75,
+        0.0,
+        28.96,
+        26.55,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C511",
+      "footprint": "C0805",
+      "bbox_mm": [
+        34.25,
+        28.49,
+        0.0,
+        36.05,
+        32.41,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C512",
+      "footprint": "C0805",
+      "bbox_mm": [
+        41.75,
+        28.39,
+        0.0,
+        43.55,
+        32.31,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C513",
+      "footprint": "C0805",
+      "bbox_mm": [
+        34.25,
+        32.79,
+        0.0,
+        36.05,
+        36.71,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C515",
+      "footprint": "C0805",
+      "bbox_mm": [
+        31.84,
+        38.65,
+        0.0,
+        35.76,
+        40.45,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C516",
+      "footprint": "C0805",
+      "bbox_mm": [
+        25.04,
+        38.65,
+        0.0,
+        28.96,
+        40.45,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C519",
+      "footprint": "C1210",
+      "bbox_mm": [
+        87.52,
+        24.54,
+        0.0,
+        90.68,
+        29.66,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C522",
+      "footprint": "C1210",
+      "bbox_mm": [
+        71.44,
+        24.22,
+        0.0,
+        76.56,
+        27.38,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C523",
+      "footprint": "C0805",
+      "bbox_mm": [
+        51.37,
+        28.69,
+        0.0,
+        53.17,
+        32.61,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C601",
+      "footprint": "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+      "bbox_mm": [
+        24.05,
+        10.6,
+        0.0,
+        34.05,
+        20.6,
+        13.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C603",
+      "footprint": "C1210",
+      "bbox_mm": [
+        36.36,
+        18.87,
+        0.0,
+        41.48,
+        22.03,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C604",
+      "footprint": "C1210",
+      "bbox_mm": [
+        36.36,
+        9.17,
+        0.0,
+        41.48,
+        12.33,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C605",
+      "footprint": "C0805",
+      "bbox_mm": [
+        41.75,
+        15.89,
+        0.0,
+        43.55,
+        19.81,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C606",
+      "footprint": "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+      "bbox_mm": [
+        69.15,
+        10.6,
+        0.0,
+        79.15,
+        20.6,
+        13.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C607",
+      "footprint": "C1210",
+      "bbox_mm": [
+        79.47,
+        16.24,
+        0.0,
+        82.63,
+        21.36,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C608",
+      "footprint": "C1210",
+      "bbox_mm": [
+        79.47,
+        9.84,
+        0.0,
+        82.63,
+        14.96,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C609",
+      "footprint": "C0805",
+      "bbox_mm": [
+        79.09,
+        21.6,
+        0.0,
+        83.01,
+        23.4,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C610",
+      "footprint": "C0805",
+      "bbox_mm": [
+        25.04,
+        7.75,
+        0.0,
+        28.96,
+        9.55,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C611",
+      "footprint": "C0805",
+      "bbox_mm": [
+        34.25,
+        11.49,
+        0.0,
+        36.05,
+        15.41,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C612",
+      "footprint": "C0805",
+      "bbox_mm": [
+        41.75,
+        11.39,
+        0.0,
+        43.55,
+        15.31,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C613",
+      "footprint": "C0805",
+      "bbox_mm": [
+        34.25,
+        15.79,
+        0.0,
+        36.05,
+        19.71,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C615",
+      "footprint": "C0805",
+      "bbox_mm": [
+        31.84,
+        21.65,
+        0.0,
+        35.76,
+        23.45,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C616",
+      "footprint": "C0805",
+      "bbox_mm": [
+        25.04,
+        21.65,
+        0.0,
+        28.96,
+        23.45,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C619",
+      "footprint": "C1210",
+      "bbox_mm": [
+        87.52,
+        7.54,
+        0.0,
+        90.68,
+        12.66,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C622",
+      "footprint": "C1210",
+      "bbox_mm": [
+        71.44,
+        7.22,
+        0.0,
+        76.56,
+        10.38,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C623",
+      "footprint": "C0805",
+      "bbox_mm": [
+        51.37,
+        11.69,
+        0.0,
+        53.17,
+        15.61,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C701",
+      "footprint": "C1210",
+      "bbox_mm": [
+        6.82,
+        22.32,
+        0.0,
+        9.98,
+        27.44,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C702",
+      "footprint": "C1210",
+      "bbox_mm": [
+        10.22,
+        22.32,
+        0.0,
+        13.38,
+        27.44,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C703",
+      "footprint": "C1210",
+      "bbox_mm": [
+        16.02,
+        2.34,
+        0.0,
+        19.18,
+        7.46,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C704",
+      "footprint": "C1210",
+      "bbox_mm": [
+        12.04,
+        18.42,
+        0.0,
+        17.16,
+        21.58,
+        2.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C705",
+      "footprint": "C0805",
+      "bbox_mm": [
+        7.7,
+        10.24,
+        0.0,
+        9.5,
+        14.16,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C706",
+      "footprint": "C0805",
+      "bbox_mm": [
+        1.14,
+        16.6,
+        0.0,
+        5.06,
+        18.4,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "C707",
+      "footprint": "C0805",
+      "bbox_mm": [
+        1.14,
+        14.5,
+        0.0,
+        5.06,
+        16.3,
+        1.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "D101",
+      "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+      "bbox_mm": [
+        90.81,
+        80.93,
+        0.0,
+        94.28,
+        84.29,
+        1.3
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "D102",
+      "footprint": "SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR",
+      "bbox_mm": [
+        94.66,
+        80.98,
+        0.0,
+        97.74,
+        84.52,
+        1.3
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "D1401",
+      "footprint": "SMC_L6.9-W5.9-LS8.0-RD",
+      "bbox_mm": [
+        1.76,
+        66.89,
+        0.0,
+        11.84,
+        73.11,
+        2.6
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "D201",
+      "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+      "bbox_mm": [
+        90.81,
+        67.83,
+        0.0,
+        94.28,
+        71.19,
+        1.3
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "D202",
+      "footprint": "SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR",
+      "bbox_mm": [
+        94.66,
+        67.88,
+        0.0,
+        97.74,
+        71.42,
+        1.3
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "D301",
+      "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+      "bbox_mm": [
+        90.81,
+        54.73,
+        0.0,
+        94.28,
+        58.09,
+        1.3
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "D302",
+      "footprint": "SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR",
+      "bbox_mm": [
+        94.66,
+        54.78,
+        0.0,
+        97.74,
+        58.32,
+        1.3
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "D401",
+      "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+      "bbox_mm": [
+        90.81,
+        41.63,
+        0.0,
+        94.28,
+        44.99,
+        1.3
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "D402",
+      "footprint": "SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR",
+      "bbox_mm": [
+        94.66,
+        41.68,
+        0.0,
+        97.74,
+        45.22,
+        1.3
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "D501",
+      "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+      "bbox_mm": [
+        87.41,
+        29.98,
+        0.0,
+        90.88,
+        33.34,
+        1.3
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "D601",
+      "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+      "bbox_mm": [
+        87.41,
+        12.98,
+        0.0,
+        90.88,
+        16.34,
+        1.3
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "F1001",
+      "footprint": "F2410",
+      "bbox_mm": [
+        20.2,
+        56.94,
+        0.0,
+        23.8,
+        65.06,
+        2.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "F1101",
+      "footprint": "F2410",
+      "bbox_mm": [
+        20.2,
+        43.84,
+        0.0,
+        23.8,
+        51.96,
+        2.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "F1201",
+      "footprint": "F2410",
+      "bbox_mm": [
+        20.2,
+        28.54,
+        0.0,
+        23.8,
+        36.66,
+        2.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "F1301",
+      "footprint": "F2410",
+      "bbox_mm": [
+        20.2,
+        11.54,
+        0.0,
+        23.8,
+        19.66,
+        2.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "F1401",
+      "footprint": "FUSE-SMD_L12.1-W4.5",
+      "bbox_mm": [
+        1.45,
+        59.2,
+        0.0,
+        16.95,
+        64.8,
+        4.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "F801",
+      "footprint": "F2410",
+      "bbox_mm": [
+        20.2,
+        83.14,
+        0.0,
+        23.8,
+        91.26,
+        2.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "F901",
+      "footprint": "F2410",
+      "bbox_mm": [
+        20.2,
+        70.04,
+        0.0,
+        23.8,
+        78.16,
+        2.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "J101",
+      "footprint": "USB-C-SMD_USB4145-03-0070-C",
+      "bbox_mm": [
+        89.83,
+        85.62,
+        0.0,
+        98.77,
+        88.78,
+        7.46
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "J1401",
+      "footprint": "TH_2P-XT60PW-F",
+      "bbox_mm": [
+        0.0,
+        42.25,
+        -3.0,
+        17.15,
+        57.75,
+        8.4
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "J201",
+      "footprint": "USB-C-SMD_USB4145-03-0070-C",
+      "bbox_mm": [
+        89.83,
+        72.52,
+        0.0,
+        98.77,
+        75.68,
+        7.46
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "J301",
+      "footprint": "USB-C-SMD_USB4145-03-0070-C",
+      "bbox_mm": [
+        89.83,
+        59.42,
+        0.0,
+        98.77,
+        62.58,
+        7.46
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "J401",
+      "footprint": "USB-C-SMD_USB4145-03-0070-C",
+      "bbox_mm": [
+        89.83,
+        46.32,
+        0.0,
+        98.77,
+        49.48,
+        7.46
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "J501",
+      "footprint": "USB-A-TH_USB-125-W-CU-5A",
+      "bbox_mm": [
+        90.5,
+        26.05,
+        -2.5,
+        97.9,
+        39.15,
+        10.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "J601",
+      "footprint": "USB-A-TH_USB-125-W-CU-5A",
+      "bbox_mm": [
+        90.5,
+        9.05,
+        -2.5,
+        97.9,
+        22.15,
+        10.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "J701",
+      "footprint": "CONN-TH_B2B-PH-K-S",
+      "bbox_mm": [
+        8.8,
+        2.2,
+        -3.0,
+        14.8,
+        6.8,
+        11.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "L101",
+      "footprint": "IND-SMD_L11.9-W11.0_APS1060",
+      "bbox_mm": [
+        53.39,
+        81.23,
+        0.0,
+        64.31,
+        93.17,
+        10.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "L201",
+      "footprint": "IND-SMD_L11.9-W11.0_APS1060",
+      "bbox_mm": [
+        53.39,
+        68.13,
+        0.0,
+        64.31,
+        80.07,
+        10.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "L301",
+      "footprint": "IND-SMD_L11.9-W11.0_APS1060",
+      "bbox_mm": [
+        53.39,
+        55.03,
+        0.0,
+        64.31,
+        66.97,
+        10.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "L401",
+      "footprint": "IND-SMD_L11.9-W11.0_APS1060",
+      "bbox_mm": [
+        53.39,
+        41.93,
+        0.0,
+        64.31,
+        53.87,
+        10.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "L501",
+      "footprint": "IND-SMD_L13.8-W12.8",
+      "bbox_mm": [
+        53.51,
+        26.2,
+        0.0,
+        68.79,
+        39.0,
+        6.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "L601",
+      "footprint": "IND-SMD_L13.8-W12.8",
+      "bbox_mm": [
+        53.51,
+        9.2,
+        0.0,
+        68.79,
+        22.0,
+        6.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "L701",
+      "footprint": "IND-SMD_L6.0-W6.0_SMNR6045",
+      "bbox_mm": [
+        9.85,
+        7.8,
+        0.0,
+        17.55,
+        14.2,
+        4.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "Q101",
+      "footprint": "VSON-CLIP-8_L5.0-W6.0-P1.27-BL",
+      "bbox_mm": [
+        43.9,
+        81.35,
+        0.0,
+        51.03,
+        86.7,
+        1.2
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "Q102",
+      "footprint": "VSON-CLIP-8_L5.0-W6.0-P1.27-BL",
+      "bbox_mm": [
+        43.77,
+        87.7,
+        0.0,
+        50.9,
+        93.05,
+        1.2
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "Q103",
+      "footprint": "TDSON-8_L5.9-W5.2-P1.27-BL-1",
+      "bbox_mm": [
+        83.19,
+        86.74,
+        0.0,
+        88.6,
+        93.88,
+        1.2
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "Q201",
+      "footprint": "VSON-CLIP-8_L5.0-W6.0-P1.27-BL",
+      "bbox_mm": [
+        43.9,
+        68.25,
+        0.0,
+        51.03,
+        73.6,
+        1.2
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "Q202",
+      "footprint": "VSON-CLIP-8_L5.0-W6.0-P1.27-BL",
+      "bbox_mm": [
+        43.77,
+        74.6,
+        0.0,
+        50.9,
+        79.95,
+        1.2
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "Q203",
+      "footprint": "TDSON-8_L5.9-W5.2-P1.27-BL-1",
+      "bbox_mm": [
+        83.19,
+        73.64,
+        0.0,
+        88.6,
+        80.78,
+        1.2
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "Q301",
+      "footprint": "VSON-CLIP-8_L5.0-W6.0-P1.27-BL",
+      "bbox_mm": [
+        43.9,
+        55.15,
+        0.0,
+        51.03,
+        60.5,
+        1.2
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "Q302",
+      "footprint": "VSON-CLIP-8_L5.0-W6.0-P1.27-BL",
+      "bbox_mm": [
+        43.77,
+        61.5,
+        0.0,
+        50.9,
+        66.85,
+        1.2
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "Q303",
+      "footprint": "TDSON-8_L5.9-W5.2-P1.27-BL-1",
+      "bbox_mm": [
+        83.19,
+        60.54,
+        0.0,
+        88.6,
+        67.68,
+        1.2
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "Q401",
+      "footprint": "VSON-CLIP-8_L5.0-W6.0-P1.27-BL",
+      "bbox_mm": [
+        43.9,
+        42.05,
+        0.0,
+        51.03,
+        47.4,
+        1.2
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "Q402",
+      "footprint": "VSON-CLIP-8_L5.0-W6.0-P1.27-BL",
+      "bbox_mm": [
+        43.77,
+        48.4,
+        0.0,
+        50.9,
+        53.75,
+        1.2
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "Q403",
+      "footprint": "TDSON-8_L5.9-W5.2-P1.27-BL-1",
+      "bbox_mm": [
+        83.19,
+        47.44,
+        0.0,
+        88.6,
+        54.58,
+        1.2
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "Q501",
+      "footprint": "VSON-CLIP-8_L5.0-W6.0-P1.27-BL",
+      "bbox_mm": [
+        43.9,
+        26.75,
+        0.0,
+        51.03,
+        32.1,
+        1.2
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "Q502",
+      "footprint": "VSON-CLIP-8_L5.0-W6.0-P1.27-BL",
+      "bbox_mm": [
+        43.77,
+        33.1,
+        0.0,
+        50.9,
+        38.45,
+        1.2
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "Q504",
+      "footprint": "TDSON-8_L5.9-W5.2-P1.27-BL-1",
+      "bbox_mm": [
+        83.74,
+        35.05,
+        0.0,
+        90.88,
+        40.46,
+        1.2
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "Q601",
+      "footprint": "VSON-CLIP-8_L5.0-W6.0-P1.27-BL",
+      "bbox_mm": [
+        43.9,
+        9.75,
+        0.0,
+        51.03,
+        15.1,
+        1.2
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "Q602",
+      "footprint": "VSON-CLIP-8_L5.0-W6.0-P1.27-BL",
+      "bbox_mm": [
+        43.77,
+        16.1,
+        0.0,
+        50.9,
+        21.45,
+        1.2
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "Q604",
+      "footprint": "TDSON-8_L5.9-W5.2-P1.27-BL-1",
+      "bbox_mm": [
+        83.74,
+        18.05,
+        0.0,
+        90.88,
+        23.46,
+        1.2
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R101",
+      "footprint": "R2512",
+      "bbox_mm": [
+        78.14,
+        82.06,
+        0.0,
+        82.06,
+        89.94,
+        0.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R103",
+      "footprint": "R0805",
+      "bbox_mm": [
+        32.04,
+        80.76,
+        0.0,
+        35.56,
+        82.6,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R104",
+      "footprint": "R0805",
+      "bbox_mm": [
+        82.54,
+        84.53,
+        0.0,
+        86.06,
+        86.37,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R105",
+      "footprint": "R0805",
+      "bbox_mm": [
+        51.29,
+        87.44,
+        0.0,
+        53.13,
+        90.96,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R1401",
+      "footprint": "R0805",
+      "bbox_mm": [
+        13.54,
+        67.58,
+        0.0,
+        17.06,
+        69.42,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R1402",
+      "footprint": "R0805",
+      "bbox_mm": [
+        13.54,
+        70.58,
+        0.0,
+        17.06,
+        72.42,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R201",
+      "footprint": "R2512",
+      "bbox_mm": [
+        78.14,
+        68.96,
+        0.0,
+        82.06,
+        76.84,
+        0.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R203",
+      "footprint": "R0805",
+      "bbox_mm": [
+        32.04,
+        67.66,
+        0.0,
+        35.56,
+        69.5,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R204",
+      "footprint": "R0805",
+      "bbox_mm": [
+        82.54,
+        71.43,
+        0.0,
+        86.06,
+        73.27,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R205",
+      "footprint": "R0805",
+      "bbox_mm": [
+        51.29,
+        74.34,
+        0.0,
+        53.13,
+        77.86,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R301",
+      "footprint": "R2512",
+      "bbox_mm": [
+        78.14,
+        55.86,
+        0.0,
+        82.06,
+        63.74,
+        0.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R303",
+      "footprint": "R0805",
+      "bbox_mm": [
+        32.04,
+        54.56,
+        0.0,
+        35.56,
+        56.4,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R304",
+      "footprint": "R0805",
+      "bbox_mm": [
+        82.54,
+        58.33,
+        0.0,
+        86.06,
+        60.17,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R305",
+      "footprint": "R0805",
+      "bbox_mm": [
+        51.29,
+        61.24,
+        0.0,
+        53.13,
+        64.76,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R401",
+      "footprint": "R2512",
+      "bbox_mm": [
+        78.14,
+        42.76,
+        0.0,
+        82.06,
+        50.64,
+        0.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R403",
+      "footprint": "R0805",
+      "bbox_mm": [
+        32.04,
+        41.46,
+        0.0,
+        35.56,
+        43.3,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R404",
+      "footprint": "R0805",
+      "bbox_mm": [
+        82.54,
+        45.23,
+        0.0,
+        86.06,
+        47.07,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R405",
+      "footprint": "R0805",
+      "bbox_mm": [
+        51.29,
+        48.14,
+        0.0,
+        53.13,
+        51.66,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R501",
+      "footprint": "R2512",
+      "bbox_mm": [
+        82.89,
+        26.66,
+        0.0,
+        86.81,
+        34.54,
+        0.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R503",
+      "footprint": "R0805",
+      "bbox_mm": [
+        32.04,
+        24.73,
+        0.0,
+        35.56,
+        26.57,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R504",
+      "footprint": "R0805",
+      "bbox_mm": [
+        45.64,
+        24.33,
+        0.0,
+        49.16,
+        26.17,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R505",
+      "footprint": "R0805",
+      "bbox_mm": [
+        51.35,
+        32.84,
+        0.0,
+        53.19,
+        36.36,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R506",
+      "footprint": "R0805",
+      "bbox_mm": [
+        41.44,
+        24.08,
+        0.0,
+        44.96,
+        25.92,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R507",
+      "footprint": "R0805",
+      "bbox_mm": [
+        37.34,
+        39.28,
+        0.0,
+        40.86,
+        41.12,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R601",
+      "footprint": "R2512",
+      "bbox_mm": [
+        82.89,
+        9.66,
+        0.0,
+        86.81,
+        17.54,
+        0.8
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R603",
+      "footprint": "R0805",
+      "bbox_mm": [
+        32.04,
+        7.73,
+        0.0,
+        35.56,
+        9.57,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R604",
+      "footprint": "R0805",
+      "bbox_mm": [
+        45.64,
+        7.33,
+        0.0,
+        49.16,
+        9.17,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R605",
+      "footprint": "R0805",
+      "bbox_mm": [
+        51.35,
+        15.84,
+        0.0,
+        53.19,
+        19.36,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R606",
+      "footprint": "R0805",
+      "bbox_mm": [
+        41.44,
+        7.08,
+        0.0,
+        44.96,
+        8.92,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R607",
+      "footprint": "R0805",
+      "bbox_mm": [
+        37.34,
+        22.28,
+        0.0,
+        40.86,
+        24.12,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R701",
+      "footprint": "R0805",
+      "bbox_mm": [
+        3.08,
+        22.64,
+        0.0,
+        4.92,
+        26.16,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R702",
+      "footprint": "R0805",
+      "bbox_mm": [
+        4.98,
+        10.74,
+        0.0,
+        6.82,
+        14.26,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R703",
+      "footprint": "R0805",
+      "bbox_mm": [
+        2.83,
+        10.74,
+        0.0,
+        4.67,
+        14.26,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "R704",
+      "footprint": "R0805",
+      "bbox_mm": [
+        1.34,
+        18.68,
+        0.0,
+        4.86,
+        20.52,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "RT101",
+      "footprint": "R0805",
+      "bbox_mm": [
+        65.24,
+        79.73,
+        0.0,
+        68.76,
+        81.57,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "RT201",
+      "footprint": "R0805",
+      "bbox_mm": [
+        65.24,
+        66.63,
+        0.0,
+        68.76,
+        68.47,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "RT301",
+      "footprint": "R0805",
+      "bbox_mm": [
+        65.24,
+        53.53,
+        0.0,
+        68.76,
+        55.37,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "RT401",
+      "footprint": "R0805",
+      "bbox_mm": [
+        65.24,
+        40.43,
+        0.0,
+        68.76,
+        42.27,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "RT501",
+      "footprint": "R0805",
+      "bbox_mm": [
+        49.64,
+        24.18,
+        0.0,
+        53.16,
+        26.02,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "RT601",
+      "footprint": "R0805",
+      "bbox_mm": [
+        49.64,
+        7.18,
+        0.0,
+        53.16,
+        9.02,
+        0.7
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "TP101",
+      "footprint": "HDR-TH_1P-P2.54-V-M",
+      "bbox_mm": [
+        62.72,
+        95.57,
+        0.0,
+        64.28,
+        97.13,
+        8.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "TP102",
+      "footprint": "HDR-TH_1P-P2.54-V-M",
+      "bbox_mm": [
+        65.26,
+        95.57,
+        0.0,
+        66.82,
+        97.13,
+        8.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "TP103",
+      "footprint": "HDR-TH_1P-P2.54-V-M",
+      "bbox_mm": [
+        67.8,
+        95.57,
+        0.0,
+        69.36,
+        97.13,
+        8.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "TP104",
+      "footprint": "HDR-TH_1P-P2.54-V-M",
+      "bbox_mm": [
+        70.34,
+        95.57,
+        0.0,
+        71.9,
+        97.13,
+        8.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "TP105",
+      "footprint": "HDR-TH_1P-P2.54-V-M",
+      "bbox_mm": [
+        72.88,
+        95.57,
+        0.0,
+        74.44,
+        97.13,
+        8.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "TP201",
+      "footprint": "HDR-TH_1P-P2.54-V-M",
+      "bbox_mm": [
+        48.72,
+        95.57,
+        0.0,
+        50.28,
+        97.13,
+        8.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "TP202",
+      "footprint": "HDR-TH_1P-P2.54-V-M",
+      "bbox_mm": [
+        51.26,
+        95.57,
+        0.0,
+        52.82,
+        97.13,
+        8.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "TP203",
+      "footprint": "HDR-TH_1P-P2.54-V-M",
+      "bbox_mm": [
+        53.8,
+        95.57,
+        0.0,
+        55.36,
+        97.13,
+        8.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "TP204",
+      "footprint": "HDR-TH_1P-P2.54-V-M",
+      "bbox_mm": [
+        56.34,
+        95.57,
+        0.0,
+        57.9,
+        97.13,
+        8.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "TP205",
+      "footprint": "HDR-TH_1P-P2.54-V-M",
+      "bbox_mm": [
+        58.88,
+        95.57,
+        0.0,
+        60.44,
+        97.13,
+        8.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "TP301",
+      "footprint": "HDR-TH_1P-P2.54-V-M",
+      "bbox_mm": [
+        34.72,
+        95.57,
+        0.0,
+        36.28,
+        97.13,
+        8.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "TP302",
+      "footprint": "HDR-TH_1P-P2.54-V-M",
+      "bbox_mm": [
+        37.26,
+        95.57,
+        0.0,
+        38.82,
+        97.13,
+        8.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "TP303",
+      "footprint": "HDR-TH_1P-P2.54-V-M",
+      "bbox_mm": [
+        39.8,
+        95.57,
+        0.0,
+        41.36,
+        97.13,
+        8.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "TP304",
+      "footprint": "HDR-TH_1P-P2.54-V-M",
+      "bbox_mm": [
+        42.34,
+        95.57,
+        0.0,
+        43.9,
+        97.13,
+        8.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "TP305",
+      "footprint": "HDR-TH_1P-P2.54-V-M",
+      "bbox_mm": [
+        44.88,
+        95.57,
+        0.0,
+        46.44,
+        97.13,
+        8.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "TP401",
+      "footprint": "HDR-TH_1P-P2.54-V-M",
+      "bbox_mm": [
+        20.72,
+        95.57,
+        0.0,
+        22.28,
+        97.13,
+        8.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "TP402",
+      "footprint": "HDR-TH_1P-P2.54-V-M",
+      "bbox_mm": [
+        23.26,
+        95.57,
+        0.0,
+        24.82,
+        97.13,
+        8.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "TP403",
+      "footprint": "HDR-TH_1P-P2.54-V-M",
+      "bbox_mm": [
+        25.8,
+        95.57,
+        0.0,
+        27.36,
+        97.13,
+        8.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "TP404",
+      "footprint": "HDR-TH_1P-P2.54-V-M",
+      "bbox_mm": [
+        28.34,
+        95.57,
+        0.0,
+        29.9,
+        97.13,
+        8.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "TP405",
+      "footprint": "HDR-TH_1P-P2.54-V-M",
+      "bbox_mm": [
+        30.88,
+        95.57,
+        0.0,
+        32.44,
+        97.13,
+        8.5
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "U101",
+      "footprint": "QFN-32_L4.0-W4.0-P0.40-BL-EP2.8",
+      "bbox_mm": [
+        36.41,
+        84.8,
+        0.0,
+        41.3,
+        89.6,
+        1.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "U201",
+      "footprint": "QFN-32_L4.0-W4.0-P0.40-BL-EP2.8",
+      "bbox_mm": [
+        36.41,
+        71.7,
+        0.0,
+        41.3,
+        76.5,
+        1.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "U301",
+      "footprint": "QFN-32_L4.0-W4.0-P0.40-BL-EP2.8",
+      "bbox_mm": [
+        36.41,
+        58.6,
+        0.0,
+        41.3,
+        63.4,
+        1.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "U401",
+      "footprint": "QFN-32_L4.0-W4.0-P0.40-BL-EP2.8",
+      "bbox_mm": [
+        36.41,
+        45.5,
+        0.0,
+        41.3,
+        50.3,
+        1.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "U501",
+      "footprint": "QFN-28_L4.0-W4.0-P0.40-BL-EP",
+      "bbox_mm": [
+        36.49,
+        30.36,
+        0.0,
+        41.34,
+        34.84,
+        1.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "U601",
+      "footprint": "QFN-28_L4.0-W4.0-P0.40-BL-EP",
+      "bbox_mm": [
+        36.49,
+        13.36,
+        0.0,
+        41.34,
+        17.84,
+        1.0
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "designator": "U701",
+      "footprint": "ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP2.6",
+      "bbox_mm": [
+        5.3,
+        14.5,
+        0.0,
+        10.3,
+        22.1,
+        1.75
+      ],
+      "collision_mm3": 0.0,
+      "pass": true
+    }
+  ]
+}

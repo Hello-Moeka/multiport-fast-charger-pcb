@@ -1,0 +1,34 @@
+[
+  {
+    "net": "C1_VBUS_SENSE",
+    "pad": [
+      11.75004,
+      27.8003
+    ],
+    "via_candidates": []
+  },
+  {
+    "net": "C2_VBUS_SENSE",
+    "pad": [
+      43.05046,
+      27.8003
+    ],
+    "via_candidates": []
+  },
+  {
+    "net": "C3_VBUS_SENSE",
+    "pad": [
+      11.75004,
+      62.04966
+    ],
+    "via_candidates": []
+  },
+  {
+    "net": "C4_VBUS_SENSE",
+    "pad": [
+      43.05046,
+      62.04966
+    ],
+    "via_candidates": []
+  }
+]

@@ -1,0 +1,1748 @@
+{
+  "extraSearch": {
+    "220uF 450V": [
+      {
+        "name": "15uF 450V",
+        "lcsc": "C9900023023",
+        "fp": "CAP-TH_BD8.3-P3.00-D0.6-FD",
+        "model3d": "CAP-TH_BD8.3-P3.00-D0.6-FD",
+        "supplierFp": "Capacitor;Electronic;15uF;450V"
+      },
+      {
+        "name": "CAPD25F10",
+        "lcsc": "C9900012295",
+        "fp": "CAP-TH_BD25.4-P10.00-D2.3-FD",
+        "model3d": "CAP-TH-2P-D25.4-H30.0-P10.0",
+        "supplierFp": "270uF/450VDC"
+      },
+      {
+        "name": "TLA450V220UF25.4*40",
+        "lcsc": "C150385",
+        "fp": "CAP-TH_BD25.0-P10.00-D2.3-FD",
+        "model3d": "CAP-TH_BD25.0-H40.0-P10.0",
+        "supplierFp": "插件,D25.4xL40mm"
+      },
+      {
+        "name": "CD296220UF450V175",
+        "lcsc": "C3975277",
+        "fp": "CAP-TH_BD25.0-P10.00-D2.3-FD",
+        "model3d": "CAP-TH_BD25.0-H40.0-P10.0",
+        "supplierFp": "插件,D25xL40mm"
+      },
+      {
+        "name": "220UF450V30x25CP",
+        "lcsc": "C48227933",
+        "fp": "CAP-TH_BD30.0-P10.00-D2.3-FD-1",
+        "model3d": "CAP-TH_BD30.0-P10.00-D2.3-FD-1",
+        "supplierFp": "插件,D30xL25mm"
+      },
+      {
+        "name": "CD294220UF450V179",
+        "lcsc": "C3975281",
+        "fp": "CAP-TH_BD30.0-P10.00-D2.0-FD-H40",
+        "model3d": "CAP-TH_BD30.0-P10.00-D2.0-FD-H40",
+        "supplierFp": "插件,D30xL35mm"
+      },
+      {
+        "name": "TLA450VS220M30*30_VS",
+        "lcsc": "C347018",
+        "fp": "CAP-TH_BD30.0-P10.00-D2.3-FD",
+        "model3d": "CAP-TH_BD30.0-H35.0-P10.0",
+        "supplierFp": "插件,30x30mm"
+      },
+      {
+        "name": "220UF/16V_C9900025507",
+        "lcsc": "C9900025507",
+        "fp": "CAP-SMD_BD6.3-L6.6-W6.6-LS7.2-FD",
+        "model3d": "CAP-SMD_BD6.3-L6.6-W6.6-LS7.2-FD",
+        "supplierFp": "220UF/16V"
+      }
+    ],
+    "180uF 450V": [
+      {
+        "name": "15uF 450V",
+        "lcsc": "C9900023023",
+        "fp": "CAP-TH_BD8.3-P3.00-D0.6-FD",
+        "model3d": "CAP-TH_BD8.3-P3.00-D0.6-FD",
+        "supplierFp": "Capacitor;Electronic;15uF;450V"
+      },
+      {
+        "name": "CAPD25F10",
+        "lcsc": "C9900012295",
+        "fp": "CAP-TH_BD25.4-P10.00-D2.3-FD",
+        "model3d": "CAP-TH-2P-D25.4-H30.0-P10.0",
+        "supplierFp": "270uF/450VDC"
+      },
+      {
+        "name": "TLA450V180UF25.4*35",
+        "lcsc": "C150384",
+        "fp": "CAP-TH_BD25.0-P10.00-D2.3-FD",
+        "model3d": "CAP-TH_BD25.0-H40.0-P10.0",
+        "supplierFp": "插件,D25.4xL35mm"
+      },
+      {
+        "name": "CD2962W181M-450V180uF",
+        "lcsc": "C9900312977",
+        "fp": "CAP-TH_BD25.0-P10.00-D2.3-FD",
+        "model3d": "CAP-TH_BD25.0-H40.0-P10.0",
+        "supplierFp": "D25xL30"
+      },
+      {
+        "name": "450VXH180MEFC25X30",
+        "lcsc": "C1498661",
+        "fp": "CAP-TH_BD25.0-P10.00-D2.3-FD",
+        "model3d": "CAP-TH_BD25.0-H40.0-P10.0",
+        "supplierFp": "插件,D25xL30mm"
+      },
+      {
+        "name": "450VXS180MEFC25X35",
+        "lcsc": "C1608965",
+        "fp": "CAP-TH_BD25.0-P10.00-D2.3-FD",
+        "model3d": "CAP-TH_BD25.0-H40.0-P10.0",
+        "supplierFp": "插件,D25xL35mm"
+      },
+      {
+        "name": "450VXG180MEFC22X45",
+        "lcsc": "C1608485",
+        "fp": "CAP-TH_BD22.0-P10.00-D2.3-FD",
+        "model3d": "CAP-TH_BD22.0-H50.0-P10.0",
+        "supplierFp": "插件,D22xL45mm"
+      },
+      {
+        "name": "450VXH180MEFCSN30X25",
+        "lcsc": "C1586090",
+        "fp": "CAP-TH_BD30.0-P10.00-D2.3-FD",
+        "model3d": "CAP-TH_BD30.0-H35.0-P10.0",
+        "supplierFp": "插件,D30xL25mm"
+      }
+    ],
+    "PQ2620": [
+      {
+        "name": "VPQ18BMS30A",
+        "lcsc": "C9900316864",
+        "fp": "XFMR-TH_VPQ18BMS30A",
+        "model3d": "",
+        "supplierFp": "PQ2620"
+      },
+      {
+        "name": "APQ2620-4719",
+        "lcsc": "C17390501",
+        "fp": "DIP_APQ2620-4719",
+        "model3d": "",
+        "supplierFp": "插件"
+      },
+      {
+        "name": "PQ2620-T-3.2MH-W5",
+        "lcsc": "C3028970",
+        "fp": "XFMR-TH_6P-L30.5-W28.0-P3.80_PQ2620-T-3.2MH-W5",
+        "model3d": "XFMR-TH_6P-L30.5-W28.0-P3.80_PQ2620-T-3.2MH-W5",
+        "supplierFp": "插件"
+      },
+      {
+        "name": "CPQ2620H-100M",
+        "lcsc": "C41347719",
+        "fp": "XFMR-SMD_L28.0-W21.0-P10.50-LS26.0",
+        "model3d": "",
+        "supplierFp": "SMD,28x26mm"
+      }
+    ],
+    "PQ-2620": [
+      {
+        "name": "VPQ18BMS30A",
+        "lcsc": "C9900316864",
+        "fp": "XFMR-TH_VPQ18BMS30A",
+        "model3d": "",
+        "supplierFp": "PQ2620"
+      },
+      {
+        "name": "APQ2620-4719",
+        "lcsc": "C17390501",
+        "fp": "DIP_APQ2620-4719",
+        "model3d": "",
+        "supplierFp": "插件"
+      },
+      {
+        "name": "PQ2620-T-3.2MH-W5",
+        "lcsc": "C3028970",
+        "fp": "XFMR-TH_6P-L30.5-W28.0-P3.80_PQ2620-T-3.2MH-W5",
+        "model3d": "XFMR-TH_6P-L30.5-W28.0-P3.80_PQ2620-T-3.2MH-W5",
+        "supplierFp": "插件"
+      },
+      {
+        "name": "CPQ2620H-100M",
+        "lcsc": "C41347719",
+        "fp": "XFMR-SMD_L28.0-W21.0-P10.50-LS26.0",
+        "model3d": "",
+        "supplierFp": "SMD,28x26mm"
+      }
+    ],
+    "PQ-3535": [],
+    "CS330": [
+      {
+        "name": "CS330",
+        "lcsc": "C6490248",
+        "fp": "SMD-8_L9.8-W6.4-P2.54-LS10.0-BL",
+        "model3d": "SMD-8_L9.8-W6.6-H4.3-LS10.3-P2.54",
+        "supplierFp": "SMD-8P"
+      },
+      {
+        "name": "ECS-330-S-20A-TR",
+        "lcsc": "C2450348",
+        "fp": "CRYSTAL-SMD_L7.0-W5.0",
+        "model3d": "CRYSTAL-SMD_L7.0-W5.0",
+        "supplierFp": "SMD7050-2P"
+      },
+      {
+        "name": "CS3302-ISZR",
+        "lcsc": "C4369429",
+        "fp": "SSOP-24_L8.3-W5.6-P0.65-LS7.6-BL",
+        "model3d": "SSOP-24_L8.3-W5.6-P0.65-LS7.6-BL",
+        "supplierFp": "SSOP-24"
+      },
+      {
+        "name": "NCP160AFCS330T2G",
+        "lcsc": "C435717",
+        "fp": "WLCSP-4_L0.6-W0.6-P0.35-R2-C2-TL",
+        "model3d": "WLCSP-4_L0.6-W0.6-H0.4-P0.35-R2-C2-TL",
+        "supplierFp": "WLCSP-4(0.6x0.6)"
+      },
+      {
+        "name": "1008CS-330XGLC",
+        "lcsc": "C20417037",
+        "fp": "IND-SMD_L3.0-W2.8_FEC1008CP",
+        "model3d": "IND-SMD_L3.0-W2.8-H2.0_FEC1008CP",
+        "supplierFp": "SMD,2.9x2.8mm"
+      },
+      {
+        "name": "NCP160BFCS330T2G",
+        "lcsc": "C895692",
+        "fp": "WLCSP-4_L0.6-W0.6-P0.35-R2-C2-TL",
+        "model3d": "WLCSP-4_L0.6-W0.6-H0.4-P0.35-R2-C2-TL",
+        "supplierFp": "WLCSP-4(0.6x0.6)"
+      },
+      {
+        "name": "CS3308-CQZ",
+        "lcsc": "C1519982",
+        "fp": "LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL",
+        "model3d": "LQFP-48_L7.0-W7.0-H1.4-LS9.0-P0.50",
+        "supplierFp": "LQFP-48(7x7)"
+      },
+      {
+        "name": "NCP161AFCS330T2G",
+        "lcsc": "C603633",
+        "fp": "WLCSP-4_L0.6-W0.6-P0.35-R2-C2-TL",
+        "model3d": "WLCSP-4_L0.6-W0.6-H0.4-P0.35-R2-C2-TL",
+        "supplierFp": "WLCSP-4(0.6x0.6)"
+      }
+    ],
+    "T130": [
+      {
+        "name": "1.30OLED_7P",
+        "lcsc": "C9900102405",
+        "fp": "LCD-TH_7P-P2.54_1.30OLED_7P",
+        "model3d": "LCD-TH_7P-P2.54_1.30OLED_7P",
+        "supplierFp": "4PQT130LWH30PG01S7V11_1.30OLED"
+      },
+      {
+        "name": "ZOS-T1306-02(ZD)",
+        "lcsc": "C457833",
+        "fp": "OPTO-TH_L12.7-W5.8_ZOS-T1306-02",
+        "model3d": "",
+        "supplierFp": "DIP-4"
+      },
+      {
+        "name": "MMT-130-02-T-SH",
+        "lcsc": "C6673617",
+        "fp": "HDR-SMD_MMT-130-02-L-SH",
+        "model3d": "HDR-SMD_MMT-130-02-L-SH",
+        "supplierFp": "SMD,P=2mm,卧贴"
+      },
+      {
+        "name": "TCST1300",
+        "lcsc": "C511052",
+        "fp": "OPTO-TH_TCST1300",
+        "model3d": "OPTO-TH_TCST1300",
+        "supplierFp": "DIP-4"
+      },
+      {
+        "name": "ZST-130-02-G-D-640",
+        "lcsc": "C17459919",
+        "fp": "CONN-TH_60P-P2.54_ZST-130-XX-X-D",
+        "model3d": "CONN-TH_60P-P2.54_ZST-130-XX-X-D",
+        "supplierFp": "插件"
+      },
+      {
+        "name": "TST-130-01-L-D",
+        "lcsc": "C17475031",
+        "fp": "CONN-TH_60P-P2.54_TST-130-XX-X-D",
+        "model3d": "",
+        "supplierFp": "插件"
+      },
+      {
+        "name": "MTSW-132-07-G-T-130-RA",
+        "lcsc": "C7006361",
+        "fp": "CONN-TH_MTSW-132-07-G-T-130-RA",
+        "model3d": "",
+        "supplierFp": "弯插,P=2.54mm"
+      },
+      {
+        "name": "MMT-130-02-L-DH",
+        "lcsc": "C6595095",
+        "fp": "HDR-SMD_MMT-130-02-L-DH",
+        "model3d": "",
+        "supplierFp": "SMD,P=2mm,卧贴"
+      }
+    ]
+  },
+  "fpMeasured": {
+    "C2976783": {
+      "devName": "HF115F/012-1HS3AF",
+      "fpName": "",
+      "pinCount": 6,
+      "spanX_mm": 25.2,
+      "spanY_mm": 7.56,
+      "pins": [
+        {
+          "num": "7",
+          "dx_mm": 12.6,
+          "dy_mm": 3.78,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            2.4,
+            2.4
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.4
+          ]
+        },
+        {
+          "num": "5",
+          "dx_mm": 7.56,
+          "dy_mm": 3.78,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            2.4,
+            2.4
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.4
+          ]
+        },
+        {
+          "num": "8",
+          "dx_mm": 12.6,
+          "dy_mm": -3.78,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            2.4,
+            2.4
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.4
+          ]
+        },
+        {
+          "num": "6",
+          "dx_mm": 7.56,
+          "dy_mm": -3.78,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            2.4,
+            2.4
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.4
+          ]
+        },
+        {
+          "num": "1",
+          "dx_mm": -12.6,
+          "dy_mm": 3.78,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            2.4,
+            2.4
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.4
+          ]
+        },
+        {
+          "num": "2",
+          "dx_mm": -12.6,
+          "dy_mm": -3.78,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            2.4,
+            2.4
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.4
+          ]
+        }
+      ]
+    },
+    "C5142780": {
+      "devName": "FC-HLF2018-15mH-10A-LF",
+      "fpName": "",
+      "pinCount": 4,
+      "spanX_mm": 13,
+      "spanY_mm": 10.8,
+      "pins": [
+        {
+          "num": "1",
+          "dx_mm": -6.5,
+          "dy_mm": 5.4,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            2.2,
+            2.2
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.2
+          ]
+        },
+        {
+          "num": "2",
+          "dx_mm": 6.5,
+          "dy_mm": 5.4,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            2.2,
+            2.2
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.2
+          ]
+        },
+        {
+          "num": "3",
+          "dx_mm": 6.5,
+          "dy_mm": -5.4,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            2.2,
+            2.2
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.2
+          ]
+        },
+        {
+          "num": "4",
+          "dx_mm": -6.5,
+          "dy_mm": -5.4,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            2.2,
+            2.2
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.2
+          ]
+        }
+      ]
+    },
+    "C601208": {
+      "devName": "WJ35C-B-8.25-03P-13-00A",
+      "fpName": "",
+      "pinCount": 3,
+      "spanX_mm": 16.5,
+      "spanY_mm": 0,
+      "pins": [
+        {
+          "num": "1",
+          "dx_mm": -8.25,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "RECT",
+            3.21,
+            3.2
+          ],
+          "hole_mm": [
+            "ROUND",
+            2
+          ]
+        },
+        {
+          "num": "2",
+          "dx_mm": 0,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            3.2,
+            3.2
+          ],
+          "hole_mm": [
+            "ROUND",
+            2
+          ]
+        },
+        {
+          "num": "3",
+          "dx_mm": 8.25,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            3.2,
+            3.2
+          ],
+          "hole_mm": [
+            "ROUND",
+            2
+          ]
+        }
+      ]
+    },
+    "C8426": {
+      "devName": "WJ35C-A-8.25-02P-13-00A",
+      "fpName": "",
+      "pinCount": 2,
+      "spanX_mm": 8.25,
+      "spanY_mm": 0,
+      "pins": [
+        {
+          "num": "1",
+          "dx_mm": -4.12,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            2.5,
+            2.5
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.5
+          ]
+        },
+        {
+          "num": "2",
+          "dx_mm": 4.13,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            2.5,
+            2.5
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.5
+          ]
+        }
+      ]
+    },
+    "C601223": {
+      "devName": "WJ45C-A-9.5-03P-13-00A",
+      "fpName": "",
+      "pinCount": 3,
+      "spanX_mm": 19,
+      "spanY_mm": 0,
+      "pins": [
+        {
+          "num": "3",
+          "dx_mm": 9.5,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            3.2,
+            3.2
+          ],
+          "hole_mm": [
+            "ROUND",
+            2
+          ]
+        },
+        {
+          "num": "2",
+          "dx_mm": 0,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            3.2,
+            3.2
+          ],
+          "hole_mm": [
+            "ROUND",
+            2
+          ]
+        },
+        {
+          "num": "1",
+          "dx_mm": -9.5,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "RECT",
+            3.21,
+            3.2
+          ],
+          "hole_mm": [
+            "ROUND",
+            2
+          ]
+        }
+      ]
+    },
+    "C8398": {
+      "devName": "WJ45C-A-9.5-02P-13-00A",
+      "fpName": "",
+      "pinCount": 2,
+      "spanX_mm": 9.5,
+      "spanY_mm": 0,
+      "pins": [
+        {
+          "num": "1",
+          "dx_mm": -4.75,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            3,
+            3
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.8
+          ]
+        },
+        {
+          "num": "2",
+          "dx_mm": 4.75,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            3,
+            3
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.8
+          ]
+        }
+      ]
+    },
+    "C8416": {
+      "devName": "WJ45C-B-9.5-04P-13-00A",
+      "fpName": "",
+      "pinCount": 4,
+      "spanX_mm": 28.5,
+      "spanY_mm": 0,
+      "pins": [
+        {
+          "num": "1",
+          "dx_mm": -14.25,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "OVAL",
+            3.2,
+            2.2
+          ],
+          "hole_mm": [
+            "SLOT",
+            1.2,
+            2
+          ]
+        },
+        {
+          "num": "2",
+          "dx_mm": -4.75,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "OVAL",
+            3.2,
+            2.2
+          ],
+          "hole_mm": [
+            "SLOT",
+            1.2,
+            2
+          ]
+        },
+        {
+          "num": "3",
+          "dx_mm": 4.75,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "OVAL",
+            3.2,
+            2.2
+          ],
+          "hole_mm": [
+            "SLOT",
+            1.2,
+            2
+          ]
+        },
+        {
+          "num": "4",
+          "dx_mm": 14.25,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "OVAL",
+            3.2,
+            2.2
+          ],
+          "hole_mm": [
+            "SLOT",
+            1.2,
+            2
+          ]
+        }
+      ]
+    },
+    "C79882": {
+      "devName": "EL1018(TA)-VG",
+      "fpName": "",
+      "pinCount": 4,
+      "spanX_mm": 9.8,
+      "spanY_mm": 2.54,
+      "pins": [
+        {
+          "num": "1",
+          "dx_mm": -4.9,
+          "dy_mm": 1.27,
+          "layer": 1,
+          "pad_mm": [
+            "RECT",
+            1.7,
+            0.85
+          ],
+          "hole_mm": null
+        },
+        {
+          "num": "2",
+          "dx_mm": -4.9,
+          "dy_mm": -1.27,
+          "layer": 1,
+          "pad_mm": [
+            "RECT",
+            1.7,
+            0.85
+          ],
+          "hole_mm": null
+        },
+        {
+          "num": "3",
+          "dx_mm": 4.9,
+          "dy_mm": -1.27,
+          "layer": 1,
+          "pad_mm": [
+            "RECT",
+            1.7,
+            0.85
+          ],
+          "hole_mm": null
+        },
+        {
+          "num": "4",
+          "dx_mm": 4.9,
+          "dy_mm": 1.27,
+          "layer": 1,
+          "pad_mm": [
+            "RECT",
+            1.7,
+            0.85
+          ],
+          "hole_mm": null
+        }
+      ]
+    },
+    "C3008368": {
+      "devName": "PC817C_C3008368",
+      "fpName": "",
+      "pinCount": 4,
+      "spanX_mm": 2.54,
+      "spanY_mm": 7.62,
+      "pins": [
+        {
+          "num": "1",
+          "dx_mm": -1.27,
+          "dy_mm": -3.81,
+          "layer": 12,
+          "pad_mm": [
+            "OVAL",
+            1.52,
+            2
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        },
+        {
+          "num": "2",
+          "dx_mm": 1.27,
+          "dy_mm": -3.81,
+          "layer": 12,
+          "pad_mm": [
+            "OVAL",
+            1.52,
+            2
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        },
+        {
+          "num": "4",
+          "dx_mm": -1.27,
+          "dy_mm": 3.81,
+          "layer": 12,
+          "pad_mm": [
+            "OVAL",
+            1.52,
+            2
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        },
+        {
+          "num": "3",
+          "dx_mm": 1.27,
+          "dy_mm": 3.81,
+          "layer": 12,
+          "pad_mm": [
+            "OVAL",
+            1.52,
+            2
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        }
+      ]
+    },
+    "C390163": {
+      "devName": "KP333J1000VP15",
+      "fpName": "",
+      "pinCount": 2,
+      "spanX_mm": 15.24,
+      "spanY_mm": 0,
+      "pins": [
+        {
+          "num": "1",
+          "dx_mm": -7.62,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            2,
+            2
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.2
+          ]
+        },
+        {
+          "num": "2",
+          "dx_mm": 7.62,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            2,
+            2
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.2
+          ]
+        }
+      ]
+    },
+    "C5318": {
+      "devName": "VIPER22ADIP-E",
+      "fpName": "",
+      "pinCount": 8,
+      "spanX_mm": 7.62,
+      "spanY_mm": 7.62,
+      "pins": [
+        {
+          "num": "1",
+          "dx_mm": -3.81,
+          "dy_mm": -3.81,
+          "layer": 12,
+          "pad_mm": [
+            "RECT",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        },
+        {
+          "num": "2",
+          "dx_mm": -1.27,
+          "dy_mm": -3.81,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        },
+        {
+          "num": "3",
+          "dx_mm": 1.27,
+          "dy_mm": -3.81,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        },
+        {
+          "num": "4",
+          "dx_mm": 3.81,
+          "dy_mm": -3.81,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        },
+        {
+          "num": "5",
+          "dx_mm": 3.81,
+          "dy_mm": 3.81,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        },
+        {
+          "num": "6",
+          "dx_mm": 1.27,
+          "dy_mm": 3.81,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        },
+        {
+          "num": "7",
+          "dx_mm": -1.27,
+          "dy_mm": 3.81,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        },
+        {
+          "num": "8",
+          "dx_mm": -3.81,
+          "dy_mm": 3.81,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        }
+      ]
+    },
+    "C9900304480": {
+      "devName": "EE19(5+5)",
+      "fpName": "",
+      "pinCount": 10,
+      "spanX_mm": 16,
+      "spanY_mm": 10.2,
+      "pins": [
+        {
+          "num": "10",
+          "dx_mm": -8,
+          "dy_mm": 5.1,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.1
+          ]
+        },
+        {
+          "num": "9",
+          "dx_mm": -4,
+          "dy_mm": 5.1,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.1
+          ]
+        },
+        {
+          "num": "7",
+          "dx_mm": 4,
+          "dy_mm": 5.1,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.1
+          ]
+        },
+        {
+          "num": "6",
+          "dx_mm": 8,
+          "dy_mm": 5.1,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.1
+          ]
+        },
+        {
+          "num": "5",
+          "dx_mm": 8,
+          "dy_mm": -5.1,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.1
+          ]
+        },
+        {
+          "num": "4",
+          "dx_mm": 4,
+          "dy_mm": -5.1,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.1
+          ]
+        },
+        {
+          "num": "3",
+          "dx_mm": 0,
+          "dy_mm": -5.1,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.1
+          ]
+        },
+        {
+          "num": "2",
+          "dx_mm": -4,
+          "dy_mm": -5.1,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.1
+          ]
+        },
+        {
+          "num": "1",
+          "dx_mm": -8,
+          "dy_mm": -5.1,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.1
+          ]
+        },
+        {
+          "num": "8",
+          "dx_mm": 0,
+          "dy_mm": 5.1,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.1
+          ]
+        }
+      ]
+    },
+    "C55199154": {
+      "devName": "PQ-3220A(6+6P)",
+      "fpName": "",
+      "pinCount": 12,
+      "spanX_mm": 33,
+      "spanY_mm": 27.82,
+      "pins": [
+        {
+          "num": "1",
+          "dx_mm": 16.5,
+          "dy_mm": -13.91,
+          "layer": 12,
+          "pad_mm": [
+            "RECT",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        },
+        {
+          "num": "2",
+          "dx_mm": 16.5,
+          "dy_mm": -8.83,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        },
+        {
+          "num": "3",
+          "dx_mm": 16.5,
+          "dy_mm": -3.75,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        },
+        {
+          "num": "4",
+          "dx_mm": 16.5,
+          "dy_mm": 3.75,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        },
+        {
+          "num": "5",
+          "dx_mm": 16.5,
+          "dy_mm": 8.83,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        },
+        {
+          "num": "6",
+          "dx_mm": 16.5,
+          "dy_mm": 13.91,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        },
+        {
+          "num": "7",
+          "dx_mm": -16.5,
+          "dy_mm": 13.91,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        },
+        {
+          "num": "8",
+          "dx_mm": -16.5,
+          "dy_mm": 8.83,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        },
+        {
+          "num": "9",
+          "dx_mm": -16.5,
+          "dy_mm": 3.75,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        },
+        {
+          "num": "10",
+          "dx_mm": -16.5,
+          "dy_mm": -3.75,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        },
+        {
+          "num": "11",
+          "dx_mm": -16.5,
+          "dy_mm": -8.83,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        },
+        {
+          "num": "12",
+          "dx_mm": -16.5,
+          "dy_mm": -13.91,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.6,
+            1.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1
+          ]
+        }
+      ]
+    },
+    "C41432874": {
+      "devName": "PQ35-100M",
+      "fpName": "",
+      "pinCount": 4,
+      "spanX_mm": 14.3,
+      "spanY_mm": 27.7,
+      "pins": [
+        {
+          "num": "1",
+          "dx_mm": 7.15,
+          "dy_mm": 13.85,
+          "layer": 12,
+          "pad_mm": [
+            "OVAL",
+            9,
+            4
+          ],
+          "hole_mm": [
+            "SLOT",
+            3,
+            8
+          ]
+        },
+        {
+          "num": "2",
+          "dx_mm": 7.15,
+          "dy_mm": -13.85,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            3.2,
+            3.2
+          ],
+          "hole_mm": [
+            "ROUND",
+            2.5
+          ]
+        },
+        {
+          "num": "3",
+          "dx_mm": -7.15,
+          "dy_mm": 13.85,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            3.2,
+            3.2
+          ],
+          "hole_mm": [
+            "ROUND",
+            2.5
+          ]
+        },
+        {
+          "num": "4",
+          "dx_mm": -7.15,
+          "dy_mm": -13.85,
+          "layer": 12,
+          "pad_mm": [
+            "OVAL",
+            9,
+            4
+          ],
+          "hole_mm": [
+            "SLOT",
+            3,
+            8
+          ]
+        }
+      ]
+    },
+    "C2984755": {
+      "devName": "GBJ2510_C2984755",
+      "fpName": "",
+      "pinCount": 4,
+      "spanX_mm": 25.6,
+      "spanY_mm": 0,
+      "pins": [
+        {
+          "num": "1",
+          "dx_mm": -12.8,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "RECT",
+            3.5,
+            3.5
+          ],
+          "hole_mm": [
+            "ROUND",
+            2.4
+          ]
+        },
+        {
+          "num": "2",
+          "dx_mm": -2.6,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            3.5,
+            3.5
+          ],
+          "hole_mm": [
+            "ROUND",
+            2.4
+          ]
+        },
+        {
+          "num": "3",
+          "dx_mm": 5.1,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            3.5,
+            3.5
+          ],
+          "hole_mm": [
+            "ROUND",
+            2.4
+          ]
+        },
+        {
+          "num": "4",
+          "dx_mm": 12.8,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            3.5,
+            3.5
+          ],
+          "hole_mm": [
+            "ROUND",
+            2.4
+          ]
+        }
+      ]
+    },
+    "C502881": {
+      "devName": "NCE65TF099F",
+      "fpName": "",
+      "pinCount": 3,
+      "spanX_mm": 5.08,
+      "spanY_mm": 0,
+      "pins": [
+        {
+          "num": "1",
+          "dx_mm": -2.54,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "RECT",
+            2,
+            2
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.2
+          ]
+        },
+        {
+          "num": "3",
+          "dx_mm": 2.54,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            2,
+            2
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.2
+          ]
+        },
+        {
+          "num": "2",
+          "dx_mm": 0,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            2,
+            2
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.2
+          ]
+        }
+      ]
+    },
+    "C464168": {
+      "devName": "FFSP1065A",
+      "fpName": "",
+      "pinCount": 2,
+      "spanX_mm": 5.08,
+      "spanY_mm": 0,
+      "pins": [
+        {
+          "num": "2",
+          "dx_mm": 2.54,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "OVAL",
+            2,
+            2.5
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.4
+          ]
+        },
+        {
+          "num": "1",
+          "dx_mm": -2.54,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "RECT",
+            2,
+            2.5
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.4
+          ]
+        }
+      ]
+    },
+    "C341726": {
+      "devName": "NCEP15T14",
+      "fpName": "",
+      "pinCount": 3,
+      "spanX_mm": 5.08,
+      "spanY_mm": 0.01,
+      "pins": [
+        {
+          "num": "2",
+          "dx_mm": 0,
+          "dy_mm": 0.01,
+          "layer": 12,
+          "pad_mm": [
+            "OVAL",
+            1.8,
+            2.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.2
+          ]
+        },
+        {
+          "num": "3",
+          "dx_mm": 2.54,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "OVAL",
+            1.8,
+            2.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.2
+          ]
+        },
+        {
+          "num": "1",
+          "dx_mm": -2.54,
+          "dy_mm": 0.01,
+          "layer": 12,
+          "pad_mm": [
+            "RECT",
+            1.8,
+            2.6
+          ],
+          "hole_mm": [
+            "ROUND",
+            1.2
+          ]
+        }
+      ]
+    },
+    "C1582964": {
+      "devName": "450MXG150MEFCSN22X35",
+      "fpName": "",
+      "pinCount": 2,
+      "spanX_mm": 10,
+      "spanY_mm": 0,
+      "pins": [
+        {
+          "num": "2",
+          "dx_mm": 5,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            3,
+            3
+          ],
+          "hole_mm": [
+            "ROUND",
+            2
+          ]
+        },
+        {
+          "num": "1",
+          "dx_mm": -5,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            3,
+            3
+          ],
+          "hole_mm": [
+            "ROUND",
+            2
+          ]
+        }
+      ]
+    },
+    "C48084": {
+      "devName": "3296W-1-104LF",
+      "fpName": "",
+      "pinCount": 3,
+      "spanX_mm": 0,
+      "spanY_mm": 5.08,
+      "pins": [
+        {
+          "num": "2",
+          "dx_mm": 0,
+          "dy_mm": 0,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.52,
+            1.52
+          ],
+          "hole_mm": [
+            "ROUND",
+            0.76
+          ]
+        },
+        {
+          "num": "1",
+          "dx_mm": 0,
+          "dy_mm": 2.54,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.52,
+            1.52
+          ],
+          "hole_mm": [
+            "ROUND",
+            0.76
+          ]
+        },
+        {
+          "num": "3",
+          "dx_mm": 0,
+          "dy_mm": -2.54,
+          "layer": 12,
+          "pad_mm": [
+            "ELLIPSE",
+            1.52,
+            1.52
+          ],
+          "hole_mm": [
+            "ROUND",
+            0.76
+          ]
+        }
+      ]
+    }
+  }
+}

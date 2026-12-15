@@ -1,0 +1,70 @@
+{
+  "success": true,
+  "result": {
+    "zoom": {
+      "left": -311.81818181818153,
+      "right": 2611.818181818182,
+      "top": 1434.5454545454545,
+      "bottom": 3063.6363636363635
+    },
+    "frames": [
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "5c5ad9872b8a5476",
+        "componentType": "sheet",
+        "x": 0,
+        "y": 0,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "d5857a9a3cafd8ab",
+          "name": "Drawing-Symbol_A4"
+        },
+        "symbol": {
+          "uuid": "d1ec029fc81428c0",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Drawing-Symbol_A4"
+        },
+        "name": "",
+        "otherProperty": {
+          "Company": "嘉立创EDA",
+          "Drawed": "",
+          "Reviewed": "",
+          "Part Number": "",
+          "Version": "V1.0",
+          "Page Size": "A4",
+          "@Project Name": "多口快充模块pcb设计",
+          "@Update Date": "2026-10-04",
+          "@Create Date": "2026-10-04",
+          "@Board Name": "Board1",
+          "@Page Name": "01_C1_140W_功率级草稿",
+          "@Create Time": "05:50:56",
+          "@Page Count": "4",
+          "@Page No": "4",
+          "@Schematic Name": "Schematic1",
+          "@Update Time": "05:58:39",
+          "@Assembly Variant": "Basic",
+          "Border": "1",
+          "Title Block Position": "3",
+          "Size": "A4",
+          "Width": "1170",
+          "Height": "825",
+          "Region Start": "1",
+          "X Region Count": "6",
+          "Y Region Count": "4",
+          "Blade Width": "10",
+          "Color": "",
+          "Title Block": "0",
+          "Description": ""
+        }
+      }
+    ]
+  },
+  "windowId": "f362189c-f45f-443c-bb9a-7a5e52642977"
+}

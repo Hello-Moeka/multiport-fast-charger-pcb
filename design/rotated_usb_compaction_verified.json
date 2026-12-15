@@ -1,0 +1,67 @@
+{
+  "outline_mm": [
+    98,
+    96
+  ],
+  "area_reduction_percent": 4,
+  "components": 231,
+  "top": 104,
+  "bottom": 127,
+  "track_count": 96,
+  "via_count": 26,
+  "native_DRC_groups": {
+    "Connection Error": 693
+  },
+  "ports": [
+    {
+      "des": "J101",
+      "position_mm": [
+        6.0,
+        5.2
+      ],
+      "rotation": 90
+    },
+    {
+      "des": "J601",
+      "position_mm": [
+        59.04999999999999,
+        9.5
+      ],
+      "rotation": 90
+    },
+    {
+      "des": "J201",
+      "position_mm": [
+        16.5,
+        5.2
+      ],
+      "rotation": 90
+    },
+    {
+      "des": "J301",
+      "position_mm": [
+        38.3,
+        5.2
+      ],
+      "rotation": 90
+    },
+    {
+      "des": "J401",
+      "position_mm": [
+        48.8,
+        5.2
+      ],
+      "rotation": 90
+    },
+    {
+      "des": "J501",
+      "position_mm": [
+        26.749999999999993,
+        9.5
+      ],
+      "rotation": 90
+    }
+  ],
+  "failures": [],
+  "status": "placement trial verified; board routing and manufacture checks unfinished"
+}

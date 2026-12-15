@@ -1,0 +1,11 @@
+const project=await eda.dmt_Project.getCurrentProjectInfo();
+const document=await eda.dmt_SelectControl.getCurrentDocumentInfo();
+if (project?.uuid !== '90cd93fd22eb4eec8737e57b1e9c960c' || document?.uuid !== 'fbf1394b3f9c5b81') throw new Error('Not working PCB');
+const source=await eda.sys_FileManager.getDocumentSource();
+const lines=source.trim().split('\n');
+const restored=lines.filter(l=>JSON.parse(l.split('||')[0]).type!=='LINE').join('\n')+'\n';
+const applied=await eda.sys_FileManager.setDocumentSource(restored);
+if (!applied) throw new Error('Could not restore blank PCB');
+const saved=await eda.pcb_Document.save();
+const after=await eda.sys_FileManager.getDocumentSource();
+return {applied,saved,lineRecords:after.split('\n').filter(l=>l.startsWith('{"type":"LINE"')).length};

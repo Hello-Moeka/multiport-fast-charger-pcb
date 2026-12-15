@@ -1,0 +1,14 @@
+const p=await eda.dmt_Project.getCurrentProjectInfo();if(p?.uuid!=='90cd93fd22eb4eec8737e57b1e9c960c')throw Error('Wrong project');
+const tab=await eda.dmt_EditorControl.openDocument('fbf1394b3f9c5b81');await eda.dmt_EditorControl.activateDocument(tab);
+const all=await eda.pcb_PrimitiveComponent.getAll();
+const cc=['J101','J201','J301','J401'].map(des=>all.find(c=>c.getState_Designator()===des));
+if(cc.some(c=>!c||c.getState_SupplierId()!=='C5291559'))throw Error('Wrong/missing C connector');
+const [c1,c2,c3,c4]=cc;
+const spacing=Math.abs(c2.getState_Y()-c3.getState_Y());
+if(spacing<250||spacing>600||Math.abs(c2.getState_X()-c3.getState_X())>1||Math.abs(c3.getState_X()-c4.getState_X())>1)throw Error('Connector arrangement changed; inspect before moving');
+const before={x:c1.getState_X(),y:c1.getState_Y()};
+await eda.pcb_PrimitiveComponent.modify(c1,{x:c2.getState_X(),y:c2.getState_Y()+spacing,rotation:c2.getState_Rotation()});
+await eda.pcb_Document.save();
+const x=c2.getState_X(),y=(c2.getState_Y()+spacing+c4.getState_Y())/2;
+await eda.dmt_EditorControl.zoomTo(x+430,y,80,tab);
+return {moved:'J101',before,target:{x:c2.getState_X(),y:c2.getState_Y()+spacing},preserved:['J201','J301','J401','J501','J601']};

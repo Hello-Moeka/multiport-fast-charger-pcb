@@ -1,0 +1,59 @@
+{
+  "success": true,
+  "result": {
+    "created": [],
+    "borders": [
+      {
+        "id": "2d5140e93d92172f",
+        "name": "GND_L2_98X96",
+        "net": "GND",
+        "layer": 15
+      },
+      {
+        "id": "0791fb2858de39fc",
+        "name": "GND_L5_98X96",
+        "net": "GND",
+        "layer": 18
+      },
+      {
+        "id": "f25e4026dcebc9ad",
+        "name": "GND_TOP_98X96",
+        "net": "GND",
+        "layer": 1
+      },
+      {
+        "id": "d56963842d499da8",
+        "name": "GND_BOTTOM_98X96",
+        "net": "GND",
+        "layer": 2
+      }
+    ],
+    "poured": [
+      {
+        "id": "2d5140e93d92172f",
+        "borderId": "2d5140e93d92172f",
+        "positiveContours": 1,
+        "totalContours": 144
+      },
+      {
+        "id": "0791fb2858de39fc",
+        "borderId": "0791fb2858de39fc",
+        "positiveContours": 1,
+        "totalContours": 144
+      },
+      {
+        "id": "f25e4026dcebc9ad",
+        "borderId": "f25e4026dcebc9ad",
+        "positiveContours": 16,
+        "totalContours": 294
+      },
+      {
+        "id": "d56963842d499da8",
+        "borderId": "d56963842d499da8",
+        "positiveContours": 6,
+        "totalContours": 346
+      }
+    ]
+  },
+  "windowId": "def9a17e-45a5-4c1c-884b-450009cb46a2"
+}

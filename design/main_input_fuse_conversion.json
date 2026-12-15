@@ -1,0 +1,65 @@
+{
+  "success": true,
+  "result": {
+    "page": "bc7077736ad0e819",
+    "removed": [
+      "U1401",
+      "Q1401",
+      "Q1402",
+      "C1401"
+    ],
+    "parts": [
+      "J1401",
+      "F1401",
+      "C1402",
+      "C1403",
+      "D1401",
+      "C1404",
+      "C1405",
+      "R1401",
+      "R1402"
+    ],
+    "map": {
+      "J1401": {
+        "1": null,
+        "2": null,
+        "3": "MAIN_IN_RAW",
+        "4": "GND"
+      },
+      "F1401": {
+        "1": "MAIN_IN_RAW",
+        "2": "BUS_32V_FUSED"
+      },
+      "C1402": {
+        "1": "BUS_32V_FUSED",
+        "2": "GND"
+      },
+      "D1401": {
+        "1": "GND",
+        "2": "BUS_32V_FUSED"
+      },
+      "C1403": {
+        "1": "BUS_32V_FUSED",
+        "2": "GND"
+      },
+      "C1404": {
+        "1": "BUS_32V_FUSED",
+        "2": "GND"
+      },
+      "C1405": {
+        "1": "BUS_32V_FUSED",
+        "2": "GND"
+      },
+      "R1401": {
+        "1": "BUS_32V_FUSED",
+        "2": "MAIN_BLEED_MID"
+      },
+      "R1402": {
+        "1": "MAIN_BLEED_MID",
+        "2": "GND"
+      }
+    },
+    "wires": 18
+  },
+  "windowId": "915d7ffa-94e5-46d3-9918-cc2c1d140baa"
+}

@@ -1,0 +1,53 @@
+{
+  "success": true,
+  "result": {
+    "designator": "J1401",
+    "uniqueId": "gge323",
+    "footprint": {
+      "uuid": "0c6f857f567a66c3",
+      "libraryUuid": "9d12505a4e644070825fc7292186f23f",
+      "name": "XT60PW-F_2023V2_D2.9_SLOT1.9x0.8"
+    },
+    "map": {
+      "J1401": {
+        "1": null,
+        "2": null,
+        "3": "MAIN_IN_RAW",
+        "4": "GND"
+      },
+      "F1401": {
+        "1": "MAIN_IN_RAW",
+        "2": "BUS_32V_FUSED"
+      },
+      "C1402": {
+        "1": "BUS_32V_FUSED",
+        "2": "GND"
+      },
+      "D1401": {
+        "1": "GND",
+        "2": "BUS_32V_FUSED"
+      },
+      "C1403": {
+        "1": "BUS_32V_FUSED",
+        "2": "GND"
+      },
+      "C1404": {
+        "1": "BUS_32V_FUSED",
+        "2": "GND"
+      },
+      "C1405": {
+        "1": "BUS_32V_FUSED",
+        "2": "GND"
+      },
+      "R1401": {
+        "1": "BUS_32V_FUSED",
+        "2": "MAIN_BLEED_MID"
+      },
+      "R1402": {
+        "1": "MAIN_BLEED_MID",
+        "2": "GND"
+      }
+    }
+  },
+  "windowId": "c95c4a12-8cf5-42cc-98af-5db8a961968b"
+}

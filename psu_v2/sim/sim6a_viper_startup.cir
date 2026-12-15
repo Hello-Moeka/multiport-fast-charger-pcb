@@ -1,0 +1,40 @@
+* Sim-6A v2: VIPER22A Isolated Dual-Diode Cold Startup (C613=22uF, R615=10R)
+.options reltol=2e-3 abstol=1e-8 vntol=1e-4 method=gear
+B_run 0 run_st I = (v(vdd_viper) >= 14.5) ? (1.0 - v(run_st))*1e5 : ((v(vdd_viper) <= 8.0) ? (-v(run_st))*1e5 : 0)
+C_run run_st 0 1u IC=0
+B_ich 0 vdd_viper I = (v(run_st) < 0.5) ? 1.0m : 0
+B_idd vdd_viper 0 I = (v(run_st) >= 0.5) ? 5.0m : 50u
+C613 vdd_viper 0 22.1u IC=0
+
+* T601 Flyback 112:15:18 (secondary 12.2V + primary aux 14.8V)
+B_fb_cmd fb_pwr 0 V = (v(run_st) >= 0.5) ? min(10.0, max(0.05, (12.20 - v(aux_sec_12v)) * 18.0 + 3.0)) : 0
+B_t601_sec 0 aux_sec_ac I = (v(run_st) >= 0.5) ? (v(fb_pwr) * 0.72 / max(1.5, v(aux_sec_12v) + 0.55)) : 0
+D603 aux_sec_ac aux_sec_12v D_SCH
+C602 aux_sec_12v 0 480u IC=0
+R_sec_load aux_sec_12v 0 45.0
+
+B_t601_aux aux_src 0 V = (v(run_st) >= 0.5) ? max(0, (v(aux_sec_12v) + 0.55) * 1.20) : 0
+R_aux_w aux_src aux_pri_ac 2.0
+D602A aux_pri_ac vdd_viper D_FAST
+D602B aux_pri_ac aux_pri_rect D_FAST
+R615 aux_pri_rect vcc_pri_15v 10.0
+.model D_FAST D(IS=5e-8 N=1.5 RS=0.25)
+.model D_SCH D(IS=2e-6 N=1.1 RS=0.08)
+
+* Full VCC_PRI_15V capacitance & loads (120.3uF + RT301/R318 + R610..614 + U301 + U201 + K101)
+C_pri vcc_pri_15v 0 120.3u IC=0
+R_otp vcc_pri_15v 0 101.8k
+R_rel_div vcc_pri_15v 0 90k
+B_u301 vcc_pri_15v 0 I = (v(vcc_pri_15v) < 10.7) ? (200u * min(1, v(vcc_pri_15v)/5)) : 12m
+B_u201 vcc_pri_15v 0 I = (v(vcc_pri_15v) < 11.5) ? (75u * min(1, v(vcc_pri_15v)/5)) : 8m
+B_k101 vcc_pri_15v 0 I = (time > 0.50) ? (v(vcc_pri_15v) / 440.0) : 0
+
+* v1 Deadlock reference curve on separate uncoupled node vcc_v1
+B_v1 0 vcc_v1 I = (v(vcc_v1) < 14.5) ? 1.0m : 0
+C_v1 vcc_v1 0 120.3u IC=0
+R_v1_otp vcc_v1 0 10.18k
+R_v1_stby vcc_v1 0 49k
+R_v1_rel vcc_v1 0 210k
+B_v1_ic vcc_v1 0 I = (v(vcc_v1) < 10.7) ? (275u * min(1, v(vcc_v1)/5)) : 4.0m
+.tran 200u 650m UIC
+.end

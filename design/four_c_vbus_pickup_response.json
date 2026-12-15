@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "result": {
+    "created": [
+      {
+        "net": "C1_VBUS",
+        "fill": "f6260f60b2963b37",
+        "via": "f9d14ff4c2bf3155",
+        "stub": "615f12d399201fa2"
+      },
+      {
+        "net": "C2_VBUS",
+        "fill": "68207e17afc7f66a",
+        "via": "bc98695cb2c7e421",
+        "stub": "7c63fcce61169ee8"
+      },
+      {
+        "net": "C3_VBUS",
+        "fill": "7f1f46ce961b074b",
+        "via": "d211f0fc7366a527",
+        "stub": "3c54288d14f7ff9c"
+      },
+      {
+        "net": "C4_VBUS",
+        "fill": "0c3497fdac2294fb",
+        "via": "b10b39ceb1af9040",
+        "stub": "2fb6fceb3225568f"
+      }
+    ]
+  },
+  "windowId": "187a1009-16a9-4de1-96cd-07210d3fb465"
+}

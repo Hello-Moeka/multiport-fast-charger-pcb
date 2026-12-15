@@ -1,0 +1,133 @@
+{
+  "projectUuid": "e796f06f39089b044d0ca4dcd0f0339acfad304db3582f6f2ef18613a9b5282c",
+  "projectName": "高压功率板_850W_v1",
+  "projectPath": "e:\\OpenCode\\多口快充模块pcb设计\\psu_v1\\project\\高压功率板_850W_v1\\高压功率板_850W_v1.eprj3",
+  "sessionId": "0e662abe-5e06-4659-9f31-43ba776d07d0",
+  "boardName": "Board2",
+  "schematic": {
+    "uuid": "6acdde8cccb61c23",
+    "name": "Schematic2",
+    "pages": [
+      {
+        "uuid": "98aa56cb72331ffc",
+        "name": "P1_EMI_PFC",
+        "width": 1655,
+        "height": 1170
+      },
+      {
+        "uuid": "9423a8f11b5c4342",
+        "name": "P2_LLC_Power",
+        "width": 1655,
+        "height": 1170
+      },
+      {
+        "uuid": "68e64f5c8d73aaf3",
+        "name": "P3_SR_Output_OVP",
+        "width": 1655,
+        "height": 1170
+      },
+      {
+        "uuid": "09f9e997a75aec3f",
+        "name": "P4_Aux_Fan_Ctrl",
+        "width": 1655,
+        "height": 1170
+      }
+    ]
+  },
+  "pcb": {
+    "uuid": "075f3ef0b3d65f91",
+    "name": "PCB2"
+  },
+  "formatValidation": [
+    {
+      "file": "pcb/PCB1.epcb2",
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 1,
+        "info": 0,
+        "byCode": {
+          "COMPANION_MISSING": 1
+        }
+      }
+    },
+    {
+      "file": "pcb/PCB2.epcb2",
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 5,
+        "info": 1,
+        "byCode": {
+          "SCHEMA_REQUIRED": 5,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    },
+    {
+      "file": "sch/Schematic1/P1.esch2",
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    },
+    {
+      "file": "sch/Schematic2/P1_EMI_PFC.esch2",
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    },
+    {
+      "file": "sch/Schematic2/P2_LLC_Power.esch2",
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    },
+    {
+      "file": "sch/Schematic2/P3_SR_Output_OVP.esch2",
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    },
+    {
+      "file": "sch/Schematic2/P4_Aux_Fan_Ctrl.esch2",
+      "ok": true,
+      "summary": {
+        "error": 0,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    }
+  ]
+}

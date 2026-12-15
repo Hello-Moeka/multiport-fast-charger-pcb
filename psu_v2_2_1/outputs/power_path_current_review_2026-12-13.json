@@ -1,0 +1,722 @@
+{
+  "audit_date": "2026-12-13",
+  "revision": "V2.2.1",
+  "design_power": {
+    "vout_v": 31.5,
+    "iout_a": 27.0,
+    "pout_w": 850.5
+  },
+  "process_baseline": {
+    "manufacturer": "Jiepei PCB (捷配)",
+    "board_thickness_mm_nominal": 1.6,
+    "outer_copper_oz": 1.0,
+    "inner_copper_oz": 0.5,
+    "outer_thickness_mm_nominal": 0.035,
+    "inner_thickness_mm_nominal": 0.0175,
+    "min_line_space_mil": 3.5,
+    "min_drill_mm": 0.2,
+    "via_process": "solder-mask plugged vias (0.20 <= drill < 0.50 mm; drill edge to mask opening >= 0.35 mm)"
+  },
+  "mains_screen": {
+    "standard": "GB/T 12325-2008 4.3",
+    "nominal_v": 220,
+    "low_v": 198,
+    "high_v": 235.4,
+    "frequency_hz": 50,
+    "efficiency_assumption": 0.9,
+    "power_factor_assumption": 0.95,
+    "low_line_input_current_rms_a": 5.023923,
+    "nominal_input_current_rms_a": 4.521531,
+    "high_line_input_current_rms_a": 4.22573,
+    "assumptions_are_not_frozen_requirements": true
+  },
+  "pfc": {
+    "controller": "UCC28180",
+    "rfreq_ohm": 20000,
+    "controller_frequency_typ_hz_by_TI_equation": 104968,
+    "frequency_used_for_worst_ripple_hz": 100000,
+    "inductor_l201_uH": 470,
+    "bus_v": 400,
+    "low_line_peak_v": 280.0143,
+    "inductor_ripple_pp_a": 1.7871,
+    "inductor_peak_with_ripple_a": 7.9985,
+    "inductor_current_rms_with_ripple_a": 5.0502,
+    "boost_diode_branch_rms_a": 3.8902,
+    "method": "CCM boost approximation; rectified sine-shaped average current, 1-D = Vin/Vbus for diode conduction, ripple RMS approximated as triangle/sqrt(12). PF=0.95 applied conservatively to RMS current; actual current waveform and THD require measurement."
+  },
+  "llc": {
+    "lm_uH": 140,
+    "lm_tolerance_percent": 5,
+    "rated_case_vbus_v": 380,
+    "rated_frequency_hz": 88000,
+    "rated_equivalent_load_ohm": 37.94,
+    "resonant_current_rms_a": 5.5043,
+    "resonant_current_peak_a": 6.4702,
+    "source": "sim/audit_2026-12-12/simulation_audit_summary.json",
+    "limitation": "fragment model; L6599 control and protection response not modeled",
+    "closedloop_b4_verified_lm_sweep_uH": [
+      133,
+      140,
+      147
+    ],
+    "note": "B4 closed-loop behavioral ngspice verified (soft-overload hiccup & 133/140/147uH hard-short latch); still requires prototype hardware test"
+  },
+  "ampacity_methodology": {
+    "ipc2221_formula": "I = k * dT^0.44 * A_mil2^0.725 (k=0.048 outer, 0.024 inner)",
+    "ipc2152_screening_note": "IPC-2152 analytical estimate incorporates still-air 1.6mm FR4 uncoupled universal-chart factor (~1.20x outer, ~1.40x inner vs IPC-2221 baseline); plane heat-spreading & busbar solder-fill further reduce actual rise, which must be measured in prototype thermal equilibrium.",
+    "not_a_thermal_signoff": true
+  },
+  "b2_before_after_bottleneck_nets": [
+    {
+      "net": "PFC_SW",
+      "worst_pair": "L201->Q201",
+      "current_type": "RMS_with_ripple",
+      "total_current_a": 5.0502,
+      "allow_dual_layer": false,
+      "req_min_width_mm": 2.3,
+      "w_eff_sum_mm": 2.513,
+      "w_1oz_weighted_mm": 3.12,
+      "total_copper_area_mm2": 0.10922,
+      "drc4l_pass": true,
+      "layer_geometries": [
+        {
+          "layer": "L1",
+          "width_mm": 1.864,
+          "thickness_mm": 0.035,
+          "area_mm2": 0.06524,
+          "assumed_branch_current_a": 3.0167,
+          "ipc2221_i_at_20C_a": 5.1,
+          "ipc2221_req_width_at_20C_mm": 0.904,
+          "ipc2221_est_dT_C": 6.1,
+          "ipc2152_approx_i_at_20C_a": 6.11,
+          "ipc2152_approx_est_dT_C": 4.0
+        },
+        {
+          "layer": "L16",
+          "width_mm": 2.513,
+          "thickness_mm": 0.0175,
+          "area_mm2": 0.04398,
+          "assumed_branch_current_a": 2.0335,
+          "ipc2221_i_at_20C_a": 1.91,
+          "ipc2221_req_width_at_20C_mm": 2.731,
+          "ipc2221_est_dT_C": 22.9,
+          "ipc2152_approx_i_at_20C_a": 2.68,
+          "ipc2152_approx_est_dT_C": 10.7
+        }
+      ],
+      "sum_ipc2221_i_at_20C_a": 7.01,
+      "sum_ipc2152_approx_i_at_20C_a": 8.79
+    },
+    {
+      "net": "V_PFC_400V",
+      "worst_pair": "D201->C201+C202",
+      "current_type": "RMS_boost_diode_branch",
+      "total_current_a": 3.8902,
+      "allow_dual_layer": true,
+      "req_min_width_mm": 1.8,
+      "w_eff_sum_mm": 2.582,
+      "w_1oz_weighted_mm": 1.291,
+      "total_copper_area_mm2": 0.04519,
+      "drc4l_pass": true,
+      "layer_geometries": [
+        {
+          "layer": "L16",
+          "width_mm": 2.582,
+          "thickness_mm": 0.0175,
+          "area_mm2": 0.04519,
+          "assumed_branch_current_a": 3.8902,
+          "ipc2221_i_at_20C_a": 1.95,
+          "ipc2221_req_width_at_20C_mm": 6.683,
+          "ipc2221_est_dT_C": 95.8,
+          "ipc2152_approx_i_at_20C_a": 2.73,
+          "ipc2152_approx_est_dT_C": 44.6
+        }
+      ],
+      "sum_ipc2221_i_at_20C_a": 1.95,
+      "sum_ipc2152_approx_i_at_20C_a": 2.73
+    },
+    {
+      "net": "LLC_HB_SW",
+      "worst_pair": "Q301->L301",
+      "current_type": "RMS_resonant",
+      "total_current_a": 5.5043,
+      "allow_dual_layer": false,
+      "req_min_width_mm": 2.25,
+      "w_eff_sum_mm": 3.09,
+      "w_1oz_weighted_mm": 3.09,
+      "total_copper_area_mm2": 0.10815,
+      "drc4l_pass": true,
+      "layer_geometries": [
+        {
+          "layer": "L1",
+          "width_mm": 3.09,
+          "thickness_mm": 0.035,
+          "area_mm2": 0.10815,
+          "assumed_branch_current_a": 5.5043,
+          "ipc2221_i_at_20C_a": 7.35,
+          "ipc2221_req_width_at_20C_mm": 2.073,
+          "ipc2221_est_dT_C": 10.4,
+          "ipc2152_approx_i_at_20C_a": 8.82,
+          "ipc2152_approx_est_dT_C": 6.8
+        }
+      ],
+      "sum_ipc2221_i_at_20C_a": 7.35,
+      "sum_ipc2152_approx_i_at_20C_a": 8.82
+    },
+    {
+      "net": "VOUT_31V5",
+      "worst_pair": "C401+C402+C403+C404+C405->J401",
+      "current_type": "DC_continuous",
+      "total_current_a": 27.0,
+      "allow_dual_layer": true,
+      "req_min_width_mm": 10.0,
+      "w_eff_sum_mm": 13.416,
+      "w_1oz_weighted_mm": 9.456,
+      "total_copper_area_mm2": 0.33096,
+      "drc4l_pass": true,
+      "layer_geometries": [
+        {
+          "layer": "L1",
+          "width_mm": 5.496,
+          "thickness_mm": 0.035,
+          "area_mm2": 0.19236,
+          "assumed_branch_current_a": 15.6929,
+          "ipc2221_i_at_20C_a": 11.16,
+          "ipc2221_req_width_at_20C_mm": 8.795,
+          "ipc2221_est_dT_C": 43.4,
+          "ipc2152_approx_i_at_20C_a": 13.39,
+          "ipc2152_approx_est_dT_C": 28.7
+        },
+        {
+          "layer": "L16",
+          "width_mm": 7.92,
+          "thickness_mm": 0.0175,
+          "area_mm2": 0.1386,
+          "assumed_branch_current_a": 11.3071,
+          "ipc2221_i_at_20C_a": 4.4,
+          "ipc2221_req_width_at_20C_mm": 29.116,
+          "ipc2221_est_dT_C": 170.9,
+          "ipc2152_approx_i_at_20C_a": 6.16,
+          "ipc2152_approx_est_dT_C": 79.5
+        }
+      ],
+      "sum_ipc2221_i_at_20C_a": 15.56,
+      "sum_ipc2152_approx_i_at_20C_a": 19.55
+    },
+    {
+      "net": "VOUT_RET_NEG",
+      "worst_pair": "J401->R410+R411",
+      "current_type": "DC_continuous",
+      "total_current_a": 27.0,
+      "allow_dual_layer": true,
+      "req_min_width_mm": 6.0,
+      "w_eff_sum_mm": 6.0,
+      "w_1oz_weighted_mm": 6.0,
+      "total_copper_area_mm2": 0.21,
+      "drc4l_pass": true,
+      "layer_geometries": [
+        {
+          "layer": "L1",
+          "width_mm": 5.661,
+          "thickness_mm": 0.035,
+          "area_mm2": 0.19814,
+          "assumed_branch_current_a": 25.4745,
+          "ipc2221_i_at_20C_a": 11.4,
+          "ipc2221_req_width_at_20C_mm": 17.157,
+          "ipc2221_est_dT_C": 124.3,
+          "ipc2152_approx_i_at_20C_a": 13.68,
+          "ipc2152_approx_est_dT_C": 82.1
+        },
+        {
+          "layer": "L2",
+          "width_mm": 0.339,
+          "thickness_mm": 0.035,
+          "area_mm2": 0.01187,
+          "assumed_branch_current_a": 1.5255,
+          "ipc2221_i_at_20C_a": 1.48,
+          "ipc2221_req_width_at_20C_mm": 0.353,
+          "ipc2221_est_dT_C": 21.4,
+          "ipc2152_approx_i_at_20C_a": 1.78,
+          "ipc2152_approx_est_dT_C": 14.1
+        }
+      ],
+      "sum_ipc2221_i_at_20C_a": 12.88,
+      "sum_ipc2152_approx_i_at_20C_a": 15.46
+    }
+  ],
+  "all_12_power_nets_drc4l_summary": {
+    "AC_L_IN": {
+      "req_min_mm": 2.3,
+      "allow_dual_layer": true,
+      "worst_pair": "J101->F101",
+      "w_top_mm": 0.0,
+      "w_inner1_mm": 0.0,
+      "w_inner2_mm": 2.64,
+      "w_bot_mm": 0.0,
+      "w_eff_sum_mm": 2.64,
+      "w_1oz_weighted_mm": 1.32,
+      "drc4l_pass": true
+    },
+    "AC_L_FUSED": {
+      "req_min_mm": 2.3,
+      "allow_dual_layer": true,
+      "worst_pair": "F101->LF101",
+      "w_top_mm": 5.591,
+      "w_inner1_mm": 0.0,
+      "w_inner2_mm": 0.0,
+      "w_bot_mm": 4.8,
+      "w_eff_sum_mm": 10.391,
+      "w_1oz_weighted_mm": 10.391,
+      "drc4l_pass": true
+    },
+    "AC_L_FILT": {
+      "req_min_mm": 2.3,
+      "allow_dual_layer": true,
+      "worst_pair": "LF101->K101",
+      "w_top_mm": 0.0,
+      "w_inner1_mm": 0.0,
+      "w_inner2_mm": 0.0,
+      "w_bot_mm": 2.689,
+      "w_eff_sum_mm": 2.689,
+      "w_1oz_weighted_mm": 2.689,
+      "drc4l_pass": true
+    },
+    "AC_L_NTC": {
+      "req_min_mm": 2.3,
+      "allow_dual_layer": true,
+      "worst_pair": "K101->BD101",
+      "w_top_mm": 0.0,
+      "w_inner1_mm": 0.0,
+      "w_inner2_mm": 3.57,
+      "w_bot_mm": 1.394,
+      "w_eff_sum_mm": 4.964,
+      "w_1oz_weighted_mm": 3.179,
+      "drc4l_pass": true
+    },
+    "AC_N_IN": {
+      "req_min_mm": 2.3,
+      "allow_dual_layer": true,
+      "worst_pair": "J101->LF101",
+      "w_top_mm": 0.0,
+      "w_inner1_mm": 0.0,
+      "w_inner2_mm": 0.0,
+      "w_bot_mm": 2.824,
+      "w_eff_sum_mm": 2.824,
+      "w_1oz_weighted_mm": 2.824,
+      "drc4l_pass": true
+    },
+    "AC_N_FILT": {
+      "req_min_mm": 2.3,
+      "allow_dual_layer": true,
+      "worst_pair": "LF101->BD101",
+      "w_top_mm": 0.0,
+      "w_inner1_mm": 0.0,
+      "w_inner2_mm": 2.444,
+      "w_bot_mm": 0.0,
+      "w_eff_sum_mm": 2.444,
+      "w_1oz_weighted_mm": 1.222,
+      "drc4l_pass": true
+    },
+    "HV_RECT_POS": {
+      "req_min_mm": 2.3,
+      "allow_dual_layer": true,
+      "worst_pair": "BD101->L201",
+      "w_top_mm": 4.984,
+      "w_inner1_mm": 0.0,
+      "w_inner2_mm": 0.0,
+      "w_bot_mm": 0.12,
+      "w_eff_sum_mm": 5.104,
+      "w_1oz_weighted_mm": 5.104,
+      "drc4l_pass": true
+    },
+    "HV_RECT_RET": {
+      "req_min_mm": 2.3,
+      "allow_dual_layer": true,
+      "worst_pair": "BD101->R210+R211+R212",
+      "w_top_mm": 0.0,
+      "w_inner1_mm": 0.0,
+      "w_inner2_mm": 0.0,
+      "w_bot_mm": 5.675,
+      "w_eff_sum_mm": 5.675,
+      "w_1oz_weighted_mm": 5.675,
+      "drc4l_pass": true
+    },
+    "PFC_SW": {
+      "req_min_mm": 2.3,
+      "allow_dual_layer": false,
+      "worst_pair": "L201->Q201",
+      "w_top_mm": 1.864,
+      "w_inner1_mm": 0.0,
+      "w_inner2_mm": 2.513,
+      "w_bot_mm": 0.0,
+      "w_eff_sum_mm": 2.513,
+      "w_1oz_weighted_mm": 3.12,
+      "drc4l_pass": true
+    },
+    "V_PFC_400V": {
+      "req_min_mm": 1.8,
+      "allow_dual_layer": true,
+      "worst_pair": "D201->C201+C202",
+      "w_top_mm": 0.0,
+      "w_inner1_mm": 0.0,
+      "w_inner2_mm": 2.582,
+      "w_bot_mm": 0.0,
+      "w_eff_sum_mm": 2.582,
+      "w_1oz_weighted_mm": 1.291,
+      "drc4l_pass": true
+    },
+    "PGND": {
+      "req_min_mm": 2.6,
+      "allow_dual_layer": true,
+      "worst_pair": "Q201->C201+C202",
+      "w_top_mm": 0.0,
+      "w_inner1_mm": 3.499,
+      "w_inner2_mm": 0.0,
+      "w_bot_mm": 0.0,
+      "w_eff_sum_mm": 3.499,
+      "w_1oz_weighted_mm": 1.75,
+      "drc4l_pass": true
+    },
+    "LLC_HB_SW": {
+      "req_min_mm": 2.25,
+      "allow_dual_layer": false,
+      "worst_pair": "Q301->L301",
+      "w_top_mm": 3.09,
+      "w_inner1_mm": 0.0,
+      "w_inner2_mm": 0.0,
+      "w_bot_mm": 0.0,
+      "w_eff_sum_mm": 3.09,
+      "w_1oz_weighted_mm": 3.09,
+      "drc4l_pass": true
+    },
+    "LLC_RES_NODE": {
+      "req_min_mm": 2.25,
+      "allow_dual_layer": true,
+      "worst_pair": "L301->T301",
+      "w_top_mm": 2.593,
+      "w_inner1_mm": 0.0,
+      "w_inner2_mm": 0.0,
+      "w_bot_mm": 0.0,
+      "w_eff_sum_mm": 2.593,
+      "w_1oz_weighted_mm": 2.593,
+      "drc4l_pass": true
+    },
+    "LLC_CR_RET": {
+      "req_min_mm": 2.25,
+      "allow_dual_layer": true,
+      "worst_pair": "T301->C301+C302+C303",
+      "w_top_mm": 4.285,
+      "w_inner1_mm": 0.0,
+      "w_inner2_mm": 0.0,
+      "w_bot_mm": 0.0,
+      "w_eff_sum_mm": 4.285,
+      "w_1oz_weighted_mm": 4.285,
+      "drc4l_pass": true
+    },
+    "SR_DRAIN_A": {
+      "req_min_mm": 8.0,
+      "allow_dual_layer": true,
+      "worst_pair": "T301->Q401",
+      "w_top_mm": 4.366,
+      "w_inner1_mm": 0.0,
+      "w_inner2_mm": 2.661,
+      "w_bot_mm": 0.12,
+      "w_eff_sum_mm": 7.147,
+      "w_1oz_weighted_mm": 5.816,
+      "drc4l_pass": true
+    },
+    "SR_DRAIN_B": {
+      "req_min_mm": 8.0,
+      "allow_dual_layer": true,
+      "worst_pair": "T301->Q403",
+      "w_top_mm": 2.788,
+      "w_inner1_mm": 0.0,
+      "w_inner2_mm": 5.832,
+      "w_bot_mm": 0.24,
+      "w_eff_sum_mm": 8.86,
+      "w_1oz_weighted_mm": 5.944,
+      "drc4l_pass": true
+    },
+    "VOUT_31V5": {
+      "req_min_mm": 10.0,
+      "allow_dual_layer": true,
+      "worst_pair": "C401+C402+C403+C404+C405->J401",
+      "w_top_mm": 5.496,
+      "w_inner1_mm": 0.0,
+      "w_inner2_mm": 7.92,
+      "w_bot_mm": 0.0,
+      "w_eff_sum_mm": 13.416,
+      "w_1oz_weighted_mm": 9.456,
+      "drc4l_pass": true
+    },
+    "VOUT_RET_NEG": {
+      "req_min_mm": 6.0,
+      "allow_dual_layer": true,
+      "worst_pair": "J401->R410+R411",
+      "w_top_mm": 5.661,
+      "w_inner1_mm": 0.0,
+      "w_inner2_mm": 0.0,
+      "w_bot_mm": 0.339,
+      "w_eff_sum_mm": 6.0,
+      "w_1oz_weighted_mm": 6.0,
+      "drc4l_pass": true
+    },
+    "SGND": {
+      "req_min_mm": 10.0,
+      "allow_dual_layer": true,
+      "worst_pair": "C401+C402+C403+C404+C405->R410+R411",
+      "w_top_mm": 0.0,
+      "w_inner1_mm": 6.866,
+      "w_inner2_mm": 0.0,
+      "w_bot_mm": 0.0,
+      "w_eff_sum_mm": 6.866,
+      "w_1oz_weighted_mm": 3.433,
+      "drc4l_pass": true
+    }
+  },
+  "drc4l_power_net_ampacity_violations": 0,
+  "b3_27a_output_busbar_and_harness": {
+    "pcb_high_current_27a_bus": {
+      "VOUT_27A_POS": {
+        "matched_nets": [
+          "VOUT_31V5"
+        ],
+        "total_copper_area_mm2": 1473.61,
+        "total_exposed_bare_copper_mm2": 43.95,
+        "min_required_exposed_area_mm2": 35.0,
+        "max_exposed_strip_width_mm": 4.91,
+        "min_required_strip_width_mm": 2.0,
+        "solder_bridge_risks": [],
+        "per_layer": {
+          "L1_TOP": {
+            "copper_area_mm2": 1155.22,
+            "exposed_bare_copper_mm2": 0.0,
+            "max_exposed_strip_width_mm": 0.0
+          },
+          "L2_BOT": {
+            "copper_area_mm2": 318.4,
+            "exposed_bare_copper_mm2": 43.95,
+            "max_exposed_strip_width_mm": 4.91
+          }
+        },
+        "pass": true
+      },
+      "SGND_27A_RET": {
+        "matched_nets": [
+          "SGND",
+          "VOUT_RET_NEG"
+        ],
+        "total_copper_area_mm2": 1845.7,
+        "total_exposed_bare_copper_mm2": 96.68,
+        "min_required_exposed_area_mm2": 35.0,
+        "max_exposed_strip_width_mm": 5.42,
+        "min_required_strip_width_mm": 2.0,
+        "solder_bridge_risks": [],
+        "per_layer": {
+          "L1_TOP": {
+            "copper_area_mm2": 728.99,
+            "exposed_bare_copper_mm2": 0.0,
+            "max_exposed_strip_width_mm": 0.0
+          },
+          "L2_BOT": {
+            "copper_area_mm2": 1116.71,
+            "exposed_bare_copper_mm2": 96.68,
+            "max_exposed_strip_width_mm": 5.42
+          }
+        },
+        "pass": true
+      }
+    },
+    "top_L5_mask_openings": 0,
+    "bottom_L6_mask_openings": 6,
+    "j401_pcb_pads": [
+      {
+        "pad_num": "1",
+        "net": "VOUT_31V5",
+        "cx_mm": 117.1,
+        "cy_mm": 4.6,
+        "pad_outer_w_mm": 5.6,
+        "pad_outer_h_mm": 5.6,
+        "drill_mm": 3.0
+      },
+      {
+        "pad_num": "2",
+        "net": "VOUT_31V5",
+        "cx_mm": 123.3,
+        "cy_mm": 4.6,
+        "pad_outer_w_mm": 5.6,
+        "pad_outer_h_mm": 5.6,
+        "drill_mm": 3.0
+      },
+      {
+        "pad_num": "3",
+        "net": "VOUT_RET_NEG",
+        "cx_mm": 130.7,
+        "cy_mm": 4.6,
+        "pad_outer_w_mm": 5.6,
+        "pad_outer_h_mm": 5.6,
+        "drill_mm": 3.0
+      },
+      {
+        "pad_num": "4",
+        "net": "VOUT_RET_NEG",
+        "cx_mm": 136.9,
+        "cy_mm": 4.6,
+        "pad_outer_w_mm": 5.6,
+        "pad_outer_h_mm": 5.6,
+        "drill_mm": 3.0
+      }
+    ],
+    "mating_target": "v2.0.2 J1401 (XT60PW-F, 30A continuous / 60A peak @ 500V DC)",
+    "recommended_harness_options": [
+      {
+        "spec": "Dual 14 AWG silicone wire per pole (2x2.08 mm2, 200C UL3135/3239)",
+        "strands_per_pole": 2,
+        "area_per_pole_mm2": 4.16,
+        "evaluated_one_way_length_m": 0.3,
+        "round_trip_res_at_75C_mOhm": 3.024,
+        "round_trip_vdrop_at_27A_75C_V": 0.0816,
+        "round_trip_vdrop_pct_of_31p5V": 0.259,
+        "harness_copper_loss_at_27A_75C_W": 2.2
+      },
+      {
+        "spec": "Dual 12 AWG silicone wire per pole (2x3.31 mm2, 200C UL3135/3239)",
+        "strands_per_pole": 2,
+        "area_per_pole_mm2": 6.62,
+        "evaluated_one_way_length_m": 0.3,
+        "round_trip_res_at_75C_mOhm": 1.9,
+        "round_trip_vdrop_at_27A_75C_V": 0.0513,
+        "round_trip_vdrop_pct_of_31p5V": 0.163,
+        "harness_copper_loss_at_27A_75C_W": 1.39
+      }
+    ],
+    "busbar_assembly_note": "L6 bare-copper windows (VOUT_31V5=43.95 mm2 w=4.91mm; SGND+VOUT_RET_NEG=96.68 mm2 w=5.42mm) for selective wave/tinning build-up or 1.0-1.5mm soldered copper busbar bridge across L6 windows + dual-strand direct solder into J401 4x Ø3.0mm PTH + strain relief."
+  },
+  "v2_2_1_cad_verification": {
+    "native_pcb_drc": "passed (0 violations across 8 groups, 0 ratlines)",
+    "audit_script_report": "audit_psu_v2_2_1_independent_report.json",
+    "via_plugging_dfm": {
+      "process": "捷配 PCB 过孔塞油（0.20<=drill<0.50mm，孔边至阻焊开窗 >= 0.35mm）",
+      "plug_mask_edge_min_mm": 0.35,
+      "pcb2_drill_range_mm": [
+        0.2032,
+        0.4013
+      ],
+      "gerber_drill_range_mm": [
+        0.2032,
+        0.4013
+      ],
+      "via_count_pcb2": 308,
+      "via_count_gerber": 308,
+      "min_ring_to_pad_mm": 0.211,
+      "min_hole_to_pad_mm": 0.404,
+      "min_hole_to_busbar_opening_mm": 0.578,
+      "gerber_min_hole_edge_to_mask_opening_mm": 0.353,
+      "pcb2_violations": 0,
+      "gerber_violations": 0,
+      "samples": [],
+      "pass": true
+    },
+    "non_octilinear_tracks": 0,
+    "hv_primary_pe_clearances": {
+      "PRI_AC_L_to_PRI_AC_N": {
+        "min_gap_mm": 2.041,
+        "limit_mm": 2.0,
+        "worst": {
+          "layer": "L1_TOP",
+          "at_mm": [
+            [
+              64.26,
+              41.79
+            ],
+            [
+              63.08,
+              43.46
+            ]
+          ]
+        },
+        "pass": true
+      },
+      "PRI_HV_BUS_to_PRI_GND": {
+        "min_gap_mm": 2.005,
+        "limit_mm": 2.0,
+        "worst": {
+          "layer": "L1_TOP",
+          "at_mm": [
+            [
+              52.65,
+              4.08
+            ],
+            [
+              53.65,
+              5.82
+            ]
+          ]
+        },
+        "pass": true
+      },
+      "PRI_ALL_to_PE": {
+        "min_gap_mm": 2.606,
+        "limit_mm": 2.5,
+        "worst": {
+          "layer": "L2_BOT",
+          "at_mm": [
+            [
+              70.84,
+              60.65
+            ],
+            [
+              73.45,
+              60.65
+            ]
+          ]
+        },
+        "pass": true
+      },
+      "SEC_to_PE": {
+        "min_gap_mm": 19.602,
+        "limit_mm": 1.5,
+        "worst": {
+          "layer": "L15_INNER1",
+          "at_mm": [
+            [
+              109.3,
+              98.0
+            ],
+            [
+              89.7,
+              98.0
+            ]
+          ]
+        },
+        "pass": true
+      },
+      "inner_plane_hv_tht_antipad": {
+        "min_gap_mm": 2.111,
+        "violations_count": 0,
+        "violations_sample": [],
+        "pass": true
+      }
+    },
+    "iec62368_pri_sec_all_4l_union": {
+      "clearance_mm": 8.1,
+      "clearance_limit_mm": 6.4,
+      "clearance_target_mm": 8.0,
+      "clearance_endpoints_mm": [
+        [
+          100.5,
+          24.7
+        ],
+        [
+          108.6,
+          24.7
+        ]
+      ],
+      "creepage_mm": 8.1,
+      "creepage_limit_mm": 8.0,
+      "creepage_target_mm": 8.0,
+      "pass": true
+    },
+    "b4_closedloop_behavioral_pass": true
+  }
+}

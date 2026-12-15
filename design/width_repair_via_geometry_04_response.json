@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "result": {
+    "replaced": [
+      {
+        "oldId": "79a7653a93c046ef",
+        "newId": "841cfbc4d06686aa"
+      },
+      {
+        "oldId": "750b2f826521a4fe",
+        "newId": "ca43c75ac5a1ccb5"
+      }
+    ]
+  },
+  "windowId": "3983c221-417e-4c2e-8bb2-b6b3b0c6b874"
+}

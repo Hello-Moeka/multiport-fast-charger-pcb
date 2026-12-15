@@ -1,0 +1,13 @@
+{
+  "vson_clip8_paste_fill_e29_fixed": 1,
+  "l1_gnd_balance_pours_added": 5,
+  "added_pour_ids": [
+    "v202a5_l1bal_bot",
+    "v202a5_l1bal_topr",
+    "v202a5_l1bal_topl",
+    "v202a5_l1bal_lftu",
+    "v202a5_l1bal_lftl"
+  ],
+  "ticket_start": 274287,
+  "ticket_end": 274291
+}

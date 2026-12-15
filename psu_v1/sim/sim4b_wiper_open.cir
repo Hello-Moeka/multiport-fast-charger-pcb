@@ -1,0 +1,24 @@
+* Sim-4B Potentiometer Open-Circuit Failsafe Transient (wiper_open)
+.options reltol=1e-3 abstol=1e-8 vntol=1e-4 method=gear
+* Feedback divider: R501=27.4k, R502=2.55k, R503=18.2k + RV501(13.5k -> 100k at t=4ms)
+R501 vout fb 27.4k
+R502 fb 0 2.55k
+R503 fb n_pot 18.2k
+* Control voltage 5V (closed) -> drops to 0V (OPEN fault) at t=4ms
+Vflt ctl 0 PWL(0 5 3.99m 5 4.00m 0 16m 0)
+S_nom n_pot n_13k ctl 0 SW_NC
+R_nom n_13k 0 13.5k
+R_flt n_pot 0 100k
+.model SW_NC SW(Ron=1m Roff=1e9 Vt=2.5 Vh=0.2)
+
+B_ea 0 v_comp I = min(8.0m, max(-8.0m, (2.495 - v(fb)) * 20.0m))
+R_ea v_comp n_rc 6k
+C_ea n_rc 0 33n IC=3.0
+C_hf v_comp 0 2.2n IC=3.0
+R_leak v_comp 0 1Meg
+B_clamp v_comp 0 I = (v(v_comp) > 5.0) ? (v(v_comp)-5.0)*0.2 : ((v(v_comp) < 0) ? v(v_comp)*0.2 : 0)
+B_pwr 0 vout I = min(31.2, max(0.0, v(v_comp) * 9.0))
+C_out vout 0 4200u IC=31.5
+R_load vout 0 1.1667
+.tran 20u 16m UIC
+.end

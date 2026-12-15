@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "result": {
+    "connected_inductor_to_shunt": [
+      "C1_VOUT",
+      "C2_VOUT",
+      "C3_VOUT"
+    ],
+    "added_vias": 24,
+    "added_fills": 6
+  },
+  "windowId": "9628f503-2f41-47b7-88ec-3f44682a81a4"
+}

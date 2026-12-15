@@ -1,0 +1,34 @@
+{
+  "components": 235,
+  "unchanged_identity_footprint_layer_pad_nets": true,
+  "shifted_parts": [
+    "RT101",
+    "RT201",
+    "RT301",
+    "RT401",
+    "Q101",
+    "Q201",
+    "Q301",
+    "Q401"
+  ],
+  "native_DRC_remaining_connections": 406,
+  "active_gate_HG_ground_errors": 0,
+  "line_lengths_mm": {
+    "C1_HG": 10.43399733301253,
+    "C1_GATE": 23.692893524834034,
+    "C2_HG": 10.435266393278273,
+    "C2_GATE": 23.691535252239483,
+    "C3_HG": 10.433453009128439,
+    "C3_GATE": 23.371572486312964,
+    "C4_HG": 10.434731830368472,
+    "C4_GATE": 23.37023231429942,
+    "A1_HG": 2.2319889663802535,
+    "A1_GATE": 18.00288253855457,
+    "A2_HG": 2.2304357884476627,
+    "A2_GATE": 18.081087385486768
+  },
+  "limits": [
+    "Unconnected Kelvin sensing, output VBUS, input distribution and other controls remain.",
+    "Connectivity and clearance checks do not certify switching waveform, current/thermal or manufacture."
+  ]
+}

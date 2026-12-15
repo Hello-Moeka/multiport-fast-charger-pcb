@@ -1,0 +1,118 @@
+{
+  "success": true,
+  "result": {
+    "created": [
+      {
+        "net": "C1_VOUT",
+        "id": "fdcc2e30d66a8b6e",
+        "type": "line"
+      },
+      {
+        "net": "C1_VOUT",
+        "id": "bb375b84cb726d03",
+        "type": "line"
+      },
+      {
+        "net": "C1_VOUT",
+        "id": "b2c92af7e700c545",
+        "type": "line"
+      },
+      {
+        "net": "C2_VOUT",
+        "id": "5f1be0a97a820334",
+        "type": "line"
+      },
+      {
+        "net": "C2_VOUT",
+        "id": "f07e61ffa89b6652",
+        "type": "line"
+      },
+      {
+        "net": "C2_VOUT",
+        "id": "abc7f2a408a956b8",
+        "type": "line"
+      },
+      {
+        "net": "C3_VOUT",
+        "id": "3ad5585e56759e97",
+        "type": "line"
+      },
+      {
+        "net": "C3_VOUT",
+        "id": "e28c2420905bbd2a",
+        "type": "line"
+      },
+      {
+        "net": "C3_VOUT",
+        "id": "e88bd7ad3de3aef5",
+        "type": "line"
+      },
+      {
+        "net": "C3_VOUT",
+        "id": "163884cbf1c3c9ca",
+        "type": "line"
+      },
+      {
+        "net": "C3_VOUT",
+        "id": "59e4c6edd84caa5f",
+        "type": "line"
+      },
+      {
+        "net": "C4_VOUT",
+        "id": "86e77150695ade7d",
+        "type": "line"
+      },
+      {
+        "net": "C4_VOUT",
+        "id": "90d7814f5fac9979",
+        "type": "line"
+      },
+      {
+        "net": "C4_VOUT",
+        "id": "aebe2e98239cb040",
+        "type": "line"
+      },
+      {
+        "net": "C4_VOUT",
+        "id": "0830360d6af55ff1",
+        "type": "line"
+      },
+      {
+        "net": "C4_VOUT",
+        "id": "ce820edded758611",
+        "type": "line"
+      },
+      {
+        "net": "A1_VOUT",
+        "id": "bced4b9d92671be2",
+        "type": "line"
+      },
+      {
+        "net": "A1_VOUT",
+        "id": "100feda0276bf647",
+        "type": "line"
+      },
+      {
+        "net": "A1_VOUT",
+        "id": "eae9361f54cb6038",
+        "type": "line"
+      },
+      {
+        "net": "A2_VOUT",
+        "id": "a5dc7e80ad2fa0a9",
+        "type": "line"
+      },
+      {
+        "net": "A2_VOUT",
+        "id": "9befa21b6a90322c",
+        "type": "line"
+      },
+      {
+        "net": "A2_VOUT",
+        "id": "713009c28e2b9f32",
+        "type": "line"
+      }
+    ]
+  },
+  "windowId": "f6d4b4ef-afcb-4cba-b5f6-95696b48cf15"
+}

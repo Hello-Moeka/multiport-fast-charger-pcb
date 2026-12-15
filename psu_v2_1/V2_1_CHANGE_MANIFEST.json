@@ -1,0 +1,126 @@
+{
+  "version": "v2.1",
+  "base_version": "v2",
+  "release_date": "2026-12-10",
+  "board": {
+    "size_mm": [150.0, 100.0, 1.6],
+    "layers": 4,
+    "copper_oz": [2, 1, 1, 2],
+    "total_components": 239,
+    "top_tht_count": 53,
+    "bot_smd_count": 186,
+    "epcb2_final_MB": 4.009,
+    "epcb2_tracks": 2368,
+    "epcb2_tombstones": 0
+  },
+  "key_changes_from_v2": [
+    {
+      "category": "散热系统升级（方案 1）",
+      "summary": "3× C81482 (H=20mm) 替换为 6× C4697 (XSD184-021, 35.0×15.3×35.0mm)，分体接地（HS1A/1B/2A/2B->PGND, HS3A/3B->SGND）",
+      "bindings": {
+        "HS1A": ["BD101"],
+        "HS1B": ["Q201", "D201"],
+        "HS2A": ["Q302"],
+        "HS2B": ["Q301"],
+        "HS3A": ["Q401", "Q402"],
+        "HS3B": ["Q403", "Q404"]
+      },
+      "verified_min_pin_clearance_mm": 0.74
+    },
+    {
+      "category": "双路独立辅源架构",
+      "summary": "取消定制辅源变压器 T601 及 U602/U603/D602A/D602B/C613/R615；改用 PS601 (MORNSUN LD05-23B12R2, C911412) + 初级非隔离 U601 (LNK305DN-TL, C567590)",
+      "bom_parts": {
+        "PS601": "C911412",
+        "U601": "C567590",
+        "F601": "C354900",
+        "R601": "C479307",
+        "D601": "C7428234",
+        "D602": "C7428234",
+        "L601": "C5339763",
+        "C603": "C49678",
+        "C605": "C15850",
+        "R602": "C17475",
+        "R603": "C17520"
+      },
+      "ngspice_startup_ms": 10.49,
+      "ngspice_vcc_steady_V": 15.075
+    },
+    {
+      "category": "大品牌主电解与保护件定型",
+      "summary": "C201/C202 升级为 Rubycon 450MXG270MEFCSN25X45 (C3724881, Ø25×45mm, 1.62A@120Hz)；F101 升级 C529795；新增 HS1 侧初级 OTP (RT201/R213/D204)；U505 采用 RS8652XK (C5372649, 32V/50uV)",
+      "bom_parts": {
+        "F101": "C529795",
+        "C201": "C3724881",
+        "C202": "C3724881",
+        "R210_R211_R212": "C2985728",
+        "RT201": "C13424",
+        "R213": "C17604",
+        "D204": "C81598",
+        "R318": "C17604",
+        "ZD301": "C42441812",
+        "R412": "C17414",
+        "R523": "C17673",
+        "U505": "C5372649",
+        "U501_U503": "C181103"
+      }
+    },
+    {
+      "category": "磁件标准化",
+      "summary": "L201 采用现货 XGY 157125 (44.5×19.4mm, P19.00)；L301 采用 27.0×22.0mm 双引脚 + 独立金属化锚固槽孔 e_l301_anchor_pcb (5.80×1.60mm @ 21.00, 79.25)",
+      "l201_gaps_mm": {
+        "to_C201": 1.6,
+        "to_C202": 8.35,
+        "to_T301": 4.732
+      }
+    },
+    {
+      "category": "中低负载静音风扇曲线",
+      "summary": "调整风扇温控分压网络实现低温停转与中低负载低噪运行，保留 NTC 开路满速失效安全 (12.017V)",
+      "resistors_ohm": {
+        "R701": 2700,
+        "R705": 100000,
+        "R706": 1240,
+        "R709": 47000,
+        "R710": 15000,
+        "R715": 20000
+      }
+    },
+    {
+      "category": "严格 0°/45°/90° 布线与三项新增硬门禁",
+      "summary": "取消预布线任意角度视线拉直并限制微移为 8 方向；消除历史残留微线段与所有 DRC 飞线/间距报错；修复 AC_L_NTC 与 SR_DRAIN_B 铺铜瓶颈",
+      "verified_metrics": {
+        "non_octilinear_tracks": 0,
+        "min_inter_component_pad_gap_mm": 0.25,
+        "min_heatsink_pin_clearance_mm": 0.74,
+        "via_in_smd_pad": 0,
+        "via_touch_smd_pad": 0,
+        "silkscreen_pad_overlaps": 0,
+        "jlceda_drc_ratlines": 0,
+        "jlceda_drc_errors": 0,
+        "power_channels_passed": "33/33",
+        "gerber_isolation_mm": {
+          "GTL": 8.6,
+          "G1": 8.6,
+          "G2": 8.6,
+          "GBL": 8.036
+        }
+      }
+    }
+  ],
+  "independent_audit": {
+    "script": "psu_v2_1/scripts/audit_psu_v2_1_independent.py",
+    "audit_time": "2026-12-10 15:17:48",
+    "overall_pass": true,
+    "total_failures": 0
+  },
+  "outputs": [
+    "outputs/Gerber_PSU_V2_1_850W_4L.zip",
+    "outputs/BOM_PSU_V2_1_850W_EDA.xlsx",
+    "outputs/BOM_PSU_V2_1_850W_Production.csv",
+    "outputs/CPL_PickAndPlace_PSU_V2_1_850W_RAW.xlsx",
+    "outputs/CPL_PickAndPlace_PSU_V2_1_850W.csv",
+    "outputs/CPL_PickAndPlace_PSU_V2_1_850W_Bottom_SMT.csv",
+    "outputs/PSU_V2_1_850W_4L_3D_OBJ.zip"
+  ]
+}

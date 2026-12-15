@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "result": {
+    "outline_mm": [
+      96,
+      96
+    ],
+    "repaired_fills": [
+      "9bf63bdf23c69911",
+      "7c0a8b1a64443915",
+      "1ad1fb32b6cdec45"
+    ]
+  },
+  "windowId": "3983c221-417e-4c2e-8bb2-b6b3b0c6b874"
+}

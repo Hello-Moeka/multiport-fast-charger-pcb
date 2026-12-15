@@ -1,0 +1,24 @@
+* Sim-5B: NTC Open-Wire Failsafe Transient @ T=30C (Open at t=10ms)
+.options reltol=1e-3 abstol=1e-8 vntol=1e-4 method=gear
+Vaux v12 0 12.20
+* 5V = closed (normal NTC connected), drops to 0V = OPEN fault at t=10ms
+Vopen ctl 0 PWL(0 5 9.95m 5 10.00m 0 25m 0)
+S_ntc v12 n_rntc ctl 0 SW_NC
+Rntc n_rntc n_ntc 8037.1
+.model SW_NC SW(Ron=1m Roff=1e9 Vt=2.5 Vh=0.2)
+R701 n_ntc 0 1.80k
+R702 n_ntc 0 470k
+Cflt n_ntc 0 100n IC=2.22
+
+B_cmp v_cmp 0 V = (v(n_ntc) < 0.15) ? 10.7 : 0.0
+Vflr v_flr 0 2.86
+D701 v_flr cmd D_SCH
+D702 n_ntc cmd D_SCH
+D703 v_cmp cmd D_SCH
+.model D_SCH D(IS=2e-6 N=1.05 RS=1.0)
+Rcmd cmd 0 22k
+Ccmd cmd 0 100n IC=2.73
+B_fan v_fan 0 V = min(12.05, max(0.0, 2.0 * v(cmd)))
+Rfan v_fan 0 54.5
+.tran 20u 25m UIC
+.end

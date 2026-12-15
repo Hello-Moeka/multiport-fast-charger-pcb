@@ -1,0 +1,32 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"wire\": {\n    \"async\": true,\n    \"primitiveType\": \"Wire\",\n    \"line\": [\n      [\n        400,\n        300,\n        300,\n        300\n      ]\n    ],\n    \"net\": \"TEST_NET\",\n    \"color\": null,\n    \"lineWidth\": null,\n    \"lineType\": null,\n    \"primitiveId\": \"8064e338241e1563\"\n  }\n}"
+      }
+    ],
+    "structuredContent": {
+      "success": true,
+      "wire": {
+        "async": true,
+        "primitiveType": "Wire",
+        "line": [
+          [
+            400,
+            300,
+            300,
+            300
+          ]
+        ],
+        "net": "TEST_NET",
+        "color": null,
+        "lineWidth": null,
+        "lineType": null,
+        "primitiveId": "8064e338241e1563"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

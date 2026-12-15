@@ -1,0 +1,28 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"project_id\": \"c8f62e331c9741eca0f22495b865afb5\",\n  \"format\": \"json\",\n  \"group_by\": \"value\",\n  \"entries\": [\n    {\n      \"reference\": \"U1\",\n      \"value\": \"NE555\",\n      \"footprint\": \"SOP-8_L5.0-W4.0-P1.27-LS6.0-BL\",\n      \"lcsc\": \"C504549\",\n      \"quantity\": 1,\n      \"manufacturer\": \"\"\n    }\n  ],\n  \"total_entries\": 1\n}"
+      }
+    ],
+    "structuredContent": {
+      "project_id": "c8f62e331c9741eca0f22495b865afb5",
+      "format": "json",
+      "group_by": "value",
+      "entries": [
+        {
+          "reference": "U1",
+          "value": "NE555",
+          "footprint": "SOP-8_L5.0-W4.0-P1.27-LS6.0-BL",
+          "lcsc": "C504549",
+          "quantity": 1,
+          "manufacturer": ""
+        }
+      ],
+      "total_entries": 1
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

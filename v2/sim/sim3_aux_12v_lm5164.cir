@@ -1,0 +1,30 @@
+* sim3_aux_12v_lm5164
+.options reltol=1e-3 abstol=1e-9 vntol=1e-5 method=gear maxstep=20n
+Vin vin_n 0 32.0
+
+* Closed-loop ripple-injected feedback: FB = 1.2V nominal
+R702 v12 fb 453k
+R703 fb 0 49.9k
+R704 sw n_rip 220k
+C706 n_rip v12 3.3n IC=0
+C707 n_rip fb 56p IC=0
+
+* Behavioral COT gate controller: latch/integrator generates ~800ns on-pulse when V(fb) < 1.20V
+* Smooth hysteresis switch driving buck stage + diode emulation on low-side
+B_err err 0 V = (1.20 - v(fb)) * 100
+S_hs vin_n sw err 0 SW_HS
+D_ls 0 sw D_SYNC
+.model SW_HS SW(Ron=0.725 Roff=1e6 Vt=0.0 Vh=0.6)
+.model D_SYNC D(Vfwd=0.34 Ron=0.34)
+
+L701 sw n_l 26.4u IC=0.1
+R701_dcr n_l v12 170m
+Cout v12 cout_g 24u IC=12.0
+Rcout cout_g 0 5m
+
+* Fan load step 0.1A -> 1.0A at 0.4ms
+Ibase v12 0 0.1
+Istep v12 0 PULSE(0 0.9 400u 10u 10u 1m 2m)
+
+.tran 10n 1.0m 0.1m UIC
+.end

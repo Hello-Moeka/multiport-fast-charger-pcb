@@ -1,0 +1,23 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"project_id\": \"c8f62e331c9741eca0f22495b865afb5\",\n  \"total_parts\": 1,\n  \"missing_lcsc\": [],\n  \"invalid_lcsc\": [\n    \"U1\"\n  ],\n  \"obsolete\": [],\n  \"valid_count\": 0,\n  \"validated\": true\n}"
+      }
+    ],
+    "structuredContent": {
+      "project_id": "c8f62e331c9741eca0f22495b865afb5",
+      "total_parts": 1,
+      "missing_lcsc": [],
+      "invalid_lcsc": [
+        "U1"
+      ],
+      "obsolete": [],
+      "valid_count": 0,
+      "validated": true
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

@@ -1,0 +1,580 @@
+{
+  "stacked_envelope_mm": {
+    "x": [
+      -10.8,
+      152.4
+    ],
+    "y": [
+      -10.8,
+      102.4
+    ],
+    "z": [
+      -12.6,
+      113.3
+    ],
+    "main_body_LxWxH": [
+      154.8,
+      104.8,
+      125.9
+    ],
+    "psu_standalone_LxWxH": [
+      154.8,
+      104.8,
+      72.4
+    ],
+    "charger_standalone_LxWxH": [
+      104.8,
+      104.8,
+      42.5
+    ]
+  },
+  "watertight_assembly_stl": {
+    "psu_bottom_tray": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\enclosure_modular\\stl\\psu_bottom_tray.stl",
+      "triangles": 20068,
+      "volume_cm3": 75.243,
+      "bbox_mm": {
+        "x": [
+          -10.8,
+          152.4
+        ],
+        "y": [
+          -10.8,
+          102.4
+        ],
+        "z": [
+          -12.6,
+          14.0
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "connected_shells": 1,
+      "single_shell": true,
+      "watertight": true
+    },
+    "psu_top_shell": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\enclosure_modular\\stl\\psu_top_shell.stl",
+      "triangles": 20832,
+      "volume_cm3": 84.237,
+      "bbox_mm": {
+        "x": [
+          -2.4,
+          152.4
+        ],
+        "y": [
+          -2.4,
+          102.4
+        ],
+        "z": [
+          0.2,
+          59.8
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "connected_shells": 1,
+      "single_shell": true,
+      "watertight": true
+    },
+    "psu_cable_clamp_ac": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\enclosure_modular\\stl\\psu_cable_clamp_ac.stl",
+      "triangles": 388,
+      "volume_cm3": 0.946,
+      "bbox_mm": {
+        "x": [
+          -10.8,
+          -2.4
+        ],
+        "y": [
+          65.0,
+          87.0
+        ],
+        "z": [
+          6.0,
+          12.0
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "connected_shells": 1,
+      "single_shell": true,
+      "watertight": true
+    },
+    "psu_cable_clamp_dc": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\enclosure_modular\\stl\\psu_cable_clamp_dc.stl",
+      "triangles": 572,
+      "volume_cm3": 1.241,
+      "bbox_mm": {
+        "x": [
+          112.5,
+          141.5
+        ],
+        "y": [
+          -10.8,
+          -2.4
+        ],
+        "z": [
+          6.0,
+          12.0
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "connected_shells": 1,
+      "single_shell": true,
+      "watertight": true
+    },
+    "mid_thermal_duct": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\enclosure_modular\\stl\\mid_thermal_duct.stl",
+      "triangles": 7200,
+      "volume_cm3": 59.735,
+      "bbox_mm": {
+        "x": [
+          38.5,
+          152.4
+        ],
+        "y": [
+          -2.4,
+          102.4
+        ],
+        "z": [
+          57.0,
+          73.6
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "connected_shells": 1,
+      "single_shell": true,
+      "watertight": true
+    },
+    "charger_bottom_tray": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\enclosure_modular\\stl\\charger_bottom_tray.stl",
+      "triangles": 47852,
+      "volume_cm3": 38.552,
+      "bbox_mm": {
+        "x": [
+          -11.9,
+          102.4
+        ],
+        "y": [
+          -2.4,
+          102.4
+        ],
+        "z": [
+          -13.9,
+          5.4
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "connected_shells": 1,
+      "single_shell": true,
+      "watertight": true
+    },
+    "charger_top_canopy": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\enclosure_modular\\stl\\charger_top_canopy.stl",
+      "triangles": 9756,
+      "volume_cm3": 28.155,
+      "bbox_mm": {
+        "x": [
+          -2.4,
+          86.4
+        ],
+        "y": [
+          -2.4,
+          102.4
+        ],
+        "z": [
+          0.2,
+          25.8
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "connected_shells": 1,
+      "single_shell": true,
+      "watertight": true
+    },
+    "charger_usb_bezel": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\enclosure_modular\\stl\\charger_usb_bezel.stl",
+      "triangles": 3946,
+      "volume_cm3": 4.022,
+      "bbox_mm": {
+        "x": [
+          85.0,
+          102.4
+        ],
+        "y": [
+          -2.4,
+          102.4
+        ],
+        "z": [
+          5.4,
+          9.9
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "connected_shells": 1,
+      "single_shell": true,
+      "watertight": true
+    },
+    "charger_dock_rail_front": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\enclosure_modular\\stl\\charger_dock_rail_front.stl",
+      "triangles": 3004,
+      "volume_cm3": 2.359,
+      "bbox_mm": {
+        "x": [
+          0.0,
+          100.0
+        ],
+        "y": [
+          0.15,
+          10.25
+        ],
+        "z": [
+          -16.7,
+          -13.4
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "connected_shells": 1,
+      "single_shell": true,
+      "watertight": true
+    },
+    "charger_dock_rail_back": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\enclosure_modular\\stl\\charger_dock_rail_back.stl",
+      "triangles": 3004,
+      "volume_cm3": 2.359,
+      "bbox_mm": {
+        "x": [
+          0.0,
+          100.0
+        ],
+        "y": [
+          89.75,
+          99.85
+        ],
+        "z": [
+          -16.7,
+          -13.4
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "connected_shells": 1,
+      "single_shell": true,
+      "watertight": true
+    }
+  },
+  "watertight_print_stl": {
+    "psu_bottom_tray": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\enclosure_modular\\print_ready\\psu_bottom_tray_print.stl",
+      "triangles": 20068,
+      "volume_cm3": 75.243,
+      "bbox_mm": {
+        "x": [
+          0.0,
+          163.2
+        ],
+        "y": [
+          0.0,
+          113.2
+        ],
+        "z": [
+          0.0,
+          26.6
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "connected_shells": 1,
+      "single_shell": true,
+      "watertight": true
+    },
+    "psu_top_shell": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\enclosure_modular\\print_ready\\psu_top_shell_print.stl",
+      "triangles": 20832,
+      "volume_cm3": 84.237,
+      "bbox_mm": {
+        "x": [
+          0.0,
+          154.8
+        ],
+        "y": [
+          0.0,
+          104.8
+        ],
+        "z": [
+          0.0,
+          59.6
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "connected_shells": 1,
+      "single_shell": true,
+      "watertight": true
+    },
+    "psu_cable_clamp_ac": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\enclosure_modular\\print_ready\\psu_cable_clamp_ac_print.stl",
+      "triangles": 388,
+      "volume_cm3": 0.946,
+      "bbox_mm": {
+        "x": [
+          0.0,
+          8.4
+        ],
+        "y": [
+          0.0,
+          22.0
+        ],
+        "z": [
+          0.0,
+          6.0
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "connected_shells": 1,
+      "single_shell": true,
+      "watertight": true
+    },
+    "psu_cable_clamp_dc": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\enclosure_modular\\print_ready\\psu_cable_clamp_dc_print.stl",
+      "triangles": 572,
+      "volume_cm3": 1.241,
+      "bbox_mm": {
+        "x": [
+          0.0,
+          29.0
+        ],
+        "y": [
+          0.0,
+          8.4
+        ],
+        "z": [
+          0.0,
+          6.0
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "connected_shells": 1,
+      "single_shell": true,
+      "watertight": true
+    },
+    "mid_thermal_duct": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\enclosure_modular\\print_ready\\mid_thermal_duct_print.stl",
+      "triangles": 7200,
+      "volume_cm3": 59.735,
+      "bbox_mm": {
+        "x": [
+          0.0,
+          16.6
+        ],
+        "y": [
+          0.0,
+          104.8
+        ],
+        "z": [
+          0.0,
+          113.9
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "connected_shells": 1,
+      "single_shell": true,
+      "watertight": true
+    },
+    "charger_bottom_tray": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\enclosure_modular\\print_ready\\charger_bottom_tray_print.stl",
+      "triangles": 47852,
+      "volume_cm3": 38.552,
+      "bbox_mm": {
+        "x": [
+          0.0,
+          114.3
+        ],
+        "y": [
+          0.0,
+          104.8
+        ],
+        "z": [
+          0.0,
+          19.3
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "connected_shells": 1,
+      "single_shell": true,
+      "watertight": true
+    },
+    "charger_top_canopy": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\enclosure_modular\\print_ready\\charger_top_canopy_print.stl",
+      "triangles": 9756,
+      "volume_cm3": 28.155,
+      "bbox_mm": {
+        "x": [
+          0.0,
+          88.8
+        ],
+        "y": [
+          0.0,
+          104.8
+        ],
+        "z": [
+          0.0,
+          25.6
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "connected_shells": 1,
+      "single_shell": true,
+      "watertight": true
+    },
+    "charger_usb_bezel": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\enclosure_modular\\print_ready\\charger_usb_bezel_print.stl",
+      "triangles": 3946,
+      "volume_cm3": 4.022,
+      "bbox_mm": {
+        "x": [
+          0.0,
+          17.4
+        ],
+        "y": [
+          0.0,
+          104.8
+        ],
+        "z": [
+          0.0,
+          4.5
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "connected_shells": 1,
+      "single_shell": true,
+      "watertight": true
+    },
+    "charger_dock_rail_front": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\enclosure_modular\\print_ready\\charger_dock_rail_front_print.stl",
+      "triangles": 3004,
+      "volume_cm3": 2.359,
+      "bbox_mm": {
+        "x": [
+          0.0,
+          100.0
+        ],
+        "y": [
+          0.0,
+          10.1
+        ],
+        "z": [
+          0.0,
+          3.3
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "connected_shells": 1,
+      "single_shell": true,
+      "watertight": true
+    },
+    "charger_dock_rail_back": {
+      "file": "e:\\OpenCode\\多口快充模块pcb设计\\enclosure_modular\\print_ready\\charger_dock_rail_back_print.stl",
+      "triangles": 3004,
+      "volume_cm3": 2.359,
+      "bbox_mm": {
+        "x": [
+          0.0,
+          100.0
+        ],
+        "y": [
+          0.0,
+          10.1
+        ],
+        "z": [
+          0.0,
+          3.3
+        ]
+      },
+      "open_edges": 0,
+      "non_manifold_edges": 0,
+      "connected_shells": 1,
+      "single_shell": true,
+      "watertight": true
+    }
+  },
+  "all_watertight": true,
+  "all_single_shell": true,
+  "all_fdm_zero_cantilever": true,
+  "fdm_cantilevers": [],
+  "sacrificial_countersink_membranes_ok": true,
+  "bed_contact_area_mm2": {
+    "psu_bottom_tray": 15369.6,
+    "psu_top_shell": 12277.2,
+    "psu_cable_clamp_ac": 164.3,
+    "psu_cable_clamp_dc": 220.3,
+    "mid_thermal_duct": 573.8,
+    "charger_bottom_tray": 4295.0,
+    "charger_top_canopy": 7565.8,
+    "charger_usb_bezel": 1279.2,
+    "charger_dock_rail_front": 851.3,
+    "charger_dock_rail_back": 851.3
+  },
+  "psu_pillars_100pct_intact": true,
+  "canopy_bezel_interlock_overlap_mm3": 0.0,
+  "canopy_bezel_interlock_ok": true,
+  "honeycomb_stats": {
+    "psu_8010": {
+      "hex_count": 61,
+      "min_rib_mm": 1.8,
+      "eroded_comps": 1,
+      "open_pct": 50.7
+    },
+    "charger_6010": {
+      "hex_count": 37,
+      "min_rib_mm": 1.8,
+      "eroded_comps": 1,
+      "open_pct": 50.0
+    }
+  },
+  "honeycomb_min_rib_ok": true,
+  "bezel_text_overlap_mm2": 0.0,
+  "bezel_text_min_margin_mm": 0.36,
+  "bezel_text_unclipped_ok": true,
+  "psu_collision_check": {
+    "checked_items": 248,
+    "failures": [],
+    "zero_collisions": true
+  },
+  "charger_collision_check": {
+    "checked_items": 238,
+    "failures": [],
+    "zero_collisions": true
+  },
+  "psu_zero_collisions": true,
+  "charger_zero_collisions": true,
+  "inter_module_zero_collisions": true,
+  "psu_duct_sample_overlaps": 0,
+  "duct_rails_sample_overlaps": 0,
+  "plenum_intake_area_mm2": 3102.2,
+  "hv_safety_checks": {
+    "psu_floor_clears_L601_mm": 1.5,
+    "psu_pocket_bottom_wall_mm": 1.5,
+    "psu_hv_rib_clears_bot_smd_mm": 3.2,
+    "psu_louver_slot_width_mm": 3.0,
+    "psu_louver_iec_finger_safe": true,
+    "psu_pcb_m3_nylon_only_enforced": true,
+    "dovetail_slip_xy_mm": 0.25,
+    "dovetail_slip_z_mm": 0.2
+  },
+  "hv_safety_all_pass": true
+}

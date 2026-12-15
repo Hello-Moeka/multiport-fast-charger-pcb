@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "result": {
+    "port": "C4",
+    "created": [
+      "26426611d89a790a",
+      "a7272a84fdf0f6c1",
+      "44296c76b9ca2a7b",
+      "a6ad93bc122e77cb",
+      {
+        "id": "ca826195c41635ef",
+        "net": "GND"
+      },
+      {
+        "id": "f954f429fba0794b",
+        "net": "C4_VOUT"
+      }
+    ]
+  },
+  "windowId": "14c0869b-6092-4f77-b62e-21563854e13f"
+}

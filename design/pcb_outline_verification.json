@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "result": {
+    "edgeCount": 0,
+    "edges": [],
+    "bounds": {
+      "left": -9080,
+      "right": 7000,
+      "bottom": -3880,
+      "top": 3260
+    }
+  },
+  "windowId": "26ef6ea4-248f-4c65-b56e-5228ec124409"
+}

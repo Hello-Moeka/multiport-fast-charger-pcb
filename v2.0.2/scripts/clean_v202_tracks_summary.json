@@ -1,0 +1,48 @@
+{
+  "total_tracks_after": 4234,
+  "stats": {
+    "zero_or_dup_removed": 27,
+    "stubs_removed": 8,
+    "hairpins_fixed": 90,
+    "snap_fixed": 0,
+    "dogleg_fixed": 465,
+    "astar_fixed": 1,
+    "astar_failed": 0,
+    "merged_collinear": 125
+  },
+  "remaining_non_octilinear_count": 0,
+  "remaining_non_octilinear_sample": [],
+  "remaining_non_anchor_sharp_bends": 17,
+  "usb_diff_pairs": {
+    "C1": {
+      "DP_mm": 79.42,
+      "DM_mm": 79.46,
+      "delta_mm": 0.04
+    },
+    "C2": {
+      "DP_mm": 81.98,
+      "DM_mm": 81.981,
+      "delta_mm": 0.001
+    },
+    "C3": {
+      "DP_mm": 79.763,
+      "DM_mm": 79.717,
+      "delta_mm": 0.046
+    },
+    "C4": {
+      "DP_mm": 79.749,
+      "DM_mm": 79.72,
+      "delta_mm": 0.029
+    },
+    "A1": {
+      "DP_mm": 70.876,
+      "DM_mm": 70.876,
+      "delta_mm": 0.0
+    },
+    "A2": {
+      "DP_mm": 73.783,
+      "DM_mm": 73.793,
+      "delta_mm": 0.01
+    }
+  }
+}

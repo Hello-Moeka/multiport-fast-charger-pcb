@@ -1,0 +1,4 @@
+const tab=await eda.dmt_EditorControl.openDocument('fbf1394b3f9c5b81');await eda.dmt_EditorControl.activateDocument(tab);if((await eda.dmt_SelectControl.getCurrentDocumentInfo())?.uuid!=='fbf1394b3f9c5b81')throw Error('Wrong PCB');const created=[];
+{const l=await eda.pcb_PrimitiveLine.create('GND',1,3134.5431496062993,3019.685039370079,3145.6692000000003,3092.5196999999994,7.086614173228346,false);if(!l)throw Error('line');created.push(l.getState_PrimitiveId());}
+{const l=await eda.pcb_PrimitiveLine.create('GND',1,3134.5431496062993,1417.3228346456694,3145.6692000000003,1490.1575,7.086614173228346,false);if(!l)throw Error('line');created.push(l.getState_PrimitiveId());}
+for(const pour of await eda.pcb_PrimitivePour.getAll()){await pour.rebuildCopperRegion();}await eda.pcb_Document.save();return {created};

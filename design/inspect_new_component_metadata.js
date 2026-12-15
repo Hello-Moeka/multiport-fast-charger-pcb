@@ -1,0 +1,2 @@
+const tab=await eda.dmt_EditorControl.openDocument('fbf1394b3f9c5b81');await eda.dmt_EditorControl.activateDocument(tab);if((await eda.dmt_SelectControl.getCurrentDocumentInfo())?.uuid!=='fbf1394b3f9c5b81')throw Error('Wrong PCB');
+return (await eda.pcb_PrimitiveComponent.getAll()).filter(c=>['RT101','L501'].includes(c.getState_Designator())).map(c=>({des:c.getState_Designator(),name:c.getState_Name(),otherProperty:c.getState_OtherProperty()}));

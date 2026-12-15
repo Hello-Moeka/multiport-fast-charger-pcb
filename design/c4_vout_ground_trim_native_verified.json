@@ -1,0 +1,49 @@
+{
+  "source": "native PCB readback",
+  "ground_fill": "ca826195c41635ef",
+  "preserved_contact_count": 8,
+  "preserved_contacts": [
+    {
+      "des": "C407",
+      "id": null,
+      "pad": "2"
+    },
+    {
+      "des": "C408",
+      "id": null,
+      "pad": "2"
+    },
+    {
+      "des": "track",
+      "id": "3264bdc3b5f32422",
+      "pad": null
+    },
+    {
+      "des": "track",
+      "id": "209083088bc5629f",
+      "pad": null
+    },
+    {
+      "des": "via",
+      "id": "26426611d89a790a",
+      "pad": null
+    },
+    {
+      "des": "via",
+      "id": "a7272a84fdf0f6c1",
+      "pad": null
+    },
+    {
+      "des": "via",
+      "id": "44296c76b9ca2a7b",
+      "pad": null
+    },
+    {
+      "des": "via",
+      "id": "a6ad93bc122e77cb",
+      "pad": null
+    }
+  ],
+  "all_contacts_in_one_back_copper_region": true,
+  "full_GND_connectivity_proven": false
+}

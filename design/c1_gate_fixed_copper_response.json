@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "result": {
+    "fill": "bb6adfac700db0e1",
+    "via": "aa9978d7f119824a",
+    "stub": "ca35905ec3f6ad76",
+    "removed": [
+      "fe52831e22c436b6",
+      "fb2cf42adda5f544",
+      "af7cd84af0e5857d",
+      "aa5aff9657347cfb",
+      "b407bb4d0844ac26",
+      "ad3d733582fbce2c",
+      "f2a14f4849c43554",
+      "890876904c11c2ae",
+      "eaa109209dc9a9b7",
+      "6ca213dda54dd3f9"
+    ]
+  },
+  "windowId": "a4a7eb88-7741-4877-bfc4-5410e7d4c238"
+}

@@ -1,0 +1,56 @@
+{
+  "projectUuid": "099b35b41b11c63c3bf0769109bce07031c7da3442f615eecf2baf4883ecb4a0",
+  "projectName": "六口快充模块_v2",
+  "projectPath": "e:\\OpenCode\\多口快充模块pcb设计\\v2\\project\\六口快充模块_v2\\六口快充模块_v2.eprj3",
+  "boardName": "Board2",
+  "schematic": {
+    "uuid": "81e28df3b9723211",
+    "name": "Schematic2",
+    "pages": [
+      {
+        "uuid": "1bf57b82c95745ad",
+        "name": "P1",
+        "title": "01_Main_Input_Protection",
+        "size": "A3",
+        "width": 1655,
+        "height": 1170
+      },
+      {
+        "uuid": "85db77160de580c5",
+        "name": "P2",
+        "title": "02_Port_C1_C2_SW3566H",
+        "size": "A3",
+        "width": 1655,
+        "height": 1170
+      },
+      {
+        "uuid": "2a7d9b1c7c84efd6",
+        "name": "P3",
+        "title": "03_Port_C3_C4_SW3566H",
+        "size": "A3",
+        "width": 1655,
+        "height": 1170
+      },
+      {
+        "uuid": "19a517f34505176e",
+        "name": "P4",
+        "title": "04_Port_A1_A2_SW3516H",
+        "size": "A3",
+        "width": 1655,
+        "height": 1170
+      },
+      {
+        "uuid": "8f2da9ab92bab852",
+        "name": "P5",
+        "title": "05_Aux_12V_Fan_LM5164",
+        "size": "A3",
+        "width": 1655,
+        "height": 1170
+      }
+    ]
+  },
+  "pcb": {
+    "uuid": "79e1dd1d493ba9a1",
+    "name": "PCB2"
+  }
+}

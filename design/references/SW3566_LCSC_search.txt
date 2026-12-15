@@ -1,0 +1,661 @@
+PAGE 1
+SW3566 
+集成 7A Buck 控制器与 PD3.1 等多快充协议的 C+C 双口 SoC 
+Copyright © 2023, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                       Oct 18, 2023 – V1.0.1 
+第 - 1 - 页 共 14 页 
+集成 7A Buck 控制器与 PD 3.1 
+等多快充协议 的 C+C 双口 SoC 
+1. 概述 
+SW3566 是一款集成 7A Buck 控制器，支持 140W（28V@5A） 功率输出， 且支持PD3.1 等
+多快充协议的 C+C 双口 SoC。SW3566 内嵌 ARM Cortex -M0 内核，集成 Type-C 接口逻辑，
+PD 3.1 PHY，UFCS PHY，SCP/AFC PHY，TFCP PHY 以及 QC/PE/SFCP 等快充协议检测电路，
+外围只需少量的器件，即可组成完整的高性能的 C+C 双口快速充电解决方案。 
+2. 规格 
+• 系统控制 
+➢ Cortex-M0 CPU，频率最高 40MHz 
+➢ 1M/2Mbit Flash 
+➢ 4KB SRAM 
+➢ I2C 
+➢ UART 
+➢ 支持在线升级，固件加密 
+➢ 支持多路 GPIO 和 GPADC 
+➢ 支持低功耗 
+ 
+• 快充协议 
+➢ 支持 PD3.1 SPR and EPR 
+➢ 支持 UFCS 
+➢ 支持 SCP/FCP 
+➢ 支持 QC5/QC4+/QC4/QC3+/QC3.0/QC2.0 
+➢ 支持 AFC 
+➢ 支持 PE2.0/PE1.1 
+➢ 支持 SFCP 
+➢ 支持 TFCP 
+➢ 支持私有协议定制 
+ 
+• QFN-32(4mmx4mm) 封装 
+3. 应用领域 
+• 车充 
+• 适配器 
+• 插排 
+• 电动工具 
+• 电源管理 
+➢ 集成开关降压变换器 
+➢ 支持最大 7A 输出电流 
+➢ 支持 140W（28V@5A） 功率输出 
+➢ 宽输入电压范围 5~36V 
+➢ 支持 CV/CC 环路 
+➢ 集成 VBUS 和 VOUT 快速放电 
+➢ 支持线路阻抗补偿 
+➢ 支持双口通路控制 
+ 
+• 保护机制 
+➢ 软启动 
+➢ 输出过压/欠压保护 
+➢ 输入过压/欠压保护 
+➢ 输出过流/短路保护 
+➢ 芯片/NTC 过温保护 
+➢ DP/DM/CC1/CC2 过压保护 
+➢ DP/DM 弱短路保护 
+➢ VCONN 过流保护 
+ 
+ 
+芯查查 芯查查
+芯查查
+芯查查 芯查查
+
+PAGE 2
+SW3566 
+集成 7A Buck 控制器与 PD3.1 等多快充协议的 C+C 双口 SoC 
+Copyright © 2023, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                       Oct 18, 2023 – V1.0.1 
+第 - 2 - 页 共 14 页 
+• 储能设备 
+4. 功能框图 
+ 
+VIN Buck Module
+VD
+Flash
+1M/2Mbit
+Cortex-M0 CPU
+Fmax = 40MHz
+SRAM
+4Kbyte
+RCC UART I2C
+ATM BTM WDG
+GPIO
+Internal
+Power
+Power Path
+GATE2
+VDD3V3
+VDD5V
+HG
+GPIO6
+GPIO7
+SW BST LG CSP1 CSN1 CSP2 CSN2
+GATE1
+VBUS1
+VBUS2
+Fast Charge Protocol
+CC11 CC21 DP1 DM1 CC12 CC22 DP2 DM2EPAD
+GPIO0
+GPIO1
+GPIO2
+GPIO3
+ADC
+DSC
+COMP
+ 
+芯查查 芯查查
+芯查查
+芯查查 芯查查
+
+PAGE 3
+SW3566 
+集成 7A Buck 控制器与 PD3.1 等多快充协议的 C+C 双口 SoC 
+Copyright © 2023, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                       Oct 18, 2023 – V1.0.1 
+第 - 3 - 页 共 14 页 
+5. 引脚定义及功能描述 
+5.1. 引脚定义 
+DM1
+CC11
+CC21
+DP2
+DM2
+CC12
+CC22
+GATE1
+VIN
+HG
+SW
+BST
+LG
+VDD3V3
+GPIO1
+GPIO2
+GPIO3
+GPIO6
+GPIO7
+VDD5V
+VD CSN1
+CSP1
+DSC
+CSP2
+CSN2
+GATE2
+VBUS2
+EPAD
+1
+2
+3
+4
+5
+6
+7
+8
+9 10 11 12 13 14 15 16
+24
+23
+22
+21
+20
+19
+18
+17
+32 31 30 29 28 27 26 25
+VBUS1
+COMP
+GPIO0 DP1
+SW3566
+ 
+5.2. 引脚描述 
+Pin Name Function Description 
+1 DM1 1 口 DM 信号 
+2 CC11 1 口 CC1 信号 
+3 CC21 1 口 CC2 信号 
+4 DP2 2 口 DP 信号 
+5 DM2 2 口 DM 信号 
+6 CC12 2 口 CC1 信号 
+7 CC22 2 口 CC2 信号 
+8 COMP 外部补偿引脚 
+9 GPIO0 通用 GPIO0 
+10 GPIO1 通用 GPIO1 
+11 GPIO2 通用 GPIO2 
+12 GPIO3 通用 GPIO3 
+13 GPIO6 通用 GPIO6 
+14 GPIO7 通用 GPIO7 
+芯查查 芯查查
+芯查查
+芯查查 芯查查
+
+PAGE 4
+SW3566 
+集成 7A Buck 控制器与 PD3.1 等多快充协议的 C+C 双口 SoC 
+Copyright © 2023, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                       Oct 18, 2023 – V1.0.1 
+第 - 4 - 页 共 14 页 
+15 VDD5V 芯片 5V 电源 
+16 VD 母线电压检测 
+17 VDD3V3 芯片 3.3V 电源 
+18 LG 下 N 管驱动信号 
+19 BST 上 N 管驱动 Bootstrap 引脚 
+20 SW 开关节点电压检测引脚 
+21 HG 上 N 管驱动信号 
+22 VIN 输入电源 
+23 GA TE1 1 口通路控制 
+24 VBUS1 1 口 VBUS 放电及 VBUS 检测引脚 
+25 CSN1 1 口电流检测负端输入引脚 
+26 CSP1 1 口电流检测正端输入引脚 
+27 DSC VOUT 放电引脚 
+28 CSP2 2 口电流检测负端输入引脚 
+29 CSN2 2 口电流检测正端输入引脚 
+30 GA TE2 2 口通路控制 
+31 VBUS2 2 口 VBUS 放电及 VBUS 检测引脚 
+32 DP1 1 口 DP 信号 
+ EPAD 接地 
+6. 极限参数 
+Parameters Symbol MIN MAX UNIT 
+输入电压 VIN -0.3 45 V 
+输出电压 CSP1/CSN1/CSP2/ 
+CSN2/VBUS1/VBUS2/DSC -0.3 40 V 
+SW 管脚电压 SW -0.3 45 V 
+BST/HG 管脚电压 BST-SW/HG-SW -0.3 6 V 
+通路控制电压 GA TE1/GATE2 -0.3 45 V 
+接口通信管脚电压 DP1/DM1/CC11/CC21/ 
+DP2/DM2/CC12/CC22 -0.3 32 V 
+芯片 5V 电源电压 VDD5V -0.3 7 V 
+5V IO 电压 COMP/VD/LG -0.3 7 V 
+芯片 3.3V 电源电压 VDD3V3 -0.3 3.9 V 
+其它管脚电压 GPIO0/GPIO1/GPIO2/ 
+GPIO3/GPIO6/GPIO7 -0.3 3.9 V 
+结温  -40 +150 °C 
+存储温度  -60 +150 °C 
+接口通信管脚 
+ESD（HBM） 
+DP1/DM1/CC11/CC21/ 
+DP2/DM2/CC12/CC22 -4 +4 KV 
+ 
+【备注】超过此范围的电压电流及温度等条件可能导致器件永久损坏。 
+芯查查 芯查查
+芯查查
+芯查查 芯查查
+
+PAGE 5
+SW3566 
+集成 7A Buck 控制器与 PD3.1 等多快充协议的 C+C 双口 SoC 
+Copyright © 2023, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                       Oct 18, 2023 – V1.0.1 
+第 - 5 - 页 共 14 页 
+7. 推荐参数 
+Parameters Symbol MIN Typical MAX UNIT 
+输入电压 VIN 5  36 V 
+8. 电气特性 
+ （VIN = 12V, TA = 25°C, 除特别说明。） 
+Parameters Symbol Test Conditions MIN TYP MAX UNIT 
+供电电源 
+VIN 输入电源 VIN  5  36 V 
+VDD5V 输出电压 VDD5V VIN=12V 4.9 5 5.1 V 
+VDD5V 输出电流 IDD5V VIN=12V  50  mA 
+VDD3V3 输出电压 VDD3V3 VIN=12V 3.2 3.3 3.4 V 
+VDD3V3 输出电流 IDD3V3 VIN=12V  25  mA 
+待机电流 IQ VIN=12V , IOUT=0mA 300 360 460 uA 
+开关降压变换器 
+开关频率 FCHG 
+FCHG_SET=125KHz 110 125 140 KHz 
+FCHG_SET=180KHz 160 180 200 KHz 
+FCHG_SET=333KHz 310 333 360 KHz 
+FCHG_SET=500KHz 470 500 530 KHz 
+输出电压 VOUT 
+ 3.0  32.0 V 
+VIN=30V,VOUT=5V , IOUT=0V 4.9 5.0 5.1 V 
+VIN=30V,VOUT=9V , IOUT=0V 8.9 9.0 9.1 V 
+VIN=30V,VOUT=12V , IOUT=0V 11.8 12.0 12.2 V 
+VIN=30V,VOUT=15V , IOUT=0V 14.7 15.0 15.3 V 
+VIN=30V,VOUT=20V , IOUT=0V 19.5 20.0 20.5 V 
+VIN=30V,VOUT=28V , IOUT=0V 27.5 28.0 28.5 V 
+最大占空比 DMAX    98 % 
+CC 限流电流范围 ICC RCS=3mΩ 0.3  7.5 A 
+线损补偿 VOUT_WDC 
+VOUT_WDC_SET=65mV/A 40 65 75 mV/A 
+VOUT_WDC_SET=100mV/A 70 100 120 mV/A 
+芯查查 芯查查
+芯查查
+芯查查 芯查查
+
+PAGE 6
+SW3566 
+集成 7A Buck 控制器与 PD3.1 等多快充协议的 C+C 双口 SoC 
+Copyright © 2023, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                       Oct 18, 2023 – V1.0.1 
+第 - 6 - 页 共 14 页 
+恒温温度值 TREGU_CHG  105 120 135 ℃ 
+Type-C 接口 
+CC 管脚输出电流 ICC_SOURCE 
+Power Level=1.5A 160 180 200 uA 
+Power Level=3.0A 310 330 350 uA 
+Power Level=Default USB Power 70 80 90 uA 
+BMC 码率 fBitRate  270 300 330 Kbps 
+BMC 幅度 VSwing  1.050 1.125 1.200 V 
+TX 输出阻抗 ZDriver  30 54 70 Ω 
+BC1.2 
+Apple 2.4A mode VDP/VDM Apple 2.4A mode 电压 2.65 2.7 2.75 V 
+Samsung 2A mode 
+VDP/VDM Samsung 2A mode 电压 1.15 1.2 1.25 V 
+RDP/RDM Samsung 2A mode 阻抗 90 100 110 KΩ 
+芯片保护 
+VIN 输入欠压门限 VIN_UVLO 
+VIN_UVLO_SET=26V 25.2  26.8 V 
+VIN_UVLO_SET=19V 18.2  19.8 V 
+VIN_UVLO_SET=18V 17.2  18.8 V 
+VIN_UVLO_SET=14V 13.2  14.8 V 
+VIN_UVLO_SET=13V 12.2  13.8 V 
+VIN_UVLO_SET=10V 9.2  10.8 V 
+VIN_UVLO_SET=7V 6.2  7.8 V 
+VIN_UVLO_SET=5V 4.2  5.8 V 
+VIN 输入欠压门限迟滞 VIN_UVLO_HYS VIN 输入电压上升 0.5 1 1.5 V 
+VIN 输入过压门限 VIN_OVP 
+VIN_OVP_SET=42V 41.2  42.8 V 
+VIN_OVP_SET=40V 39.2  40.8 V 
+VIN_OVP_SET=38V 37.2  38.8 V 
+VIN_OVP_SET=36V 35.2  36.8 V 
+VIN_OVP_SET=34V 33.2  34.8 V 
+VIN_OVP_SET=32V 31.2  32.8 V 
+VIN_OVP_SET=26V 25.2  26.8 V 
+VIN_OVP_SET=24V 23.2  24.8 V 
+芯查查 芯查查
+芯查查
+芯查查 芯查查
+
+PAGE 7
+SW3566 
+集成 7A Buck 控制器与 PD3.1 等多快充协议的 C+C 双口 SoC 
+Copyright © 2023, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                       Oct 18, 2023 – V1.0.1 
+第 - 7 - 页 共 14 页 
+VIN 输入过压门限迟滞 VIN_OVP_HYS VIN 输入电压下降 1.5 2 2.5 V 
+VOUT 输出过压 
+快速保护门限 VOUT_FOVP VOUT_FOVP_SET 
+VOUT≤10V 28 31 34 % 
+VOUT＞10V 18.5 21.5 24.5 % 
+VOUT 输出过压 
+慢速保护门限 VOUT_SOVP VOUT_SOVP_SET 
+VOUT≤10V 23.6 25.6 28.6 % 
+VOUT＞10V 13.1 16.1 19.1 % 
+VOUT 输出欠压门限 VOUT_UVP 
+VOUT_UVP_SET=VOUT_SET*70% 60  80 % 
+VOUT_UVP_SET=3.1V 2.9  3.3 V 
+VOUT 短接保护门限 VOUT_SCP 
+VOUT_SCP_SET=2.7V 2.5  2.9 V 
+VOUT_SCP_SET=3.0V 2.8  3.2 V 
+芯片过温报警门限 TOTP_WARN 
+TOTP_WARN_SET=110℃  110  ℃ 
+TOTP_WARN_SET=120℃  120  ℃ 
+TOTP_WARN_SET=130℃  130  ℃ 
+TOTP_WARN_SET=140℃  140  ℃ 
+芯片过温报警迟滞 TOTP_WARN_HYS 温度下降  20  ℃ 
+芯片过温关机门限 TOTP_SHDT 
+TOTP_SHDT_SET=130℃  130  ℃ 
+TOTP_SHDT_SET=140℃  140  ℃ 
+TOTP_SHDT_SET=150℃  150  ℃ 
+TOTP_SHDT_SET=160℃  160  ℃ 
+芯片过温关机迟滞 TOTP_SHDT_HYS 温度下降  40  ℃ 
+GPIO 
+输入高电平 VIH  1.3   V 
+输入低电平 VIL    0.5 V 
+输出高电平 VOH  3.0   V 
+输出低电平 VOL    0.3 V 
+上拉电阻 RPU 
+RPU_SET=10KΩ  10  KΩ 
+RPU_SET=4KΩ  4  KΩ 
+下拉电阻 RPD   10  KΩ 
+I2C Slave 
+时钟频率 FI2C_SLA VE FCPU=25MHz   100 130 KHz 
+ 
+芯查查 芯查查
+芯查查
+芯查查 芯查查
+
+PAGE 8
+SW3566 
+集成 7A Buck 控制器与 PD3.1 等多快充协议的 C+C 双口 SoC 
+Copyright © 2023, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                       Oct 18, 2023 – V1.0.1 
+第 - 8 - 页 共 14 页 
+9. 功能描述 
+9.1. 开关降压变换器 
+SW3566 集成了高效率的开关降压变换器。采用外置双 N 功率管，负载能力可达 7A，效
+率>95%（VIN=12V，VOUT=5V，IOUT=5A）。 
+降压变换器开关频率默认使用 180KHz。采用 PFM/PWM 自动切换模式，轻载时工作在
+PFM 模式，中载及重载时工作在 PWM 模式。 
+降压变换器支持 CC/CV 模式。 输出电压支持3.0~32V， 限流范围支持0.3~7.5A， 当负载电
+流小于 CC 限流时， 降压电路输出设定电压。 当负载达到CC 限流值时， 将限定输出电流在CC
+限流值，输出电压将下降。 
+降压变换器支持线损补偿。输出补偿电压根据负载电流线性增加，增加电压 默认 为
+65mV/A。 
+降压变换器支持温度控制，当芯片温度超过 120℃时，输出电压开始下降；如果继续过温
+超过 150℃， 则芯片进入过温关机模式。 进入过温关机模式后， 温度降低到过温门限迟滞以下，
+芯片自动开机，降压变换器启动回到默认状态。 
+降压变换器包含了输入过压/输入欠压/输出过压/输出欠压/输出过流/输出短路等保护。 
+9.2. 通路控制 
+SW3566 支持双 Type-C 口输出， 任意口支持快充输出。每个 Type-C 口均支持 PD3.1 /PPS/ 
+QC5/QC4/QC3+/QC3.0/QC2.0/AFC/SCP/UFCS 等快充协议。 
+默认状态下，双 Type-C 口无输出。 单口输出时， 支持快充输出。双口输出时， 支持5V 输
+出，同时各口单独限流。 
+UFP 设备接入打开 Type-C 口对外放电，UFP 设备移出关闭 Type-C 口，同时 Type-C 口空
+载时也会关闭 Type-C 口通路。 
+9.3. Type-C 接口 
+SW3566 集成了 Type-C 接口控制器，支持 DFP/Source 角色，支持在 CC 引脚上广播
+3A/1.5A/Default USB Power 电流能力。当 UFP 设备接入时自动对其放电，UFP 设备移出时自
+动关闭通路。 
+9.4. PD 快充 
+SW3566 集成了 PD3.1 PHY，可以支持 SPR/EPR/PPS 等类型的 PDO，最大支持 140W 输
+出功率（28V@5A）。 
+芯查查 芯查查
+芯查查
+芯查查 芯查查
+
+PAGE 9
+SW3566 
+集成 7A Buck 控制器与 PD3.1 等多快充协议的 C+C 双口 SoC 
+Copyright © 2023, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                       Oct 18, 2023 – V1.0.1 
+第 - 9 - 页 共 14 页 
+9.5. UFCS 快充 
+SW3566 集成了 UFCS 快充协议，输出支持 3.4~21V@5A。 
+9.6. QC 快充 
+SW3566 集成了 QC 快充协议， 支持 QC5/QC4+/QC4/QC3+/QC3.0/QC2.0 ， 支 持
+ClassA/ClassB。 QC2.0 支持 5V/9V/12V/20V。QC3.0 支持 3.6V~20V，200mV/Step。QC3+支持
+3.6V~20V，20mV/Step。 
+QC2.0/QC3.0 根据 DP/DM 电压请求相应的输出电压，如下表： 
+接入设备 SW3566 
+DP DM VOUT Note 
+3.3V 3.3V 20V  
+0.6V 0.6V 12V  
+3.3V 0.6V 9V  
+0.6V 3.3V 连续模式 200mV/Step 
+9.7. AFC 快充 
+SW3566 集成了 AFC 快充协议，输出支持 5V/9V/12V。 
+9.8. FCP 快充 
+SW3566 集成了 FCP 快充协议，输出支持 5V/9V/12V。 
+9.9. SCP 快充 
+SW3566 集成了 SCP 快充协议，输出支持 3.3V~12V。  
+9.10. TFCP 快充 
+SW3566 集成了 TFCP 快充协议，输出支持 ClassA(4V~12V)、ClassB(4V~20V)。支持
+25/33/45/68/80/120W 功率曲线。  
+9.11. SFCP 快充 
+SW3566 集成了 SFCP 快充协议，输出支持 5V/9V/12V。  
+9.12. BC1.2 
+SW3566 包含了 USB 智能自适应功能模块，其不仅支持 BC1.2 功能，以及中国手机充电
+器标准，还能很好的兼容苹果和三星的大电流输出识别： 
+芯查查 芯查查
+芯查查
+芯查查 芯查查
+
+PAGE 10
+SW3566 
+集成 7A Buck 控制器与 PD3.1 等多快充协议的 C+C 双口 SoC 
+Copyright © 2023, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                       Oct 18, 2023 – V1.0.1 
+第 - 10 - 页 共 14 页 
+Apple 2.4A mode: DP=2.7V , DM=2.7V;  
+Samsung 2A mode: DP=1.2V , DM=1.2V; 
+9.13. ADC 
+SW3566 内部集成了 12 bit ADC，内部支持 VIN 电压、VOUT 电压、1 口输出电流 IOUT1、
+2 口输出电流 IOUT2、芯片温度 Tdie 以及 GPADC0~ GPADC3 共 9 个通道的数据采样，其中
+GPADC0 ~ GPADC3支持可配置的输出电流源， 输出电流可以各自独立配置成0、5uA、10uA、
+20uA、40uA、60uA、80uA 和 100uA。 
+9.14. GPIO 
+SW3566 最多支持 15 个 GPIO，Pin 对应关系如下表所示： 
+Pin Name GPIOx 
+DM1 GPIO9 
+CC11 GPIO4 
+CC21 GPIO5 
+DP2 GPIO12 
+DM2 GPIO13 
+CC12 GPIO10 
+CC22 GPIO11 
+GPIO0 GPIO0 
+GPIO1 GPIO1 
+GPIO2 GPIO2 
+GPIO3 GPIO3 
+GPIO6 GPIO6 
+GPIO7 GPIO7 
+VD GPIO14 
+DP1 GPIO8 
+ 
+芯查查 芯查查
+芯查查
+芯查查 芯查查
+
+PAGE 11
+SW3566 
+集成 7A Buck 控制器与 PD3.1 等多快充协议的 C+C 双口 SoC 
+Copyright © 2023, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                       Oct 18, 2023 – V1.0.1 
+第 - 11 - 页 共 14 页 
+10. 应用参考 
+DP1
+DM1
+DP2
+DM2
+CC11
+CC21
+NTC1/GPIO0
+NTC2/GPIO1
+HG
+SW
+LG
+BST
+VD
+CC12
+CSP1
+CSN1
+CSN2
+CSP2
+GATE1
+VBUS1
+GATE2
+VBUS2
+VBUS2
+VBUS
+CC1
+D-
+D+
+CC2
+GND
+VBUS1
+CC11
+DM1
+DP1
+CC21
+VIN
+VIN
+COMP
+220uF/35V
+1uF/50V
+1uF/35V
+1uF/35V
+10uH
+0.1uF/50V0.1uF/16V
+0.1uF/16V
+0.1uF/16V
+3mΩ
+3mΩ
+2.2nF/10V 100pF/10V
+20K
+VDD3V3 VDD5V
+100uF/50V
+1uF/10V
+10uF/10V
+DP1
+DM1
+DP2
+DM2
+CC11
+CC21
+NTC1
+GPIO6
+EPAD
+VD
+CC12
+330pF/35V
+NTC2
+GPIO6
+TL431
+10K
+2.2nF/50V
+20K
+39K
+PC817
+4.7K
+1.2K
+GPIO7GPIO7
+330pF/35V
+DSC
+RT104
+RT104
+GPIO2GPIO2
+GPIO3GPIO3
+CC22CC22
+SW3566
+VBUS
+CC1
+D-
+D+
+CC2
+GND
+CC12
+DM2
+DP2
+CC22
+ 
+ 
+ 
+ 
+芯查查 芯查查
+芯查查
+芯查查 芯查查
+
+PAGE 12
+SW3566 
+集成 7A Buck 控制器与 PD3.1 等多快充协议的 C+C 双口 SoC 
+Copyright © 2023, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                       Oct 18, 2023 – V1.0.1 
+第 - 12 - 页 共 14 页 
+11. 封装信息 
+11.1. 封装图 
+    
+11.2. 封装尺寸 
+Symbol Dimension in Millimeters 
+MIN NOM MAX 
+A 0.70 0.75 0.80 
+A1 0 0.02 0.05 
+b 0.15 0.20 0.25 
+b1 0.14REF 
+c 0.18 0.20 0.25 
+D 3.90 4.00 4.10 
+D2 2.70 2.80 2.90 
+e 0.40BSC 
+Ne 2.80BSC 
+Nd 2.80BSC 
+E 3.90 4.00 4.10 
+E2 2.70 2.80 2.90 
+L 0.20 0.30 0.40 
+h 0.30 0.35 0.40 
+芯查查 芯查查
+芯查查
+芯查查 芯查查
+
+PAGE 13
+SW3566 
+集成 7A Buck 控制器与 PD3.1 等多快充协议的 C+C 双口 SoC 
+Copyright © 2023, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                       Oct 18, 2023 – V1.0.1 
+第 - 13 - 页 共 14 页 
+12. 订货信息 
+型号 Flash 容量 Flash 性能 
+SW3566H 1Mbit ☆☆☆☆ 
+SW3566Q 1Mbit ☆☆☆☆☆ 
+SW3566K 2Mbit ☆☆☆☆ 
+13. 版本历史 
+版本 日期 详细说明 
+V1.0.0 2023.4.25 初始版本 
+V1.0.1 2023.10.18 更新 ESD 极限参数 
+ 
+ 
+ 
+ 
+ 
+  
+芯查查 芯查查
+芯查查
+芯查查 芯查查
+
+PAGE 14
+SW3566 
+集成 7A Buck 控制器与 PD3.1 等多快充协议的 C+C 双口 SoC 
+Copyright © 2023, ZHUHAI ISMARTWARE TECHNOLOGY CO., LTD.                       Oct 18, 2023 – V1.0.1 
+第 - 14 - 页 共 14 页 
+免责声明 
+珠海智融科技股份有限公司 （以下简称 “本公司” ） 将按需对本文件内容作相应修改，且不
+另行通知。请客户自行在本公司官网下载最新文本。 
+本文件仅供客户参考，本公司不对客户产品的设计、应用承担任何责任。客户应保证在将
+本公司产品集成到任何产品中， 不会侵犯第三方知识产权， 如客户产品发生侵权行为， 本公司
+将不承担任何责任。 
+客户转售本公司产品所做的任何虚假宣传，本公司将对此不承担任何责任；如本文件被第
+三方篡改，篡改后的文本对本公司不产生任何约束力。 
+ 
+ 
+ 
+芯查查 芯查查
+芯查查
+芯查查 芯查查

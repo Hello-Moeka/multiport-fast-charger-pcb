@@ -1,0 +1,14 @@
+
+* Sim6 Quiet Fan Curve T=60.0C
+V_12 aux12 0 DC 12.0
+R_T701 aux12 ntc_node 2486.16
+R_701 ntc_node 0 2700
+R_702 ntc_node 0 470000
+R_705 aux12 floor_ref 33000
+R_706 floor_ref 0 10000
+D_702 ntc_node cmd_max D_B5819
+D_701 floor_ref cmd_max D_B5819
+R_707 cmd_max 0 20000
+.model D_B5819 D(Is=1e-6 Rs=0.05 N=1.05)
+.op
+.end

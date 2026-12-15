@@ -1,0 +1,34 @@
+{
+  "success": true,
+  "result": [
+    {
+      "page": "7a63fffd1e96f4ee",
+      "ok": false
+    },
+    {
+      "page": "6f2bc2cb0ba04d1f",
+      "ok": true
+    },
+    {
+      "page": "1de01243998cbe88",
+      "ok": false
+    },
+    {
+      "page": "1ac89735a2062d51",
+      "ok": true
+    },
+    {
+      "page": "336dddd7ed6f08e7",
+      "ok": true
+    },
+    {
+      "page": "5aaa1f0dca3305ce",
+      "ok": false
+    },
+    {
+      "page": "51634129074cf8ec",
+      "ok": true
+    }
+  ],
+  "windowId": "f362189c-f45f-443c-bb9a-7a5e52642977"
+}

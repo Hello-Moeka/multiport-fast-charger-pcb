@@ -1,0 +1,23 @@
+
+* Sim4 Secondary OTP with R523=4.7k Limiter + SCR Latch
+V_aux aux12 0 DC 12.0
+* U505.7 step at t=10us from 0V -> 11.9V (rail-to-rail)
+V_u505p7 cmp_out 0 PULSE(0 11.9 10u 100n 100n 500u 1m)
+V_sense cmp_out r523_in 0
+R_523 r523_in otp_out 4700
+D_503 otp_out trig_b D_1N4148W
+R_516 trig_b 0 10000
+C_506 trig_b 0 100n IC=0
+Q_503 latch_s trig_b 0 QN3904
+Q_502 trig_b scr_pb aux12 QP3906
+R_515 aux12 scr_pb 10000
+R_514 scr_pb ovp_k 4700
+D_504 ovp_k latch_s D_1N4148W
+R_513 aux12 op_an 1000
+D_opto op_an ovp_k D_LED
+.model D_1N4148W D(Is=2.52n Rs=0.568 N=1.752)
+.model D_LED D(Is=1e-18 N=1.5 Rs=2.0)
+.model QN3904 NPN(Is=1e-14 Bf=200 Vaf=100)
+.model QP3906 PNP(Is=1e-14 Bf=200 Vaf=100)
+.tran 1u 300u 0 uic
+.end

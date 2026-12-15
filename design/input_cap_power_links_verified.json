@@ -1,0 +1,44 @@
+{
+  "connections": [
+    {
+      "net": "C1_VIN",
+      "capacitor": "C104.1",
+      "fuse": "F801.2",
+      "top_layer_connected": true,
+      "trace_width_mm": 1.2,
+      "length_mm": 1.1459591000000007
+    },
+    {
+      "net": "C2_VIN",
+      "capacitor": "C204.1",
+      "fuse": "F901.2",
+      "top_layer_connected": true,
+      "trace_width_mm": 1.2,
+      "length_mm": 1.148499099999995
+    },
+    {
+      "net": "C3_VIN",
+      "capacitor": "C304.1",
+      "fuse": "F1001.2",
+      "top_layer_connected": true,
+      "trace_width_mm": 1.2,
+      "length_mm": 2.2127590999999995
+    },
+    {
+      "net": "C4_VIN",
+      "capacitor": "C404.1",
+      "fuse": "F1101.2",
+      "top_layer_connected": true,
+      "trace_width_mm": 1.2,
+      "length_mm": 2.2152990999999957
+    }
+  ],
+  "counts": {
+    "lines": 403,
+    "vias": 420,
+    "fills": 75
+  },
+  "native_remaining_connection_entries": 380,
+  "native_clearance_hole_netlist_errors": 0,
+  "not_complete": true
+}

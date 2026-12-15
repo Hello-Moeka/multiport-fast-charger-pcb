@@ -1,0 +1,16 @@
+const p=await eda.dmt_Project.getCurrentProjectInfo();
+if(p?.uuid!=='90cd93fd22eb4eec8737e57b1e9c960c')throw Error('Wrong project');
+const tab=await eda.dmt_EditorControl.openDocument('bc7077736ad0e819');
+await eda.dmt_EditorControl.activateDocument(tab);
+const renamed=await eda.dmt_Schematic.modifySchematicPageName('bc7077736ad0e819','主输入与反接保护');
+await new Promise(r=>setTimeout(r,1800));
+const info=await eda.dmt_Schematic.getSchematicPageInfo('bc7077736ad0e819');
+if(info?.name!=='主输入与反接保护')return {renamed,info};
+const pages=(await eda.dmt_Schematic.getAllSchematicPagesInfo()).filter(q=>q.parentSchematicUuid==='af6e4dffceb39746');
+if(pages.length!==10)throw Error('Unexpected page count');
+const main=pages.find(q=>q.uuid==='bc7077736ad0e819');
+const overview=pages.find(q=>q.uuid==='82a8e1e205742c45');
+const ordered=[overview,main,...pages.filter(q=>q.uuid!==main.uuid&&q.uuid!==overview.uuid)];
+await eda.dmt_Schematic.reorderSchematicPages('af6e4dffceb39746',ordered);
+await new Promise(r=>setTimeout(r,1800));
+return {pages:(await eda.dmt_Schematic.getAllSchematicPagesInfo()).map(q=>({uuid:q.uuid,name:q.name}))};

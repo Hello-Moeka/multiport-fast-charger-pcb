@@ -1,0 +1,42 @@
+[
+  {
+    "net": "C1_COMP_RC",
+    "verified_connected_pads": [
+      "C115.2",
+      "R103.1"
+    ],
+    "floating_power_fills": []
+  },
+  {
+    "net": "C2_COMP_RC",
+    "verified_connected_pads": [
+      "C215.2",
+      "R203.1"
+    ],
+    "floating_power_fills": []
+  },
+  {
+    "net": "C3_COMP_RC",
+    "verified_connected_pads": [
+      "C315.2",
+      "R303.1"
+    ],
+    "floating_power_fills": []
+  },
+  {
+    "net": "C4_COMP_RC",
+    "verified_connected_pads": [
+      "C415.2",
+      "R403.1"
+    ],
+    "floating_power_fills": []
+  },
+  {
+    "net": "MAIN_BLEED_MID",
+    "verified_connected_pads": [
+      "R1401.2",
+      "R1402.1"
+    ],
+    "floating_power_fills": []
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "model": "2-D finite-volume sheet copper with two30um layers and ideal via electrodes",
+  "temperature_C": 80,
+  "grid_mm": 0.25,
+  "rho_ohm_mm": 2.1305192000000002e-05,
+  "nodes": 26916,
+  "source_A": 27.67025089624476,
+  "port_results": [
+    {
+      "fuse": "F801",
+      "input_A": 5.017921146953404,
+      "bus_drop_V": 0.08432563217818975
+    },
+    {
+      "fuse": "F901",
+      "input_A": 5.017921146953404,
+      "bus_drop_V": 0.07842095458255281
+    },
+    {
+      "fuse": "F1001",
+      "input_A": 5.017921146953404,
+      "bus_drop_V": 0.04956324203677481
+    },
+    {
+      "fuse": "F1101",
+      "input_A": 5.017921146953404,
+      "bus_drop_V": 0.05478731416972721
+    },
+    {
+      "fuse": "F1201",
+      "input_A": 4.014336917562724,
+      "bus_drop_V": 0.061372176776677584
+    },
+    {
+      "fuse": "F1301",
+      "input_A": 3.584229390681003,
+      "bus_drop_V": 0.03845888914857861
+    }
+  ],
+  "sheet_power_loss_W": 1.7244864777630025,
+  "layer_loss_W": {
+    "16": 0.8058070203324118,
+    "17": 0.9186794574306015
+  },
+  "max_interior_edge_current_A": 1.1150667204813673,
+  "residual_A": 7.182698880114913e-12,
+  "limits": [
+    "Not a thermal model; grid ignores subcell corners and plated-barrel resistance",
+    "Ideal equipotential via arrays; separately estimate via and external rail loss",
+    "760W port hardware allowance +12W auxiliary at31V and90pct efficiency; A public protocol output remains firmware-dependent",
+    "No current limit or operating power reduction introduced"
+  ]
+}

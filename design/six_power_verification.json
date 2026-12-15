@@ -1,0 +1,60 @@
+{
+  "status": "native_connectivity_and_package_check_only",
+  "channels": [
+    {
+      "port": "C1",
+      "devices": 35,
+      "connected_pins": 130,
+      "NC_pins": 10
+    },
+    {
+      "port": "C2",
+      "devices": 35,
+      "connected_pins": 130,
+      "NC_pins": 10
+    },
+    {
+      "port": "C3",
+      "devices": 35,
+      "connected_pins": 130,
+      "NC_pins": 10
+    },
+    {
+      "port": "C4",
+      "devices": 35,
+      "connected_pins": 130,
+      "NC_pins": 10
+    },
+    {
+      "port": "A1",
+      "devices": 32,
+      "connected_pins": 107,
+      "NC_pins": 6
+    },
+    {
+      "port": "A2",
+      "devices": 32,
+      "connected_pins": 107,
+      "NC_pins": 6
+    }
+  ],
+  "converter_components": 204,
+  "project_components": 308,
+  "shared_converter_nets": [
+    "GND"
+  ],
+  "failures": [],
+  "eda_drc": [
+    {
+      "type": "warn",
+      "count": 354
+    }
+  ],
+  "limits": [
+    "No complete ERC sign-off",
+    "No PCB or thermal proof",
+    "Firmware and unused internal paths untested",
+    "SW3516H library aliases 26 IDA corrected by wiring to GND, 5 IDC/FLED left open",
+    "Four off-board 104AT-2 NTCs are additional BOM items"
+  ]
+}

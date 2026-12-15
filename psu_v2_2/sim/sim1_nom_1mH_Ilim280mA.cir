@@ -1,0 +1,38 @@
+
+* Sim1 LNK305DN Real 66kHz High-Side Buck (nom_1mH_Ilim280mA)
+V_bus bus400 0 DC 397
+V_clk clk 0 PULSE(0 5 100n 20n 20n 9.1684211e-07 15.15u)
+V_min onmin 0 PULSE(0 5 100n 20n 20n 3.8000000e-07 15.15u)
+V_pre pre 0 PULSE(0 5 0 10n 10n 80n 15.15u)
+S_samp fb_lat fb_hold pre 0 SW_SAMP
+C_hold fb_hold 0 100p IC=5
+R_hold fb_hold 0 10meg
+B_cmp fb_lat 0 V = 5.0 * 0.5 * (1.0 + tanh((1.65 - V(fb_node, sw)) * 60.0))
+.model SW_SAMP SW(Ron=10 Roff=1e9 Vt=2.5)
+B_gate g_raw 0 V = (V(fb_hold) > 2.5 && (V(onmin) > 2.5 || (V(clk) > 2.5 && I(V_sense_l) < 0.2800))) ? 10.0 : 0.0
+R_g g_raw g_drv 50
+C_g g_drv 0 100p
+S_lnk bus400 sw g_drv 0 SW_LNK
+.model SW_LNK SW(Ron=28.0 Roff=1e8 Vt=5.0 Vh=-0.5)
+D_601 0 sw D_ES1J
+C_snub sw 0 47p
+L_601 sw l_mid 1.000000e-03 IC=0
+R_l601 l_mid vcc_node 1.5
+V_sense_l vcc_node vcc_15 0
+C_601 vcc_15 c601_e 100u IC=15.8
+R_esr601 c601_e 0 0.18
+C_604 vcc_15 0 100n IC=15.8
+R_604 vcc_15 0 2000
+I_ic_load vcc_15 0 DC 0.027
+R_612 vcc_15 coil_pos 220.0
+R_613 vcc_15 coil_pos 220.0
+R_k101 coil_pos 0 360
+D_602 vcc_15 fb_sup D_ES1J
+C_605 fb_sup sw 10u IC=15.7
+R_602 fb_sup fb_node 18000
+R_603 fb_node sw 2200
+B_ifb fb_node sw I = 49u * tanh(V(fb_node, sw)/0.1)
+.model D_ES1J D(Is=2e-8 Rs=0.06 N=1.4 BV=600 Cjo=15p)
+.options reltol=0.004 trtol=7 method=gear
+.tran 50n 8m 4m uic
+.end

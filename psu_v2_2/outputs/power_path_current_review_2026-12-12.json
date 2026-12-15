@@ -1,0 +1,223 @@
+{
+  "audit_date": "2026-12-12",
+  "design_power": {
+    "vout_v": 31.5,
+    "iout_a": 27.0,
+    "pout_w": 850.5
+  },
+  "process_baseline": {
+    "manufacturer": "Jiepei PCB",
+    "outer_copper_oz": 1.0,
+    "inner_copper_oz": 0.5,
+    "outer_thickness_mm_nominal": 0.035,
+    "inner_thickness_mm_nominal": 0.0175,
+    "min_line_space_mil": 3.5,
+    "min_drill_mm": 0.2,
+    "via_process": "solder-mask plug"
+  },
+  "mains_screen": {
+    "standard": "GB/T 12325-2008 4.3",
+    "nominal_v": 220,
+    "low_v": 198,
+    "high_v": 235.4,
+    "frequency_hz": 50,
+    "efficiency_assumption": 0.9,
+    "power_factor_assumption": 0.95,
+    "low_line_input_current_rms_a": 5.023923,
+    "nominal_input_current_rms_a": 4.521531,
+    "high_line_input_current_rms_a": 4.22573,
+    "assumptions_are_not_frozen_requirements": true
+  },
+  "pfc": {
+    "controller": "UCC28180",
+    "rfreq_ohm": 20000,
+    "controller_frequency_typ_hz_by_TI_equation": 104968,
+    "frequency_used_for_worst_ripple_hz": 100000,
+    "inductor_l201_uH": 470,
+    "bus_v": 400,
+    "low_line_peak_v": 280.0143,
+    "inductor_ripple_pp_a": 1.7871,
+    "inductor_peak_with_ripple_a": 7.9985,
+    "inductor_current_rms_with_ripple_a": 5.0502,
+    "boost_diode_branch_rms_a": 3.8902,
+    "method": "CCM boost approximation; rectified sine-shaped average current, 1-D = Vin/Vbus for diode conduction, ripple RMS approximated as triangle/sqrt(12). PF=0.95 applied conservatively to RMS current; actual current waveform and THD require measurement."
+  },
+  "llc": {
+    "lm_uH": 140,
+    "lm_tolerance_percent": 5,
+    "rated_case_vbus_v": 380,
+    "rated_frequency_hz": 88000,
+    "rated_equivalent_load_ohm": 37.94,
+    "resonant_current_rms_a": 5.5043,
+    "resonant_current_peak_a": 6.4702,
+    "source": "sim/audit_2026-12-12/simulation_audit_summary.json",
+    "limitation": "fragment model; L6599 control and protection response not modeled"
+  },
+  "ampacity_method": {
+    "method": "IPC-2221 empirical relation I=k*DeltaT^0.44*A_mil2^0.725; A in square mils; k=0.048 external, 0.024 internal",
+    "screen_delta_t_c": 20,
+    "copper_weights_nominal_only": true,
+    "parallel_layer_assumption": "same path length and current split proportional to copper cross-section; must be checked against via topology and the actual copper field",
+    "use": "screening only, not a production thermal sign-off"
+  },
+  "power_paths": [
+    {
+      "net": "PFC_SW",
+      "current_rms_a": 5.0502,
+      "layer_geometries": [
+        {
+          "layer": "L1",
+          "width_mm": 1.835,
+          "thickness_mm": 0.035,
+          "area_mm2": 0.06423,
+          "assumed_branch_current_a": 3.2499,
+          "required_width_at_20C_mm": 1.0
+        },
+        {
+          "layer": "L16",
+          "width_mm": 2.033,
+          "thickness_mm": 0.0175,
+          "area_mm2": 0.03558,
+          "assumed_branch_current_a": 1.8003,
+          "required_width_at_20C_mm": 2.31
+        }
+      ],
+      "assessment": "inner layer is about 14% short of the 20 C screen under assumed current sharing; outer layer passes"
+    },
+    {
+      "net": "V_PFC_400V",
+      "current_rms_a": 3.8902,
+      "layer_geometries": [
+        {
+          "layer": "L16",
+          "width_mm": 1.667,
+          "thickness_mm": 0.0175,
+          "area_mm2": 0.02917,
+          "assumed_branch_current_a": 3.8902,
+          "required_width_at_20C_mm": 6.68
+        }
+      ],
+      "assessment": "fails standalone inner-layer 20 C screen; measured route length and coupled plane heat spreading are not included"
+    },
+    {
+      "net": "LLC_HB_SW",
+      "current_rms_a": 5.5043,
+      "peak_a": 6.4702,
+      "layer_geometries": [
+        {
+          "layer": "L1",
+          "width_mm": 2.169,
+          "thickness_mm": 0.035,
+          "area_mm2": 0.07592,
+          "assumed_branch_current_a": 5.5043,
+          "required_width_at_20C_mm": 2.07
+        }
+      ],
+      "assessment": "passes the 20 C screening equation with about 5% width margin; requires thermal validation"
+    },
+    {
+      "net": "VOUT_31V5",
+      "current_dc_a": 27.0,
+      "layer_geometries": [
+        {
+          "layer": "L1",
+          "width_mm": 5.496,
+          "thickness_mm": 0.035,
+          "area_mm2": 0.19236,
+          "assumed_branch_current_a": 15.6929,
+          "required_width_at_20C_mm": 8.79
+        },
+        {
+          "layer": "L16",
+          "width_mm": 7.92,
+          "thickness_mm": 0.0175,
+          "area_mm2": 0.1386,
+          "assumed_branch_current_a": 11.3071,
+          "required_width_at_20C_mm": 29.12
+        }
+      ],
+      "assessment": "fails layer-by-layer 20 C screening under the assumed sharing; total scale factor about 3.68"
+    },
+    {
+      "net": "VOUT_RET_NEG",
+      "current_dc_a": 27.0,
+      "layer_geometries": [
+        {
+          "layer": "L1",
+          "width_mm": 3.219,
+          "thickness_mm": 0.035,
+          "area_mm2": 0.11267,
+          "assumed_branch_current_a": 24.4275,
+          "required_width_at_20C_mm": 16.19
+        },
+        {
+          "layer": "L2",
+          "width_mm": 0.339,
+          "thickness_mm": 0.035,
+          "area_mm2": 0.01187,
+          "assumed_branch_current_a": 2.5725,
+          "required_width_at_20C_mm": 0.73
+        }
+      ],
+      "assessment": "fails layer-by-layer 20 C screening under the assumed sharing; total scale factor about 5.03"
+    }
+  ],
+  "output_harness_voltage_drop_only": {
+    "copper_resistivity_ohm_m_at_20C": 1.724E-08,
+    "current_a": 27.0,
+    "vout_v": 31.5,
+    "one_way_length_m": [
+      0.1,
+      0.5,
+      1.0
+    ],
+    "required_copper_area_mm2_for_1_percent_round_trip_drop": {
+      "0.1": 0.296,
+      "0.5": 1.478,
+      "1.0": 2.955
+    },
+    "required_copper_area_mm2_for_3_percent_round_trip_drop": {
+      "0.1": 0.099,
+      "0.5": 0.493,
+      "1.0": 0.985
+    },
+    "limitation": "voltage-drop lower bound only; wire ampacity, insulation, connector rating, solder joint, airflow and strain relief are not covered"
+  },
+  "cad_checks": {
+    "native_pcb_drc": "completed in active V2.2 PCB, 2026-12-12 12:08:21, 126 rule checks, 0 violations",
+    "schematic_pcb_netlist": "recorded comparison: 247 components / 582 pins, 0 differences; needs release-package rebind",
+    "schematic_warning": "ATTRMATCHCODE on 10 parts; verify normalized vendor-code/BOM matching",
+    "via_count": 307,
+    "via_drill_counts_mm": {
+      "0.30": 263,
+      "0.50": 44
+    },
+    "min_nominal_via_drill_mm": 0.29997,
+    "min_track_width_mm": 0.16002,
+    "min_track_width_mil": 6.3,
+    "configured_1oz_clearance_matrix_min_mil": 4.0157,
+    "via_hole_edge_to_soldermask_opening_min_mm": 0.2849,
+    "via_hole_edge_to_soldermask_opening_under_0p35_mm_count": 62,
+    "near_body_gaps_mm": {
+      "C303-D202": 0.571,
+      "HS1B-RT201": 0.493
+    },
+    "near_body_model_overlap_mm2": 0.0,
+    "current_eda_3d_stack_copper_thickness_mm": {
+      "top": 0.035,
+      "inner1": 0.035,
+      "inner2": 0.035,
+      "bottom": 0.035
+    },
+    "required_approved_stack_copper_thickness_mm": {
+      "top": 0.035,
+      "inner1": 0.0175,
+      "inner2": 0.0175,
+      "bottom": 0.035
+    },
+    "requested_min_drill_mm": 0.2,
+    "actual_min_via_drill_mm": 0.29997,
+    "board_thickness_3d_mm": 1.694,
+    "flight_query": "Find-results pane displayed no results at 2026-12-12 12:08:21; this was not an explicit unrouted-net/ratline report."
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "reports": [
+    {
+      "net": "MAIN_IN_RAW",
+      "verified_connected_pads": [
+        "J1401.3",
+        "F1401.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "BUS_32V_FUSED",
+      "verified_connected_pads": [
+        "F1401.2",
+        "C1402.1",
+        "C1403.1",
+        "C1404.1",
+        "C1405.1",
+        "D1401.2",
+        "R1401.1",
+        "F801.1",
+        "F901.1",
+        "F1001.1",
+        "F1101.1",
+        "F1201.1",
+        "F1301.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C1_VIN",
+      "verified_connected_pads": [
+        "F801.2",
+        "Q101.8",
+        "C101.1",
+        "C102.1",
+        "C103.1",
+        "C104.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C2_VIN",
+      "verified_connected_pads": [
+        "F901.2",
+        "Q201.8",
+        "C201.1",
+        "C202.1",
+        "C203.1",
+        "C204.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C3_VIN",
+      "verified_connected_pads": [
+        "F1001.2",
+        "Q301.8",
+        "C301.1",
+        "C302.1",
+        "C303.1",
+        "C304.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "C4_VIN",
+      "verified_connected_pads": [
+        "F1101.2",
+        "Q401.8",
+        "C401.1",
+        "C402.1",
+        "C403.1",
+        "C404.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A1_VIN",
+      "verified_connected_pads": [
+        "F1201.2",
+        "Q501.8",
+        "C501.1",
+        "C503.1"
+      ],
+      "floating_power_fills": []
+    },
+    {
+      "net": "A2_VIN",
+      "verified_connected_pads": [
+        "F1301.2",
+        "Q601.8",
+        "C601.1",
+        "C603.1"
+      ],
+      "floating_power_fills": []
+    }
+  ],
+  "counts": {
+    "lines": 440,
+    "vias": 510,
+    "fills": 98
+  },
+  "native_remaining_connection_entries": 344,
+  "native_clearance_hole_netlist_errors": 0,
+  "bus_fill_geometry_match": [
+    {
+      "id": "3eb9437713497d4b",
+      "fuse": "F801",
+      "layer": 1,
+      "hausdorff_mm": 0.0035920038089638714
+    },
+    {
+      "id": "c7153f2e1eec4981",
+      "fuse": "F801",
+      "layer": 16,
+      "hausdorff_mm": 0.0032037208327575727
+    },
+    {
+      "id": "a7997c905629aeb1",
+      "fuse": "F801",
+      "layer": 17,
+      "hausdorff_mm": 0.0030586054779321815
+    },
+    {
+      "id": "d4b88142f301f6dd",
+      "fuse": "F901",
+      "layer": 1,
+      "hausdorff_mm": 0.0035920038089663825
+    },
+    {
+      "id": "390ad405ba85ff9d",
+      "fuse": "F901",
+      "layer": 16,
+      "hausdorff_mm": 0.0030243713085113763
+    },
+    {
+      "id": "357d60c57a82a3d0",
+      "fuse": "F901",
+      "layer": 17,
+      "hausdorff_mm": 0.0030243713085113763
+    },
+    {
+      "id": "21bab5aa0aa1ab3e",
+      "fuse": "F1001",
+      "layer": 1,
+      "hausdorff_mm": 0.0035920038089663846
+    },
+    {
+      "id": "543055ca58bbe81e",
+      "fuse": "F1001",
+      "layer": 16,
+      "hausdorff_mm": 0.00302698094203822
+    },
+    {
+      "id": "6e9095a8e69d3be2",
+      "fuse": "F1001",
+      "layer": 17,
+      "hausdorff_mm": 0.0030286747003146703
+    },
+    {
+      "id": "e0e5744cbc3ac41f",
+      "fuse": "F1101",
+      "layer": 1,
+      "hausdorff_mm": 0.0035920038089688956
+    },
+    {
+      "id": "91a3a3fd240bb759",
+      "fuse": "F1101",
+      "layer": 16,
+      "hausdorff_mm": 0.003318721924230492
+    },
+    {
+      "id": "7d1cab622d6c28f1",
+      "fuse": "F1101",
+      "layer": 17,
+      "hausdorff_mm": 0.003318721924230492
+    },
+    {
+      "id": "5fed247de9c00dc3",
+      "fuse": "F1201",
+      "layer": 1,
+      "hausdorff_mm": 0.003592003808970148
+    },
+    {
+      "id": "3f781361b7eb5b6b",
+      "fuse": "F1201",
+      "layer": 16,
+      "hausdorff_mm": 0.002910272460541898
+    },
+    {
+      "id": "20c0ac18e50c9052",
+      "fuse": "F1201",
+      "layer": 17,
+      "hausdorff_mm": 0.002910272460541898
+    },
+    {
+      "id": "950c56fbb605511a",
+      "fuse": "F1301",
+      "layer": 1,
+      "hausdorff_mm": 0.0035920038089688913
+    },
+    {
+      "id": "c8b9723954c12f82",
+      "fuse": "F1301",
+      "layer": 16,
+      "hausdorff_mm": 0.002757811083263349
+    },
+    {
+      "id": "eda7b3f95e612432",
+      "fuse": "F1301",
+      "layer": 17,
+      "hausdorff_mm": 0.002757811083263349
+    }
+  ],
+  "fuse_via_in_pad": false,
+  "remaining": "VIN control and bypass, output paths, protocol/control/fan nets; full thermal and procurement qualification",
+  "whole_design_complete": false
+}

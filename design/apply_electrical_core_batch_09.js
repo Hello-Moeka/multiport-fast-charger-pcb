@@ -1,0 +1,12 @@
+const tab=await eda.dmt_EditorControl.openDocument('fbf1394b3f9c5b81');await eda.dmt_EditorControl.activateDocument(tab);
+const doc=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(doc?.uuid!=='fbf1394b3f9c5b81'||doc.parentProjectUuid!=='90cd93fd22eb4eec8737e57b1e9c960c')throw Error('Wrong PCB');
+if((await eda.pcb_PrimitiveComponent.getAll()).length!==231)throw Error('Part count');
+const plan=[{"des": "L401", "x_mm": 48.8, "y_mm": 74.3, "rotation": 0, "layer": 1, "id": "edac05c39d8297b0", "expectedFootprint": "1fa06ebe68c24b09", "expectedUniqueId": "gge415"}, {"des": "R402", "x_mm": 37.099999999999994, "y_mm": 77.0, "rotation": 0, "layer": 1, "id": "99753f229c3b603f", "expectedFootprint": "0dbdfafbe9148de9", "expectedUniqueId": "gge419"}, {"des": "Q403", "x_mm": 61.599999999999994, "y_mm": 62.9, "rotation": 0, "layer": 1, "id": "2c5f8330167fa353", "expectedFootprint": "a6a6fa4087866a87", "expectedUniqueId": "gge416"}, {"des": "Q404", "x_mm": 59.3, "y_mm": 51.0, "rotation": 90, "layer": 1, "id": "349f5b4e76424e63", "expectedFootprint": "a6a6fa4087866a87", "expectedUniqueId": "gge417"}, {"des": "C409", "x_mm": 46.8, "y_mm": 59.5, "rotation": 270, "layer": 1, "id": "7401dfc187ad7650", "expectedFootprint": "79fbb29513a9eae8", "expectedUniqueId": "gge431"}, {"des": "RT401", "x_mm": 34.3, "y_mm": 67.0, "rotation": 90, "layer": 1, "id": "e607512c7e2d60d6", "expectedFootprint": "d8f52fe6484601f4", "expectedUniqueId": "gge446"}];
+const updated=[];
+for(const p of plan){
+ let c=await eda.pcb_PrimitiveComponent.get(p.id);if(!c||c.getState_Designator()!==p.des||c.getState_Footprint()?.uuid!==p.expectedFootprint||c.getState_UniqueId()!==p.expectedUniqueId)throw Error('Part changed '+p.des);
+ if(c.getState_Layer()===p.layer&&Math.abs(c.getState_X()*.0254-p.x_mm)<.001&&Math.abs(c.getState_Y()*.0254-p.y_mm)<.001&&Math.abs(c.getState_Rotation()-p.rotation)<.001)continue;
+ if(c.getState_Layer()!==p.layer){c.setState_Layer(p.layer);await c.done();await new Promise(r=>setTimeout(r,220));c=await eda.pcb_PrimitiveComponent.get(p.id);}
+ c.setState_X(p.x_mm/.0254);c.setState_Y(p.y_mm/.0254);c.setState_Rotation(p.rotation);await c.done();await new Promise(r=>setTimeout(r,220));updated.push(p.des);
+}
+await eda.pcb_SelectControl.clearSelected();await eda.pcb_Document.save();await eda.dmt_EditorControl.zoomTo(49/.0254,50/.0254,1.7,tab);return {updated,status:'electrical_core_relayout_unrouted'};

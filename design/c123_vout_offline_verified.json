@@ -1,0 +1,35 @@
+[
+  {
+    "net": "C1_VOUT",
+    "verified_connected_pads": [
+      "L101.2",
+      "R101.1",
+      "C106.1",
+      "C107.1",
+      "C108.1"
+    ],
+    "floating_power_fills": []
+  },
+  {
+    "net": "C2_VOUT",
+    "verified_connected_pads": [
+      "L201.2",
+      "R201.1",
+      "C206.1",
+      "C207.1",
+      "C208.1"
+    ],
+    "floating_power_fills": []
+  },
+  {
+    "net": "C3_VOUT",
+    "verified_connected_pads": [
+      "L301.2",
+      "R301.1",
+      "C306.1",
+      "C307.1",
+      "C308.1"
+    ],
+    "floating_power_fills": []
+  }
+]

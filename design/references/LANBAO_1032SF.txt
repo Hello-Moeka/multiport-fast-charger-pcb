@@ -1,0 +1,236 @@
+1032SF 系列保险丝规格书
+The Fuse Specification of 1032SF series
+1. 适用范围/ SCOPE
+1
+1
+032SF 系列快速保险丝，适用于一般电子设备。
+032SF series Fast Acting Fuse, used in electronic equipment.
+2. 产品编码/ Part Numbering
+例「example」：
+○
+1
+○
+2
+○
+3
+○
+4
+LB-QF-R-210 第1 版PAGE:01OF07
+3. 额定电流和额定电压/ RATED CURRENT AND RATED VOLTAGE
+额定电流/ Rated Current:
+200mA~80A
+额定电压/ Rated Voltage:
+200mA~10A: 125V/250V/600V/1000V ac、72V / 100V dc
+200mA~80A: 125V/250Vac 72V/100V dc
+4. 标示/ MARKING
+保险丝上需有下列标示/The fuses shall have the following marking
+①产品系列标识/ Series type Logo :
+②额定电流/ Rated Current (A):
+A或
+mA
+注意/ Note：
+对标示的大小和位置没有规定/ Size and position of the markings shall not be provided.
+Appearances：There shall not be any remarkable stain, rust or crack on the appearances; marking shall
+be easily legible.
+5. 外观及形状/ APPEARANCES AND CONFIGURATION
+5-1 外观：无显著的污点、铁锈或裂纹; 标示应容易辨识。
+5-2 形状：表面贴装式保险丝
+Configuration：Surface Mount Fuse.
+
+1032SF 系列保险丝规格书
+The Fuse Specification of 1032SF series
+6. 工程图和结构/ OUTLINE DRAWING AND STRUCTURE
+6-1 工程图（单位：mm）/ Outline Drawing and Dimensions (Unit: mm)
+6-2 结构/ Structure
+7. 产品特性/ PRODUCT CHARACTERISTICS
+编号
+No.
+项目
+Item
+内容
+Contain
+参考标准
+Reference standard
+绝缘阻抗
+Insulation resistance
+after opening）
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10,000 ohms minimum
+MIL-STD-202G, Method 302 Test Condition A
+（
+T=240℃±5℃, t=3+0/-0.5s,
+Cover ≧95%
+可焊性
+Solderability
+MIL-STD-202G, Method 208H
+10 sec at 260 ℃
+耐焊接热
+MIL-STD-202G, Method 210F Test Condition B
+MIL-STD-202G, Method 107 Test Condition B
+MIL-STD-202G, Method 213 Test Condition 1
+IEC60068-2-1 / IEC60068-2-2
+Soldering heat resistance |△R|:<10%
+5 cycles between -65℃/+125℃
+热冲击
+Thermal Shock
+15minutes ; each extreme |△R|:<10%
+100Gs Peak amplitude，sawtooth
+机械冲击
+Mechanical Shock
+wave 6 ms duration，3 cycles
+XYZ+xyz=18 shocks. |△R|:<10%
+高/低温储存
+T=125℃±2℃，96hours ,
+High/Low Temperature
+T=-55℃±3℃，96hours
+Storage
+| R|: <10%
+85℃±3℃,80%～90%RH 10 cycles
+抗潮湿性
+Moisture Resistance
+MIL-STD-202, Method 106
+|△R|:<10%
+10-55-10 Hz Sweep in 1 minure，0.03
+振动
+Vibration
+in.amplitude . 2hours in each of XYZ
+MIL-STD-202 Method 201（10-55Hz）
+planes=6hours total. |△R|: <10%
+5% salt solution ，48hours
+盐雾实验
+Salt spray
+MIL-STD-202G,Method 101E, Test Condition B
+|△R|: <10%
+LB-QF-R-210 第1 版PAGE:02OF07
+
+1032SF 系列保险丝规格书
+The Fuse Specification of 1032SF series
+8. 电气特性/ ELECTRICAL CHARACTERISTICS
+8-1 熔断/ 电流特性：Pre-Arcing Time / Current Characteristic（limits）
+8-2 产品规格/Specification
+LB-QF-R-210 第1 版PAGE:03OF07
+
+1032SF 系列保险丝规格书
+The Fuse Specification of 1032SF series
+9.环境特性/ ENVIRONMENTAL CHARACTERISTIC
+9-1 操作温度范围: -55℃～125℃/ Operating Temperature:-55℃～125℃
+若贵司操作环境温度超出25±5℃范围，在选用保险丝规格时，需考虑操作环境温度对保险丝的影响。
+请参照：温度-电流曲线图。
+When choosing the fuse’s specification, if the operating environmental temperature beyond the scope from
+20~30℃,
+you should consider the environmental temperature’s affection to fuses.
+please refer:
+9-2 存储条件/ Storage Conditions
+在温度+5℃～30℃、相对湿度25%～60%的密闭条件下可存放2 年。
+Under airtight in temperature+5℃～30℃、relative humidity 25%～60% can store 2 years.
+在温度+10℃～60℃、相对湿度为95%的非露天下最多可存放30 天。
+Without dew in temperature+10℃～60℃、relative humidity be 95% maximum value for 30days.
+LB-QF-R-210 第1 版PAGE:04OF07
+Temperature-Current curve:
+
+1032SF 系列保险丝规格书
+The Fuse Specification of 1032SF series
+10.安装方式及条件/ INSTALLATION WAY AND PARAMETERS
+10-1 建议如下图安装方式安装，并满足所要求的尺寸。
+Propose that the following picture installation way is installed,
+and satisfied the required size.
+D
+A
+C
+B
+10-2 建议客户焊接参数/ Recommended Customer Soldering Parameters
+1. Infrared Reflow:
+Temperature：260℃
+Time：5sec Max.
+Recommend Reflow profile
+Reflow Condition
+Pb-Free
+assembly
+-Temperature Min
+Ts(min)）
+Temperature Max
+Ts(max)）
+Time
+Temperature
+(TL)(Liquidus)
+Time Max (TL)
+Peak Temperature (Tp)
+Time Max (Tp)
+150 ℃
+00 ℃
+（
+Preheating
+Soldering
+-
+2
+（
+-
+60~120 Secs
+-
+235 ℃
+-
+20~40Secs
+Max 260 ℃
+5 Secs
+-
+-
+2
+3
+. Wave soldering
+Reservoir Temperature：260℃
+Time in Reservoir：10sec Max.
+. Hand Soldering :
+Temperature：350℃
+Time：3sec Max.
+LB-QF-R-210 第1 版PAGE:05OF07
+Soldering iron avoid touch Cap.
+11.其他使用注意事项/ OTHER NOTICE IN USED
+It could be in conformance with another file which made by our company.
+符合本公司可能的其它档的要求。
+
+1032SF 系列保险丝规格书
+The Fuse Specification of 1032SF series
+12.安全认证及编号/ STANDARDS AND APPROVALS
+13.包装讯息/ PACKING INFORMATION
+13-1包装数量、重量/ QUANTITY & WEIGHT
+型号Type Number
+数量(pcs) Quantity(pcs)
+1032SF
+2,000
+LB-QF-R-210 第1 版PAGE:06OF07
+13-2 卷轮规格/ Reel & Tape specifications
+
+1032SF 系列保险丝规格书
+The Fuse Specification of 1032SF series
+13-3 密封胶膜剥离强度要求/ Peeling Strength of Seal Tape
+Ｆ
+165～180°
+F = 剥离强度: 0.1 – 1.0N ( 10 - 100gf )
+14.其他/ OTHERS
+14-1 如果在使用中有超出本规格书的要求，必须经由双方协商确认.
+In the event that an impropriety is found beyond this specification ,it shall be
+fixed by mutual agreement between the parties.
+第1版
+LB-QF-R-210 第1 版PAGE:07OF07
+In the event that an impropriety is found in this specification , LANBAO ELECTRICAL
+APPLIANCES CO. LTD. shall amend it by mutual agreement between the parties.
+14-2 如果本规格书有不适当的情况，必须通过双方协商并由本公司修改.
+确认
+审核
+制作
+版次
+赖秋莲
+2020/12/02
+谢海林
+2020/12/02
+熊士军
+2020/12/02
+

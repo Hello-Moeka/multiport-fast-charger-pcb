@@ -1,0 +1,29 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"project_id\": \"c8f62e331c9741eca0f22495b865afb5\",\n  \"tracks\": [\n    {\n      \"primitiveId\": \"b7ccff613debf597\",\n      \"net\": \"TEST_NET\",\n      \"layer\": 1,\n      \"startX\": 0,\n      \"startY\": 0,\n      \"endX\": 200,\n      \"endY\": 0,\n      \"width\": 10,\n      \"locked\": false\n    }\n  ],\n  \"total\": 1\n}"
+      }
+    ],
+    "structuredContent": {
+      "project_id": "c8f62e331c9741eca0f22495b865afb5",
+      "tracks": [
+        {
+          "primitiveId": "b7ccff613debf597",
+          "net": "TEST_NET",
+          "layer": 1,
+          "startX": 0,
+          "startY": 0,
+          "endX": 200,
+          "endY": 0,
+          "width": 10,
+          "locked": false
+        }
+      ],
+      "total": 1
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

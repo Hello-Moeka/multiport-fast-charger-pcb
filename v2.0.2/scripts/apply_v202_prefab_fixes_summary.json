@@ -1,0 +1,955 @@
+{
+  "xt60_pours_updated": 4,
+  "xt60_main_vias_mirrored": 11,
+  "xt60_gnd_vias_mirrored": 17,
+  "xt60_main_lines_replaced": 27,
+  "xt60_gnd_lines_mirrored": 21,
+  "solder_mask_expansion_1p4mil": true,
+  "f01_candidates_total": 212,
+  "f01_moved_count": 187,
+  "f01_unmoved_count": 25,
+  "f01_unmoved_sample": [
+    {
+      "prio": 0,
+      "net": "C1_NTC",
+      "pos": [
+        36.221,
+        83.151
+      ],
+      "orig_sm_mm": 0.18,
+      "diff_hits": [
+        [
+          0.204,
+          "C104.2(GND)"
+        ],
+        [
+          0.18,
+          "C115.1(C1_COMP)"
+        ]
+      ],
+      "hr_same_hits": [],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 0,
+      "net": "C3_GPIO3",
+      "pos": [
+        38.619,
+        58.311
+      ],
+      "orig_sm_mm": 0.188,
+      "diff_hits": [
+        [
+          0.188,
+          "U301.11(C3_GPIO2)"
+        ],
+        [
+          0.303,
+          "U301.13(C3_GPIO6)"
+        ]
+      ],
+      "hr_same_hits": [
+        [
+          0.128,
+          "U301.12"
+        ]
+      ],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 0,
+      "net": "C1_GATE",
+      "pos": [
+        41.59,
+        88.282
+      ],
+      "orig_sm_mm": 0.188,
+      "diff_hits": [
+        [
+          0.224,
+          "C105.1(C1_VIN)"
+        ],
+        [
+          0.305,
+          "U101.22(C1_VIN)"
+        ],
+        [
+          0.188,
+          "U101.24(C1_VBUS_SENSE)"
+        ]
+      ],
+      "hr_same_hits": [
+        [
+          0.129,
+          "U101.23"
+        ]
+      ],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 0,
+      "net": "C3_GATE",
+      "pos": [
+        41.59,
+        62.081
+      ],
+      "orig_sm_mm": 0.189,
+      "diff_hits": [
+        [
+          0.224,
+          "C305.1(C3_VIN)"
+        ],
+        [
+          0.304,
+          "U301.22(C3_VIN)"
+        ],
+        [
+          0.189,
+          "U301.24(C3_VBUS_SENSE)"
+        ]
+      ],
+      "hr_same_hits": [
+        [
+          0.129,
+          "U301.23"
+        ]
+      ],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 0,
+      "net": "C4_GATE",
+      "pos": [
+        41.59,
+        48.98
+      ],
+      "orig_sm_mm": 0.189,
+      "diff_hits": [
+        [
+          0.224,
+          "C405.1(C4_VIN)"
+        ],
+        [
+          0.303,
+          "U401.22(C4_VIN)"
+        ],
+        [
+          0.189,
+          "U401.24(C4_VBUS_SENSE)"
+        ]
+      ],
+      "hr_same_hits": [
+        [
+          0.129,
+          "U401.23"
+        ]
+      ],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 0,
+      "net": "C2_GATE",
+      "pos": [
+        41.59,
+        75.18
+      ],
+      "orig_sm_mm": 0.189,
+      "diff_hits": [
+        [
+          0.224,
+          "C205.1(C2_VIN)"
+        ],
+        [
+          0.303,
+          "U201.22(C2_VIN)"
+        ],
+        [
+          0.189,
+          "U201.24(C2_VBUS_SENSE)"
+        ]
+      ],
+      "hr_same_hits": [
+        [
+          0.129,
+          "U201.23"
+        ]
+      ],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 0,
+      "net": "C2_GPIO2",
+      "pos": [
+        37.101,
+        71.49
+      ],
+      "orig_sm_mm": 0.191,
+      "diff_hits": [
+        [
+          0.191,
+          "U201.9(C2_NTC)"
+        ]
+      ],
+      "hr_same_hits": [],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 1,
+      "net": "C2_GPIO3",
+      "pos": [
+        36.188,
+        69.958
+      ],
+      "orig_sm_mm": 0.214,
+      "diff_hits": [
+        [
+          0.237,
+          "C204.2(GND)"
+        ],
+        [
+          0.214,
+          "C215.1(C2_COMP)"
+        ]
+      ],
+      "hr_same_hits": [],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 1,
+      "net": "C1_GPIO2",
+      "pos": [
+        33.84,
+        81.84
+      ],
+      "orig_sm_mm": 0.233,
+      "diff_hits": [
+        [
+          0.233,
+          "R103.2(GND)"
+        ],
+        [
+          0.313,
+          "R103.1(C1_COMP_RC)"
+        ]
+      ],
+      "hr_same_hits": [],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 1,
+      "net": "C3_GPIO7",
+      "pos": [
+        33.84,
+        54.72
+      ],
+      "orig_sm_mm": 0.235,
+      "diff_hits": [
+        [
+          0.235,
+          "R303.2(GND)"
+        ],
+        [
+          0.315,
+          "R303.1(C3_COMP_RC)"
+        ]
+      ],
+      "hr_same_hits": [],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 1,
+      "net": "A2_NTC",
+      "pos": [
+        38.62,
+        19.108
+      ],
+      "orig_sm_mm": 0.239,
+      "diff_hits": [
+        [
+          0.239,
+          "C603.1(A2_VIN)"
+        ]
+      ],
+      "hr_same_hits": [],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 1,
+      "net": "C4_GPIO7",
+      "pos": [
+        38.54,
+        41.29
+      ],
+      "orig_sm_mm": 0.241,
+      "diff_hits": [
+        [
+          0.241,
+          "R507.1(A1_VBUS)"
+        ],
+        [
+          0.345,
+          "C404.2(GND)"
+        ]
+      ],
+      "hr_same_hits": [],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 1,
+      "net": "C2_NTC",
+      "pos": [
+        38.64,
+        68.88
+      ],
+      "orig_sm_mm": 0.259,
+      "diff_hits": [
+        [
+          0.259,
+          "C204.2(GND)"
+        ]
+      ],
+      "hr_same_hits": [],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 1,
+      "net": "C4_CC2",
+      "pos": [
+        65.013,
+        41.274
+      ],
+      "orig_sm_mm": 0.26,
+      "diff_hits": [
+        [
+          0.26,
+          "RT401.1(C4_NTC)"
+        ]
+      ],
+      "hr_same_hits": [],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 1,
+      "net": "C1_GPIO3",
+      "pos": [
+        38.699,
+        84.48
+      ],
+      "orig_sm_mm": 0.263,
+      "diff_hits": [
+        [
+          0.263,
+          "U101.11(C1_GPIO2)"
+        ],
+        [
+          0.264,
+          "U101.13(C1_GPIO6)"
+        ]
+      ],
+      "hr_same_hits": [
+        [
+          0.16,
+          "U101.12"
+        ]
+      ],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 1,
+      "net": "C2_GPIO6",
+      "pos": [
+        39.101,
+        71.364
+      ],
+      "orig_sm_mm": 0.274,
+      "diff_hits": [
+        [
+          0.276,
+          "U201.12(C2_GPIO3)"
+        ],
+        [
+          0.274,
+          "U201.14(C2_GPIO7)"
+        ]
+      ],
+      "hr_same_hits": [
+        [
+          0.175,
+          "U201.13"
+        ]
+      ],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 1,
+      "net": "A2_BST_CAP",
+      "pos": [
+        43.52,
+        11.24
+      ],
+      "orig_sm_mm": 0.277,
+      "diff_hits": [
+        [
+          0.277,
+          "C612.2(A2_SW)"
+        ],
+        [
+          0.307,
+          "Q601.8(A2_VIN)"
+        ],
+        [
+          0.294,
+          "Q601.7(A2_VIN)"
+        ]
+      ],
+      "hr_same_hits": [],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 1,
+      "net": "C1_VDD3V3",
+      "pos": [
+        34.52,
+        91.5
+      ],
+      "orig_sm_mm": 0.285,
+      "diff_hits": [
+        [
+          0.285,
+          "C113.2(C1_CSN)"
+        ]
+      ],
+      "hr_same_hits": [],
+      "tht_same_hits": [],
+      "conn_tracks": 3
+    },
+    {
+      "prio": 1,
+      "net": "A1_BST_CAP",
+      "pos": [
+        43.52,
+        28.22
+      ],
+      "orig_sm_mm": 0.295,
+      "diff_hits": [
+        [
+          0.296,
+          "C512.2(A1_SW)"
+        ],
+        [
+          0.295,
+          "Q501.8(A1_VIN)"
+        ],
+        [
+          0.306,
+          "Q501.7(A1_VIN)"
+        ]
+      ],
+      "hr_same_hits": [],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 1,
+      "net": "A2_BST",
+      "pos": [
+        40.928,
+        12.559
+      ],
+      "orig_sm_mm": 0.298,
+      "diff_hits": [
+        [
+          0.298,
+          "C604.1(A2_VIN)"
+        ]
+      ],
+      "hr_same_hits": [],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 1,
+      "net": "C1_CC1",
+      "pos": [
+        35.85,
+        91.65
+      ],
+      "orig_sm_mm": 0.349,
+      "diff_hits": [
+        [
+          0.349,
+          "C110.2(GND)"
+        ]
+      ],
+      "hr_same_hits": [],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 1,
+      "net": "C2_CC1",
+      "pos": [
+        35.85,
+        78.55
+      ],
+      "orig_sm_mm": 0.349,
+      "diff_hits": [
+        [
+          0.349,
+          "C210.2(GND)"
+        ]
+      ],
+      "hr_same_hits": [],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 1,
+      "net": "C3_CC1",
+      "pos": [
+        35.85,
+        65.45
+      ],
+      "orig_sm_mm": 0.349,
+      "diff_hits": [
+        [
+          0.349,
+          "C310.2(GND)"
+        ]
+      ],
+      "hr_same_hits": [],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 2,
+      "net": "A1_LG",
+      "pos": [
+        44.338,
+        33.138
+      ],
+      "orig_sm_mm": 0.145,
+      "diff_hits": [],
+      "hr_same_hits": [
+        [
+          0.145,
+          "Q502.4"
+        ]
+      ],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    },
+    {
+      "prio": 2,
+      "net": "A2_LG",
+      "pos": [
+        44.338,
+        16.137
+      ],
+      "orig_sm_mm": 0.147,
+      "diff_hits": [],
+      "hr_same_hits": [
+        [
+          0.147,
+          "Q602.4"
+        ]
+      ],
+      "tht_same_hits": [],
+      "conn_tracks": 2
+    }
+  ],
+  "f01_moved_sample": [
+    {
+      "prio": 0,
+      "mode": "stretch",
+      "net": "C4_GATE",
+      "from": [
+        45.36,
+        53.76
+      ],
+      "to": [
+        45.313,
+        53.934
+      ],
+      "orig_sm_mm": 0.184,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 0,
+      "mode": "stretch",
+      "net": "C3_GATE",
+      "from": [
+        51.2,
+        66.56
+      ],
+      "to": [
+        51.374,
+        66.607
+      ],
+      "orig_sm_mm": 0.189,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 0,
+      "mode": "stretch",
+      "net": "C2_GATE",
+      "from": [
+        45.44,
+        80.0
+      ],
+      "to": [
+        45.487,
+        80.174
+      ],
+      "orig_sm_mm": 0.195,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 0,
+      "mode": "stretch",
+      "net": "C2_GPIO7",
+      "from": [
+        39.26,
+        68.69
+      ],
+      "to": [
+        38.993,
+        69.423
+      ],
+      "orig_sm_mm": 0.199,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 0,
+      "mode": "stretch",
+      "net": "C2_GPIO2",
+      "from": [
+        57.36,
+        78.72
+      ],
+      "to": [
+        57.445,
+        78.805
+      ],
+      "orig_sm_mm": 0.199,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 1,
+      "mode": "stretch",
+      "net": "C4_CC1",
+      "from": [
+        83.28,
+        47.52
+      ],
+      "to": [
+        83.124,
+        47.61
+      ],
+      "orig_sm_mm": 0.204,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 1,
+      "mode": "stretch",
+      "net": "C4_GPIO2",
+      "from": [
+        36.336,
+        41.408
+      ],
+      "to": [
+        36.246,
+        41.252
+      ],
+      "orig_sm_mm": 0.209,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 1,
+      "mode": "stretch",
+      "net": "C1_GPIO2",
+      "from": [
+        38.061,
+        84.431
+      ],
+      "to": [
+        37.971,
+        84.275
+      ],
+      "orig_sm_mm": 0.209,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 1,
+      "mode": "stretch",
+      "net": "C2_GPIO6",
+      "from": [
+        38.545,
+        70.807
+      ],
+      "to": [
+        38.635,
+        70.963
+      ],
+      "orig_sm_mm": 0.211,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 1,
+      "mode": "stretch",
+      "net": "C1_GATE",
+      "from": [
+        45.44,
+        93.12
+      ],
+      "to": [
+        45.53,
+        93.276
+      ],
+      "orig_sm_mm": 0.214,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 1,
+      "mode": "stretch",
+      "net": "C1_GPIO3",
+      "from": [
+        51.14,
+        92.863
+      ],
+      "to": [
+        51.38,
+        92.863
+      ],
+      "orig_sm_mm": 0.215,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 1,
+      "mode": "stretch",
+      "net": "C2_CC1",
+      "from": [
+        93.071,
+        74.62
+      ],
+      "to": [
+        92.228,
+        73.913
+      ],
+      "orig_sm_mm": 0.224,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 1,
+      "mode": "stretch",
+      "net": "A1_NTC",
+      "from": [
+        41.1,
+        35.708
+      ],
+      "to": [
+        40.973,
+        35.581
+      ],
+      "orig_sm_mm": 0.231,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 1,
+      "mode": "stretch",
+      "net": "GND",
+      "from": [
+        53.199,
+        72.185
+      ],
+      "to": [
+        52.93,
+        71.916
+      ],
+      "orig_sm_mm": 0.233,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 1,
+      "mode": "stretch",
+      "net": "GND",
+      "from": [
+        53.199,
+        45.985
+      ],
+      "to": [
+        52.93,
+        45.716
+      ],
+      "orig_sm_mm": 0.233,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 1,
+      "mode": "stretch",
+      "net": "GND",
+      "from": [
+        53.199,
+        59.084
+      ],
+      "to": [
+        53.049,
+        58.824
+      ],
+      "orig_sm_mm": 0.233,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 1,
+      "mode": "stretch",
+      "net": "GND",
+      "from": [
+        53.199,
+        85.284
+      ],
+      "to": [
+        52.93,
+        85.015
+      ],
+      "orig_sm_mm": 0.233,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 1,
+      "mode": "stretch",
+      "net": "C4_VIN",
+      "from": [
+        43.78,
+        48.35
+      ],
+      "to": [
+        42.944,
+        49.346
+      ],
+      "orig_sm_mm": 0.233,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 1,
+      "mode": "stretch",
+      "net": "C1_VIN",
+      "from": [
+        43.78,
+        87.65
+      ],
+      "to": [
+        43.073,
+        88.493
+      ],
+      "orig_sm_mm": 0.233,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 1,
+      "mode": "stretch",
+      "net": "C2_VIN",
+      "from": [
+        43.78,
+        74.55
+      ],
+      "to": [
+        43.073,
+        75.393
+      ],
+      "orig_sm_mm": 0.233,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 1,
+      "mode": "stretch",
+      "net": "C3_VIN",
+      "from": [
+        43.78,
+        61.45
+      ],
+      "to": [
+        42.944,
+        62.446
+      ],
+      "orig_sm_mm": 0.233,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 1,
+      "mode": "stretch",
+      "net": "A1_VOUT",
+      "from": [
+        35.811,
+        28.351
+      ],
+      "to": [
+        35.811,
+        28.231
+      ],
+      "orig_sm_mm": 0.234,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 1,
+      "mode": "stretch",
+      "net": "C3_GPIO7",
+      "from": [
+        38.62,
+        56.871
+      ],
+      "to": [
+        38.74,
+        56.871
+      ],
+      "orig_sm_mm": 0.239,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 1,
+      "mode": "stretch",
+      "net": "A1_VBUS_SENSE",
+      "from": [
+        38.621,
+        28.693
+      ],
+      "to": [
+        38.748,
+        28.566
+      ],
+      "orig_sm_mm": 0.24,
+      "new_floor_mm": 0.352
+    },
+    {
+      "prio": 1,
+      "mode": "stretch",
+      "net": "C3_SW",
+      "from": [
+        41.589,
+        57.75
+      ],
+      "to": [
+        41.705,
+        57.781
+      ],
+      "orig_sm_mm": 0.243,
+      "new_floor_mm": 0.352
+    }
+  ]
+}

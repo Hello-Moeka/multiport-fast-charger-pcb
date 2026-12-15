@@ -1,0 +1,44 @@
+* Independent Audit 2.3: L6599AD ISEN (full_load_27A)
+.options reltol=1e-3 abstol=1e-9 vntol=1e-5 method=gear
+Vbus vbus 0 400.0
+Vhs g_hs hb PULSE(0 12 0 25n 25n 4.660711462e-06 9.881422925e-06)
+Vls g_ls 0 PULSE(0 12 4.940711462e-06 25n 25n 4.660711462e-06 9.881422925e-06)
+S_hs vbus hb g_hs hb SW_PRI
+S_ls hb 0 g_ls 0 SW_PRI
+D_hs hb vbus D_BODY
+D_ls 0 hb D_BODY
+C_hb hb 0 360p IC=200.0
+.model SW_PRI SW(Ron=89m Roff=1e7 Vt=4.0 Vh=0.5)
+.model D_BODY D(IS=1e-7 N=1.5 RS=80m)
+.model D1N4148 D(IS=2.52e-9 RS=0.568 N=1.752 BV=100 IBV=100u)
+L301 hb n_lr 21u IC=0
+Rlr n_lr n_tp 42m
+Lp n_tp n_cr 144u IC=0
+Cr n_cr 0 9.900000e-08 IC=200.0
+C311 n_cr isen_raw 1.000000e-09 IC=200.0
+D304 0 isen_raw D1N4148
+D305 isen_raw isen_rect D1N4148
+R316 isen_rect 0 6.800
+R_filt isen_rect isen 100.000
+C312 isen 0 1.000000e-09
+D306 0 isen DZ5V1
+.model DZ5V1 D(IS=1e-9 N=1.5 RS=2.0 BV=5.1 IBV=5m)
+Ls1 vout s1_n 3.590027701u IC=0
+Ls2 s2_n vout 3.590027701u IC=0
+K_p1 Lp Ls1 0.986013
+K_p2 Lp Ls2 0.986013
+K_12 Ls1 Ls2 0.996000
+Rs1 s1_n sr_d1 1.4m
+Rs2 s2_n sr_d2 1.4m
+B_sr1 0 sr_d1 I = (v(sr_d1) < 0) ? (-v(sr_d1) / 3.5m) : 0
+B_sr2 0 sr_d2 I = (v(sr_d2) < 0) ? (-v(sr_d2) / 3.5m) : 0
+C_oss_sr1 sr_d1 0 1500p
+C_oss_sr2 sr_d2 0 1500p
+Rsn1 sr_d1 sn1 10
+Csn1 sn1 0 2.2n
+Rsn2 sr_d2 sn2 10
+Csn2 sn2 0 2.2n
+Cout vout 0 500u IC=31.5
+Rload vout 0 1.1667
+.tran 20n 320u UIC
+.end

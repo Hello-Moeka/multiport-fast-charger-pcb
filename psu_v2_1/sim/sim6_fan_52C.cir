@@ -1,0 +1,31 @@
+
+* Sim6 Closed-Loop Zero-RPM Fan Curve T=52.0C
+V_12 aux12 0 DC 12.0
+R_T701 aux12 ntc_node 3328.29
+R_701 ntc_node 0 2700
+R_702 ntc_node 0 470000
+R_705 aux12 floor_ref 100000
+R_706 floor_ref 0 1240
+R_703 aux12 open_th 100000
+R_704 open_th 0 1240
+D_702 ntc_node cmd_max D_B5819
+D_701 floor_ref cmd_max D_B5819
+R_707 cmd_max 0 20000
+* Real op-amp + Q702 (MMBT3904) + R708/R711/R712 + Q701 (BCP53-16) closed-loop pass stage
+B_amp amp_out 0 V={ 5.25*(1 + TANH(1000*(V(cmd_max) - V(fb_half)))) }
+R_708 amp_out q702_b 2200
+Q_702 q702_c q702_b 0 Q_3904
+R_711 q701_b q702_c 330
+R_712 aux12 q701_b 10000
+Q_701 fan_out q701_b aux12 Q_PNP
+* Closed-loop feedback divider: R709(47k) from fan_out, R710(15k) to GND, R715(20k) from 12V
+R_709 fan_out fb_half 47000
+R_710 fb_half 0 15000
+R_715 aux12 fb_half 20000
+R_fan_load fan_out 0 120
+.model Q_3904 NPN(Is=1e-14 Bf=200 Vaf=100)
+.model Q_PNP PNP(Is=1e-13 Bf=150 Rc=0.12 Vaf=80)
+.model D_B5819 D(Is=1e-6 Rs=0.05 N=1.05)
+.options reltol=0.002
+.op
+.end

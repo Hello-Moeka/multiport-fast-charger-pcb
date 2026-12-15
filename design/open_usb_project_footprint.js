@@ -1,0 +1,1 @@
+const tab=await eda.lib_Footprint.openInEditor('43966c80b3f0b27b','90cd93fd22eb4eec8737e57b1e9c960c');if(!tab)throw Error('No footprint editor');await eda.dmt_EditorControl.activateDocument(tab);return {tab,document:await eda.dmt_SelectControl.getCurrentDocumentInfo(),source:await eda.sys_FileManager.getDocumentSource()};

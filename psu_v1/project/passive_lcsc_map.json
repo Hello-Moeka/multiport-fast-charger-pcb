@@ -1,0 +1,771 @@
+{
+  "foundCodes": {
+    "C84376": {
+      "name": "RC0805FR-0710KL",
+      "val": "10kΩ",
+      "pkg": "0805",
+      "model3d": "R0805_L2.0-W1.3-H0.6"
+    },
+    "C114566": {
+      "name": "RC0805FR-0720KL",
+      "val": "20kΩ",
+      "pkg": "0805",
+      "model3d": "R0805_L2.0-W1.3-H0.6"
+    },
+    "C114563": {
+      "name": "RC0805FR-07510RL",
+      "val": "510Ω",
+      "pkg": "0805",
+      "model3d": "R0805_L2.0-W1.3-H0.6"
+    },
+    "C114572": {
+      "name": "RC0805FR-072KL",
+      "val": "2kΩ",
+      "pkg": "0805",
+      "model3d": "R0805_L2.0-W1.3-H0.6"
+    },
+    "C273994": {
+      "name": "RC0805FR-0760K4L",
+      "val": "60.4kΩ",
+      "pkg": "0805",
+      "model3d": "R0805_L2.0-W1.3-H0.6"
+    },
+    "C17414": {
+      "name": "0805W8F1002T5E_C17414",
+      "val": "10kΩ",
+      "pkg": "0805",
+      "model3d": "R0805_L2.0-W1.3-H0.6"
+    },
+    "C17513": {
+      "name": "0805W8F1001T5E",
+      "val": "1kΩ",
+      "pkg": "0805",
+      "model3d": "R0805_L2.0-W1.3-H0.6"
+    },
+    "C17407": {
+      "name": "0805W8F1003T5E (SMT业务专用)",
+      "val": "100kΩ",
+      "pkg": "0805",
+      "model3d": "R0805_L2.0-W1.3-H0.6"
+    },
+    "C17377": {
+      "name": "0805W8F1211T5E",
+      "val": "1.21kΩ",
+      "pkg": "0805",
+      "model3d": "R0805_L2.0-W1.3-H0.6"
+    },
+    "C17630": {
+      "name": "0805W8F3300T5E",
+      "val": "330Ω",
+      "pkg": "0805",
+      "model3d": "R0805_L2.0-W1.3-H0.6"
+    },
+    "C17526": {
+      "name": "0805W8F2401T5E",
+      "val": "2.4kΩ",
+      "pkg": "0805",
+      "model3d": "R0805_L2.0-W1.3-H0.6"
+    },
+    "C17477": {
+      "name": "0805W8F0000T5E",
+      "val": "0Ω",
+      "pkg": "0805",
+      "model3d": "R0805_L2.0-W1.3-H0.6"
+    },
+    "C17520": {
+      "name": "0805W8F2201T5E",
+      "val": "2.2kΩ",
+      "pkg": "0805",
+      "model3d": "R0805_L2.0-W1.3-H0.6"
+    },
+    "C17437": {
+      "name": "0805W8F1200T5E",
+      "val": "120Ω",
+      "pkg": "0805",
+      "model3d": "R0805_L2.0-W1.3-H0.6"
+    },
+    "C17421": {
+      "name": "0805W8F118JT5E",
+      "val": "11.8Ω",
+      "pkg": "0805",
+      "model3d": "R0805_L2.0-W1.3-H0.6"
+    },
+    "C17561": {
+      "name": "0805W8F220JT5E",
+      "val": "22Ω",
+      "pkg": "0805",
+      "model3d": "R0805_L2.0-W1.3-H0.6"
+    },
+    "C17673": {
+      "name": "0805W8F4701T5E",
+      "val": "4.7kΩ",
+      "pkg": "0805",
+      "model3d": "R0805_L2.0-W1.3-H0.6"
+    },
+    "C49678": {
+      "name": "CC0805KRX7R9BB104",
+      "val": "100nF",
+      "pkg": "0805",
+      "model3d": "C0805_L2.0-W1.3-H1.3"
+    },
+    "C28323": {
+      "name": "CL21B105KBFNNNE",
+      "val": "1uF",
+      "pkg": "0805",
+      "model3d": "C0805_L2.0-W1.3-H1.3"
+    },
+    "C17024": {
+      "name": "CL21A106KPFNNNE",
+      "val": "10uF",
+      "pkg": "0805",
+      "model3d": "C0805_L2.0-W1.3-H1.3"
+    },
+    "C107116": {
+      "name": "CC0805JRNPO9BN331",
+      "val": "330pF",
+      "pkg": "0805",
+      "model3d": "C0805_L2.0-W1.3-H1.3"
+    },
+    "C62768": {
+      "name": "CC0805JRNPO9BN101",
+      "val": "100pF",
+      "pkg": "0805",
+      "model3d": "C0805_L2.0-W1.3-H1.3"
+    },
+    "C107146": {
+      "name": "CC0805KRX7R9BB222",
+      "val": "2.2nF",
+      "pkg": "0805",
+      "model3d": "C0805_L2.0-W1.3-H1.3"
+    },
+    "C107149": {
+      "name": "CC0805KRX7R9BB332",
+      "val": "3.3nF",
+      "pkg": "0805",
+      "model3d": "C0805_L2.0-W1.3-H1.3"
+    },
+    "C113831": {
+      "name": "CC0805JRNPO9BN560",
+      "val": "56pF",
+      "pkg": "0805",
+      "model3d": "C0805_L2.0-W1.3-H1.3"
+    },
+    "C6112656": {
+      "name": "CGA6N3X7R2A225K230AB",
+      "val": "2.2uF",
+      "pkg": "1210",
+      "model3d": "C1210_L3.2-W2.5-H2.5"
+    },
+    "C2168048": {
+      "name": "TMK325B7226KMHT",
+      "val": "22uF",
+      "pkg": "1210",
+      "model3d": "C1210_L3.2-W2.5-H2.5"
+    },
+    "C131337": {
+      "name": "B2B-PH-K-S(LF)(SN)",
+      "val": "",
+      "pkg": "插件,P=2mm",
+      "model3d": "CONN-TH_PH2.00-LI-2P"
+    },
+    "C2297": {
+      "name": "KT-0805G",
+      "val": "",
+      "pkg": "0805",
+      "model3d": "LED0805-RD"
+    },
+    "C2286": {
+      "name": "KT-0603R",
+      "val": "",
+      "pkg": "0603",
+      "model3d": "LED0603_L1.6-W0.8-H0.6"
+    },
+    "C84256": {
+      "name": "NCD0805R1",
+      "val": "",
+      "pkg": "0805",
+      "model3d": "LED0805-RD"
+    },
+    "C84257": {
+      "name": "NCD0805C1",
+      "val": "",
+      "pkg": "0805",
+      "model3d": "LED0805-RD"
+    }
+  },
+  "qHits": {
+    "BZT52C91": [],
+    "91V SOD-123": [
+      {
+        "name": "GRPB291VWVN-RC",
+        "lcsc": "C6955364",
+        "val": "",
+        "pkg": "插件,P=1.27mm",
+        "model3d": "HDR-TH_GRPB291VWVN-RC"
+      },
+      {
+        "name": "GRPB391VWVN-RC",
+        "lcsc": "C6628485",
+        "val": "",
+        "pkg": "插件,P=1.27mm",
+        "model3d": "HDR-TH_GRPB391VWVN-RC"
+      },
+      {
+        "name": "91VR100KLF",
+        "lcsc": "C6483338",
+        "val": "100kΩ",
+        "pkg": "插件",
+        "model3d": "RES-ADJ-TH_3P_TTELECT_91VRXXXKLF"
+      },
+      {
+        "name": "91VR10KLF",
+        "lcsc": "C7206879",
+        "val": "10kΩ",
+        "pkg": "插件",
+        "model3d": "RES-ADJ-TH_3P_TTELECT_91VRXXXKLF"
+      },
+      {
+        "name": "291V1022F832AB",
+        "lcsc": "C9900276631",
+        "val": "",
+        "pkg": "插件",
+        "model3d": ""
+      },
+      {
+        "name": "PTN091-V01115K1B",
+        "lcsc": "C9900313400",
+        "val": "",
+        "pkg": "PCB Mount",
+        "model3d": "RES-ADJ-TH_PTN091-V01115K1B"
+      }
+    ],
+    "82V SOD-123": [
+      {
+        "name": "MT60B2G8HB-48B:A TR",
+        "lcsc": "C20429317",
+        "val": "",
+        "pkg": "82-VFBGA (9x11)",
+        "model3d": ""
+      },
+      {
+        "name": "MT60B2G8HB-48B:A",
+        "lcsc": "C20427700",
+        "val": "",
+        "pkg": "82-VFBGA (9x11)",
+        "model3d": ""
+      },
+      {
+        "name": "EHLH682V400G13MT",
+        "lcsc": "C427066",
+        "val": "6.8uF",
+        "pkg": "SMD,D10xL13mm",
+        "model3d": "CAP-SMD_BD10.0-H15.0"
+      },
+      {
+        "name": "GRPB482VWQS-RC",
+        "lcsc": "C6867925",
+        "val": "",
+        "pkg": "SMD,P=1.27mm",
+        "model3d": ""
+      },
+      {
+        "name": "GRPB282VWQS-RC",
+        "lcsc": "C6204504",
+        "val": "",
+        "pkg": "SMD,P=1.27mm",
+        "model3d": ""
+      },
+      {
+        "name": "M5082VK-03P",
+        "lcsc": "C492555",
+        "val": "",
+        "pkg": "插件,P=5.08mm",
+        "model3d": "CONN-TH_M5082VK-03P"
+      }
+    ],
+    "75V SOD-123": [
+      {
+        "name": "DIO_SIGNAL_1N4148WS_150mA_75V_150mW_(A6)",
+        "lcsc": "C9900023244",
+        "val": "",
+        "pkg": "DIO_SIGNAL_1N4148WS_150mA_75V_150mW_SOD",
+        "model3d": "SOD-323_L1.7-W1.3-LS2.5-FD"
+      },
+      {
+        "name": "JW-07-04-T-S-470-390-VS",
+        "lcsc": "C20370123",
+        "val": "",
+        "pkg": "-",
+        "model3d": "HDR-SMD_JW-07-04-T-S-435-275-VS"
+      },
+      {
+        "name": "JW-07-04-T-S-435-275-VS",
+        "lcsc": "C20370116",
+        "val": "",
+        "pkg": "-",
+        "model3d": "HDR-SMD_JW-07-04-T-S-435-275-VS"
+      },
+      {
+        "name": "JW-07-04-T-S-630-238-VS",
+        "lcsc": "C20370141",
+        "val": "",
+        "pkg": "-",
+        "model3d": "HDR-SMD_JW-07-04-T-S-435-275-VS"
+      },
+      {
+        "name": "JW-07-04-T-S-870-238-VS",
+        "lcsc": "C20370169",
+        "val": "",
+        "pkg": "-",
+        "model3d": "HDR-SMD_JW-07-04-T-S-435-275-VS"
+      },
+      {
+        "name": "7MBR75VB120-50",
+        "lcsc": "C42387495",
+        "val": "",
+        "pkg": "-",
+        "model3d": "IGBT-TH_7MBR75VB120-50"
+      }
+    ],
+    "0805 绿 LED": [
+      {
+        "name": "LED贴片灯0805",
+        "lcsc": "C9900016951",
+        "val": "",
+        "pkg": "LED_灯_翠绿0805",
+        "model3d": "LED0805-RD_GREEN"
+      },
+      {
+        "name": "LED_D3.0mm_C9900003296",
+        "lcsc": "C9900003296",
+        "val": "",
+        "pkg": "LED绿色带隔离柱10MM高度",
+        "model3d": "LED-TH_BD3.9-P2.54-RD_GREEN"
+      },
+      {
+        "name": "LED0603-RDl绿灯",
+        "lcsc": "C9900014849",
+        "val": "",
+        "pkg": "LED0603-RDl绿灯",
+        "model3d": "LED0603-RD_GREEN"
+      },
+      {
+        "name": "插件长脚5MM绿灯",
+        "lcsc": "C9900018540",
+        "val": "",
+        "pkg": "LED5绿灯(加5*23MM灯柱)",
+        "model3d": "LED-TH_BD6.9-P2.54_C9900018540"
+      },
+      {
+        "name": "LED_White",
+        "lcsc": "C9900178821",
+        "val": "",
+        "pkg": "LED0805",
+        "model3d": "LED0805_Inf"
+      },
+      {
+        "name": "EC04-0805QRC/E-AV",
+        "lcsc": "C2889166",
+        "val": "",
+        "pkg": "LED0805",
+        "model3d": "LED0805-RD_RED"
+      }
+    ],
+    "0805 红 LED": [
+      {
+        "name": "KO-0805_C9900066563",
+        "lcsc": "C9900066563",
+        "val": "",
+        "pkg": "LED0805-红外发射管",
+        "model3d": "LED0805-RD"
+      },
+      {
+        "name": "HQ-C3014TRKT-0.2w",
+        "lcsc": "C9900000995",
+        "val": "",
+        "pkg": "3014_LED红灯",
+        "model3d": "LED-SMD_L3.0-W1.4-FD_RED"
+      },
+      {
+        "name": "XD-C0603URUB1C",
+        "lcsc": "C9900008890",
+        "val": "",
+        "pkg": "LED0605红蓝双色",
+        "model3d": "LED-SMD_4P-L1.6-W1.5-TL-B"
+      },
+      {
+        "name": "LED-0603R",
+        "lcsc": "C9900014854",
+        "val": "",
+        "pkg": "LED红0603",
+        "model3d": "LED0603-RD_RED"
+      },
+      {
+        "name": "D-2835",
+        "lcsc": "C9900021173",
+        "val": "",
+        "pkg": "LED-2835-红外",
+        "model3d": "LED-SMD_L3.5-W2.8-H0.8-RD_LT2835KYCT"
+      },
+      {
+        "name": "LED_D3.0mm_C9900003298",
+        "lcsc": "C9900003298",
+        "val": "",
+        "pkg": "LED红色带隔离柱10MM高度",
+        "model3d": "LED-TH_BD3.9-P2.54-RD_RED"
+      }
+    ],
+    "B2B-XH-A": [
+      {
+        "name": "B2B-XH-A",
+        "lcsc": "C19272845",
+        "val": "",
+        "pkg": "Plugin,P=2.5mm",
+        "model3d": "XH2.5-2A"
+      },
+      {
+        "name": "B2B-XH-A-2PZZ",
+        "lcsc": "C54444766",
+        "val": "",
+        "pkg": "插件,P=2.54mm",
+        "model3d": "CONN-TH_B2B-XH-A-2PZZ"
+      },
+      {
+        "name": "B2B-XH-A-2PZZ-MR",
+        "lcsc": "C54444767",
+        "val": "",
+        "pkg": "插件,P=2.54mm",
+        "model3d": "CONN-TH_2P-P2.50_JST_B2B-XH-A-M"
+      },
+      {
+        "name": "B2B-XH-A-GU",
+        "lcsc": "C265283",
+        "val": "",
+        "pkg": "插件,P=2.5mm",
+        "model3d": "CONN-TH_B2B-XH-A-GU"
+      },
+      {
+        "name": "B2B-XH-AM",
+        "lcsc": "C19267356",
+        "val": "",
+        "pkg": "插件,P=2.5mm",
+        "model3d": "CONN-TH_B2B-XH-AM-LF-SN"
+      },
+      {
+        "name": "B2B-XH-A-MB2P-VH",
+        "lcsc": "C2683608",
+        "val": "",
+        "pkg": "插件,P=2.5mm",
+        "model3d": "CONN-TH_B2B-XH-A-M"
+      }
+    ],
+    "B4B-XH-A": [
+      {
+        "name": "B4B-XH-A",
+        "lcsc": "C41422491",
+        "val": "",
+        "pkg": "插件,P=2.5mm,4P",
+        "model3d": "XH2.5-4A"
+      },
+      {
+        "name": "B4B-XH-A-G",
+        "lcsc": "C594232",
+        "val": "",
+        "pkg": "插件,P=2.5mm",
+        "model3d": "CONN-TH_B4B-XH-A-G"
+      },
+      {
+        "name": "B4B-XH-A-M(LF)(SN)",
+        "lcsc": "C594233",
+        "val": "",
+        "pkg": "插件,P=2.5mm",
+        "model3d": "CONN-TH_XH2.50-4P_1"
+      },
+      {
+        "name": "B4B-XH-AM-R(LF)(SN)",
+        "lcsc": "C5352950",
+        "val": "",
+        "pkg": "插件,P=2.5mm",
+        "model3d": "CONN-TH_XH2.50-LI-4P"
+      },
+      {
+        "name": "B4B-XH-A-R(LF)(SN)",
+        "lcsc": "C595709",
+        "val": "",
+        "pkg": "插件,P=2.5mm",
+        "model3d": "CONN-TH_4P-P2.50_JST_B4B-XH-A-M"
+      },
+      {
+        "name": "B4B-XH-A-E(LF)(SN)",
+        "lcsc": "C566014",
+        "val": "",
+        "pkg": "插件,P=2.5mm",
+        "model3d": "CONN-TH_B4B-XH-A-BK-LF-SN"
+      }
+    ],
+    "100uF 25V 6.3": [
+      {
+        "name": "220uF±20%25V 6.3*11 2.5mm",
+        "lcsc": "C9900018463",
+        "val": "",
+        "pkg": "220uF±20％25V-6.3*11-2.5mm-吉光",
+        "model3d": "CAP-TH_BD6.3-P2.50-D0.5-FD"
+      },
+      {
+        "name": "100uF25V6.3x11KM",
+        "lcsc": "C49304911",
+        "val": "100uF",
+        "pkg": "插件,D6.3xL11mm",
+        "model3d": ""
+      },
+      {
+        "name": "贴片钽电容100uF+-20%6.3VB型",
+        "lcsc": "C9900014621",
+        "val": "",
+        "pkg": "贴片钽电容100uF+-20%6.3VB型",
+        "model3d": "CAP-SMD_L3.5-W2.8-FD"
+      },
+      {
+        "name": "100UF25V6.3x7.7VT",
+        "lcsc": "C48587228",
+        "val": "100uF",
+        "pkg": "SMD,D6.3xL7.7mm",
+        "model3d": "CAP-SMD_BD6.3-L6.6-W6.6-H7.7"
+      },
+      {
+        "name": "100uF 25V 6.3*11",
+        "lcsc": "C44589",
+        "val": "100uF",
+        "pkg": "插件,6.3x11mm",
+        "model3d": "CAP-TH_BD6.3-P2.50-D1.0-FD"
+      },
+      {
+        "name": "S8*10.5",
+        "lcsc": "C9900016035",
+        "val": "",
+        "pkg": "330u/25V",
+        "model3d": "CAP-SMD_BD8.1-L8.3-W8.3-LS9.3-FD"
+      }
+    ],
+    "470uF 25V 8x12": [
+      {
+        "name": "Capacitor_THT:CP_Radial_D8.0mm_P2.50mm",
+        "lcsc": "C9900016268",
+        "val": "",
+        "pkg": "470uF_25V",
+        "model3d": "CAP-TH_D8.0-H8.0-P3.50"
+      },
+      {
+        "name": "EC-8X12-F3.2-H",
+        "lcsc": "C9900015991",
+        "val": "",
+        "pkg": "470uF/25V",
+        "model3d": "CAP-TH_BD8.0-P3.50-D0.6-FD_1"
+      },
+      {
+        "name": "ERG25V470M8X12",
+        "lcsc": "C51904464",
+        "val": "470uF",
+        "pkg": "插件,D8xL12mm",
+        "model3d": ""
+      },
+      {
+        "name": "BM10B-GEZK-TBT",
+        "lcsc": "C9900293172",
+        "val": "",
+        "pkg": "GEZ-1X10-1.25-V",
+        "model3d": "CONN-SMD_BM10B-GEZK-TBT"
+      },
+      {
+        "name": "S8*10.5",
+        "lcsc": "C9900016035",
+        "val": "",
+        "pkg": "330u/25V",
+        "model3d": "CAP-SMD_BD8.1-L8.3-W8.3-LS9.3-FD"
+      },
+      {
+        "name": "S35VB80",
+        "lcsc": "C781508",
+        "val": "",
+        "pkg": "S25VB",
+        "model3d": "DIO-BG-TH_S35VB80"
+      }
+    ],
+    "1uF 630V": [
+      {
+        "name": "金属化聚丙烯膜电容器",
+        "lcsc": "C9900018464",
+        "val": "",
+        "pkg": "CBB21B-630V-224J-15mm-铜峰",
+        "model3d": "CAP-TH_L16.5-W5.6-P15.00-D0.60"
+      },
+      {
+        "name": "CBB21-630V-105J",
+        "lcsc": "C518950",
+        "val": "1uF",
+        "pkg": "插件,P=21mm",
+        "model3d": "CAP-TH-2P-L23.5-W13-H27.5-P21.0"
+      },
+      {
+        "name": "MPP105J630V2001",
+        "lcsc": "C55269354",
+        "val": "1uF",
+        "pkg": "插件,P=20mm",
+        "model3d": "CAP-TH_L22.5-W8.5-H16.0-P20.0"
+      },
+      {
+        "name": "FGSM(161) 630VDC 105J B30F",
+        "lcsc": "C185997",
+        "val": "1uF",
+        "pkg": "插件,P=15mm",
+        "model3d": "CAP-TH_L25.5-W16.5-H25.0-P15.0"
+      },
+      {
+        "name": "MPA-105K630VDC",
+        "lcsc": "C7501329",
+        "val": "1uF",
+        "pkg": "插件",
+        "model3d": "CAP-TH_L28.0-W22.0-P36.00-D0.8"
+      },
+      {
+        "name": "CBB21-630V105JP20",
+        "lcsc": "C2888185",
+        "val": "1uF",
+        "pkg": "插件,P=20mm",
+        "model3d": "CAP-TH_L23.5-W8.0-P22.00-D0.7"
+      }
+    ],
+    "2.2nF 1000V 1206": [
+      {
+        "name": "CBB22-104-1000V",
+        "lcsc": "C9900018550",
+        "val": "",
+        "pkg": "CBB22,1000V104",
+        "model3d": "CAP-TH_L16.5-W5.6-P15.00-D0.60"
+      },
+      {
+        "name": "MPP104K1000D131206B1015",
+        "lcsc": "C9900014948",
+        "val": "",
+        "pkg": "100nF/1000V",
+        "model3d": "CAP-TH_L13.0-W6.0-H12.0-P10.0"
+      },
+      {
+        "name": "CC41-1206-CG-1000V-101J_C9900211154",
+        "lcsc": "C9900211154",
+        "val": "",
+        "pkg": "1206",
+        "model3d": "C1206_L3.2-W1.6-H1.3"
+      },
+      {
+        "name": "F1206SB1000V063TM",
+        "lcsc": "C310995",
+        "val": "",
+        "pkg": "1206",
+        "model3d": "F1206_L3.2-W1.7-H0.6"
+      },
+      {
+        "name": "F1206FA1000V063TM",
+        "lcsc": "C310957",
+        "val": "",
+        "pkg": "1206",
+        "model3d": "F1206_L3.2-W1.7-H0.6"
+      },
+      {
+        "name": "CC41-1206-CG-1000V-101J",
+        "lcsc": "C9900210754",
+        "val": "",
+        "pkg": "C1206",
+        "model3d": "C1206_L3.2-W1.6-H1.3"
+      }
+    ],
+    "2.2nF 200V 1206": [
+      {
+        "name": "MT53D1024M32D4NQ-053 WT ES:D",
+        "lcsc": "C20505126",
+        "val": "",
+        "pkg": "200-VFBGA (10x14.5)",
+        "model3d": ""
+      },
+      {
+        "name": "MT53B768M32D4NQ-062 AIT:B",
+        "lcsc": "C20505704",
+        "val": "",
+        "pkg": "200-VFBGA (10x14.5)",
+        "model3d": ""
+      },
+      {
+        "name": "MT53B1024M32D4NQ-062 WT:C",
+        "lcsc": "C20506145",
+        "val": "",
+        "pkg": "200-VFBGA (10x14.5)",
+        "model3d": ""
+      },
+      {
+        "name": "MT53D1024M32D4DT-053 AAT:D TR",
+        "lcsc": "C20504633",
+        "val": "",
+        "pkg": "200-VFBGA (10x14.5)",
+        "model3d": ""
+      },
+      {
+        "name": "MT53D1024M32D4DT-053 AIT:D TR",
+        "lcsc": "C20505579",
+        "val": "",
+        "pkg": "200-VFBGA (10x14.5)",
+        "model3d": ""
+      },
+      {
+        "name": "MT53B768M32D4NQ-062 AIT:B TR",
+        "lcsc": "C20506513",
+        "val": "",
+        "pkg": "200-VFBGA (10x14.5)",
+        "model3d": ""
+      }
+    ],
+    "10R 1206 1%": [
+      {
+        "name": "AXIAL0.5 10K/1%/0.5W",
+        "lcsc": "C9900018936",
+        "val": "",
+        "pkg": "10K/1%/0.5W",
+        "model3d": "RES-TH_BD3.0-L9.0-P13.0-D0.6"
+      },
+      {
+        "name": "AXIAL0.5 1K/0.5W/1%",
+        "lcsc": "C9900018938",
+        "val": "",
+        "pkg": "1K/0.5W/1%",
+        "model3d": "RES-TH_BD3.0-L9.0-P13.0-D0.6"
+      },
+      {
+        "name": "AX58200BI",
+        "lcsc": "C9900096620",
+        "val": "",
+        "pkg": "BGA-144_P0r80-R12-C12-L10r0-W10r0-H1r3",
+        "model3d": "BGA-144_L10.0-W10.0-P0.80-R12-C12-TL"
+      },
+      {
+        "name": "HoLTT1206-1/4W-10R-1%",
+        "lcsc": "C2904559",
+        "val": "10Ω",
+        "pkg": "1206",
+        "model3d": "R1206_L3.2-W1.6-H0.6"
+      },
+      {
+        "name": "IMX377CQT",
+        "lcsc": "C9900158544",
+        "val": "",
+        "pkg": "LGA-98P-12R8x10R5MM",
+        "model3d": ""
+      },
+      {
+        "name": "PD55025S-E",
+        "lcsc": "C2971498",
+        "val": "",
+        "pkg": "PowerSO-10RF",
+        "model3d": ""
+      }
+    ]
+  }
+}

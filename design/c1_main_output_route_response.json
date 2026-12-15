@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "result": {
+    "created": [
+      {
+        "type": "fill",
+        "id": "dc5df6dcc49a6c2f",
+        "layer": 1
+      },
+      {
+        "type": "fill",
+        "id": "5ca827c8e613d2b1",
+        "layer": 18
+      },
+      {
+        "type": "via",
+        "id": "d50bdd300d6cce10"
+      },
+      {
+        "type": "via",
+        "id": "450d490bf7d5e81d"
+      },
+      {
+        "type": "via",
+        "id": "bd999a9decd78791"
+      },
+      {
+        "type": "via",
+        "id": "387622a2e0095cd7"
+      },
+      {
+        "type": "via",
+        "id": "9d4d1fb5403a4ade"
+      },
+      {
+        "type": "via",
+        "id": "08e89cecab49341a"
+      }
+    ]
+  },
+  "windowId": "a4a7eb88-7741-4877-bfc4-5410e7d4c238"
+}

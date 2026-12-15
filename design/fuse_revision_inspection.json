@@ -1,0 +1,873 @@
+{
+  "success": true,
+  "result": {
+    "pages": [
+      {
+        "titleBlockData": {},
+        "showTitleBlock": true,
+        "itemType": "Schematic Page",
+        "uuid": "82a8e1e205742c45",
+        "name": "设计说明与电源总览",
+        "parentSchematicUuid": "af6e4dffceb39746"
+      },
+      {
+        "titleBlockData": {
+          "Symbol": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "Drawing-Symbol_A4"
+          },
+          "Company": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "嘉立创EDA"
+          },
+          "Drawed": {
+            "showTitle": false,
+            "showValue": true,
+            "value": ""
+          },
+          "Reviewed": {
+            "showTitle": false,
+            "showValue": true,
+            "value": ""
+          },
+          "Part Number": {
+            "showTitle": false,
+            "showValue": true,
+            "value": ""
+          },
+          "Version": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "V1.0"
+          },
+          "Page Size": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "A4"
+          },
+          "@Project Name": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "多口快充模块pcb设计"
+          },
+          "@Update Date": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "2026-10-04"
+          },
+          "@Create Date": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "2026-10-04"
+          },
+          "Device": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "Drawing-Symbol_A4"
+          },
+          "@Board Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "六口快充主板"
+          },
+          "@Page Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "六路分支保险"
+          },
+          "@Create Time": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "05:01:32"
+          },
+          "@Page Count": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 10
+          },
+          "@Page No": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 2
+          },
+          "@Schematic Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "六路独立快充原理图"
+          },
+          "@Update Time": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "07:55:54"
+          },
+          "@Assembly Variant": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "Basic"
+          },
+          "Border": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "1"
+          },
+          "Title Block Position": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "3"
+          },
+          "Size": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "A4"
+          },
+          "Width": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 1170
+          },
+          "Height": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 825
+          },
+          "Region Start": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "1"
+          },
+          "X Region Count": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 6
+          },
+          "Y Region Count": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 4
+          },
+          "Blade Width": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 10
+          },
+          "Color": {
+            "showTitle": null,
+            "showValue": null,
+            "value": ""
+          },
+          "Title Block": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "1"
+          },
+          "Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": ""
+          },
+          "Description": {
+            "showTitle": null,
+            "showValue": null,
+            "value": ""
+          },
+          "ID": {}
+        },
+        "showTitleBlock": true,
+        "itemType": "Schematic Page",
+        "uuid": "6989069574a28474",
+        "name": "六路分支保险",
+        "parentSchematicUuid": "af6e4dffceb39746"
+      },
+      {
+        "titleBlockData": {},
+        "showTitleBlock": true,
+        "itemType": "Schematic Page",
+        "uuid": "7a63fffd1e96f4ee",
+        "name": "C1 - 140W Type-C",
+        "parentSchematicUuid": "af6e4dffceb39746"
+      },
+      {
+        "titleBlockData": {},
+        "showTitleBlock": true,
+        "itemType": "Schematic Page",
+        "uuid": "6f2bc2cb0ba04d1f",
+        "name": "C2 - 140W Type-C",
+        "parentSchematicUuid": "af6e4dffceb39746"
+      },
+      {
+        "titleBlockData": {},
+        "showTitleBlock": true,
+        "itemType": "Schematic Page",
+        "uuid": "1de01243998cbe88",
+        "name": "C3 - 140W Type-C",
+        "parentSchematicUuid": "af6e4dffceb39746"
+      },
+      {
+        "titleBlockData": {},
+        "showTitleBlock": true,
+        "itemType": "Schematic Page",
+        "uuid": "1ac89735a2062d51",
+        "name": "C4 - 140W Type-C",
+        "parentSchematicUuid": "af6e4dffceb39746"
+      },
+      {
+        "titleBlockData": {},
+        "showTitleBlock": true,
+        "itemType": "Schematic Page",
+        "uuid": "336dddd7ed6f08e7",
+        "name": "A1 - 公版 Type-A",
+        "parentSchematicUuid": "af6e4dffceb39746"
+      },
+      {
+        "titleBlockData": {},
+        "showTitleBlock": true,
+        "itemType": "Schematic Page",
+        "uuid": "5aaa1f0dca3305ce",
+        "name": "A2 - 公版 Type-A",
+        "parentSchematicUuid": "af6e4dffceb39746"
+      },
+      {
+        "titleBlockData": {
+          "Symbol": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "Drawing-Symbol_A4"
+          },
+          "Company": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "嘉立创EDA"
+          },
+          "Drawed": {
+            "showTitle": false,
+            "showValue": true,
+            "value": ""
+          },
+          "Reviewed": {
+            "showTitle": false,
+            "showValue": true,
+            "value": ""
+          },
+          "Part Number": {
+            "showTitle": false,
+            "showValue": true,
+            "value": ""
+          },
+          "Version": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "V1.0"
+          },
+          "Page Size": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "A4"
+          },
+          "@Project Name": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "多口快充模块pcb设计"
+          },
+          "@Update Date": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "2026-10-04"
+          },
+          "@Create Date": {
+            "showTitle": false,
+            "showValue": false,
+            "value": "2026-10-04"
+          },
+          "Device": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "Drawing-Symbol_A4"
+          },
+          "@Board Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "六口快充主板"
+          },
+          "@Page Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "12V 风扇电源"
+          },
+          "@Create Time": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "04:36:18"
+          },
+          "@Page Count": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 10
+          },
+          "@Page No": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 9
+          },
+          "@Schematic Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "六路独立快充原理图"
+          },
+          "@Update Time": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "06:39:05"
+          },
+          "@Assembly Variant": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "Basic"
+          },
+          "Border": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "1"
+          },
+          "Title Block Position": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "3"
+          },
+          "Size": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "A4"
+          },
+          "Width": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 1170
+          },
+          "Height": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 825
+          },
+          "Region Start": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "1"
+          },
+          "X Region Count": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 6
+          },
+          "Y Region Count": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 4
+          },
+          "Blade Width": {
+            "showTitle": null,
+            "showValue": null,
+            "value": 10
+          },
+          "Color": {
+            "showTitle": null,
+            "showValue": null,
+            "value": ""
+          },
+          "Title Block": {
+            "showTitle": null,
+            "showValue": null,
+            "value": "0"
+          },
+          "Name": {
+            "showTitle": null,
+            "showValue": null,
+            "value": ""
+          },
+          "Description": {
+            "showTitle": null,
+            "showValue": null,
+            "value": ""
+          },
+          "ID": {}
+        },
+        "showTitleBlock": false,
+        "itemType": "Schematic Page",
+        "uuid": "51634129074cf8ec",
+        "name": "12V 风扇电源",
+        "parentSchematicUuid": "af6e4dffceb39746"
+      },
+      {
+        "titleBlockData": {},
+        "showTitleBlock": true,
+        "itemType": "Schematic Page",
+        "uuid": "bc7077736ad0e819",
+        "name": "主输入与总保险",
+        "parentSchematicUuid": "af6e4dffceb39746"
+      }
+    ],
+    "result": [
+      {
+        "uuid": "82a8e1e205742c45",
+        "texts": [
+          {
+            "id": "b0fc6b7d03cd3b68",
+            "text": "六路独立直流快充模块"
+          },
+          {
+            "id": "4ba12c7e7a8dfa51",
+            "text": "设计中 / 自用样机 / 尚不可作为打样生产文件"
+          },
+          {
+            "id": "1e8c9aadedac8580",
+            "text": "C1、C2、C3、C4：各自SW3566H，目标PD3.1 EPR 28V/5A、140W。"
+          },
+          {
+            "id": "0d78eded137974bb",
+            "text": "A1、A2：各自SW3516H，仅引出A口，遵循公版默认协议；真实档位待样片确认。"
+          },
+          {
+            "id": "cbd9aad0e743e0e7",
+            "text": "六路各自转换、滤波、限流与复位，共地；不进行跨端口动态功率分配。"
+          },
+          {
+            "id": "b5bc3db4764309e3",
+            "text": "外部DC输入暂按32V/40A评估；板端30.4～33.6V，主输入接口/保护尚在设计。"
+          },
+          {
+            "id": "f49e9825bc0682f9",
+            "text": "760W为含两路A各100W余量的硬件校核包络，不代表A口协议输出100W。"
+          },
+          {
+            "id": "201ec9aae567dd89",
+            "text": "100×100mm板框已建立；最多六铜层、目标1.6mm。物理叠层和铜厚尚未冻结。"
+          },
+          {
+            "id": "329f72ec7ac6b4cb",
+            "text": "USB插拔方向垂直板面；预留12V/0.5A风扇，无显示屏。"
+          },
+          {
+            "id": "1da4ba46ba86771d",
+            "text": "常规阻容0805/1210，分流器2512；六颗主控制器QFN，使用焊膏、热风或加热台。"
+          },
+          {
+            "id": "e6ece5279db8ded2",
+            "text": "C口NTC：104AT；A口NTC：103AT-2（10kΩ）串2kΩ，不能混用。"
+          },
+          {
+            "id": "6ec6c8fcccf5c4cf",
+            "text": "SW3516H旧库符号26脚标IDA，H版v1.7定义为GND；电路已按H版接地并注释。"
+          },
+          {
+            "id": "d6c1b7fd390bcc25",
+            "text": "当前：六路功率级、六路支路保护、风扇电源已绘制；已导入308个器件至PCB。"
+          },
+          {
+            "id": "9863fcee64bd88b9",
+            "text": "仍需完成：主输入、ESD、布局布线、ERC/DRC、散热、上电浪涌和默认固件实测。"
+          },
+          {
+            "id": "42645a1ccfdcd3ef",
+            "text": "验收：六口同时工作；逐口插拔/短路，其余口不掉电、不重新协商；风扇失效测试。"
+          }
+        ],
+        "wires": [],
+        "parts": []
+      },
+      {
+        "uuid": "51634129074cf8ec",
+        "texts": [
+          {
+            "id": "99a2e92fb5b18234",
+            "text": "12V风扇辅助电源：32V母线输入，12V/0.5A目标；工程草稿，未通过实物验证"
+          },
+          {
+            "id": "9322639fe74d418a",
+            "text": "R701=60.4k，约497kHz；L701=33uH；R704=220k按32V调整纹波注入。常规阻容0805，输入/输出电容1210。"
+          },
+          {
+            "id": "256f4f5d0e069c29",
+            "text": "J701：1 GND / 2 +12V / 3 TACH预留 / 4 PWM预留；首版风扇常供电，限0.5A，暂不装调速MCU。"
+          },
+          {
+            "id": "5e1e74737fceef0e",
+            "text": "参考：TI LM5164 Rev D Fig7-1；引脚与芯片手册已核对。整板快充通道及支路保护尚未完成，禁止按当前工程打样。"
+          }
+        ],
+        "wires": [
+          {
+            "id": "ef2ef3ee575eb1a1",
+            "net": "GND"
+          },
+          {
+            "id": "4e3fa1d7fe2de475",
+            "net": "BUS_32V_PROTECTED"
+          },
+          {
+            "id": "86d8bb1c8c686acd",
+            "net": "BUS_32V_PROTECTED"
+          },
+          {
+            "id": "7c5f2e80bba252f8",
+            "net": "AUX_RON"
+          },
+          {
+            "id": "2962ac0e49b7d386",
+            "net": "AUX_FB"
+          },
+          {
+            "id": "0fa744cdfe448c02",
+            "net": "AUX_BST"
+          },
+          {
+            "id": "3864deecc73edade",
+            "net": "AUX_SW"
+          },
+          {
+            "id": "2115c1bba36bdb31",
+            "net": "GND"
+          },
+          {
+            "id": "f89773b188d6a1b5",
+            "net": "FAN_12V"
+          },
+          {
+            "id": "89772c70e43507c4",
+            "net": "AUX_SW"
+          },
+          {
+            "id": "4ecf2b84267f15cd",
+            "net": "BUS_32V_PROTECTED"
+          },
+          {
+            "id": "697f07610b6a53b1",
+            "net": "GND"
+          },
+          {
+            "id": "141fc8b8e1bda142",
+            "net": "BUS_32V_PROTECTED"
+          },
+          {
+            "id": "daacc2c32f7b4bee",
+            "net": "GND"
+          },
+          {
+            "id": "1a839ef282181c57",
+            "net": "FAN_12V"
+          },
+          {
+            "id": "fada8d9fb561e51f",
+            "net": "GND"
+          },
+          {
+            "id": "f9b3298f177d44fb",
+            "net": "FAN_12V"
+          },
+          {
+            "id": "8489c2722bd9b868",
+            "net": "GND"
+          },
+          {
+            "id": "b57f49c61dd3260e",
+            "net": "AUX_SW"
+          },
+          {
+            "id": "8e7e3c718916398a",
+            "net": "AUX_BST"
+          },
+          {
+            "id": "f0fe010fa2c6d7d9",
+            "net": "AUX_RIPPLE"
+          },
+          {
+            "id": "301eff473bba5692",
+            "net": "FAN_12V"
+          },
+          {
+            "id": "1226ee96e9eb3572",
+            "net": "AUX_FB"
+          },
+          {
+            "id": "582ec44330951df3",
+            "net": "AUX_RIPPLE"
+          },
+          {
+            "id": "860b6ad3f5a1172c",
+            "net": "GND"
+          },
+          {
+            "id": "d69de760d46c0144",
+            "net": "AUX_RON"
+          },
+          {
+            "id": "27abb15c644276b9",
+            "net": "AUX_FB"
+          },
+          {
+            "id": "384857dbb4145b97",
+            "net": "FAN_12V"
+          },
+          {
+            "id": "f9f2ab97057ebe08",
+            "net": "GND"
+          },
+          {
+            "id": "5a5e9a97163a3ce0",
+            "net": "AUX_FB"
+          },
+          {
+            "id": "832b8a8cb5ca8b8b",
+            "net": "AUX_RIPPLE"
+          },
+          {
+            "id": "5cb331f07f9ebe48",
+            "net": "AUX_SW"
+          },
+          {
+            "id": "2d70b94dd2fbe335",
+            "net": "GND"
+          },
+          {
+            "id": "9de8196ed40ba006",
+            "net": "FAN_12V"
+          }
+        ],
+        "parts": [
+          "U701",
+          "L701",
+          "C701",
+          "C702",
+          "C703",
+          "C704",
+          "C705",
+          "C706",
+          "C707",
+          "R701",
+          "R702",
+          "R703",
+          "R704",
+          "J701"
+        ]
+      },
+      {
+        "uuid": "bc7077736ad0e819",
+        "texts": [
+          {
+            "id": "007bdf3fb8ff7762",
+            "text": "主输入：32V标称，板端稳态31–33V；总输入熔断器＋六路分支熔断器。"
+          },
+          {
+            "id": "88eb22a5895b9955",
+            "text": "已按用户选择取消电子支路保护和输入防反接；供电必须极性正确，使用受控稳压电源。"
+          },
+          {
+            "id": "be3b1763f7d1fb23",
+            "text": "J1401：3脚正、4脚负；1/2为机械固定脚。XT60封装孔径待修正。"
+          },
+          {
+            "id": "bdf8eb8ea4d9b827",
+            "text": "D1401为33V TVS候选，其钳位可超过控制芯片36V上限，不能当作芯片过压保护。"
+          },
+          {
+            "id": "8e2b43104db9b723",
+            "text": "输入上电浪涌、保险丝分断能力与温升待验证；一次性保险丝不保证故障时其他口不断电。"
+          },
+          {
+            "id": "2e9040d28dc3dedc",
+            "text": "草稿：总保险型号、输入插拔瞬态和PCB叠层尚未定版，不可直接投产。"
+          }
+        ],
+        "wires": [
+          {
+            "id": "886cf3ab4b6317bf",
+            "net": "GND"
+          },
+          {
+            "id": "cce2fe511196c8c9",
+            "net": "MAIN_IN_RAW"
+          },
+          {
+            "id": "eadf4aadd262c4bf",
+            "net": "MAIN_IN_RAW"
+          },
+          {
+            "id": "a5e21c8d9731a888",
+            "net": "BUS_32V_FUSED"
+          },
+          {
+            "id": "148812e982ac0ef1",
+            "net": "BUS_32V_FUSED"
+          },
+          {
+            "id": "2490453ee5db4f74",
+            "net": "GND"
+          },
+          {
+            "id": "1d6f54e70da65b1d",
+            "net": "BUS_32V_FUSED"
+          },
+          {
+            "id": "34932a53fd0127c9",
+            "net": "GND"
+          },
+          {
+            "id": "2e708a60d4d03fd9",
+            "net": "BUS_32V_FUSED"
+          },
+          {
+            "id": "d360623a79eb8c3e",
+            "net": "GND"
+          },
+          {
+            "id": "4e94523b9b807aac",
+            "net": "BUS_32V_FUSED"
+          },
+          {
+            "id": "d7c6b0272a1f950c",
+            "net": "GND"
+          },
+          {
+            "id": "b25966baaa2ed42a",
+            "net": "BUS_32V_FUSED"
+          },
+          {
+            "id": "9a4c4f6631b4e6b1",
+            "net": "GND"
+          },
+          {
+            "id": "f654e71ebe4158c2",
+            "net": "MAIN_BLEED_MID"
+          },
+          {
+            "id": "5b72ba0cf631ab71",
+            "net": "BUS_32V_FUSED"
+          },
+          {
+            "id": "4bc64d27a860bc75",
+            "net": "GND"
+          },
+          {
+            "id": "77f93e3db4adb7be",
+            "net": "MAIN_BLEED_MID"
+          }
+        ],
+        "parts": [
+          "J1401",
+          "F1401",
+          "C1402",
+          "C1403",
+          "D1401",
+          "C1404",
+          "C1405",
+          "R1401",
+          "R1402"
+        ]
+      },
+      {
+        "uuid": "6989069574a28474",
+        "texts": [
+          {
+            "id": "a4d8dbf9e2866fee",
+            "text": "C1 独立输入熔断支路"
+          },
+          {
+            "id": "586199da5a67e32b",
+            "text": "C2 独立输入熔断支路"
+          },
+          {
+            "id": "871739ca6df04503",
+            "text": "C3 独立输入熔断支路"
+          },
+          {
+            "id": "f8e08c09897883f9",
+            "text": "C4 独立输入熔断支路"
+          },
+          {
+            "id": "323c5421be55ea07",
+            "text": "A1 独立输入熔断支路"
+          },
+          {
+            "id": "86dfbe9d116a1489",
+            "text": "A2 独立输入熔断支路"
+          },
+          {
+            "id": "336f0992aa71cd8a",
+            "text": "六路分支保险：各口独立转换、独立熔断器，共地；正常插拔无共享功率分配。"
+          },
+          {
+            "id": "4322b6a45d601cf9",
+            "text": "候选：0451008.MRL，8A，125VDC；400A分断仅有32VDC规格，不适用于超过32V的该项保证。"
+          },
+          {
+            "id": "2283014b909fcfad",
+            "text": "100%额定电流不立即熔断；200%最大5秒。8A不是USB输出电流设定。"
+          },
+          {
+            "id": "3977e303461b3278",
+            "text": "取消TPS电子保护与防反灌；短路时其他口可能掉电。熔断配合、上电浪涌和温升待实测。"
+          }
+        ],
+        "wires": [
+          {
+            "id": "91d5b1db9a4db8de",
+            "net": "BUS_32V_FUSED"
+          },
+          {
+            "id": "c4306ccb52911b08",
+            "net": "C1_VIN"
+          },
+          {
+            "id": "3c395d4952eee506",
+            "net": "BUS_32V_FUSED"
+          },
+          {
+            "id": "3d8dd80c335950df",
+            "net": "C2_VIN"
+          },
+          {
+            "id": "f73753169b2ea39b",
+            "net": "BUS_32V_FUSED"
+          },
+          {
+            "id": "157f2e86d248cb27",
+            "net": "C3_VIN"
+          },
+          {
+            "id": "f34ba4e80b2b9a77",
+            "net": "BUS_32V_FUSED"
+          },
+          {
+            "id": "776aac45dd62736e",
+            "net": "C4_VIN"
+          },
+          {
+            "id": "acb479b8aa077c41",
+            "net": "BUS_32V_FUSED"
+          },
+          {
+            "id": "2dd181a08d1497fe",
+            "net": "A1_VIN"
+          },
+          {
+            "id": "c318eb6ff4d97957",
+            "net": "BUS_32V_FUSED"
+          },
+          {
+            "id": "440bf03d21da0091",
+            "net": "A2_VIN"
+          }
+        ],
+        "parts": [
+          "F801",
+          "F901",
+          "F1001",
+          "F1101",
+          "F1201",
+          "F1301"
+        ]
+      }
+    ]
+  },
+  "windowId": "c95c4a12-8cf5-42cc-98af-5db8a961968b"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "native_net_connectivity_only",
+  "parts": 321,
+  "connected_pins": 1112,
+  "nc_pins": 81,
+  "main_input_parts": 13,
+  "failures": [],
+  "limitations": [
+    "XT60 footprint differs from current supplier drawing; correct before PCB import",
+    "No ERC sign-off, routing, physical stack-up or thermal verification",
+    "Fault and hot-plug independence require bench verification",
+    "Six branch protection parts remain TPS26631 pending qualified value alternatives",
+    "Four off-board C NTCs are not included in this board BOM"
+  ]
+}

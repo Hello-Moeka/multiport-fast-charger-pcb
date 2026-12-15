@@ -1,0 +1,16 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"primitiveId\": \"b2ee0799e5902bd4\"\n}"
+      }
+    ],
+    "structuredContent": {
+      "success": true,
+      "primitiveId": "b2ee0799e5902bd4"
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

@@ -1,0 +1,51 @@
+* Independent Audit 2.6c (v2.2.1 Buck on VOUT_31V5): XL1509-ADJE1 RT701 Open-Circuit Full-Speed Failsafe
+V_aux aux12 0 DC 12.0
+V_vout vout31 0 DC 31.5
+R_701 aux12 ntc_node 10000.0
+R_T701 ntc_node 0 1000000000.0
+C_701 ntc_node 0 100n IC=5.50
+R_703 aux12 vth_ref 22000.0
+R_704 vth_ref 0 10000.0
+R_705 ntc_node sch_p 10000.0
+R_706 sch_out sch_p 330000.0
+B_u701a sch_raw 0 V = 0.05 + 10.55 * 0.5 * (1.0 + tanh((V(sch_p) - V(vth_ref)) * 200.0))
+R_u701a sch_raw sch_out 1000
+C_u701a sch_out 0 10n IC=10.60
+R_711 sch_out buck_en 33000.0
+R_702 aux12 vopen_ref 4700.0
+R_717 vopen_ref 0 10000.0
+B_u701b open_out 0 V = 0.05 + 10.55 * 0.5 * (1.0 + tanh((V(ntc_node) - V(vopen_ref)) * 200.0))
+R_708 open_out q703_b 10000.0
+Q_703 fs_pull q703_b 0 QN3904
+.model QN3904 NPN(Is=1e-14 Bf=200 Vaf=100 Rb=10 Rc=1)
+D_702 buck_en fs_pull D_1N4148W
+D_704 buck_en vout31 D_1N4148W
+R_716 fb_node d703_a 3240.0
+D_703 d703_a fs_pull D_1N4148W
+.model D_1N4148W D(Is=2.52e-9 Rs=0.568 N=1.752 BV=100 Cjo=4p)
+R_715 ntc_node fb_node 47000.0
+R_709 v_fan fb_node 68000.0
+C_707 v_fan fb_node 2.200000e-09
+R_710 fb_node 0 10000.0
+B_ea ea_src 0 V = min(2.8, max(0.1, 1.4 + 400.0 * (1.23 - V(fb_node))))
+R_ea ea_src v_comp 100k
+R_eaz v_comp ea_z 18k
+C_ea ea_z 0 10n IC=1.2
+C_eap v_comp 0 220p IC=1.2
+V_ramp ramp 0 PULSE(0.4 2.4 0 6.55u 100n 10n 6.667u)
+B_pwm pwm_drv 0 V = (V(buck_en) < 1.3 && V(v_comp) > V(ramp)) ? 10.0 : 0.0
+V_vcesat vout31 sw_in DC 1.50
+S_buck sw_in sw_node pwm_drv 0 SW_XL1509
+.model SW_XL1509 SW(Ron=0.50 Roff=1e7 Vt=5.0)
+D_701 0 sw_node D_SS36
+.model D_SS36 D(Is=1e-5 Rs=0.06 N=1.12 BV=60 Cjo=180p)
+L_701 sw_node l_mid 4.700000e-05 IC=0
+R_l701 l_mid v_fan 0.18
+C_705 v_fan c705_e 1.000000e-04 IC=0.0
+R_esr705 c705_e 0 0.030
+C_706 v_fan c706_e 1.000000e-05 IC=0.0
+R_esr706 c706_e 0 0.008
+R_fan v_fan 0 34.3
+.options reltol=0.004 trtol=7 method=gear
+.tran 200n 26m 22m uic
+.end

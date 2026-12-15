@@ -1,0 +1,2194 @@
+{
+  "byCode": {
+    "C2099": {
+      "found": true,
+      "name": "1N4148W_C2099",
+      "mpn": "1N4148W",
+      "pkg": "SOD-123",
+      "model3d": "SOD-123_L2.8-W1.8-LS3.7-RD",
+      "pins": [
+        {
+          "num": "2",
+          "name": "A",
+          "side": "right",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "num": "1",
+          "name": "K",
+          "side": "left",
+          "dx": -20,
+          "dy": 0
+        }
+      ]
+    },
+    "C909967": {
+      "found": true,
+      "name": "1N4148W_C909967",
+      "mpn": "1N4148W",
+      "pkg": "SOD-123",
+      "model3d": "SOD-123_L2.7-W1.6-LS3.8-RD",
+      "pins": [
+        {
+          "num": "2",
+          "name": "A",
+          "side": "right",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "num": "1",
+          "name": "K",
+          "side": "left",
+          "dx": -20,
+          "dy": 0
+        }
+      ]
+    },
+    "C330229": {
+      "found": true,
+      "name": "US1M_C330229",
+      "mpn": "US1M",
+      "pkg": "DO-214AC(SMA)",
+      "model3d": "SMA_L4.4-W2.6-LS5.4-RD",
+      "pins": [
+        {
+          "num": "2",
+          "name": "2",
+          "side": "right",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "num": "1",
+          "name": "1",
+          "side": "left",
+          "dx": -20,
+          "dy": 0
+        }
+      ]
+    },
+    "C2900677": {
+      "found": true,
+      "name": "ES1J_C2900677",
+      "mpn": "ES1J",
+      "pkg": "SMA",
+      "model3d": "SMA_L4.4-W2.6-LS5.0-RD",
+      "pins": [
+        {
+          "num": "2",
+          "name": "A",
+          "side": "right",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "num": "1",
+          "name": "K",
+          "side": "left",
+          "dx": -20,
+          "dy": 0
+        }
+      ]
+    },
+    "C2892231": {
+      "found": true,
+      "name": "MMBT3906_C2892231",
+      "mpn": "MMBT3906",
+      "pkg": "SOT-23",
+      "model3d": "SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95",
+      "pins": [
+        {
+          "num": "2",
+          "name": "E",
+          "side": "bottom",
+          "dx": 10,
+          "dy": -20
+        },
+        {
+          "num": "3",
+          "name": "C",
+          "side": "top",
+          "dx": 10,
+          "dy": 20
+        },
+        {
+          "num": "1",
+          "name": "B",
+          "side": "left",
+          "dx": -10,
+          "dy": 0
+        }
+      ]
+    },
+    "C84105": {
+      "found": true,
+      "name": "MMBT3906_C84105",
+      "mpn": "MMBT3906",
+      "pkg": "SOT-23",
+      "model3d": "SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95",
+      "pins": [
+        {
+          "num": "1",
+          "name": "B",
+          "side": "left",
+          "dx": -10,
+          "dy": 0
+        },
+        {
+          "num": "2",
+          "name": "E",
+          "side": "bottom",
+          "dx": 10,
+          "dy": -20
+        },
+        {
+          "num": "3",
+          "name": "C",
+          "side": "top",
+          "dx": 10,
+          "dy": 20
+        }
+      ]
+    },
+    "C77990": {
+      "found": true,
+      "name": "MMBT3906-TP",
+      "mpn": "MMBT3906-TP",
+      "pkg": "SOT-23",
+      "model3d": "SOT-23-3L_L2.9-W1.6-H1.1-LS2.8-P0.95",
+      "pins": [
+        {
+          "num": "3",
+          "name": "C",
+          "side": "top",
+          "dx": 10,
+          "dy": 20
+        },
+        {
+          "num": "1",
+          "name": "B",
+          "side": "left",
+          "dx": -10,
+          "dy": 0
+        },
+        {
+          "num": "2",
+          "name": "E",
+          "side": "bottom",
+          "dx": 10,
+          "dy": -20
+        }
+      ]
+    },
+    "C5143135": {
+      "found": true,
+      "name": "MMBT3904_C5143135",
+      "mpn": "MMBT3904",
+      "pkg": "SOT-23",
+      "model3d": "SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95",
+      "pins": [
+        {
+          "num": "2",
+          "name": "E",
+          "side": "bottom",
+          "dx": 10,
+          "dy": -20
+        },
+        {
+          "num": "3",
+          "name": "C",
+          "side": "top",
+          "dx": 10,
+          "dy": 20
+        },
+        {
+          "num": "1",
+          "name": "B",
+          "side": "left",
+          "dx": -10,
+          "dy": 0
+        }
+      ]
+    },
+    "C84104": {
+      "found": true,
+      "name": "MMBT3904_C84104",
+      "mpn": "MMBT3904",
+      "pkg": "SOT-23",
+      "model3d": "SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95",
+      "pins": [
+        {
+          "num": "3",
+          "name": "C",
+          "side": "top",
+          "dx": 10,
+          "dy": 30
+        },
+        {
+          "num": "1",
+          "name": "B",
+          "side": "left",
+          "dx": -20,
+          "dy": 0
+        },
+        {
+          "num": "2",
+          "name": "E",
+          "side": "bottom",
+          "dx": 10,
+          "dy": -30
+        }
+      ]
+    },
+    "C77991": {
+      "found": true,
+      "name": "MMBT3904-TP",
+      "mpn": "MMBT3904-TP",
+      "pkg": "SOT-23",
+      "model3d": "SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95",
+      "pins": [
+        {
+          "num": "3",
+          "name": "C",
+          "side": "top",
+          "dx": 10,
+          "dy": 20
+        },
+        {
+          "num": "1",
+          "name": "B",
+          "side": "left",
+          "dx": -10,
+          "dy": 0
+        },
+        {
+          "num": "2",
+          "name": "E",
+          "side": "bottom",
+          "dx": 10,
+          "dy": -20
+        }
+      ]
+    },
+    "C16015": {
+      "found": true,
+      "name": "SS36_C16015",
+      "mpn": "SS36",
+      "pkg": "SMA(DO-214AC)",
+      "model3d": "SMA_L4.3-W2.6-LS5.2-RD",
+      "pins": [
+        {
+          "num": "2",
+          "name": "A",
+          "side": "right",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "num": "1",
+          "name": "K",
+          "side": "left",
+          "dx": -20,
+          "dy": 0
+        }
+      ]
+    },
+    "C2904059": {
+      "found": false
+    },
+    "C19077414": {
+      "found": true,
+      "name": "BZT52C18_C19077414",
+      "mpn": "BZT52C18",
+      "pkg": "SOD-123",
+      "model3d": "SOD-123_L2.7-W1.6-H1.4-LS3.7",
+      "pins": [
+        {
+          "num": "1",
+          "name": "K",
+          "side": "left",
+          "dx": -20,
+          "dy": 0
+        },
+        {
+          "num": "2",
+          "name": "A",
+          "side": "right",
+          "dx": 20,
+          "dy": 0
+        }
+      ]
+    },
+    "C545295": {
+      "found": true,
+      "name": "BZT52C18_C545295",
+      "mpn": "BZT52C18",
+      "pkg": "SOD-123",
+      "model3d": "SOD-123_L2.7-W1.6-H1.4-LS3.7",
+      "pins": [
+        {
+          "num": "1",
+          "name": "C",
+          "side": "left",
+          "dx": -20,
+          "dy": 0
+        },
+        {
+          "num": "2",
+          "name": "A",
+          "side": "right",
+          "dx": 20,
+          "dy": 0
+        }
+      ]
+    },
+    "C64885": {
+      "found": true,
+      "name": "B5819W_C64885",
+      "mpn": "B5819W",
+      "pkg": "SOD-123",
+      "model3d": "SOD-123_L2.8-W1.8-LS3.7-RD",
+      "pins": [
+        {
+          "num": "2",
+          "name": "A",
+          "side": "right",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "num": "1",
+          "name": "K",
+          "side": "left",
+          "dx": -20,
+          "dy": 0
+        }
+      ]
+    },
+    "C8598": {
+      "found": true,
+      "name": "B5819W SL",
+      "mpn": "B5819W SL",
+      "pkg": "SOD-123",
+      "model3d": "SOD-123_L2.7-W1.6-LS3.7-RD-1",
+      "pins": [
+        {
+          "num": "1",
+          "name": "-",
+          "side": "left",
+          "dx": -20,
+          "dy": 0
+        },
+        {
+          "num": "2",
+          "name": "+",
+          "side": "right",
+          "dx": 20,
+          "dy": 0
+        }
+      ]
+    },
+    "C5365715": {
+      "found": true,
+      "name": "TEA2096T/1J",
+      "mpn": "TEA2096T/1J",
+      "pkg": "SOIC-8",
+      "model3d": "SOIC-8_L5.0-W4.0-P1.27-LS6.1-BL",
+      "pins": [
+        {
+          "num": "1",
+          "name": "GDB",
+          "side": "left",
+          "dx": -35,
+          "dy": 15
+        },
+        {
+          "num": "2",
+          "name": "GND",
+          "side": "left",
+          "dx": -35,
+          "dy": 5
+        },
+        {
+          "num": "3",
+          "name": "DSB",
+          "side": "left",
+          "dx": -35,
+          "dy": -5
+        },
+        {
+          "num": "4",
+          "name": "SSB",
+          "side": "left",
+          "dx": -35,
+          "dy": -15
+        },
+        {
+          "num": "5",
+          "name": "SSA",
+          "side": "right",
+          "dx": 35,
+          "dy": -15
+        },
+        {
+          "num": "6",
+          "name": "DSA",
+          "side": "right",
+          "dx": 35,
+          "dy": -5
+        },
+        {
+          "num": "7",
+          "name": "VCC",
+          "side": "right",
+          "dx": 35,
+          "dy": 5
+        },
+        {
+          "num": "8",
+          "name": "GDA",
+          "side": "right",
+          "dx": 35,
+          "dy": 15
+        }
+      ]
+    },
+    "C601223": {
+      "found": true,
+      "name": "WJ45C-A-9.5-03P-13-00A",
+      "mpn": "WJ45C-A-9.5-03P-13-00A",
+      "pkg": "插件,P=9.5mm",
+      "model3d": "CONN-TH_WJ45C-A-9.5-3P",
+      "pins": [
+        {
+          "num": "1",
+          "name": "1",
+          "side": "left",
+          "dx": -20,
+          "dy": 10
+        },
+        {
+          "num": "2",
+          "name": "2",
+          "side": "left",
+          "dx": -20,
+          "dy": 0
+        },
+        {
+          "num": "3",
+          "name": "3",
+          "side": "left",
+          "dx": -20,
+          "dy": -10
+        }
+      ]
+    },
+    "C3131": {
+      "found": true,
+      "name": "5x20 BLX-A型 保险丝支架 XC-7",
+      "mpn": "5x20 BLX-A型 保险丝支架 XC-7",
+      "pkg": "插件",
+      "model3d": "FUSE-TH_L22.6-W9.0",
+      "pins": [
+        {
+          "num": "1",
+          "name": "1",
+          "side": "left",
+          "dx": -45,
+          "dy": 0
+        },
+        {
+          "num": "2",
+          "name": "2",
+          "side": "right",
+          "dx": 45,
+          "dy": 0
+        }
+      ]
+    },
+    "C8852": {
+      "found": true,
+      "name": "14D471K_C8852",
+      "mpn": "14D471K",
+      "pkg": "插件,P=7.5mm",
+      "model3d": "RES-TH_L16.5-W5.9-P7.50-S3.00",
+      "pins": [
+        {
+          "num": "2",
+          "name": "2",
+          "side": "right",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "num": "1",
+          "name": "1",
+          "side": "left",
+          "dx": -20,
+          "dy": 0
+        }
+      ]
+    },
+    "C72690": {
+      "found": true,
+      "name": "MF72 5D15",
+      "mpn": "MF72 5D15",
+      "pkg": "插件,P=7.5mm",
+      "model3d": "RES-TH_L17.5-W6.0-P7.50-S5.20",
+      "pins": [
+        {
+          "num": "1",
+          "name": "1",
+          "side": "left",
+          "dx": -30,
+          "dy": 0
+        },
+        {
+          "num": "2",
+          "name": "2",
+          "side": "right",
+          "dx": 30,
+          "dy": 0
+        }
+      ]
+    },
+    "C2976783": {
+      "found": true,
+      "name": "HF115F/012-1HS3AF",
+      "mpn": "HF115F/012-1HS3AF",
+      "pkg": "DIP,12.7x29mm",
+      "model3d": "RELAY-TH_HF115F-XXX-1HS3",
+      "pins": [
+        {
+          "num": "8",
+          "name": "8",
+          "side": "top",
+          "dx": 30,
+          "dy": 40
+        },
+        {
+          "num": "7",
+          "name": "7",
+          "side": "bottom",
+          "dx": 30,
+          "dy": -40
+        },
+        {
+          "num": "6",
+          "name": "6",
+          "side": "top",
+          "dx": 20,
+          "dy": 40
+        },
+        {
+          "num": "5",
+          "name": "5",
+          "side": "bottom",
+          "dx": 20,
+          "dy": -40
+        },
+        {
+          "num": "2",
+          "name": "2",
+          "side": "top",
+          "dx": -30,
+          "dy": 40
+        },
+        {
+          "num": "1",
+          "name": "1",
+          "side": "bottom",
+          "dx": -30,
+          "dy": -40
+        }
+      ]
+    },
+    "C2981467": {
+      "found": true,
+      "name": "MPX474K31C6KN206G0",
+      "mpn": "MPX474K31C6KN206G0",
+      "pkg": "插件,P=10mm",
+      "model3d": "CAP-TH_L13.0-W6.0-H12.0-P10.0",
+      "pins": [
+        {
+          "num": "1",
+          "name": "1",
+          "side": "left",
+          "dx": -20,
+          "dy": 0
+        },
+        {
+          "num": "2",
+          "name": "2",
+          "side": "right",
+          "dx": 20,
+          "dy": 0
+        }
+      ]
+    },
+    "C5142780": {
+      "found": true,
+      "name": "FC-HLF2018-15mH-10A-LF",
+      "mpn": "FC-HLF2018-15mH-10A-LF",
+      "pkg": "插件",
+      "model3d": "FILTER-TH_4P-L22.0-W14.0-TL",
+      "pins": [
+        {
+          "num": "3",
+          "name": "3",
+          "side": "right",
+          "dx": 30,
+          "dy": -15
+        },
+        {
+          "num": "4",
+          "name": "4",
+          "side": "right",
+          "dx": 30,
+          "dy": 10
+        },
+        {
+          "num": "1",
+          "name": "1",
+          "side": "left",
+          "dx": -30,
+          "dy": 10
+        },
+        {
+          "num": "2",
+          "name": "2",
+          "side": "left",
+          "dx": -30,
+          "dy": -15
+        }
+      ]
+    },
+    "C2974840": {
+      "found": true,
+      "name": "CY1222ME14EF46X2A2",
+      "mpn": "CY1222ME14EF46X2A2",
+      "pkg": "插件,P=10mm",
+      "model3d": "CAP-TH_L8.0-W4.4-P10.00-D3.80-D0.6",
+      "pins": [
+        {
+          "num": "1",
+          "name": "1",
+          "side": "left",
+          "dx": -20,
+          "dy": 0
+        },
+        {
+          "num": "2",
+          "name": "2",
+          "side": "right",
+          "dx": 20,
+          "dy": 0
+        }
+      ]
+    },
+    "C2984755": {
+      "found": true,
+      "name": "GBJ2510_C2984755",
+      "mpn": "GBJ2510",
+      "pkg": "GBJ",
+      "model3d": "DIO-BG-TH_GBJ-L30.0-W4.6-H20.0",
+      "pins": [
+        {
+          "num": "1",
+          "name": "+",
+          "side": "left",
+          "dx": -20,
+          "dy": 15
+        },
+        {
+          "num": "2",
+          "name": "AC",
+          "side": "left",
+          "dx": -20,
+          "dy": 5
+        },
+        {
+          "num": "3",
+          "name": "AC",
+          "side": "left",
+          "dx": -20,
+          "dy": -5
+        },
+        {
+          "num": "4",
+          "name": "-",
+          "side": "left",
+          "dx": -20,
+          "dy": -15
+        }
+      ]
+    },
+    "C88567": {
+      "found": true,
+      "name": "UCC28180DR",
+      "mpn": "UCC28180DR",
+      "pkg": "SOIC-8",
+      "model3d": "SOIC-8_L4.9-W3.9-H1.7-LS6.0-P1.27",
+      "pins": [
+        {
+          "num": "1",
+          "name": "GND",
+          "side": "left",
+          "dx": -60,
+          "dy": 10
+        },
+        {
+          "num": "2",
+          "name": "ICOMP",
+          "side": "left",
+          "dx": -60,
+          "dy": 0
+        },
+        {
+          "num": "3",
+          "name": "ISENSE",
+          "side": "left",
+          "dx": -60,
+          "dy": -10
+        },
+        {
+          "num": "4",
+          "name": "FREQ",
+          "side": "left",
+          "dx": -60,
+          "dy": -20
+        },
+        {
+          "num": "5",
+          "name": "VCOMP",
+          "side": "right",
+          "dx": 60,
+          "dy": -20
+        },
+        {
+          "num": "6",
+          "name": "VSENSE",
+          "side": "right",
+          "dx": 60,
+          "dy": -10
+        },
+        {
+          "num": "7",
+          "name": "VCC",
+          "side": "right",
+          "dx": 60,
+          "dy": 0
+        },
+        {
+          "num": "8",
+          "name": "GATE",
+          "side": "right",
+          "dx": 60,
+          "dy": 10
+        }
+      ]
+    },
+    "C502878": {
+      "found": true,
+      "name": "NCE65TF099T",
+      "mpn": "NCE65TF099T",
+      "pkg": "TO-247",
+      "model3d": "PG-TO247-3_L15.9-W5.2-H25.3-P5.44-L",
+      "pins": [
+        {
+          "num": "2",
+          "name": "D",
+          "side": "top",
+          "dx": 0,
+          "dy": 20
+        },
+        {
+          "num": "1",
+          "name": "G",
+          "side": "left",
+          "dx": -20,
+          "dy": 0
+        },
+        {
+          "num": "3",
+          "name": "S",
+          "side": "bottom",
+          "dx": 0,
+          "dy": -20
+        }
+      ]
+    },
+    "C464168": {
+      "found": true,
+      "name": "FFSP1065A",
+      "mpn": "FFSP1065A",
+      "pkg": "TO-220-2",
+      "model3d": "TO-220_2PIN-L10.5-W5.0-H20.0-P5.08",
+      "pins": [
+        {
+          "num": "2",
+          "name": "A",
+          "side": "right",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "num": "1",
+          "name": "C",
+          "side": "left",
+          "dx": -20,
+          "dy": 0
+        }
+      ]
+    },
+    "C5204901": {
+      "found": true,
+      "name": "S3M_C5204901",
+      "mpn": "S3M",
+      "pkg": "SMB",
+      "model3d": "SMB_L4.32-W3.62-LS5.3-RD",
+      "pins": [
+        {
+          "num": "2",
+          "name": "A",
+          "side": "right",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "num": "1",
+          "name": "C",
+          "side": "left",
+          "dx": -20,
+          "dy": 0
+        }
+      ]
+    },
+    "C1582964": {
+      "found": true,
+      "name": "450MXG150MEFCSN22X35",
+      "mpn": "450MXG150MEFCSN22X35",
+      "pkg": "插件,D22xL35mm",
+      "model3d": "CAP-TH_BD22.0-P10.0-D1.5",
+      "pins": [
+        {
+          "num": "1",
+          "name": "1",
+          "side": "left",
+          "dx": -20,
+          "dy": 0
+        },
+        {
+          "num": "2",
+          "name": "2",
+          "side": "right",
+          "dx": 20,
+          "dy": 0
+        }
+      ]
+    },
+    "C2969779": {
+      "found": true,
+      "name": "L6599AD",
+      "mpn": "L6599AD",
+      "pkg": "SO-16",
+      "model3d": "SOIC-16_L9.9-W3.9-H1.8-LS6.0-P1.27",
+      "pins": [
+        {
+          "num": "1",
+          "name": "CSS",
+          "side": "left",
+          "dx": -80,
+          "dy": 40
+        },
+        {
+          "num": "2",
+          "name": "DELAY",
+          "side": "left",
+          "dx": -80,
+          "dy": 30
+        },
+        {
+          "num": "3",
+          "name": "CF",
+          "side": "left",
+          "dx": -80,
+          "dy": 20
+        },
+        {
+          "num": "4",
+          "name": "RFMIN",
+          "side": "left",
+          "dx": -80,
+          "dy": 10
+        },
+        {
+          "num": "5",
+          "name": "STBY",
+          "side": "left",
+          "dx": -80,
+          "dy": 0
+        },
+        {
+          "num": "6",
+          "name": "ISEN",
+          "side": "left",
+          "dx": -80,
+          "dy": -10
+        },
+        {
+          "num": "7",
+          "name": "LINE",
+          "side": "left",
+          "dx": -80,
+          "dy": -20
+        },
+        {
+          "num": "8",
+          "name": "DIS",
+          "side": "left",
+          "dx": -80,
+          "dy": -30
+        },
+        {
+          "num": "9",
+          "name": "PFC_STOP",
+          "side": "right",
+          "dx": 80,
+          "dy": -30
+        },
+        {
+          "num": "10",
+          "name": "GND",
+          "side": "right",
+          "dx": 80,
+          "dy": -20
+        },
+        {
+          "num": "11",
+          "name": "LVG",
+          "side": "right",
+          "dx": 80,
+          "dy": -10
+        },
+        {
+          "num": "12",
+          "name": "VCC",
+          "side": "right",
+          "dx": 80,
+          "dy": 0
+        },
+        {
+          "num": "13",
+          "name": "NC",
+          "side": "right",
+          "dx": 80,
+          "dy": 10
+        },
+        {
+          "num": "14",
+          "name": "OUT",
+          "side": "right",
+          "dx": 80,
+          "dy": 20
+        },
+        {
+          "num": "15",
+          "name": "HVG",
+          "side": "right",
+          "dx": 80,
+          "dy": 30
+        },
+        {
+          "num": "16",
+          "name": "VBOOT",
+          "side": "right",
+          "dx": 80,
+          "dy": 40
+        }
+      ]
+    },
+    "C502881": {
+      "found": true,
+      "name": "NCE65TF099F",
+      "mpn": "NCE65TF099F",
+      "pkg": "TO-220F",
+      "model3d": "TO-220F-3_L10.2-W4.7-P2.54-L",
+      "pins": [
+        {
+          "num": "2",
+          "name": "D",
+          "side": "top",
+          "dx": 0,
+          "dy": 20
+        },
+        {
+          "num": "3",
+          "name": "S",
+          "side": "bottom",
+          "dx": 0,
+          "dy": -20
+        },
+        {
+          "num": "1",
+          "name": "G",
+          "side": "left",
+          "dx": -30,
+          "dy": 0
+        }
+      ]
+    },
+    "C390163": {
+      "found": true,
+      "name": "KP333J1000VP15",
+      "mpn": "KP333J1000VP15",
+      "pkg": "插件,P=15mm",
+      "model3d": "CAP-TH_L18.0-W7.5-H13.5-P15.0",
+      "pins": [
+        {
+          "num": "2",
+          "name": "2",
+          "side": "top",
+          "dx": 0,
+          "dy": 20
+        },
+        {
+          "num": "1",
+          "name": "1",
+          "side": "bottom",
+          "dx": 0,
+          "dy": -20
+        }
+      ]
+    },
+    "C479760": {
+      "found": true,
+      "name": "MF5210KF3950-B1",
+      "mpn": "MF5210KF3950-B1",
+      "pkg": "插件,P=2mm",
+      "model3d": "RES-TH_L2.5-W2.5-P1.70",
+      "pins": [
+        {
+          "num": "1",
+          "name": "1",
+          "side": "left",
+          "dx": -30,
+          "dy": 0
+        },
+        {
+          "num": "2",
+          "name": "2",
+          "side": "right",
+          "dx": 30,
+          "dy": 0
+        }
+      ]
+    },
+    "C5191718": {
+      "found": true,
+      "name": "TEA2095T/1J",
+      "mpn": "TEA2095T/1J",
+      "pkg": "SOT-96-1",
+      "model3d": "SOP-8_L4.9-W3.9-P1.27-LS6.0-BL-1",
+      "pins": [
+        {
+          "num": "1",
+          "name": "GDB",
+          "side": "left",
+          "dx": -35,
+          "dy": 15
+        },
+        {
+          "num": "2",
+          "name": "GND",
+          "side": "left",
+          "dx": -35,
+          "dy": 5
+        },
+        {
+          "num": "3",
+          "name": "DSB",
+          "side": "left",
+          "dx": -35,
+          "dy": -5
+        },
+        {
+          "num": "4",
+          "name": "SSB",
+          "side": "left",
+          "dx": -35,
+          "dy": -15
+        },
+        {
+          "num": "5",
+          "name": "SSA",
+          "side": "right",
+          "dx": 35,
+          "dy": -15
+        },
+        {
+          "num": "6",
+          "name": "DSA",
+          "side": "right",
+          "dx": 35,
+          "dy": -5
+        },
+        {
+          "num": "7",
+          "name": "VCC",
+          "side": "right",
+          "dx": 35,
+          "dy": 5
+        },
+        {
+          "num": "8",
+          "name": "GDA",
+          "side": "right",
+          "dx": 35,
+          "dy": 15
+        }
+      ]
+    },
+    "C341726": {
+      "found": true,
+      "name": "NCEP15T14",
+      "mpn": "NCEP15T14",
+      "pkg": "TO-220-3L",
+      "model3d": "TO-220-3_L10.0-W4.5-P2.54-L",
+      "pins": [
+        {
+          "num": "2",
+          "name": "D",
+          "side": "top",
+          "dx": 0,
+          "dy": 20
+        },
+        {
+          "num": "1",
+          "name": "G",
+          "side": "left",
+          "dx": -30,
+          "dy": 0
+        },
+        {
+          "num": "3",
+          "name": "S",
+          "side": "bottom",
+          "dx": 0,
+          "dy": -20
+        }
+      ]
+    },
+    "C46550451": {
+      "found": true,
+      "name": "PA50V220M10x12",
+      "mpn": "PA50V220M10x12",
+      "pkg": "插件,D10xL12.5mm",
+      "model3d": "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+      "pins": [
+        {
+          "num": "1",
+          "name": "1",
+          "side": "left",
+          "dx": -20,
+          "dy": 0
+        },
+        {
+          "num": "2",
+          "name": "2",
+          "side": "right",
+          "dx": 20,
+          "dy": 0
+        }
+      ]
+    },
+    "C53330120": {
+      "found": true,
+      "name": "NXA 50V1000UF 12.5*25",
+      "mpn": "NXA 50V1000UF 12.5*25",
+      "pkg": "插件,D12.5xL25mm",
+      "model3d": "CAP-TH_D12.5-H20.0-P5.00",
+      "pins": [
+        {
+          "num": "1",
+          "name": "1",
+          "side": "left",
+          "dx": -20,
+          "dy": 0
+        },
+        {
+          "num": "2",
+          "name": "2",
+          "side": "right",
+          "dx": 20,
+          "dy": 0
+        }
+      ]
+    },
+    "C77102": {
+      "found": true,
+      "name": "GRM32ER71H106KA12L",
+      "mpn": "GRM32ER71H106KA12L",
+      "pkg": "1210",
+      "model3d": "C1210_L3.2-W2.5-H2.5",
+      "pins": [
+        {
+          "num": "1",
+          "name": "1",
+          "side": "left",
+          "dx": -15,
+          "dy": 0
+        },
+        {
+          "num": "2",
+          "name": "2",
+          "side": "right",
+          "dx": 15,
+          "dy": 0
+        }
+      ]
+    },
+    "C4944118": {
+      "found": true,
+      "name": "HoXGS2512-1mR-1%",
+      "mpn": "HoXGS2512-1mR-1%",
+      "pkg": "2512",
+      "model3d": "RES-SMD_L6.3-W3.2_R2512",
+      "pins": [
+        {
+          "num": "2",
+          "name": "2",
+          "side": "right",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "num": "1",
+          "name": "1",
+          "side": "left",
+          "dx": -20,
+          "dy": 0
+        }
+      ]
+    },
+    "C8416": {
+      "found": true,
+      "name": "WJ45C-B-9.5-04P-13-00A",
+      "mpn": "WJ45C-B-9.5-04P-13-00A",
+      "pkg": "插件,P=9.5mm",
+      "model3d": "CONN-TH_WJ9.50-LI-4P-WJ45C",
+      "pins": [
+        {
+          "num": "1",
+          "name": "1",
+          "side": "bottom",
+          "dx": -30,
+          "dy": -20
+        },
+        {
+          "num": "2",
+          "name": "2",
+          "side": "bottom",
+          "dx": -10,
+          "dy": -20
+        },
+        {
+          "num": "3",
+          "name": "3",
+          "side": "bottom",
+          "dx": 10,
+          "dy": -20
+        },
+        {
+          "num": "4",
+          "name": "4",
+          "side": "bottom",
+          "dx": 30,
+          "dy": -20
+        }
+      ]
+    },
+    "C23892": {
+      "found": true,
+      "name": "TL431AIDBZR",
+      "mpn": "TL431AIDBZR",
+      "pkg": "SOT-23-3",
+      "model3d": "SOT-23-3L_L2.9-W1.6-H1.1-LS2.8-P0.95",
+      "pins": [
+        {
+          "num": "3",
+          "name": "ANODE",
+          "side": "left",
+          "dx": -35,
+          "dy": -10
+        },
+        {
+          "num": "2",
+          "name": "REF",
+          "side": "top",
+          "dx": 0,
+          "dy": 15
+        },
+        {
+          "num": "1",
+          "name": "CATHODE",
+          "side": "right",
+          "dx": 30,
+          "dy": -10
+        }
+      ]
+    },
+    "C79882": {
+      "found": true,
+      "name": "EL1018(TA)-VG",
+      "mpn": "EL1018(TA)-VG",
+      "pkg": "SOP-4-2.54mm",
+      "model3d": "SOP-4_L3.8-W7.5-H2.1-LS10.0-P2.54",
+      "pins": [
+        {
+          "num": "1",
+          "name": "AN",
+          "side": "left",
+          "dx": -45,
+          "dy": 10
+        },
+        {
+          "num": "2",
+          "name": "CAT",
+          "side": "left",
+          "dx": -45,
+          "dy": -10
+        },
+        {
+          "num": "3",
+          "name": "EM",
+          "side": "right",
+          "dx": 45,
+          "dy": -10
+        },
+        {
+          "num": "4",
+          "name": "COL",
+          "side": "right",
+          "dx": 45,
+          "dy": 10
+        }
+      ]
+    },
+    "C48084": {
+      "found": true,
+      "name": "3296W-1-104LF",
+      "mpn": "3296W-1-104LF",
+      "pkg": "SIP-3P,9.5x4.8mm",
+      "model3d": "RES-ADJ-TH_3296W",
+      "pins": [
+        {
+          "num": "1",
+          "name": "1",
+          "side": "top",
+          "dx": 5,
+          "dy": 20
+        },
+        {
+          "num": "2",
+          "name": "2",
+          "side": "left",
+          "dx": -10,
+          "dy": 0
+        },
+        {
+          "num": "3",
+          "name": "3",
+          "side": "bottom",
+          "dx": 5,
+          "dy": -20
+        }
+      ]
+    },
+    "C5423": {
+      "found": true,
+      "name": "LM358DR",
+      "mpn": "LM358DR",
+      "pkg": "SOIC-8",
+      "model3d": "SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL",
+      "pins": [
+        {
+          "num": "2",
+          "name": "-IN1",
+          "side": "left",
+          "dx": -30,
+          "dy": 10
+        },
+        {
+          "num": "3",
+          "name": "+IN1",
+          "side": "left",
+          "dx": -30,
+          "dy": -10
+        },
+        {
+          "num": "1",
+          "name": "OUT1",
+          "side": "right",
+          "dx": 30,
+          "dy": 0
+        },
+        {
+          "num": "8",
+          "name": "+V",
+          "side": "top",
+          "dx": 0,
+          "dy": 20
+        },
+        {
+          "num": "4",
+          "name": "GND",
+          "side": "bottom",
+          "dx": 0,
+          "dy": -20
+        },
+        {
+          "num": "7",
+          "name": "OUT2",
+          "side": "right",
+          "dx": 30,
+          "dy": 0
+        },
+        {
+          "num": "6",
+          "name": "-IN2",
+          "side": "left",
+          "dx": -30,
+          "dy": 10
+        },
+        {
+          "num": "5",
+          "name": "+IN2",
+          "side": "left",
+          "dx": -30,
+          "dy": -10
+        }
+      ]
+    },
+    "C5318": {
+      "found": true,
+      "name": "VIPER22ADIP-E",
+      "mpn": "VIPER22ADIP-E",
+      "pkg": "DIP-8",
+      "model3d": "DIP-8_L10.0-W6.5-P2.54-LS7.6-BL",
+      "pins": [
+        {
+          "num": "1",
+          "name": "S",
+          "side": "bottom",
+          "dx": 40,
+          "dy": -35
+        },
+        {
+          "num": "2",
+          "name": "S",
+          "side": "bottom",
+          "dx": 30,
+          "dy": -35
+        },
+        {
+          "num": "3",
+          "name": "FB",
+          "side": "left",
+          "dx": -40,
+          "dy": -5
+        },
+        {
+          "num": "4",
+          "name": "VDD",
+          "side": "top",
+          "dx": -10,
+          "dy": 35
+        },
+        {
+          "num": "5",
+          "name": "D",
+          "side": "top",
+          "dx": 10,
+          "dy": 35
+        },
+        {
+          "num": "6",
+          "name": "D",
+          "side": "top",
+          "dx": 20,
+          "dy": 35
+        },
+        {
+          "num": "7",
+          "name": "D",
+          "side": "top",
+          "dx": 30,
+          "dy": 35
+        },
+        {
+          "num": "8",
+          "name": "D",
+          "side": "top",
+          "dx": 40,
+          "dy": 35
+        }
+      ]
+    },
+    "C9900304480": {
+      "found": true,
+      "name": "EE19(5+5)",
+      "mpn": "EE19(5+5)",
+      "pkg": "插件",
+      "model3d": "",
+      "pins": [
+        {
+          "num": "3",
+          "name": "3",
+          "side": "left",
+          "dx": -42,
+          "dy": 10
+        },
+        {
+          "num": "1",
+          "name": "1",
+          "side": "left",
+          "dx": -42,
+          "dy": -30
+        },
+        {
+          "num": "2",
+          "name": "2",
+          "side": "left",
+          "dx": -42,
+          "dy": 0
+        },
+        {
+          "num": "5",
+          "name": "5",
+          "side": "left",
+          "dx": -42,
+          "dy": 40
+        },
+        {
+          "num": "6",
+          "name": "6",
+          "side": "right",
+          "dx": 40,
+          "dy": -20
+        },
+        {
+          "num": "9",
+          "name": "9",
+          "side": "right",
+          "dx": 40,
+          "dy": 40
+        },
+        {
+          "num": "10",
+          "name": "10",
+          "side": "right",
+          "dx": 40,
+          "dy": 30
+        },
+        {
+          "num": "7",
+          "name": "7",
+          "side": "right",
+          "dx": 40,
+          "dy": -30
+        },
+        {
+          "num": "4",
+          "name": "4",
+          "side": "right",
+          "dx": 40,
+          "dy": 0
+        },
+        {
+          "num": "8",
+          "name": "8",
+          "side": "right",
+          "dx": 40,
+          "dy": 20
+        }
+      ]
+    },
+    "C5378684": {
+      "found": true,
+      "name": "BCP5316TC",
+      "mpn": "BCP5316TC",
+      "pkg": "SOT-223",
+      "model3d": "SOT-223-3_L6.7-W3.7-P2.30-LS7.0-BR",
+      "pins": [
+        {
+          "num": "2",
+          "name": "C",
+          "side": "top",
+          "dx": 10,
+          "dy": 20
+        },
+        {
+          "num": "1",
+          "name": "B",
+          "side": "left",
+          "dx": -10,
+          "dy": 0
+        },
+        {
+          "num": "3",
+          "name": "E",
+          "side": "bottom",
+          "dx": 10,
+          "dy": -20
+        },
+        {
+          "num": "4",
+          "name": "C",
+          "side": "top",
+          "dx": 20,
+          "dy": 20
+        }
+      ]
+    },
+    "C7466756": {
+      "found": true,
+      "name": "FA-T220-25E",
+      "mpn": "FA-T220-25E",
+      "pkg": "-",
+      "model3d": "HEATSINK-TH_L41.6-W25.0_FA-T220-25E",
+      "pins": [
+        {
+          "num": "1",
+          "name": "1",
+          "side": "left",
+          "dx": -15,
+          "dy": 5
+        },
+        {
+          "num": "2",
+          "name": "2",
+          "side": "left",
+          "dx": -15,
+          "dy": -5
+        }
+      ]
+    }
+  },
+  "searchHits": {
+    "330k 1206 1%": [
+      {
+        "name": "AXIAL0.5 1K/0.5W/1%",
+        "lcsc": "C9900018938",
+        "pkg": "1K/0.5W/1%",
+        "val": ""
+      },
+      {
+        "name": "AXIAL0.5 10K/1%/0.5W",
+        "lcsc": "C9900018936",
+        "pkg": "10K/1%/0.5W",
+        "val": ""
+      },
+      {
+        "name": "RMC1206330K1%N",
+        "lcsc": "C269588",
+        "pkg": "1206",
+        "val": "330kΩ"
+      },
+      {
+        "name": "1206 ±1% 330K",
+        "lcsc": "C2889661",
+        "pkg": "1206",
+        "val": "330kΩ"
+      },
+      {
+        "name": "RC1206DR-07330KL",
+        "lcsc": "C163390",
+        "pkg": "1206",
+        "val": "330kΩ"
+      }
+    ],
+    "1uF 630V CBB": [
+      {
+        "name": "金属化聚丙烯膜电容器",
+        "lcsc": "C9900018464",
+        "pkg": "CBB21B-630V-224J-15mm-铜峰",
+        "val": ""
+      },
+      {
+        "name": "聚丙烯电容,(插件直脚),2.2nF/2KV,±10%,pi",
+        "lcsc": "C9900019317",
+        "pkg": "CBB_15MM",
+        "val": ""
+      },
+      {
+        "name": "104/630V",
+        "lcsc": "C9900015088",
+        "pkg": "CBB_5_10",
+        "val": ""
+      },
+      {
+        "name": "MMKP104J3C2202",
+        "lcsc": "C9900093419",
+        "pkg": "CBB26.5*8.5",
+        "val": ""
+      },
+      {
+        "name": "CBB22-104-1000V",
+        "lcsc": "C9900018550",
+        "pkg": "CBB22,1000V104",
+        "val": ""
+      }
+    ],
+    "100mR 2512 1%": [
+      {
+        "name": "HoYLR2512-2W-100mR-1%",
+        "lcsc": "C5375437",
+        "pkg": "2512",
+        "val": "100mΩ"
+      },
+      {
+        "name": "HoYLR2512-3W-100mR-1%",
+        "lcsc": "C5375481",
+        "pkg": "2512",
+        "val": "100mΩ"
+      },
+      {
+        "name": "HoGT2512-2W-100mR-1%",
+        "lcsc": "C841790",
+        "pkg": "2512",
+        "val": "100mΩ"
+      },
+      {
+        "name": "HoGT2512-3W-100mR-1%",
+        "lcsc": "C841792",
+        "pkg": "2512",
+        "val": "100mΩ"
+      },
+      {
+        "name": "GX2512-2W-100mR-1%",
+        "lcsc": "C500724",
+        "pkg": "2512",
+        "val": "100mΩ"
+      }
+    ],
+    "0.1R 2512 1%": [
+      {
+        "name": "AXIAL0.5 10K/1%/0.5W",
+        "lcsc": "C9900018936",
+        "pkg": "10K/1%/0.5W",
+        "val": ""
+      },
+      {
+        "name": "AXIAL0.5 1K/0.5W/1%",
+        "lcsc": "C9900018938",
+        "pkg": "1K/0.5W/1%",
+        "val": ""
+      },
+      {
+        "name": "合金电阻,0.1R,+/-1%,R1206,1W.",
+        "lcsc": "C9900011777",
+        "pkg": "R1206",
+        "val": ""
+      },
+      {
+        "name": "LMN25HF3P0R002S",
+        "lcsc": "C41406285",
+        "pkg": "2512",
+        "val": "2mΩ"
+      },
+      {
+        "name": "HoLR2512-3W-4mR-1%-15ppm",
+        "lcsc": "C2908366",
+        "pkg": "2512",
+        "val": "4mΩ"
+      }
+    ],
+    "100uF 25V 插件": [
+      {
+        "name": "S8*10.5",
+        "lcsc": "C9900016035",
+        "pkg": "330u/25V",
+        "val": ""
+      },
+      {
+        "name": "S35VB80",
+        "lcsc": "C781508",
+        "pkg": "S25VB",
+        "val": ""
+      },
+      {
+        "name": "BM10B-GEZK-TBT",
+        "lcsc": "C9900293172",
+        "pkg": "GEZ-1X10-1.25-V",
+        "val": ""
+      },
+      {
+        "name": "Capacitor_THT:CP_Radial_D8.0mm_P2.50mm",
+        "lcsc": "C9900016268",
+        "pkg": "470uF_25V",
+        "val": ""
+      },
+      {
+        "name": "ECS-6",
+        "lcsc": "C9900015980",
+        "pkg": "C_220UF_25V",
+        "val": ""
+      }
+    ],
+    "470uF 25V 插件": [
+      {
+        "name": "Capacitor_THT:CP_Radial_D8.0mm_P2.50mm",
+        "lcsc": "C9900016268",
+        "pkg": "470uF_25V",
+        "val": ""
+      },
+      {
+        "name": "EC-8X12-F3.2-H",
+        "lcsc": "C9900015991",
+        "pkg": "470uF/25V",
+        "val": ""
+      },
+      {
+        "name": "S8*10.5",
+        "lcsc": "C9900016035",
+        "pkg": "330u/25V",
+        "val": ""
+      },
+      {
+        "name": "S35VB80",
+        "lcsc": "C781508",
+        "pkg": "S25VB",
+        "val": ""
+      },
+      {
+        "name": "BM10B-GEZK-TBT",
+        "lcsc": "C9900293172",
+        "pkg": "GEZ-1X10-1.25-V",
+        "val": ""
+      }
+    ],
+    "LED 0805 绿": [
+      {
+        "name": "LED贴片灯0805",
+        "lcsc": "C9900016951",
+        "pkg": "LED_灯_翠绿0805",
+        "val": ""
+      },
+      {
+        "name": "LED_D3.0mm_C9900003296",
+        "lcsc": "C9900003296",
+        "pkg": "LED绿色带隔离柱10MM高度",
+        "val": ""
+      },
+      {
+        "name": "LED0603-RDl绿灯",
+        "lcsc": "C9900014849",
+        "pkg": "LED0603-RDl绿灯",
+        "val": ""
+      },
+      {
+        "name": "插件长脚5MM绿灯",
+        "lcsc": "C9900018540",
+        "pkg": "LED5绿灯(加5*23MM灯柱)",
+        "val": ""
+      },
+      {
+        "name": "LED_White",
+        "lcsc": "C9900178821",
+        "pkg": "LED0805",
+        "val": ""
+      }
+    ],
+    "LED 0805 红": [
+      {
+        "name": "KO-0805_C9900066563",
+        "lcsc": "C9900066563",
+        "pkg": "LED0805-红外发射管",
+        "val": ""
+      },
+      {
+        "name": "HQ-C3014TRKT-0.2w",
+        "lcsc": "C9900000995",
+        "pkg": "3014_LED红灯",
+        "val": ""
+      },
+      {
+        "name": "XD-C0603URUB1C",
+        "lcsc": "C9900008890",
+        "pkg": "LED0605红蓝双色",
+        "val": ""
+      },
+      {
+        "name": "LED-0603R",
+        "lcsc": "C9900014854",
+        "pkg": "LED红0603",
+        "val": ""
+      },
+      {
+        "name": "D-2835",
+        "lcsc": "C9900021173",
+        "pkg": "LED-2835-红外",
+        "val": ""
+      }
+    ],
+    "XH2.54-2P": [
+      {
+        "name": "XH2.54-2P",
+        "lcsc": "C9900004348",
+        "pkg": "XH2.54-2PSMD",
+        "val": ""
+      },
+      {
+        "name": "XH2.54-2PSMD",
+        "lcsc": "C9900001015",
+        "pkg": "XH2.54-2P",
+        "val": ""
+      },
+      {
+        "name": "_x001F_XH2.54-2P",
+        "lcsc": "C9900016027",
+        "pkg": "XH2.54-2P直插",
+        "val": ""
+      },
+      {
+        "name": "XH2.54-2PIN-直针",
+        "lcsc": "C9900011425",
+        "pkg": "XH2.54-2PIN",
+        "val": ""
+      },
+      {
+        "name": "XH2.54*2P_直插",
+        "lcsc": "C9900008615",
+        "pkg": "XH2.54_2P",
+        "val": ""
+      }
+    ],
+    "XH2.54-4P": [
+      {
+        "name": "XH2.54-4P",
+        "lcsc": "C9900004347",
+        "pkg": "XH2.54-3PSMD",
+        "val": ""
+      },
+      {
+        "name": "XH2.54_4P_直插",
+        "lcsc": "C9900008616",
+        "pkg": "XH2.54_4P",
+        "val": ""
+      },
+      {
+        "name": "XH2.54-4P_C9900003326",
+        "lcsc": "C9900003326",
+        "pkg": "CONN-TH_4P-P2.50-XH2.54-4P",
+        "val": ""
+      },
+      {
+        "name": "XH2.54-4PSMD",
+        "lcsc": "C9900001014",
+        "pkg": "XH2.54-4P",
+        "val": ""
+      },
+      {
+        "name": "xh2.54-4p(直针)",
+        "lcsc": "C9900015350",
+        "pkg": "CONN-TH_4P-P2.50-XH2.54-4P",
+        "val": ""
+      }
+    ],
+    "1nF 1000V 1206": [
+      {
+        "name": "CBB22-104-1000V",
+        "lcsc": "C9900018550",
+        "pkg": "CBB22,1000V104",
+        "val": ""
+      },
+      {
+        "name": "MPP104K1000D131206B1015",
+        "lcsc": "C9900014948",
+        "pkg": "100nF/1000V",
+        "val": ""
+      },
+      {
+        "name": "CC41-1206-CG-1000V-101J_C9900211154",
+        "lcsc": "C9900211154",
+        "pkg": "1206",
+        "val": ""
+      },
+      {
+        "name": "CC41-1206-CG-1000V-101J",
+        "lcsc": "C9900210754",
+        "pkg": "C1206",
+        "val": ""
+      },
+      {
+        "name": "F1206SB1000V063TM",
+        "lcsc": "C310995",
+        "pkg": "1206",
+        "val": ""
+      }
+    ],
+    "100nF 50V 0805": [
+      {
+        "name": "C0805C629D5GAC7800",
+        "lcsc": "C9900011232",
+        "pkg": "CAP CER 6.2PF 50V NP0 0805",
+        "val": ""
+      },
+      {
+        "name": "C0805X100J5GAC7800",
+        "lcsc": "C9900011191",
+        "pkg": "CAP CER 10PF 50V C0G/NP0 0805",
+        "val": ""
+      },
+      {
+        "name": "CAPD25F10",
+        "lcsc": "C9900012295",
+        "pkg": "270uF/450VDC",
+        "val": ""
+      },
+      {
+        "name": "CAP_JNC_7R5MM",
+        "lcsc": "C9900005494",
+        "pkg": "10nF/250VAC",
+        "val": ""
+      },
+      {
+        "name": "15uF 450V",
+        "lcsc": "C9900023023",
+        "pkg": "Capacitor;Electronic;15uF;450V",
+        "val": ""
+      }
+    ],
+    "1uF 50V 0805": [
+      {
+        "name": "C0805C629D5GAC7800",
+        "lcsc": "C9900011232",
+        "pkg": "CAP CER 6.2PF 50V NP0 0805",
+        "val": ""
+      },
+      {
+        "name": "C0805X100J5GAC7800",
+        "lcsc": "C9900011191",
+        "pkg": "CAP CER 10PF 50V C0G/NP0 0805",
+        "val": ""
+      },
+      {
+        "name": "CAPD25F10",
+        "lcsc": "C9900012295",
+        "pkg": "270uF/450VDC",
+        "val": ""
+      },
+      {
+        "name": "CAP_JNC_7R5MM",
+        "lcsc": "C9900005494",
+        "pkg": "10nF/250VAC",
+        "val": ""
+      },
+      {
+        "name": "RAD104J250V",
+        "lcsc": "C9900014931",
+        "pkg": "104J250V",
+        "val": ""
+      }
+    ],
+    "2.2uF 25V 0805": [
+      {
+        "name": "S8*10.5",
+        "lcsc": "C9900016035",
+        "pkg": "330u/25V",
+        "val": ""
+      },
+      {
+        "name": "S35VB80",
+        "lcsc": "C781508",
+        "pkg": "S25VB",
+        "val": ""
+      },
+      {
+        "name": "Capacitor_THT:CP_Radial_D8.0mm_P2.50mm",
+        "lcsc": "C9900016268",
+        "pkg": "470uF_25V",
+        "val": ""
+      },
+      {
+        "name": "ECS-6",
+        "lcsc": "C9900015980",
+        "pkg": "C_220UF_25V",
+        "val": ""
+      },
+      {
+        "name": "BM10B-GEZK-TBT",
+        "lcsc": "C9900293172",
+        "pkg": "GEZ-1X10-1.25-V",
+        "val": ""
+      }
+    ],
+    "10k 0805 1%": [
+      {
+        "name": "AXIAL0.5 10K/1%/0.5W",
+        "lcsc": "C9900018936",
+        "pkg": "10K/1%/0.5W",
+        "val": ""
+      },
+      {
+        "name": "AXIAL0.5 1K/0.5W/1%",
+        "lcsc": "C9900018938",
+        "pkg": "1K/0.5W/1%",
+        "val": ""
+      },
+      {
+        "name": "TPM2S103P110R",
+        "lcsc": "C9900018477",
+        "pkg": "10K-B3950-0805",
+        "val": ""
+      },
+      {
+        "name": "RMC080510K1%N",
+        "lcsc": "C269742",
+        "pkg": "0805",
+        "val": "10kΩ"
+      },
+      {
+        "name": "HoAR0805-1/8W-10KR-0.1%-TCR25",
+        "lcsc": "C2912585",
+        "pkg": "0805",
+        "val": "10kΩ"
+      }
+    ],
+    "160R 1206 1%": [
+      {
+        "name": "AXIAL0.5 10K/1%/0.5W",
+        "lcsc": "C9900018936",
+        "pkg": "10K/1%/0.5W",
+        "val": ""
+      },
+      {
+        "name": "AXIAL0.5 1K/0.5W/1%",
+        "lcsc": "C9900018938",
+        "pkg": "1K/0.5W/1%",
+        "val": ""
+      },
+      {
+        "name": "CR1206J160RP05",
+        "lcsc": "C429130",
+        "pkg": "1206",
+        "val": "160Ω"
+      },
+      {
+        "name": "AECR1206F160RK9",
+        "lcsc": "C352143",
+        "pkg": "1206",
+        "val": "160Ω"
+      },
+      {
+        "name": "CL1206JN160RPS",
+        "lcsc": "C51979049",
+        "pkg": "1206",
+        "val": "160Ω"
+      }
+    ]
+  }
+}

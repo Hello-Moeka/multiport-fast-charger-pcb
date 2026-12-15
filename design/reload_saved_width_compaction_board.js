@@ -1,0 +1,3 @@
+let tab=await eda.dmt_EditorControl.openDocument('fbf1394b3f9c5b81');await eda.dmt_EditorControl.activateDocument(tab);if((await eda.dmt_SelectControl.getCurrentDocumentInfo())?.uuid!=='fbf1394b3f9c5b81')throw Error('Wrong PCB');
+await eda.pcb_Document.save();if(!await eda.dmt_EditorControl.closeDocument(tab))throw Error('Close failed');
+await new Promise(r=>setTimeout(r,500));tab=await eda.dmt_EditorControl.openDocument('fbf1394b3f9c5b81');await eda.dmt_EditorControl.activateDocument(tab);await new Promise(r=>setTimeout(r,500));return {document:await eda.dmt_SelectControl.getCurrentDocumentInfo()};

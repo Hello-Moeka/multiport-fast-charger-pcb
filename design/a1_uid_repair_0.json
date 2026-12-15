@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "result": [
+    {
+      "des": "U501",
+      "uid": "gge447",
+      "originalSchUid": "gge493"
+    },
+    {
+      "des": "Q501",
+      "uid": "gge448",
+      "originalSchUid": "gge494"
+    },
+    {
+      "des": "Q502",
+      "uid": "gge449",
+      "originalSchUid": "gge495"
+    },
+    {
+      "des": "Q503",
+      "uid": "gge451",
+      "originalSchUid": "gge496"
+    },
+    {
+      "des": "R501",
+      "uid": "gge452",
+      "originalSchUid": "gge497"
+    },
+    {
+      "des": "R502",
+      "uid": "gge453",
+      "originalSchUid": "gge498"
+    },
+    {
+      "des": "R503",
+      "uid": "gge454",
+      "originalSchUid": "gge499"
+    },
+    {
+      "des": "R504",
+      "uid": "gge455",
+      "originalSchUid": "gge500"
+    },
+    {
+      "des": "C501",
+      "uid": "gge457",
+      "originalSchUid": "gge501"
+    },
+    {
+      "des": "C503",
+      "uid": "gge459",
+      "originalSchUid": "gge503"
+    }
+  ],
+  "windowId": "f5ee321a-4ee8-40ec-b5eb-4ea9ae11fdb7"
+}

@@ -1,0 +1,730 @@
+2N7002BK
+60 V, 350 mA N-channel Trench MOSFET
+17 October 2024 Product data sheet
+1.  General description
+N-channel enhancement mode Field-Effect Transistor (FET) in a small SOT23 (TO-236AB)
+Surface-Mounted Device (SMD) plastic package using Trench MOSFET technology.
+2.  Features and benefits
+• Logic-level compatible
+• Very fast switching
+• Trench MOSFET technology
+• ESD protection up to 2 kV
+• AEC-Q101 qualified
+3.  Applications
+• Relay driver
+• High-speed line driver
+• Low-side load switch
+• Switching circuits
+4.  Quick reference data
+Table 1. Quick reference data
+Symbol Parameter Conditions Min Typ Max Unit
+VDS drain-source voltage - - 60 V
+VGS gate-source voltage
+Tamb = 25 °C
+-20 - 20 V
+ID drain current VGS = 10 V; Tamb = 25 °C [1] - - 350 mA
+Static characteristics
+RDSon drain-source on-state
+resistance
+VGS = 10 V; ID = 500 mA; tp ≤  300 µs;
+δ ≤  0.01; Tj = 25 °C
+- 1 1.6 Ω
+[1] Device mounted on an FR4 PCB, single-sided copper, tin-plated, mounting pad for drain 1 cm2.
+Nexperia 2N7002BK
+60 V, 350 mA N-channel Trench MOSFET
+5.  Pinning information
+Table 2. Pinning information
+Pin Symbol Description Simplified outline Graphic symbol
+1 G gate
+2 S source
+3 D drain
+1 2
+3
+SOT23
+017aaa000
+G
+D
+S
+6.  Ordering information
+Table 3. Ordering information
+PackageType number
+Name Description Version
+2N7002BK SOT23 plastic, surface-mounted package; 3 terminals; 1.9 mm
+pitch; 2.9 mm x 1.3 mm x 1 mm body
+SOT23
+7.  Marking
+Table 4. Marking codes
+Type number Marking code[1]
+2N7002BK LN%
+[1] % = placeholder for manufacturing site code
+2N7002BK All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2024. All rights reserved
+Product data sheet 17 October 2024 2 / 15
+Nexperia 2N7002BK
+60 V, 350 mA N-channel Trench MOSFET
+8.  Limiting values
+Table 5. Limiting values
+In accordance with the Absolute Maximum Rating System (IEC 60134).
+Symbol Parameter Conditions Min Max Unit
+VDS drain-source voltage - 60 V
+VGS gate-source voltage
+Tamb = 25 °C
+-20 20 V
+VGS = 10 V; Tamb = 25 °C [1] - 350 mAID drain current
+VGS = 10 V; Tamb = 100 °C [1] - 245 mA
+IDM peak drain current Tamb = 25 °C; single pulse; tp ≤  10 µs - 1.2 A
+[2] - 370 mWTamb = 25 °C
+[1] - 440 mW
+Ptot total power dissipation
+Tsp = 25 °C - 1.2 W
+Tj junction temperature - 150 °C
+Tamb ambient temperature -55 150 °C
+Tstg storage temperature -65 150 °C
+Source-drain diode
+IS source current Tamb = 25 °C [1] - 350 mA
+ESD maximum rating
+VESD electrostatic discharge
+voltage
+HBM [3] - 2 kV
+[1] Device mounted on an FR4 PCB, single-sided copper, tin-plated, mounting pad for drain 1 cm2.
+[2] Device mounted on an FR4 Printed-Circuit Board (PCB), single-sided copper, tin-plated and standard footprint.
+[3] Measured between all pins.
+Tamb (°C)
+-75 17512525 75-25
+017aaa001
+40
+80
+120
+Pder
+(%)
+0
+Fig. 1. Normalized total power dissipation as a
+function of ambient temperature
+Tamb (°C)
+-75 17512525 75-25
+017aaa002
+40
+80
+120
+Ider
+(%)
+0
+Fig. 2. Normalized continuous drain current as a
+function of ambient temperature
+2N7002BK All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2024. All rights reserved
+Product data sheet 17 October 2024 3 / 15
+Nexperia 2N7002BK
+60 V, 350 mA N-channel Trench MOSFET
+017aaa036
+10- 1
+10- 2
+1
+10
+ID 
+(A)
+10- 3
+VDS (V)
+10- 1 102101
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+Limit RDSon = VDS/ID
+IDM = single pulse
+(1) tp = 100 μs
+(2) tp = 1 ms
+(3) tp = 10 ms
+(4) tp = 100 ms
+(5) DC; Tsp = 25 °C
+(6) DC; Tamb = 25 °C; drain mounting pad 1 cm2
+Fig. 3. Safe operating area; junction to ambient; continuous and peak drain currents as a function of drain-
+source voltage
+2N7002BK All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2024. All rights reserved
+Product data sheet 17 October 2024 4 / 15
+Nexperia 2N7002BK
+60 V, 350 mA N-channel Trench MOSFET
+9.  Thermal characteristics
+Table 6. Thermal characteristics
+Symbol Parameter Conditions Min Typ Max Unit
+[1] - 295 340 K/WRth(j-a) thermal resistance from
+junction to ambient
+in free air
+[2] - 250 285 K/W
+Rth(j-sp) thermal resistance from
+junction to solder point
+- - 105 K/W
+[1] Device mounted on an FR4 PCB, single-sided copper, tin-plated and standard footprint.
+[2] Device mounted on an FR4 PCB, single-sided copper, tin-plated, mounting pad for drain 1 cm2.
+017aaa037
+tp (s)
+10- 3 102 10310110- 2 10- 1
+102
+10
+103
+Zth(j-a) 
+(K/W)
+1
+duty cycle = 1
+0.75
+0.5
+0.33
+0.25 0.2
+0.1 0.05
+0.02
+0.010
+FR4 PCB, standard footprint
+Fig. 4. Transient thermal impedance from junction to ambient as a function of pulse duration; typical values
+017aaa038
+tp (s)
+10- 3 102 10310110- 2 10- 1
+102
+10
+103
+Zth(j-a) 
+(K/W)
+1
+duty cycle = 1
+0.75
+0.5
+0.33
+0.25 0.2
+0.1 0.05
+0.02
+0.010
+FR4 PCB, mounting pad for drain 1 cm2
+Fig. 5. Transient thermal impedance from junction to ambient as a function of pulse duration; typical values
+2N7002BK All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2024. All rights reserved
+Product data sheet 17 October 2024 5 / 15
+Nexperia 2N7002BK
+60 V, 350 mA N-channel Trench MOSFET
+10.  Characteristics
+Table 7. Characteristics
+Symbol Parameter Conditions Min Typ Max Unit
+Static characteristics
+V(BR)DSS drain-source
+breakdown voltage
+ID = 10 µA; VGS = 0 V; Tj = 25 °C 60 - - V
+VGSth gate-source threshold
+voltage
+ID = 250 µA; VDS = VGS; Tj = 25 °C 1.1 1.6 2.1 V
+VDS = 60 V; VGS = 0 V; Tj = 25 °C - - 1 µAIDSS drain leakage current
+VDS = 60 V; VGS = 0 V; Tj = 150 °C - - 10 µA
+VGS = 20 V; VDS = 0 V; Tj = 25 °C - - 10 µAIGSS gate leakage current
+VGS = -20 V; VDS = 0 V; Tj = 25 °C - - -10 µA
+VGS = 5 V; ID = 50 mA; tp ≤  300 µs; δ ≤
+ 0.01; Tj = 25 °C
+- 1.3 2 ΩRDSon drain-source on-state
+resistance
+VGS = 10 V; ID = 500 mA; tp ≤  300 µs;
+δ ≤  0.01; Tj = 25 °C
+- 1 1.6 Ω
+gfs forward
+transconductance
+VDS = 10 V; ID = 200 mA; tp ≤  300 µs;
+δ ≤  0.01; Tj = 25 °C
+- 550 - mS
+Dynamic characteristics
+QG(tot) total gate charge - 0.5 0.6 nC
+QGS gate-source charge - 0.2 - nC
+QGD gate-drain charge
+VDS = 30 V; ID = 300 mA; VGS = 4.5 V;
+Tj = 25 °C
+- 0.1 - nC
+Ciss input capacitance - 33 50 pF
+Coss output capacitance - 7 - pF
+Crss reverse transfer
+capacitance
+VDS = 10 V; f = 1 MHz; VGS = 0 V;
+Tj = 25 °C
+- 4 - pF
+td(on) turn-on delay time - 5 10 ns
+tr rise time - 6 - ns
+td(off) turn-off delay time - 12 24 ns
+tf fall time
+VDS = 50 V; RL = 250 Ω; VGS = 10 V;
+RG(ext) = 6 Ω; Tj = 25 °C
+- 7 - ns
+Source-drain diode
+VSD source-drain voltage IS = 115 mA; VGS = 0 V; Tj = 25 °C 0.47 0.75 1.1 V
+2N7002BK All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2024. All rights reserved
+Product data sheet 17 October 2024 6 / 15
+Nexperia 2N7002BK
+60 V, 350 mA N-channel Trench MOSFET
+VDS (V)
+0.0 4.03.01.0 2.0
+017aaa039
+0.4
+0.5
+0.3
+0.2
+0.1
+0.6
+0.7
+ID 
+(A)
+0.0
+3.5 V
+VGS = 4.0 V
+3.0 V 
+2.75 V
+2.5 V 
+3.25 V
+Tamb = 25 °C
+Fig. 6. Output characteristics: drain current as a
+function of drain-source voltage; typical values
+017aaa040
+VGS (V)
+0.0 3.02.01.0
+10- 4
+10- 5
+10- 3
+ID 
+(A)
+10- 6
+(2)(1) (3)
+Tamb = 25 °C; VDS = 5 V
+(1) minimum values
+(2) typical values
+(3) maximum values
+Fig. 7. Sub-threshold drain current as a function of
+gate-source voltage
+ID (A)
+0.0 1.00.80.4 0.60.2
+017aaa041
+2.0
+4.0
+6.0
+RDSon 
+(Ω)
+0.0
+(1)
+(2)
+(3)
+(4) 
+(5) 
+Tamb = 25 °C
+(1) VGS = 3.25 V
+(2) VGS = 3.5 V
+(3) VGS = 4 V
+(4) VGS = 5 V
+(5) VGS = 10 V
+Fig. 8. Drain-source on-state resistance as a function
+of drain current; typical values
+VGS (V)
+0.0 10.08.04.0 6.02.0
+017aaa042
+2.0
+4.0
+6.0
+RDSon 
+(Ω)
+0.0
+(1) 
+(2) 
+ID = 500 mA
+(1) Tamb = 150 °C
+(2) Tamb = 25 °C
+Fig. 9. Drain-source on-state resistance as a function
+of gate-source voltage; typical values
+2N7002BK All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2024. All rights reserved
+Product data sheet 17 October 2024 7 / 15
+Nexperia 2N7002BK
+60 V, 350 mA N-channel Trench MOSFET
+VGS (V)
+0.0 5.04.02.0 3.01.0
+017aaa043
+0.4
+0.6
+0.2
+0.8
+1.0
+ID 
+(A)
+0.0
+(1) (2)
+VDS > ID x RDSon
+(1) Tj = 25 °C
+(2) Tj = 150 °C
+Fig. 10. Transfer characteristics: drain current as a
+function of gate-source voltage; typical values
+Tamb (°C)
+- 60 1801200 60
+017aaa044
+1.2
+0.6
+1.8
+2.4
+a
+0.0
+Fig. 11. Normalized drain-source on-state resistance
+as a function of ambient temperature; typical
+values
+Tamb (°C)
+- 60 1801200 60
+017aaa045
+1.0
+2.0
+3.0
+VGS(th) 
+(V)
+0.0
+(2)
+(1)
+(3)
+ID = 0.25 mA; VDS = VGS
+(1) maximum values
+(2) typical values
+(3) minimum values
+Fig. 12. Gate-source threshold voltage as a function of
+ambient temperature
+017aaa046
+VDS (V)
+10- 1 102101
+10
+102
+C 
+(pF)
+1
+(2)
+(1)
+(3)
+f = 1 MHz; VGS = 0 V
+(1) Ciss
+(2) Coss
+(3) Crss
+Fig. 13. Input, output and reverse transfer capacitances
+as a function of drain-source voltage; typical
+values
+2N7002BK All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2024. All rights reserved
+Product data sheet 17 October 2024 8 / 15
+Nexperia 2N7002BK
+60 V, 350 mA N-channel Trench MOSFET
+QG (nC)
+0.0 0.80.60.2 0.4
+017aaa047
+2.0
+3.0
+1.0
+4.0
+5.0
+VGS 
+(V)
+0.0
+ID = 300 mA; VDS = 30 V; Tamb = 25 °C
+Fig. 14. Gate-source voltage as a function of gate
+charge; typical values
+003aaa508
+VGS
+VGS(th)
+QGS1
+QGS2
+QGD
+VDS
+QG(tot)
+ID
+QGS
+VGS(pl)
+Fig. 15. Gate charge waveform definitions
+VSD (V)
+0.0 1.20.80.4
+017aaa048
+0.4
+0.8
+1.2
+IS 
+(A)
+0.0
+(1) (2)
+VGS = 0 V
+(1) Tamb = 150 °C
+(2) Tamb = 25 °C
+Fig. 16. Source current as a function of source-drain voltage; typical values
+2N7002BK All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2024. All rights reserved
+Product data sheet 17 October 2024 9 / 15
+Nexperia 2N7002BK
+60 V, 350 mA N-channel Trench MOSFET
+11.  Test information
+t1
+t2
+P
+t
+006aaa812
+ duty cycle δ =
+t1
+t2
+Fig. 17. Duty cycle definition
+Quality information
+This product has been qualified in accordance with the Automotive Electronics Council (AEC)
+standard Q101 - Stress test qualification for discrete semiconductors, and is suitable for use in
+automotive applications.
+2N7002BK All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2024. All rights reserved
+Product data sheet 17 October 2024 10 / 15
+Nexperia 2N7002BK
+60 V, 350 mA N-channel Trench MOSFET
+12.  Package outline
+ReferencesOutline
+version
+European
+projection Issue date
+IEC JEDEC JEITA
+SOT23 TO-236AB
+sot023_po
+14-06-19
+14-09-22
+Plastic surface-mounted package; 3 leads SOT23
+bp
+D
+A
+A1
+Lp
+Q
+HE
+E
+0 1 2 mm
+scale
+c1 2
+3
+B
+w B
+e
+e1
+v A
+A X
+Unit
+mm
+max
+nom
+min
+1.1 0.1 0.15 3.0 1.4
+0.2
+A
+Dimensions (mm are the original dimensions)
+A1 bp
+0.48
+c D E e e1
+0.95
+HE Lp Q v w
+0.11.9
+2.1 0.150.9 0.09 2.8 1.20.38
+2.5 0.45
+0.45
+0.55
+detail X
+Fig. 18. Package outline SOT23
+2N7002BK All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2024. All rights reserved
+Product data sheet 17 October 2024 11 / 15
+Nexperia 2N7002BK
+60 V, 350 mA N-channel Trench MOSFET
+13.  Soldering
+solder lands
+solder resist
+occupied area
+solder paste
+sot023_fr
+0.5
+(3×)
+0.6
+(3×)
+0.6
+(3×)
+0.7
+(3×)
+3
+1
+3.3
+2.9
+1.7
+1.9
+2
+Dimensions in mm
+Fig. 19. Reflow soldering footprint for SOT23
+solder lands
+solder resist
+occupied area
+preferred transport direction during soldering
+sot023_fw
+2.8
+4.5
+1.4
+4.6
+1.4
+(2×)
+1.2
+(2×)
+2.2
+2.6
+Dimensions in mm
+Fig. 20. Wave soldering footprint for SOT23
+2N7002BK All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2024. All rights reserved
+Product data sheet 17 October 2024 12 / 15
+Nexperia 2N7002BK
+60 V, 350 mA N-channel Trench MOSFET
+14.  Revision history
+Table 8. Revision history
+Data sheet ID Release date Data sheet status Change notice Supersedes
+2N7002BK v.2 20241017 Product data sheet - 2N7002BK v.1
+Modifications: • Chapter "Characteristics": Conditions corrected for parameters td(on), tr, td(off), tf
+• Chapter "Characteristics": Conditions corrected for Fig. 14
+2N7002BK v.1 20100617 Product data sheet - -
+2N7002BK All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2024. All rights reserved
+Product data sheet 17 October 2024 13 / 15
+Nexperia 2N7002BK
+60 V, 350 mA N-channel Trench MOSFET
+15.  Legal information
+Data sheet status
+Document status
+[1][2]
+Product
+status [3]
+Definition
+Objective [short]
+data sheet
+Development This document contains data from
+the objective specification for
+product development.
+Preliminary [short]
+data sheet
+Qualification This document contains data from
+the preliminary specification.
+Product [short]
+data sheet
+Production This document contains the product
+specification.
+[1] Please consult the most recently issued document before initiating or
+completing a design.
+[2] The term 'short data sheet' is explained in section "Definitions".
+[3] The product status of device(s) described in this document may have
+changed since this document was published and may differ in case of
+multiple devices. The latest product status information is available on
+the internet at https://www.nexperia.com.
+Definitions
+Draft — The document is a draft version only. The content is still under
+internal review and subject to formal approval, which may result in
+modifications or additions. Nexperia does not give any representations or
+warranties as to the accuracy or completeness of information included herein
+and shall have no liability for the consequences of use of such information.
+Short data sheet — A short data sheet is an extract from a full data sheet
+with the same product type number(s) and title. A short data sheet is
+intended for quick reference only and should not be relied upon to contain
+detailed and full information. For detailed and full information see the relevant
+full data sheet, which is available on request via the local Nexperia sales
+office. In case of any inconsistency or conflict with the short data sheet, the
+full data sheet shall prevail.
+Product specification — The information and data provided in a Product
+data sheet shall define the specification of the product as agreed between
+Nexperia and its customer, unless Nexperia and customer have explicitly
+agreed otherwise in writing. In no event however, shall an agreement be
+valid in which the Nexperia product is deemed to offer functions and qualities
+beyond those described in the Product data sheet.
+Disclaimers
+Limited warranty and liability — Information in this document is believed
+to be accurate and reliable. However, Nexperia does not give any
+representations or warranties, expressed or implied, as to the accuracy
+or completeness of such information and shall have no liability for the
+consequences of use of such information. Nexperia takes no responsibility
+for the content in this document if provided by an information source outside
+of Nexperia.
+In no event shall Nexperia be liable for any indirect, incidental, punitive,
+special or consequential damages (including - without limitation - lost
+profits, lost savings, business interruption, costs related to the removal
+or replacement of any products or rework charges) whether or not such
+damages are based on tort (including negligence), warranty, breach of
+contract or any other legal theory.
+Notwithstanding any damages that customer might incur for any reason
+whatsoever, Nexperia’s aggregate and cumulative liability towards customer
+for the products described herein shall be limited in accordance with the
+Terms and conditions of commercial sale of Nexperia.
+Right to make changes — Nexperia reserves the right to make changes
+to information published in this document, including without limitation
+specifications and product descriptions, at any time and without notice. This
+document supersedes and replaces all information supplied prior to the
+publication hereof.
+Suitability for use in automotive applications — This Nexperia product
+has been qualified for use in automotive applications. Unless otherwise
+agreed in writing, the product is not designed, authorized or warranted to
+be suitable for use in life support, life-critical or safety-critical systems or
+equipment, nor in applications where failure or malfunction of an Nexperia
+product can reasonably be expected to result in personal injury, death or
+severe property or environmental damage. Nexperia and its suppliers accept
+no liability for inclusion and/or use of Nexperia products in such equipment or
+applications and therefore such inclusion and/or use is at the customer's own
+risk.
+Quick reference data — The Quick reference data is an extract of the
+product data given in the Limiting values and Characteristics sections of this
+document, and as such is not complete, exhaustive or legally binding.
+Applications — Applications that are described herein for any of these
+products are for illustrative purposes only. Nexperia makes no representation
+or warranty that such applications will be suitable for the specified use
+without further testing or modification.
+Customers are responsible for the design and operation of their applications
+and products using Nexperia products, and Nexperia accepts no liability for
+any assistance with applications or customer product design. It is customer’s
+sole responsibility to determine whether the Nexperia product is suitable
+and fit for the customer’s applications and products planned, as well as
+for the planned application and use of customer’s third party customer(s).
+Customers should provide appropriate design and operating safeguards to
+minimize the risks associated with their applications and products.
+Nexperia does not accept any liability related to any default, damage, costs
+or problem which is based on any weakness or default in the customer’s
+applications or products, or the application or use by customer’s third party
+customer(s). Customer is responsible for doing all necessary testing for the
+customer’s applications and products using Nexperia products in order to
+avoid a default of the applications and the products or of the application or
+use by customer’s third party customer(s). Nexperia does not accept any
+liability in this respect.
+Limiting values — Stress above one or more limiting values (as defined in
+the Absolute Maximum Ratings System of IEC 60134) will cause permanent
+damage to the device. Limiting values are stress ratings only and (proper)
+operation of the device at these or any other conditions above those
+given in the Recommended operating conditions section (if present) or the
+Characteristics sections of this document is not warranted. Constant or
+repeated exposure to limiting values will permanently and irreversibly affect
+the quality and reliability of the device.
+Terms and conditions of commercial sale — Nexperia products are
+sold subject to the general terms and conditions of commercial sale, as
+published at http://www.nexperia.com/profile/terms, unless otherwise agreed
+in a valid written individual agreement. In case an individual agreement is
+concluded only the terms and conditions of the respective agreement shall
+apply. Nexperia hereby expressly objects to applying the customer’s general
+terms and conditions with regard to the purchase of Nexperia products by
+customer.
+No offer to sell or license — Nothing in this document may be interpreted
+or construed as an offer to sell products that is open for acceptance or the
+grant, conveyance or implication of any license under any copyrights, patents
+or other industrial or intellectual property rights.
+Export control — This document as well as the item(s) described herein
+may be subject to export control regulations. Export might require a prior
+authorization from competent authorities.
+Translations — A non-English (translated) version of a document is for
+reference only. The English version shall prevail in case of any discrepancy
+between the translated and English versions.
+Trademarks
+Notice: All referenced brands, product names, service names and
+trademarks are the property of their respective owners.
+2N7002BK All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2024. All rights reserved
+Product data sheet 17 October 2024 14 / 15
+Nexperia 2N7002BK
+60 V, 350 mA N-channel Trench MOSFET
+Contents
+1.  General description......................................................1
+2.  Features and benefits .................................................. 1
+3.  Applications.................................................................. 1
+4.  Quick reference data ....................................................1
+5.  Pinning information......................................................2
+6.  Ordering information....................................................2
+7.  Marking.......................................................................... 2
+8.  Limiting values............................................................. 3
+9.  Thermal characteristics............................................... 5
+10.  Characteristics............................................................6
+11.  Test information........................................................10
+12.  Package outline........................................................ 11
+13.  Soldering................................................................... 12
+14.  Revision history........................................................13
+15.  Legal information ......................................................14
+© Nexperia B.V. 2024. All rights reserved
+For more information, please visit: http://www.nexperia.com
+For sales office addresses, please send an email to: salesaddresses@nexperia.com
+Date of release: 17 October 2024
+2N7002BK All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2024. All rights reserved
+Product data sheet 17 October 2024 15 / 15

@@ -1,0 +1,17 @@
+
+* Sim6 LLC ISEN Sense Margin: v2_2_R316_6p8R_989W_OCP_380V
+V_hb hb_sw 0 PULSE(0 380.0 0 40n 40n 6.2100000e-06 1.2500000e-05)
+L_r hb_sw res_n 22u
+L_m res_n cr_ret 110u
+R_ac res_n cr_ret 32.62
+C_r cr_ret 0 99n IC=190.0
+C_311 cr_ret isen_raw 1n IC=190.0
+D_304 0 isen_raw D_4148
+D_305 isen_raw isen_sense D_4148
+R_316 isen_sense 0 6.80
+R_319 isen_sense isen_pin 100
+C_312 isen_pin 0 1n
+.model D_4148 D(Is=2.52n Rs=0.568 N=1.752)
+.options method=gear
+.tran 20n 5.0000000e-04 4.0000000e-04 uic
+.end

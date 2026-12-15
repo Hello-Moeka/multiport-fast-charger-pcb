@@ -1,0 +1,14 @@
+{
+  "components": 235,
+  "top": 106,
+  "bottom": 129,
+  "scope": "All native PCB pads compared to current full schematic netlist; independent A-output topology assertions from DS029 v1.7 page 11.",
+  "native_DRC": {
+    "Connection Error": 451
+  },
+  "failures": [],
+  "limitations": [
+    "Complete output power/Kelvin routing and full ERC/thermal/manufacturing qualification remain unfinished.",
+    "Connected SW power copper still needs conductor and via thermal/current review."
+  ]
+}

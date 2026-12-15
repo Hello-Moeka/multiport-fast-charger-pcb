@@ -1,0 +1,17 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"success\": true,\n  \"requested\": true,\n  \"note\": \"EasyEDA opened a confirmation dialog in its UI — ask the user to approve it, then verify with pcb_components before assuming the sync completed.\"\n}"
+      }
+    ],
+    "structuredContent": {
+      "success": true,
+      "requested": true,
+      "note": "EasyEDA opened a confirmation dialog in its UI — ask the user to approve it, then verify with pcb_components before assuming the sync completed."
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

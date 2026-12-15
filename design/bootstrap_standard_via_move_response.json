@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "result": {
+    "updated": [
+      "C112",
+      "C212",
+      "C312",
+      "C412"
+    ],
+    "status": "electrical_core_relayout_unrouted"
+  },
+  "windowId": "def9a17e-45a5-4c1c-884b-450009cb46a2"
+}

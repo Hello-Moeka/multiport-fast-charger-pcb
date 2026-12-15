@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "result": {
+    "pourBorderId": "2d5140e93d92172f",
+    "returned": {
+      "id": "2d5140e93d92172f",
+      "regions": 144
+    },
+    "error": null,
+    "poured": [
+      {
+        "id": "2d5140e93d92172f",
+        "borderId": "2d5140e93d92172f",
+        "regions": 144
+      }
+    ]
+  },
+  "windowId": "def9a17e-45a5-4c1c-884b-450009cb46a2"
+}

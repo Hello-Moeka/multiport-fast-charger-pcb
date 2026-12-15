@@ -1,0 +1,38 @@
+{
+  "C1": {
+    "L_DP_mm": 77.99,
+    "L_DM_mm": 77.998,
+    "delta_L_mm": 0.008,
+    "gnd_vias_added": 2
+  },
+  "C2": {
+    "L_DP_mm": 77.998,
+    "L_DM_mm": 78.226,
+    "delta_L_mm": 0.228,
+    "gnd_vias_added": 1
+  },
+  "C3": {
+    "L_DP_mm": 77.991,
+    "L_DM_mm": 78.222,
+    "delta_L_mm": 0.231,
+    "gnd_vias_added": 1
+  },
+  "C4": {
+    "L_DP_mm": 77.998,
+    "L_DM_mm": 78.224,
+    "delta_L_mm": 0.226,
+    "gnd_vias_added": 1
+  },
+  "A1": {
+    "L_DP_mm": 70.226,
+    "L_DM_mm": 70.226,
+    "delta_L_mm": 0.0,
+    "gnd_vias_added": 1
+  },
+  "A2": {
+    "L_DP_mm": 70.226,
+    "L_DM_mm": 70.226,
+    "delta_L_mm": 0.0,
+    "gnd_vias_added": 1
+  }
+}

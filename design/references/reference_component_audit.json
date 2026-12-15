@@ -1,0 +1,5990 @@
+[
+  {
+    "designator": "U2",
+    "name": "SW3566H",
+    "manufacturer_part": "SW3566H",
+    "lcsc": "C5444674",
+    "footprint": "QFN-32_L4.0-W4.0-P0.40-BL-EP2.8",
+    "source_id": "56d3f6e9ca3254f9",
+    "x": 240,
+    "y": -1490,
+    "pins": {
+      "1": {
+        "name": "DM1",
+        "net": "DM_1_1"
+      },
+      "2": {
+        "name": "CC11",
+        "net": "CC1_1"
+      },
+      "3": {
+        "name": "CC21",
+        "net": "CC2_1"
+      },
+      "4": {
+        "name": "DP2",
+        "net": "DP_1_2"
+      },
+      "5": {
+        "name": "DM2",
+        "net": "DM_1_2"
+      },
+      "6": {
+        "name": "CC12",
+        "net": ""
+      },
+      "7": {
+        "name": "CC22",
+        "net": ""
+      },
+      "8": {
+        "name": "COMP",
+        "net": "$1N48"
+      },
+      "9": {
+        "name": "GPIO0",
+        "net": "$1N40"
+      },
+      "10": {
+        "name": "GPIO1",
+        "net": ""
+      },
+      "11": {
+        "name": "GPIO2",
+        "net": ""
+      },
+      "12": {
+        "name": "GPIO3",
+        "net": ""
+      },
+      "13": {
+        "name": "GPIO6",
+        "net": ""
+      },
+      "14": {
+        "name": "GPIO7",
+        "net": ""
+      },
+      "15": {
+        "name": "VDD5V",
+        "net": "$1N39"
+      },
+      "16": {
+        "name": "VD",
+        "net": ""
+      },
+      "17": {
+        "name": "VDD3V3",
+        "net": "$1N36"
+      },
+      "18": {
+        "name": "LG",
+        "net": "$1N25"
+      },
+      "19": {
+        "name": "BST",
+        "net": "$1N24"
+      },
+      "20": {
+        "name": "SW",
+        "net": "$1N29"
+      },
+      "21": {
+        "name": "HG",
+        "net": "$1N26"
+      },
+      "22": {
+        "name": "VIN",
+        "net": "+32V"
+      },
+      "23": {
+        "name": "GATE1",
+        "net": "GATE1_1"
+      },
+      "24": {
+        "name": "VBUS1",
+        "net": "$1N10"
+      },
+      "25": {
+        "name": "CSN1",
+        "net": "CSP1_1"
+      },
+      "26": {
+        "name": "CSP1",
+        "net": "CSN1_1"
+      },
+      "27": {
+        "name": "DSC",
+        "net": "CSP1_1"
+      },
+      "28": {
+        "name": "CSP2",
+        "net": "CSP1_1"
+      },
+      "29": {
+        "name": "CSN2",
+        "net": "CSN2_1"
+      },
+      "30": {
+        "name": "GATE2",
+        "net": "GATE1_2"
+      },
+      "31": {
+        "name": "VBUS2",
+        "net": "$1N108"
+      },
+      "32": {
+        "name": "DP1",
+        "net": "DP_1_1"
+      },
+      "33": {
+        "name": "EPAD",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C3",
+    "name": "2.2nF",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "f314c4c61522f532",
+    "x": 90,
+    "y": -1500,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N50"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C4",
+    "name": "100pF",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "362e0c3d29d6d822",
+    "x": 105,
+    "y": -1480,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N48"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C6",
+    "name": "10u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "8d4b84e9b687f5c7",
+    "x": 150,
+    "y": -1430,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N39"
+      }
+    }
+  },
+  {
+    "designator": "C8",
+    "name": "1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "1e6b006cb054eeee",
+    "x": 150,
+    "y": -1410,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N36"
+      }
+    }
+  },
+  {
+    "designator": "C7",
+    "name": "0.1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "6abffd3026419e0f",
+    "x": 425,
+    "y": -1425,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N24"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N29"
+      }
+    }
+  },
+  {
+    "designator": "R2",
+    "name": "20K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "48f7d45d1b6293d4",
+    "x": 130,
+    "y": -1500,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N50"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N48"
+      }
+    }
+  },
+  {
+    "designator": "R5",
+    "name": "10K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "fa4963b69db5cc94",
+    "x": 90,
+    "y": -1445,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N40"
+      }
+    }
+  },
+  {
+    "designator": "R7",
+    "name": "0R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "6c4ccec6e40349e3",
+    "x": 420,
+    "y": -1400,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N25"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N28"
+      }
+    }
+  },
+  {
+    "designator": "R4",
+    "name": "0R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "4ccf488e60966c78",
+    "x": 415,
+    "y": -1460,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N26"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N27"
+      }
+    }
+  },
+  {
+    "designator": "R3",
+    "name": "510R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0402",
+    "source_id": "f66f93bfb7a567ac",
+    "x": 400,
+    "y": -1500,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N10"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS_1_1"
+      }
+    }
+  },
+  {
+    "designator": "Q3",
+    "name": "JMSL0406AG",
+    "manufacturer_part": "JMSL0406AG",
+    "lcsc": "C85091",
+    "footprint": "DFN-8_L5.1-W5.7-P1.27-LS6.1-BL",
+    "source_id": "aaf7e823ecd790d0",
+    "x": 460,
+    "y": -1400,
+    "pins": {
+      "2": {
+        "name": "S",
+        "net": "GND"
+      },
+      "4": {
+        "name": "G",
+        "net": "$1N28"
+      },
+      "6": {
+        "name": "D",
+        "net": "$1N29"
+      }
+    }
+  },
+  {
+    "designator": "Q1",
+    "name": "JMSL0406AG",
+    "manufacturer_part": "JMSL0406AG",
+    "lcsc": "C85091",
+    "footprint": "DFN-8_L5.1-W5.7-P1.27-LS6.1-BL",
+    "source_id": "6215d445e8bebac4",
+    "x": 460,
+    "y": -1460,
+    "pins": {
+      "2": {
+        "name": "S",
+        "net": "$1N29"
+      },
+      "4": {
+        "name": "G",
+        "net": "$1N27"
+      },
+      "6": {
+        "name": "D",
+        "net": "+32V"
+      }
+    }
+  },
+  {
+    "designator": "R6",
+    "name": "0.003R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R1206",
+    "source_id": "5012b4c933e8a1c6",
+    "x": 710,
+    "y": -1435,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "CSP1_1"
+      },
+      "2": {
+        "name": "2",
+        "net": "CSN1_1"
+      }
+    }
+  },
+  {
+    "designator": "Q2",
+    "name": "VS4620GEMC",
+    "manufacturer_part": "VS4620GEMC",
+    "lcsc": "C3036317",
+    "footprint": "DFN-8_L3.2-W3.1-P0.65-LS3.4-BL",
+    "source_id": "1640c3b43faae49e",
+    "x": 770,
+    "y": -1425,
+    "pins": {
+      "1": {
+        "name": "S",
+        "net": "VBUS_1_1"
+      },
+      "2": {
+        "name": "S",
+        "net": "VBUS_1_1"
+      },
+      "3": {
+        "name": "S",
+        "net": "VBUS_1_1"
+      },
+      "4": {
+        "name": "G",
+        "net": "GATE1_1"
+      },
+      "5": {
+        "name": "D",
+        "net": "CSN1_1"
+      },
+      "6": {
+        "name": "D",
+        "net": "CSN1_1"
+      },
+      "7": {
+        "name": "D",
+        "net": "CSN1_1"
+      },
+      "8": {
+        "name": "D",
+        "net": "CSN1_1"
+      },
+      "9": {
+        "name": "D",
+        "net": "CSN1_1"
+      }
+    }
+  },
+  {
+    "designator": "C13",
+    "name": "10U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1206_3",
+    "source_id": "44c34e12b872d0b4",
+    "x": 840,
+    "y": -1415,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS_1_1"
+      }
+    }
+  },
+  {
+    "designator": "C2",
+    "name": "22U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1210_1",
+    "source_id": "c26dd53d16ebac14",
+    "x": 535,
+    "y": -1550,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "+32V"
+      }
+    }
+  },
+  {
+    "designator": "C11",
+    "name": "22U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1210_1",
+    "source_id": "5b2db615106d7b05",
+    "x": 620,
+    "y": -1415,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS1"
+      }
+    }
+  },
+  {
+    "designator": "C12",
+    "name": "22U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1210_1",
+    "source_id": "f1cb08762245d1bd",
+    "x": 645,
+    "y": -1415,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS1"
+      }
+    }
+  },
+  {
+    "designator": "C14",
+    "name": "0.1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "f88838ebca44af00",
+    "x": 1520,
+    "y": -1540,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "+3.3V"
+      }
+    }
+  },
+  {
+    "designator": "C15",
+    "name": "0.1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "4fb4df6b643d853e",
+    "x": 1555,
+    "y": -1540,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "+3.3V"
+      }
+    }
+  },
+  {
+    "designator": "C16",
+    "name": "0.1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "bcb4934c340c2a6d",
+    "x": 1590,
+    "y": -1540,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "+3.3V"
+      }
+    }
+  },
+  {
+    "designator": "C17",
+    "name": "0.1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "31302cb054533b7b",
+    "x": 1625,
+    "y": -1540,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "+3.3V"
+      }
+    }
+  },
+  {
+    "designator": "C19",
+    "name": "0.1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "1f14da8ed1ca7b3b",
+    "x": 1780,
+    "y": -1330,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "RESET"
+      }
+    }
+  },
+  {
+    "designator": "R10",
+    "name": "10K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "e2a93769247da8ae",
+    "x": 1780,
+    "y": -1370,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "RESET"
+      },
+      "2": {
+        "name": "2",
+        "net": "+3.3V"
+      }
+    }
+  },
+  {
+    "designator": "U1",
+    "name": "STM32F103RCT6TR",
+    "manufacturer_part": "STM32F103RCT6TR",
+    "lcsc": "C39704",
+    "footprint": "LQFP-64_L10.0-W10.0-P0.50-LS12.0-TL",
+    "source_id": "08f04c1c8ff16e18",
+    "x": 1545,
+    "y": -1200,
+    "pins": {
+      "1": {
+        "name": "VBAT",
+        "net": ""
+      },
+      "2": {
+        "name": "PC13-TAMPER-RTC",
+        "net": ""
+      },
+      "3": {
+        "name": "PC14-OSC32_IN",
+        "net": ""
+      },
+      "4": {
+        "name": "PC15-OSC32_OUT",
+        "net": ""
+      },
+      "5": {
+        "name": "PD0-OSC_IN",
+        "net": "$1N75"
+      },
+      "6": {
+        "name": "PD1-OSC_OUT",
+        "net": "$1N78"
+      },
+      "7": {
+        "name": "NRST",
+        "net": "RESET"
+      },
+      "8": {
+        "name": "PC0",
+        "net": ""
+      },
+      "9": {
+        "name": "PC1",
+        "net": ""
+      },
+      "10": {
+        "name": "PC2",
+        "net": ""
+      },
+      "11": {
+        "name": "PC3",
+        "net": ""
+      },
+      "12": {
+        "name": "VSSA",
+        "net": "GND"
+      },
+      "13": {
+        "name": "VDDA",
+        "net": "+3.3V"
+      },
+      "14": {
+        "name": "PA0-WKUP",
+        "net": "ADC_VOL_1"
+      },
+      "15": {
+        "name": "PA1",
+        "net": "ADC_VOL_2"
+      },
+      "16": {
+        "name": "PA2",
+        "net": "ADC_VOL_3"
+      },
+      "17": {
+        "name": "PA3",
+        "net": ""
+      },
+      "18": {
+        "name": "VSS_4",
+        "net": "GND"
+      },
+      "19": {
+        "name": "VDD_4",
+        "net": "+3.3V"
+      },
+      "20": {
+        "name": "PA4",
+        "net": "ADC_AMP_1"
+      },
+      "21": {
+        "name": "PA5",
+        "net": "ADC_AMP_2"
+      },
+      "22": {
+        "name": "PA6",
+        "net": "ADC_AMP_3"
+      },
+      "23": {
+        "name": "PA7",
+        "net": "ADC_AMP_4"
+      },
+      "24": {
+        "name": "PC4",
+        "net": ""
+      },
+      "25": {
+        "name": "PC5",
+        "net": ""
+      },
+      "26": {
+        "name": "PB0",
+        "net": "ADC_VOL_4"
+      },
+      "27": {
+        "name": "PB1",
+        "net": ""
+      },
+      "28": {
+        "name": "PB2",
+        "net": ""
+      },
+      "29": {
+        "name": "PB10",
+        "net": "LCD_DC"
+      },
+      "30": {
+        "name": "PB11",
+        "net": "LCD_RES"
+      },
+      "31": {
+        "name": "VSS_1",
+        "net": "GND"
+      },
+      "32": {
+        "name": "VDD_1",
+        "net": "+3.3V"
+      },
+      "33": {
+        "name": "PB12",
+        "net": ""
+      },
+      "34": {
+        "name": "PB13",
+        "net": "LCD_SCL"
+      },
+      "35": {
+        "name": "PB14",
+        "net": ""
+      },
+      "36": {
+        "name": "PB15",
+        "net": "LCD_SDA"
+      },
+      "37": {
+        "name": "PC6",
+        "net": ""
+      },
+      "38": {
+        "name": "PC7",
+        "net": ""
+      },
+      "39": {
+        "name": "PC8",
+        "net": ""
+      },
+      "40": {
+        "name": "PC9",
+        "net": ""
+      },
+      "41": {
+        "name": "PA8",
+        "net": ""
+      },
+      "42": {
+        "name": "PA9",
+        "net": ""
+      },
+      "43": {
+        "name": "PA10",
+        "net": ""
+      },
+      "44": {
+        "name": "PA11",
+        "net": ""
+      },
+      "45": {
+        "name": "PA12",
+        "net": ""
+      },
+      "46": {
+        "name": "PA13",
+        "net": "SWDIO"
+      },
+      "47": {
+        "name": "VSS_2",
+        "net": "GND"
+      },
+      "48": {
+        "name": "VDD_2",
+        "net": "+3.3V"
+      },
+      "49": {
+        "name": "PA14",
+        "net": "SWCLK"
+      },
+      "50": {
+        "name": "PA15",
+        "net": ""
+      },
+      "51": {
+        "name": "PC10",
+        "net": ""
+      },
+      "52": {
+        "name": "PC11",
+        "net": ""
+      },
+      "53": {
+        "name": "PC12",
+        "net": ""
+      },
+      "54": {
+        "name": "PD2",
+        "net": ""
+      },
+      "55": {
+        "name": "PB3",
+        "net": ""
+      },
+      "56": {
+        "name": "PB4",
+        "net": ""
+      },
+      "57": {
+        "name": "PB5",
+        "net": ""
+      },
+      "58": {
+        "name": "PB6",
+        "net": ""
+      },
+      "59": {
+        "name": "PB7",
+        "net": ""
+      },
+      "60": {
+        "name": "BOOT0",
+        "net": "GND"
+      },
+      "61": {
+        "name": "PB8",
+        "net": ""
+      },
+      "62": {
+        "name": "PB9",
+        "net": ""
+      },
+      "63": {
+        "name": "VSS_3",
+        "net": "GND"
+      },
+      "64": {
+        "name": "VDD_3",
+        "net": "+3.3V"
+      }
+    }
+  },
+  {
+    "designator": "X1",
+    "name": "8MHz",
+    "manufacturer_part": "TAXM8M4RDBCCT2T",
+    "lcsc": "C400090",
+    "footprint": "OSC-SMD_4P-L3.2-W2.5-BL",
+    "source_id": "23889da1e6692c69",
+    "x": 1530,
+    "y": -1335,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N75"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      },
+      "3": {
+        "name": "3",
+        "net": "$1N78"
+      },
+      "4": {
+        "name": "4",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C20",
+    "name": "22PF",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "d444c4865b517862",
+    "x": 1495,
+    "y": -1345,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N78"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C21",
+    "name": "22PF",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "ddce02f1d69ad2f7",
+    "x": 1560,
+    "y": -1345,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N75"
+      }
+    }
+  },
+  {
+    "designator": "U5",
+    "name": "WAFER-SH1.0-5PWB",
+    "manufacturer_part": "WAFER-SH1.0-5PWB",
+    "lcsc": "C3029344",
+    "footprint": "CONN-SMD_5P-P1.00_XUNPU_WAFER-SH1.0-5PWB",
+    "source_id": "69ab123423c05e52",
+    "x": 1770,
+    "y": -1515,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "+3.3V"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      },
+      "3": {
+        "name": "3",
+        "net": "RESET"
+      },
+      "4": {
+        "name": "4",
+        "net": "SWDIO"
+      },
+      "5": {
+        "name": "5",
+        "net": "SWCLK"
+      },
+      "6": {
+        "name": "6",
+        "net": "GND"
+      },
+      "7": {
+        "name": "7",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "U3",
+    "name": "",
+    "manufacturer_part": null,
+    "lcsc": null,
+    "footprint": "USB A+TYPE-C一体式插座",
+    "source_id": "1beb3dc70eed4637",
+    "x": 900,
+    "y": -920,
+    "pins": {
+      "1": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "2": {
+        "name": "D-",
+        "net": "DP_1_2"
+      },
+      "3": {
+        "name": "D+",
+        "net": "DM_1_2"
+      },
+      "4": {
+        "name": "Vbus",
+        "net": "VBUS_1_2"
+      },
+      "9": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "10": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "19": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "20": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "A1": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "A4": {
+        "name": "VBUS1",
+        "net": "VBUS_1_1"
+      },
+      "A5": {
+        "name": "CC1",
+        "net": "CC1_1"
+      },
+      "A6": {
+        "name": "DP1",
+        "net": "DP_1_1"
+      },
+      "A7": {
+        "name": "DN1",
+        "net": "DM_1_1"
+      },
+      "A8": {
+        "name": "SBU1",
+        "net": ""
+      },
+      "A9": {
+        "name": "VBUS1",
+        "net": "VBUS_1_1"
+      },
+      "A12": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "B1": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "B4": {
+        "name": "VBUS1",
+        "net": "VBUS_1_1"
+      },
+      "B5": {
+        "name": "CC2",
+        "net": "CC2_1"
+      },
+      "B6": {
+        "name": "DP2",
+        "net": "DP_1_1"
+      },
+      "B7": {
+        "name": "DN2",
+        "net": "DM_1_1"
+      },
+      "B8": {
+        "name": "SBU2",
+        "net": ""
+      },
+      "B9": {
+        "name": "VBUS1",
+        "net": "VBUS_1_1"
+      },
+      "B12": {
+        "name": "GND",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "R1",
+    "name": "510R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "dfd211f4c28e8388",
+    "x": 395,
+    "y": -1545,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N108"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS_1_2"
+      }
+    }
+  },
+  {
+    "designator": "U4",
+    "name": "10uH",
+    "manufacturer_part": "CSEB1090-150M",
+    "lcsc": "",
+    "footprint": "IND-SMD_L11.6-W10.5-P6.65",
+    "source_id": "0d24e49f5bdd1f21",
+    "x": 520,
+    "y": -1435,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N29"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS1"
+      }
+    }
+  },
+  {
+    "designator": "C9",
+    "name": "100uF",
+    "manufacturer_part": "118EC222",
+    "lcsc": "C5361261",
+    "footprint": "CAP-SMD_BD6.3-L6.6-W6.6-LS7.3-FD",
+    "source_id": "de010b17fc5bd106",
+    "x": 550,
+    "y": -1415,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "VBUS1"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C10",
+    "name": "100uF",
+    "manufacturer_part": "118EC222",
+    "lcsc": "C5361261",
+    "footprint": "CAP-SMD_BD6.3-L6.6-W6.6-LS7.3-FD",
+    "source_id": "801ecc9fc4572eb2",
+    "x": 585,
+    "y": -1415,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "VBUS1"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C1",
+    "name": "100uF",
+    "manufacturer_part": "118EC222",
+    "lcsc": "C5361261",
+    "footprint": "CAP-SMD_BD6.3-L6.6-W6.6-LS7.3-FD",
+    "source_id": "b85b0c857cce25d7",
+    "x": 495,
+    "y": -1550,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "+32V"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "R13",
+    "name": "0.003R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R1206",
+    "source_id": "7d5a4d101efc594a",
+    "x": 710,
+    "y": -1525,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "CSP1_1"
+      },
+      "2": {
+        "name": "2",
+        "net": "CSN2_1"
+      }
+    }
+  },
+  {
+    "designator": "Q4",
+    "name": "VS4620GEMC",
+    "manufacturer_part": "VS4620GEMC",
+    "lcsc": "C3036317",
+    "footprint": "DFN-8_L3.2-W3.1-P0.65-LS3.4-BL",
+    "source_id": "cca59a99d76a10eb",
+    "x": 770,
+    "y": -1515,
+    "pins": {
+      "1": {
+        "name": "S",
+        "net": "VBUS_1_2"
+      },
+      "2": {
+        "name": "S",
+        "net": "VBUS_1_2"
+      },
+      "3": {
+        "name": "S",
+        "net": "VBUS_1_2"
+      },
+      "4": {
+        "name": "G",
+        "net": "GATE1_2"
+      },
+      "5": {
+        "name": "D",
+        "net": "CSN2_1"
+      },
+      "6": {
+        "name": "D",
+        "net": "CSN2_1"
+      },
+      "7": {
+        "name": "D",
+        "net": "CSN2_1"
+      },
+      "8": {
+        "name": "D",
+        "net": "CSN2_1"
+      },
+      "9": {
+        "name": "D",
+        "net": "CSN2_1"
+      }
+    }
+  },
+  {
+    "designator": "C24",
+    "name": "10U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1206_3",
+    "source_id": "2e48d473be8812c9",
+    "x": 840,
+    "y": -1505,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS_1_2"
+      }
+    }
+  },
+  {
+    "designator": "U6",
+    "name": "SW3566H",
+    "manufacturer_part": "SW3566H",
+    "lcsc": "C5444674",
+    "footprint": "QFN-32_L4.0-W4.0-P0.40-BL-EP2.8",
+    "source_id": "7157b8f7cc8d9b8b",
+    "x": 240,
+    "y": -1150,
+    "pins": {
+      "1": {
+        "name": "DM1",
+        "net": "DM_2_1"
+      },
+      "2": {
+        "name": "CC11",
+        "net": "CC1_2"
+      },
+      "3": {
+        "name": "CC21",
+        "net": "CC2_2"
+      },
+      "4": {
+        "name": "DP2",
+        "net": "DP_2_2"
+      },
+      "5": {
+        "name": "DM2",
+        "net": "DM_2_2"
+      },
+      "6": {
+        "name": "CC12",
+        "net": ""
+      },
+      "7": {
+        "name": "CC22",
+        "net": ""
+      },
+      "8": {
+        "name": "COMP",
+        "net": "$1N410"
+      },
+      "9": {
+        "name": "GPIO0",
+        "net": "$1N407"
+      },
+      "10": {
+        "name": "GPIO1",
+        "net": ""
+      },
+      "11": {
+        "name": "GPIO2",
+        "net": ""
+      },
+      "12": {
+        "name": "GPIO3",
+        "net": ""
+      },
+      "13": {
+        "name": "GPIO6",
+        "net": ""
+      },
+      "14": {
+        "name": "GPIO7",
+        "net": ""
+      },
+      "15": {
+        "name": "VDD5V",
+        "net": "$1N406"
+      },
+      "16": {
+        "name": "VD",
+        "net": ""
+      },
+      "17": {
+        "name": "VDD3V3",
+        "net": "$1N404"
+      },
+      "18": {
+        "name": "LG",
+        "net": "$1N396"
+      },
+      "19": {
+        "name": "BST",
+        "net": "$1N395"
+      },
+      "20": {
+        "name": "SW",
+        "net": "$1N400"
+      },
+      "21": {
+        "name": "HG",
+        "net": "$1N397"
+      },
+      "22": {
+        "name": "VIN",
+        "net": "+32V"
+      },
+      "23": {
+        "name": "GATE1",
+        "net": "GATE2_1"
+      },
+      "24": {
+        "name": "VBUS1",
+        "net": "$1N386"
+      },
+      "25": {
+        "name": "CSN1",
+        "net": "CSP1_2"
+      },
+      "26": {
+        "name": "CSP1",
+        "net": "CSN1_2"
+      },
+      "27": {
+        "name": "DSC",
+        "net": "CSP1_2"
+      },
+      "28": {
+        "name": "CSP2",
+        "net": "CSP1_2"
+      },
+      "29": {
+        "name": "CSN2",
+        "net": "CSN2_2"
+      },
+      "30": {
+        "name": "GATE2",
+        "net": "GATE2_2"
+      },
+      "31": {
+        "name": "VBUS2",
+        "net": "$1N368"
+      },
+      "32": {
+        "name": "DP1",
+        "net": "DP_2_1"
+      },
+      "33": {
+        "name": "EPAD",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C27",
+    "name": "2.2nF",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "89ed6f64a53af409",
+    "x": 90,
+    "y": -1160,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N381"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C28",
+    "name": "100pF",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "f750d898a87e46bf",
+    "x": 105,
+    "y": -1140,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N410"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C30",
+    "name": "10u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "38195b6101fe4dea",
+    "x": 150,
+    "y": -1090,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N406"
+      }
+    }
+  },
+  {
+    "designator": "C32",
+    "name": "1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "bb949b66fa57d99c",
+    "x": 150,
+    "y": -1070,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N404"
+      }
+    }
+  },
+  {
+    "designator": "C31",
+    "name": "0.1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "0c4ea135143cdb68",
+    "x": 425,
+    "y": -1085,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N395"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N400"
+      }
+    }
+  },
+  {
+    "designator": "R15",
+    "name": "20K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "cc25e50579c3ca35",
+    "x": 130,
+    "y": -1160,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N381"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N410"
+      }
+    }
+  },
+  {
+    "designator": "R18",
+    "name": "10K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "cdfe62121a8c6685",
+    "x": 90,
+    "y": -1105,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N407"
+      }
+    }
+  },
+  {
+    "designator": "R20",
+    "name": "0R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "6a9bff5c3fcc5357",
+    "x": 420,
+    "y": -1060,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N396"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N399"
+      }
+    }
+  },
+  {
+    "designator": "R17",
+    "name": "0R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "8d42fbfd0a3cda8f",
+    "x": 415,
+    "y": -1120,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N397"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N398"
+      }
+    }
+  },
+  {
+    "designator": "R16",
+    "name": "510R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0402",
+    "source_id": "88ade12d4aa5455d",
+    "x": 400,
+    "y": -1160,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N386"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS_2_1"
+      }
+    }
+  },
+  {
+    "designator": "R14",
+    "name": "510R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "992be88af6949908",
+    "x": 395,
+    "y": -1205,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N368"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS_2_2"
+      }
+    }
+  },
+  {
+    "designator": "Q7",
+    "name": "JMSL0406AG",
+    "manufacturer_part": "JMSL0406AG",
+    "lcsc": "C85091",
+    "footprint": "DFN-8_L5.1-W5.7-P1.27-LS6.1-BL",
+    "source_id": "5be7f41cceb15f0f",
+    "x": 460,
+    "y": -1060,
+    "pins": {
+      "2": {
+        "name": "S",
+        "net": "GND"
+      },
+      "4": {
+        "name": "G",
+        "net": "$1N399"
+      },
+      "6": {
+        "name": "D",
+        "net": "$1N400"
+      }
+    }
+  },
+  {
+    "designator": "Q5",
+    "name": "JMSL0406AG",
+    "manufacturer_part": "JMSL0406AG",
+    "lcsc": "C85091",
+    "footprint": "DFN-8_L5.1-W5.7-P1.27-LS6.1-BL",
+    "source_id": "d90a13b9d514e32f",
+    "x": 460,
+    "y": -1120,
+    "pins": {
+      "2": {
+        "name": "S",
+        "net": "$1N400"
+      },
+      "4": {
+        "name": "G",
+        "net": "$1N398"
+      },
+      "6": {
+        "name": "D",
+        "net": "+32V"
+      }
+    }
+  },
+  {
+    "designator": "R19",
+    "name": "0.003R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R1206",
+    "source_id": "96389559fab562e6",
+    "x": 710,
+    "y": -1095,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "CSP1_2"
+      },
+      "2": {
+        "name": "2",
+        "net": "CSN1_2"
+      }
+    }
+  },
+  {
+    "designator": "R21",
+    "name": "0.003R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R1206",
+    "source_id": "3e045e311d86cae2",
+    "x": 710,
+    "y": -1185,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "CSP1_2"
+      },
+      "2": {
+        "name": "2",
+        "net": "CSN2_2"
+      }
+    }
+  },
+  {
+    "designator": "Q6",
+    "name": "VS4620GEMC",
+    "manufacturer_part": "VS4620GEMC",
+    "lcsc": "C3036317",
+    "footprint": "DFN-8_L3.2-W3.1-P0.65-LS3.4-BL",
+    "source_id": "fd7bca3cc36c2a8f",
+    "x": 770,
+    "y": -1085,
+    "pins": {
+      "1": {
+        "name": "S",
+        "net": "VBUS_2_1"
+      },
+      "2": {
+        "name": "S",
+        "net": "VBUS_2_1"
+      },
+      "3": {
+        "name": "S",
+        "net": "VBUS_2_1"
+      },
+      "4": {
+        "name": "G",
+        "net": "GATE2_1"
+      },
+      "5": {
+        "name": "D",
+        "net": "CSN1_2"
+      },
+      "6": {
+        "name": "D",
+        "net": "CSN1_2"
+      },
+      "7": {
+        "name": "D",
+        "net": "CSN1_2"
+      },
+      "8": {
+        "name": "D",
+        "net": "CSN1_2"
+      },
+      "9": {
+        "name": "D",
+        "net": "CSN1_2"
+      }
+    }
+  },
+  {
+    "designator": "Q8",
+    "name": "VS4620GEMC",
+    "manufacturer_part": "VS4620GEMC",
+    "lcsc": "C3036317",
+    "footprint": "DFN-8_L3.2-W3.1-P0.65-LS3.4-BL",
+    "source_id": "700f4f932d12062f",
+    "x": 770,
+    "y": -1175,
+    "pins": {
+      "1": {
+        "name": "S",
+        "net": "VBUS_2_2"
+      },
+      "2": {
+        "name": "S",
+        "net": "VBUS_2_2"
+      },
+      "3": {
+        "name": "S",
+        "net": "VBUS_2_2"
+      },
+      "4": {
+        "name": "G",
+        "net": "GATE2_2"
+      },
+      "5": {
+        "name": "D",
+        "net": "CSN2_2"
+      },
+      "6": {
+        "name": "D",
+        "net": "CSN2_2"
+      },
+      "7": {
+        "name": "D",
+        "net": "CSN2_2"
+      },
+      "8": {
+        "name": "D",
+        "net": "CSN2_2"
+      },
+      "9": {
+        "name": "D",
+        "net": "CSN2_2"
+      }
+    }
+  },
+  {
+    "designator": "C37",
+    "name": "10U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1206_3",
+    "source_id": "e539f9d7f669b3e3",
+    "x": 840,
+    "y": -1075,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS_2_1"
+      }
+    }
+  },
+  {
+    "designator": "C26",
+    "name": "22U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1210_1",
+    "source_id": "9dd4d76316de098f",
+    "x": 535,
+    "y": -1210,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "+32V"
+      }
+    }
+  },
+  {
+    "designator": "C35",
+    "name": "22U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1210_1",
+    "source_id": "dea36bcc8465d350",
+    "x": 615,
+    "y": -1075,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS2"
+      }
+    }
+  },
+  {
+    "designator": "C36",
+    "name": "22U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1210_1",
+    "source_id": "4c36b1d3eb5eeb78",
+    "x": 640,
+    "y": -1075,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS2"
+      }
+    }
+  },
+  {
+    "designator": "C39",
+    "name": "10U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1206_3",
+    "source_id": "e6e913106602a317",
+    "x": 840,
+    "y": -1165,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS_2_2"
+      }
+    }
+  },
+  {
+    "designator": "U7",
+    "name": "",
+    "manufacturer_part": null,
+    "lcsc": null,
+    "footprint": "USB A+TYPE-C一体式插座",
+    "source_id": "e68ed44910f4c23a",
+    "x": 900,
+    "y": -580,
+    "pins": {
+      "1": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "2": {
+        "name": "D-",
+        "net": "DP_2_2"
+      },
+      "3": {
+        "name": "D+",
+        "net": "DM_2_2"
+      },
+      "4": {
+        "name": "Vbus",
+        "net": "VBUS_2_2"
+      },
+      "9": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "10": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "19": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "20": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "A1": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "A4": {
+        "name": "VBUS1",
+        "net": "VBUS_2_1"
+      },
+      "A5": {
+        "name": "CC1",
+        "net": "CC1_2"
+      },
+      "A6": {
+        "name": "DP1",
+        "net": "DP_2_1"
+      },
+      "A7": {
+        "name": "DN1",
+        "net": "DM_2_1"
+      },
+      "A8": {
+        "name": "SBU1",
+        "net": ""
+      },
+      "A9": {
+        "name": "VBUS1",
+        "net": "VBUS_2_1"
+      },
+      "A12": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "B1": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "B4": {
+        "name": "VBUS1",
+        "net": "VBUS_2_1"
+      },
+      "B5": {
+        "name": "CC2",
+        "net": "CC2_2"
+      },
+      "B6": {
+        "name": "DP2",
+        "net": "DP_2_1"
+      },
+      "B7": {
+        "name": "DN2",
+        "net": "DM_2_1"
+      },
+      "B8": {
+        "name": "SBU2",
+        "net": ""
+      },
+      "B9": {
+        "name": "VBUS1",
+        "net": "VBUS_2_1"
+      },
+      "B12": {
+        "name": "GND",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "U8",
+    "name": "10uH",
+    "manufacturer_part": "CSEB1090-150M",
+    "lcsc": "",
+    "footprint": "IND-SMD_L11.6-W10.5-P6.65",
+    "source_id": "a7e9c0f845e70114",
+    "x": 520,
+    "y": -1095,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N400"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS2"
+      }
+    }
+  },
+  {
+    "designator": "C33",
+    "name": "100uF",
+    "manufacturer_part": "118EC222",
+    "lcsc": "C5361261",
+    "footprint": "CAP-SMD_BD6.3-L6.6-W6.6-LS7.3-FD",
+    "source_id": "57fb23c5bd4d7fe6",
+    "x": 550,
+    "y": -1075,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "VBUS2"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C34",
+    "name": "100uF",
+    "manufacturer_part": "118EC222",
+    "lcsc": "C5361261",
+    "footprint": "CAP-SMD_BD6.3-L6.6-W6.6-LS7.3-FD",
+    "source_id": "59615d0225e5246b",
+    "x": 585,
+    "y": -1075,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "VBUS2"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C25",
+    "name": "100uF",
+    "manufacturer_part": "118EC222",
+    "lcsc": "C5361261",
+    "footprint": "CAP-SMD_BD6.3-L6.6-W6.6-LS7.3-FD",
+    "source_id": "270f418fc645752b",
+    "x": 495,
+    "y": -1210,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "+32V"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "U9",
+    "name": "SW3566H",
+    "manufacturer_part": "SW3566H",
+    "lcsc": "C5444674",
+    "footprint": "QFN-32_L4.0-W4.0-P0.40-BL-EP2.8",
+    "source_id": "e196dc7e50c16314",
+    "x": 240,
+    "y": -805,
+    "pins": {
+      "1": {
+        "name": "DM1",
+        "net": "DM_3_1"
+      },
+      "2": {
+        "name": "CC11",
+        "net": "CC1_3"
+      },
+      "3": {
+        "name": "CC21",
+        "net": "CC2_3"
+      },
+      "4": {
+        "name": "DP2",
+        "net": "DP_3_2"
+      },
+      "5": {
+        "name": "DM2",
+        "net": "DM_3_2"
+      },
+      "6": {
+        "name": "CC12",
+        "net": ""
+      },
+      "7": {
+        "name": "CC22",
+        "net": ""
+      },
+      "8": {
+        "name": "COMP",
+        "net": "$1N478"
+      },
+      "9": {
+        "name": "GPIO0",
+        "net": "$1N475"
+      },
+      "10": {
+        "name": "GPIO1",
+        "net": ""
+      },
+      "11": {
+        "name": "GPIO2",
+        "net": ""
+      },
+      "12": {
+        "name": "GPIO3",
+        "net": ""
+      },
+      "13": {
+        "name": "GPIO6",
+        "net": ""
+      },
+      "14": {
+        "name": "GPIO7",
+        "net": ""
+      },
+      "15": {
+        "name": "VDD5V",
+        "net": "$1N474"
+      },
+      "16": {
+        "name": "VD",
+        "net": ""
+      },
+      "17": {
+        "name": "VDD3V3",
+        "net": "$1N472"
+      },
+      "18": {
+        "name": "LG",
+        "net": "$1N464"
+      },
+      "19": {
+        "name": "BST",
+        "net": "$1N463"
+      },
+      "20": {
+        "name": "SW",
+        "net": "$1N468"
+      },
+      "21": {
+        "name": "HG",
+        "net": "$1N465"
+      },
+      "22": {
+        "name": "VIN",
+        "net": "+32V"
+      },
+      "23": {
+        "name": "GATE1",
+        "net": "GATE3_1"
+      },
+      "24": {
+        "name": "VBUS1",
+        "net": "$1N454"
+      },
+      "25": {
+        "name": "CSN1",
+        "net": "CSP1_3"
+      },
+      "26": {
+        "name": "CSP1",
+        "net": "CSN1_3"
+      },
+      "27": {
+        "name": "DSC",
+        "net": "CSP1_3"
+      },
+      "28": {
+        "name": "CSP2",
+        "net": "CSP1_3"
+      },
+      "29": {
+        "name": "CSN2",
+        "net": "CSN2_3"
+      },
+      "30": {
+        "name": "GATE2",
+        "net": "GATE3_2"
+      },
+      "31": {
+        "name": "VBUS2",
+        "net": "$1N436"
+      },
+      "32": {
+        "name": "DP1",
+        "net": "DP_3_1"
+      },
+      "33": {
+        "name": "EPAD",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C42",
+    "name": "2.2nF",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "d4cd23b34e47d9d9",
+    "x": 90,
+    "y": -815,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N449"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C43",
+    "name": "100pF",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "f7a5f2c557926bd6",
+    "x": 105,
+    "y": -795,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N478"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C45",
+    "name": "10u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "e02ee7841c749902",
+    "x": 150,
+    "y": -745,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N474"
+      }
+    }
+  },
+  {
+    "designator": "C47",
+    "name": "1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "9451374297037519",
+    "x": 150,
+    "y": -725,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N472"
+      }
+    }
+  },
+  {
+    "designator": "C46",
+    "name": "0.1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "191506bb6b3684c6",
+    "x": 425,
+    "y": -740,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N463"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N468"
+      }
+    }
+  },
+  {
+    "designator": "R23",
+    "name": "20K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "10db3a0438312df9",
+    "x": 130,
+    "y": -815,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N449"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N478"
+      }
+    }
+  },
+  {
+    "designator": "R26",
+    "name": "10K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "aea361cec4530529",
+    "x": 90,
+    "y": -760,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N475"
+      }
+    }
+  },
+  {
+    "designator": "R28",
+    "name": "0R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "21f22e43b40c3012",
+    "x": 420,
+    "y": -715,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N464"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N467"
+      }
+    }
+  },
+  {
+    "designator": "R25",
+    "name": "0R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "44119ed59551d7f7",
+    "x": 415,
+    "y": -775,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N465"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N466"
+      }
+    }
+  },
+  {
+    "designator": "R24",
+    "name": "510R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0402",
+    "source_id": "13339f406745b0c0",
+    "x": 400,
+    "y": -815,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N454"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS_3_1"
+      }
+    }
+  },
+  {
+    "designator": "R22",
+    "name": "510R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "680f18f48d3a0d77",
+    "x": 395,
+    "y": -860,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N436"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS_3_2"
+      }
+    }
+  },
+  {
+    "designator": "Q11",
+    "name": "JMSL0406AG",
+    "manufacturer_part": "JMSL0406AG",
+    "lcsc": "C85091",
+    "footprint": "DFN-8_L5.1-W5.7-P1.27-LS6.1-BL",
+    "source_id": "afcb25965be6b265",
+    "x": 460,
+    "y": -715,
+    "pins": {
+      "2": {
+        "name": "S",
+        "net": "GND"
+      },
+      "4": {
+        "name": "G",
+        "net": "$1N467"
+      },
+      "6": {
+        "name": "D",
+        "net": "$1N468"
+      }
+    }
+  },
+  {
+    "designator": "Q9",
+    "name": "JMSL0406AG",
+    "manufacturer_part": "JMSL0406AG",
+    "lcsc": "C85091",
+    "footprint": "DFN-8_L5.1-W5.7-P1.27-LS6.1-BL",
+    "source_id": "03eb0c2405b080a8",
+    "x": 460,
+    "y": -775,
+    "pins": {
+      "2": {
+        "name": "S",
+        "net": "$1N468"
+      },
+      "4": {
+        "name": "G",
+        "net": "$1N466"
+      },
+      "6": {
+        "name": "D",
+        "net": "+32V"
+      }
+    }
+  },
+  {
+    "designator": "R27",
+    "name": "0.003R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R1206",
+    "source_id": "ebff64ff826fa000",
+    "x": 710,
+    "y": -750,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "CSP1_3"
+      },
+      "2": {
+        "name": "2",
+        "net": "CSN1_3"
+      }
+    }
+  },
+  {
+    "designator": "R29",
+    "name": "0.003R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R1206",
+    "source_id": "52c4c06efdb46c0f",
+    "x": 710,
+    "y": -840,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "CSP1_3"
+      },
+      "2": {
+        "name": "2",
+        "net": "CSN2_3"
+      }
+    }
+  },
+  {
+    "designator": "Q10",
+    "name": "VS4620GEMC",
+    "manufacturer_part": "VS4620GEMC",
+    "lcsc": "C3036317",
+    "footprint": "DFN-8_L3.2-W3.1-P0.65-LS3.4-BL",
+    "source_id": "f81edcf4cab48d4d",
+    "x": 770,
+    "y": -740,
+    "pins": {
+      "1": {
+        "name": "S",
+        "net": "VBUS_3_1"
+      },
+      "2": {
+        "name": "S",
+        "net": "VBUS_3_1"
+      },
+      "3": {
+        "name": "S",
+        "net": "VBUS_3_1"
+      },
+      "4": {
+        "name": "G",
+        "net": "GATE3_1"
+      },
+      "5": {
+        "name": "D",
+        "net": "CSN1_3"
+      },
+      "6": {
+        "name": "D",
+        "net": "CSN1_3"
+      },
+      "7": {
+        "name": "D",
+        "net": "CSN1_3"
+      },
+      "8": {
+        "name": "D",
+        "net": "CSN1_3"
+      },
+      "9": {
+        "name": "D",
+        "net": "CSN1_3"
+      }
+    }
+  },
+  {
+    "designator": "Q12",
+    "name": "VS4620GEMC",
+    "manufacturer_part": "VS4620GEMC",
+    "lcsc": "C3036317",
+    "footprint": "DFN-8_L3.2-W3.1-P0.65-LS3.4-BL",
+    "source_id": "75f5657fc9303962",
+    "x": 770,
+    "y": -830,
+    "pins": {
+      "1": {
+        "name": "S",
+        "net": "VBUS_3_2"
+      },
+      "2": {
+        "name": "S",
+        "net": "VBUS_3_2"
+      },
+      "3": {
+        "name": "S",
+        "net": "VBUS_3_2"
+      },
+      "4": {
+        "name": "G",
+        "net": "GATE3_2"
+      },
+      "5": {
+        "name": "D",
+        "net": "CSN2_3"
+      },
+      "6": {
+        "name": "D",
+        "net": "CSN2_3"
+      },
+      "7": {
+        "name": "D",
+        "net": "CSN2_3"
+      },
+      "8": {
+        "name": "D",
+        "net": "CSN2_3"
+      },
+      "9": {
+        "name": "D",
+        "net": "CSN2_3"
+      }
+    }
+  },
+  {
+    "designator": "C52",
+    "name": "10U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1206_3",
+    "source_id": "9bb4271017763afa",
+    "x": 840,
+    "y": -730,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS_3_1"
+      }
+    }
+  },
+  {
+    "designator": "C41",
+    "name": "22U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1210_1",
+    "source_id": "e6df8b10d6be3ab4",
+    "x": 535,
+    "y": -865,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "+32V"
+      }
+    }
+  },
+  {
+    "designator": "C50",
+    "name": "22U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1210_1",
+    "source_id": "ab0af7e3824ebb6a",
+    "x": 615,
+    "y": -730,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS3"
+      }
+    }
+  },
+  {
+    "designator": "C51",
+    "name": "22U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1210_1",
+    "source_id": "15970007aeaab347",
+    "x": 640,
+    "y": -730,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS3"
+      }
+    }
+  },
+  {
+    "designator": "C54",
+    "name": "10U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1206_3",
+    "source_id": "c1770ae52fc476fe",
+    "x": 840,
+    "y": -820,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS_3_2"
+      }
+    }
+  },
+  {
+    "designator": "U10",
+    "name": "",
+    "manufacturer_part": null,
+    "lcsc": null,
+    "footprint": "USB A+TYPE-C一体式插座",
+    "source_id": "72af1d53bb672ce7",
+    "x": 900,
+    "y": -235,
+    "pins": {
+      "1": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "2": {
+        "name": "D-",
+        "net": "DP_3_2"
+      },
+      "3": {
+        "name": "D+",
+        "net": "DM_3_2"
+      },
+      "4": {
+        "name": "Vbus",
+        "net": "VBUS_3_2"
+      },
+      "9": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "10": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "19": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "20": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "A1": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "A4": {
+        "name": "VBUS1",
+        "net": "VBUS_3_1"
+      },
+      "A5": {
+        "name": "CC1",
+        "net": "CC1_3"
+      },
+      "A6": {
+        "name": "DP1",
+        "net": "DP_3_1"
+      },
+      "A7": {
+        "name": "DN1",
+        "net": "DM_3_1"
+      },
+      "A8": {
+        "name": "SBU1",
+        "net": ""
+      },
+      "A9": {
+        "name": "VBUS1",
+        "net": "VBUS_3_1"
+      },
+      "A12": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "B1": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "B4": {
+        "name": "VBUS1",
+        "net": "VBUS_3_1"
+      },
+      "B5": {
+        "name": "CC2",
+        "net": "CC2_3"
+      },
+      "B6": {
+        "name": "DP2",
+        "net": "DP_3_1"
+      },
+      "B7": {
+        "name": "DN2",
+        "net": "DM_3_1"
+      },
+      "B8": {
+        "name": "SBU2",
+        "net": ""
+      },
+      "B9": {
+        "name": "VBUS1",
+        "net": "VBUS_3_1"
+      },
+      "B12": {
+        "name": "GND",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "U11",
+    "name": "10uH",
+    "manufacturer_part": "CSEB1090-150M",
+    "lcsc": "",
+    "footprint": "IND-SMD_L11.6-W10.5-P6.65",
+    "source_id": "3a8fc981835dbcfb",
+    "x": 520,
+    "y": -750,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N468"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS3"
+      }
+    }
+  },
+  {
+    "designator": "C48",
+    "name": "100uF",
+    "manufacturer_part": "118EC222",
+    "lcsc": "C5361261",
+    "footprint": "CAP-SMD_BD6.3-L6.6-W6.6-LS7.3-FD",
+    "source_id": "0731bf914966adda",
+    "x": 545,
+    "y": -730,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "VBUS3"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C49",
+    "name": "100uF",
+    "manufacturer_part": "118EC222",
+    "lcsc": "C5361261",
+    "footprint": "CAP-SMD_BD6.3-L6.6-W6.6-LS7.3-FD",
+    "source_id": "dbfe4e6f03f8ef33",
+    "x": 580,
+    "y": -730,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "VBUS3"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C40",
+    "name": "100uF",
+    "manufacturer_part": "118EC222",
+    "lcsc": "C5361261",
+    "footprint": "CAP-SMD_BD6.3-L6.6-W6.6-LS7.3-FD",
+    "source_id": "e4cf10864f14b721",
+    "x": 495,
+    "y": -865,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "+32V"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "U12",
+    "name": "SW3566H",
+    "manufacturer_part": "SW3566H",
+    "lcsc": "C5444674",
+    "footprint": "QFN-32_L4.0-W4.0-P0.40-BL-EP2.8",
+    "source_id": "42c5fa6ccba59606",
+    "x": 240,
+    "y": -460,
+    "pins": {
+      "1": {
+        "name": "DM1",
+        "net": "DM_4_1"
+      },
+      "2": {
+        "name": "CC11",
+        "net": "CC1_4"
+      },
+      "3": {
+        "name": "CC21",
+        "net": "CC2_4"
+      },
+      "4": {
+        "name": "DP2",
+        "net": "DP_4_2"
+      },
+      "5": {
+        "name": "DM2",
+        "net": "DM_4_2"
+      },
+      "6": {
+        "name": "CC12",
+        "net": ""
+      },
+      "7": {
+        "name": "CC22",
+        "net": ""
+      },
+      "8": {
+        "name": "COMP",
+        "net": "$1N546"
+      },
+      "9": {
+        "name": "GPIO0",
+        "net": "$1N543"
+      },
+      "10": {
+        "name": "GPIO1",
+        "net": ""
+      },
+      "11": {
+        "name": "GPIO2",
+        "net": ""
+      },
+      "12": {
+        "name": "GPIO3",
+        "net": ""
+      },
+      "13": {
+        "name": "GPIO6",
+        "net": ""
+      },
+      "14": {
+        "name": "GPIO7",
+        "net": ""
+      },
+      "15": {
+        "name": "VDD5V",
+        "net": "$1N542"
+      },
+      "16": {
+        "name": "VD",
+        "net": ""
+      },
+      "17": {
+        "name": "VDD3V3",
+        "net": "$1N540"
+      },
+      "18": {
+        "name": "LG",
+        "net": "$1N532"
+      },
+      "19": {
+        "name": "BST",
+        "net": "$1N531"
+      },
+      "20": {
+        "name": "SW",
+        "net": "$1N536"
+      },
+      "21": {
+        "name": "HG",
+        "net": "$1N533"
+      },
+      "22": {
+        "name": "VIN",
+        "net": "+32V"
+      },
+      "23": {
+        "name": "GATE1",
+        "net": "GATE4_1"
+      },
+      "24": {
+        "name": "VBUS1",
+        "net": "$1N522"
+      },
+      "25": {
+        "name": "CSN1",
+        "net": "CSP1_4"
+      },
+      "26": {
+        "name": "CSP1",
+        "net": "CSN1_4"
+      },
+      "27": {
+        "name": "DSC",
+        "net": "CSP1_4"
+      },
+      "28": {
+        "name": "CSP2",
+        "net": "CSP1_4"
+      },
+      "29": {
+        "name": "CSN2",
+        "net": "CSN2_4"
+      },
+      "30": {
+        "name": "GATE2",
+        "net": "GATE4_2"
+      },
+      "31": {
+        "name": "VBUS2",
+        "net": "$1N504"
+      },
+      "32": {
+        "name": "DP1",
+        "net": "DP_4_1"
+      },
+      "33": {
+        "name": "EPAD",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C57",
+    "name": "2.2nF",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "a4e3b85dac24b0ab",
+    "x": 90,
+    "y": -470,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N517"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C58",
+    "name": "100pF",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "8b8f0953ee49666a",
+    "x": 105,
+    "y": -450,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N546"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C60",
+    "name": "10u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "07e2d2dd27e70971",
+    "x": 150,
+    "y": -400,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N542"
+      }
+    }
+  },
+  {
+    "designator": "C62",
+    "name": "1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "4d174e0d353225f6",
+    "x": 150,
+    "y": -380,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N540"
+      }
+    }
+  },
+  {
+    "designator": "C61",
+    "name": "0.1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "37dc2d01f2600ef5",
+    "x": 425,
+    "y": -395,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N531"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N536"
+      }
+    }
+  },
+  {
+    "designator": "R31",
+    "name": "20K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "53cd767ac6fa883c",
+    "x": 130,
+    "y": -470,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N517"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N546"
+      }
+    }
+  },
+  {
+    "designator": "R34",
+    "name": "10K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "fdb59b44c3954da3",
+    "x": 90,
+    "y": -415,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N543"
+      }
+    }
+  },
+  {
+    "designator": "R36",
+    "name": "0R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "5578696d747caacf",
+    "x": 420,
+    "y": -370,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N532"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N535"
+      }
+    }
+  },
+  {
+    "designator": "R33",
+    "name": "0R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "c0cc5d23445a7541",
+    "x": 415,
+    "y": -430,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N533"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N534"
+      }
+    }
+  },
+  {
+    "designator": "R32",
+    "name": "510R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0402",
+    "source_id": "ae114a06889525d4",
+    "x": 400,
+    "y": -470,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N522"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS_4_1"
+      }
+    }
+  },
+  {
+    "designator": "R30",
+    "name": "510R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "684650868e3133a8",
+    "x": 395,
+    "y": -515,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N504"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS_4_2"
+      }
+    }
+  },
+  {
+    "designator": "Q15",
+    "name": "JMSL0406AG",
+    "manufacturer_part": "JMSL0406AG",
+    "lcsc": "C85091",
+    "footprint": "DFN-8_L5.1-W5.7-P1.27-LS6.1-BL",
+    "source_id": "b5c77c7482eebefc",
+    "x": 460,
+    "y": -370,
+    "pins": {
+      "2": {
+        "name": "S",
+        "net": "GND"
+      },
+      "4": {
+        "name": "G",
+        "net": "$1N535"
+      },
+      "6": {
+        "name": "D",
+        "net": "$1N536"
+      }
+    }
+  },
+  {
+    "designator": "Q13",
+    "name": "JMSL0406AG",
+    "manufacturer_part": "JMSL0406AG",
+    "lcsc": "C85091",
+    "footprint": "DFN-8_L5.1-W5.7-P1.27-LS6.1-BL",
+    "source_id": "fcb3786786c9d753",
+    "x": 460,
+    "y": -430,
+    "pins": {
+      "2": {
+        "name": "S",
+        "net": "$1N536"
+      },
+      "4": {
+        "name": "G",
+        "net": "$1N534"
+      },
+      "6": {
+        "name": "D",
+        "net": "+32V"
+      }
+    }
+  },
+  {
+    "designator": "R35",
+    "name": "0.003R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R1206",
+    "source_id": "630231c47d921311",
+    "x": 710,
+    "y": -405,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "CSP1_4"
+      },
+      "2": {
+        "name": "2",
+        "net": "CSN1_4"
+      }
+    }
+  },
+  {
+    "designator": "R37",
+    "name": "0.003R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R1206",
+    "source_id": "50a9b621468e0e1c",
+    "x": 710,
+    "y": -495,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "CSP1_4"
+      },
+      "2": {
+        "name": "2",
+        "net": "CSN2_4"
+      }
+    }
+  },
+  {
+    "designator": "Q14",
+    "name": "VS4620GEMC",
+    "manufacturer_part": "VS4620GEMC",
+    "lcsc": "C3036317",
+    "footprint": "DFN-8_L3.2-W3.1-P0.65-LS3.4-BL",
+    "source_id": "03ae33bc7ae2b7bc",
+    "x": 770,
+    "y": -395,
+    "pins": {
+      "1": {
+        "name": "S",
+        "net": "VBUS_4_1"
+      },
+      "2": {
+        "name": "S",
+        "net": "VBUS_4_1"
+      },
+      "3": {
+        "name": "S",
+        "net": "VBUS_4_1"
+      },
+      "4": {
+        "name": "G",
+        "net": "GATE4_1"
+      },
+      "5": {
+        "name": "D",
+        "net": "CSN1_4"
+      },
+      "6": {
+        "name": "D",
+        "net": "CSN1_4"
+      },
+      "7": {
+        "name": "D",
+        "net": "CSN1_4"
+      },
+      "8": {
+        "name": "D",
+        "net": "CSN1_4"
+      },
+      "9": {
+        "name": "D",
+        "net": "CSN1_4"
+      }
+    }
+  },
+  {
+    "designator": "Q16",
+    "name": "VS4620GEMC",
+    "manufacturer_part": "VS4620GEMC",
+    "lcsc": "C3036317",
+    "footprint": "DFN-8_L3.2-W3.1-P0.65-LS3.4-BL",
+    "source_id": "ce284edd3b6eaed6",
+    "x": 770,
+    "y": -485,
+    "pins": {
+      "1": {
+        "name": "S",
+        "net": "VBUS_4_2"
+      },
+      "2": {
+        "name": "S",
+        "net": "VBUS_4_2"
+      },
+      "3": {
+        "name": "S",
+        "net": "VBUS_4_2"
+      },
+      "4": {
+        "name": "G",
+        "net": "GATE4_2"
+      },
+      "5": {
+        "name": "D",
+        "net": "CSN2_4"
+      },
+      "6": {
+        "name": "D",
+        "net": "CSN2_4"
+      },
+      "7": {
+        "name": "D",
+        "net": "CSN2_4"
+      },
+      "8": {
+        "name": "D",
+        "net": "CSN2_4"
+      },
+      "9": {
+        "name": "D",
+        "net": "CSN2_4"
+      }
+    }
+  },
+  {
+    "designator": "C67",
+    "name": "10U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1206_3",
+    "source_id": "27b194a4d90f40a9",
+    "x": 840,
+    "y": -385,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS_4_1"
+      }
+    }
+  },
+  {
+    "designator": "C56",
+    "name": "22U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1210_1",
+    "source_id": "65a483d24e65fee6",
+    "x": 535,
+    "y": -520,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "+32V"
+      }
+    }
+  },
+  {
+    "designator": "C65",
+    "name": "22U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1210_1",
+    "source_id": "15f105ef2eaef557",
+    "x": 620,
+    "y": -385,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS4"
+      }
+    }
+  },
+  {
+    "designator": "C66",
+    "name": "22U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1210_1",
+    "source_id": "e639924e8204b4b8",
+    "x": 645,
+    "y": -385,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS4"
+      }
+    }
+  },
+  {
+    "designator": "C69",
+    "name": "10U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1206_3",
+    "source_id": "6f9bc367a3fb8409",
+    "x": 840,
+    "y": -475,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS_4_2"
+      }
+    }
+  },
+  {
+    "designator": "U13",
+    "name": "",
+    "manufacturer_part": null,
+    "lcsc": null,
+    "footprint": "USB A+TYPE-C一体式插座",
+    "source_id": "f3e77c095e9c046a",
+    "x": 900,
+    "y": 110,
+    "pins": {
+      "1": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "2": {
+        "name": "D-",
+        "net": "DP_4_2"
+      },
+      "3": {
+        "name": "D+",
+        "net": "DM_4_2"
+      },
+      "4": {
+        "name": "Vbus",
+        "net": "VBUS_4_2"
+      },
+      "9": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "10": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "19": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "20": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "A1": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "A4": {
+        "name": "VBUS1",
+        "net": "VBUS_4_1"
+      },
+      "A5": {
+        "name": "CC1",
+        "net": "CC1_4"
+      },
+      "A6": {
+        "name": "DP1",
+        "net": "DP_4_1"
+      },
+      "A7": {
+        "name": "DN1",
+        "net": "DM_4_1"
+      },
+      "A8": {
+        "name": "SBU1",
+        "net": ""
+      },
+      "A9": {
+        "name": "VBUS1",
+        "net": "VBUS_4_1"
+      },
+      "A12": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "B1": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "B4": {
+        "name": "VBUS1",
+        "net": "VBUS_4_1"
+      },
+      "B5": {
+        "name": "CC2",
+        "net": "CC2_4"
+      },
+      "B6": {
+        "name": "DP2",
+        "net": "DP_4_1"
+      },
+      "B7": {
+        "name": "DN2",
+        "net": "DM_4_1"
+      },
+      "B8": {
+        "name": "SBU2",
+        "net": ""
+      },
+      "B9": {
+        "name": "VBUS1",
+        "net": "VBUS_4_1"
+      },
+      "B12": {
+        "name": "GND",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "U14",
+    "name": "10uH",
+    "manufacturer_part": "CSEB1090-150M",
+    "lcsc": "",
+    "footprint": "IND-SMD_L11.6-W10.5-P6.65",
+    "source_id": "7c3f11c771f40545",
+    "x": 520,
+    "y": -405,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N536"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS4"
+      }
+    }
+  },
+  {
+    "designator": "C63",
+    "name": "100uF",
+    "manufacturer_part": "118EC222",
+    "lcsc": "C5361261",
+    "footprint": "CAP-SMD_BD6.3-L6.6-W6.6-LS7.3-FD",
+    "source_id": "61cf282431ebc310",
+    "x": 550,
+    "y": -385,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "VBUS4"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C64",
+    "name": "100uF",
+    "manufacturer_part": "118EC222",
+    "lcsc": "C5361261",
+    "footprint": "CAP-SMD_BD6.3-L6.6-W6.6-LS7.3-FD",
+    "source_id": "77e22e4ec93dc095",
+    "x": 585,
+    "y": -385,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "VBUS4"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C55",
+    "name": "100uF",
+    "manufacturer_part": "118EC222",
+    "lcsc": "C5361261",
+    "footprint": "CAP-SMD_BD6.3-L6.6-W6.6-LS7.3-FD",
+    "source_id": "212159065b772fd6",
+    "x": 495,
+    "y": -520,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "+32V"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "L1",
+    "name": "10uH",
+    "manufacturer_part": "SER2918H-682KL",
+    "lcsc": "",
+    "footprint": "IND-SMD_3P-L27.9-W19.7-P10.43-LS27.9-BL-A",
+    "source_id": "e97dfab1e6199344",
+    "x": 1980,
+    "y": -480,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N565"
+      },
+      "2": {
+        "name": "2",
+        "net": "+32V"
+      },
+      "3": {
+        "name": "3",
+        "net": ""
+      }
+    }
+  },
+  {
+    "designator": "R42",
+    "name": "36K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "7bee75fb0bb62a69",
+    "x": 1390,
+    "y": -395,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N556"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N595"
+      }
+    }
+  },
+  {
+    "designator": "R45",
+    "name": "100K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "4501cf9f1436158d",
+    "x": 1660,
+    "y": -620,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N560"
+      },
+      "2": {
+        "name": "2",
+        "net": "+48V"
+      }
+    }
+  },
+  {
+    "designator": "R46",
+    "name": "10K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "47a176d41a63e679",
+    "x": 1660,
+    "y": -580,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N560"
+      }
+    }
+  },
+  {
+    "designator": "R41",
+    "name": "1K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "7ad4a185dc44c1ca",
+    "x": 1390,
+    "y": -350,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N556"
+      }
+    }
+  },
+  {
+    "designator": "R48",
+    "name": "1K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "a4c241d463002787",
+    "x": 1360,
+    "y": -430,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N555"
+      },
+      "2": {
+        "name": "2",
+        "net": "+32V"
+      }
+    }
+  },
+  {
+    "designator": "R38",
+    "name": "43K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "afa2013eb6d56e93",
+    "x": 1540,
+    "y": -470,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N583"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "R50",
+    "name": "20K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "3c38bea759e05f13",
+    "x": 1610,
+    "y": -400,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N551"
+      },
+      "2": {
+        "name": "2",
+        "net": "VCC"
+      }
+    }
+  },
+  {
+    "designator": "R39",
+    "name": "2K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "7ca054f7ab2e4e6b",
+    "x": 1390,
+    "y": -430,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N595"
+      },
+      "2": {
+        "name": "2",
+        "net": "+32V"
+      }
+    }
+  },
+  {
+    "designator": "R40",
+    "name": "20K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "e36d66299e1c06e3",
+    "x": 1435,
+    "y": -390,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N585"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N556"
+      }
+    }
+  },
+  {
+    "designator": "Q17",
+    "name": "BSC042NE7",
+    "manufacturer_part": "BSC042NE7",
+    "lcsc": "C3278653",
+    "footprint": "TDSON-8_L5.9-W5.2-P1.27-BL",
+    "source_id": "9007a0617923089d",
+    "x": 1925,
+    "y": -525,
+    "pins": {
+      "1": {
+        "name": "S",
+        "net": "$1N565"
+      },
+      "4": {
+        "name": "G",
+        "net": "$1N589"
+      },
+      "5": {
+        "name": "D",
+        "net": "+48V"
+      }
+    }
+  },
+  {
+    "designator": "Q18",
+    "name": "BSC042NE7",
+    "manufacturer_part": "BSC042NE7",
+    "lcsc": "C3278653",
+    "footprint": "TDSON-8_L5.9-W5.2-P1.27-BL",
+    "source_id": "63af0780daa5133f",
+    "x": 1925,
+    "y": -400,
+    "pins": {
+      "1": {
+        "name": "S",
+        "net": "GND"
+      },
+      "4": {
+        "name": "G",
+        "net": "$1N587"
+      },
+      "5": {
+        "name": "D",
+        "net": "$1N565"
+      }
+    }
+  },
+  {
+    "designator": "C70",
+    "name": "0.1U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "f223ca01bf812d7c",
+    "x": 1775,
+    "y": -440,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N565"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N564"
+      }
+    }
+  },
+  {
+    "designator": "C79",
+    "name": "0.1U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "59b63d3afa128721",
+    "x": 1730,
+    "y": -540,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "+48V"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C84",
+    "name": "0.1U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "fd9c3778ceb3eb0f",
+    "x": 1540,
+    "y": -450,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N579"
+      }
+    }
+  },
+  {
+    "designator": "C85",
+    "name": "1NF",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "a1a65dc10939a1e4",
+    "x": 1360,
+    "y": -390,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N556"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N555"
+      }
+    }
+  },
+  {
+    "designator": "R43",
+    "name": "10R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "4e0d66ab9a1ce821",
+    "x": 1875,
+    "y": -505,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N589"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N588"
+      }
+    }
+  },
+  {
+    "designator": "R44",
+    "name": "0R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "ca27062e4aa3573e",
+    "x": 1875,
+    "y": -380,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N587"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N568"
+      }
+    }
+  },
+  {
+    "designator": "R49",
+    "name": "1K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "4c57ec77f8c9c097",
+    "x": 1740,
+    "y": -345,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N565"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N553"
+      }
+    }
+  },
+  {
+    "designator": "C73",
+    "name": "4.7u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1210",
+    "source_id": "875d8db46868ae56",
+    "x": 1530,
+    "y": -620,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "+48V"
+      }
+    }
+  },
+  {
+    "designator": "C74",
+    "name": "4.7u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1210",
+    "source_id": "a92a8c1707f0e47d",
+    "x": 1475,
+    "y": -620,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "+48V"
+      }
+    }
+  },
+  {
+    "designator": "C83",
+    "name": "4.7u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1210",
+    "source_id": "a1c1803aa0b87645",
+    "x": 1505,
+    "y": -620,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "+48V"
+      }
+    }
+  },
+  {
+    "designator": "C87",
+    "name": "22U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1210",
+    "source_id": "773112227751771d",
+    "x": 2180,
+    "y": -440,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "+32V"
+      }
+    }
+  },
+  {
+    "designator": "C89",
+    "name": "22U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1210",
+    "source_id": "3b88359f5213ed9e",
+    "x": 2155,
+    "y": -440,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "+32V"
+      }
+    }
+  },
+  {
+    "designator": "C76",
+    "name": "10U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "4306bd47afd2ed40",
+    "x": 1775,
+    "y": -410,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "VCC"
+      }
+    }
+  },
+  {
+    "designator": "C75",
+    "name": "47uF",
+    "manufacturer_part": "100SXV22M",
+    "lcsc": "",
+    "footprint": "CAP-SMD_BD10.0-L10.3-W10.3-LS11.0-FD",
+    "source_id": "cea39e0d822de7bf",
+    "x": 1405,
+    "y": -620,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "+48V"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C80",
+    "name": "47uF",
+    "manufacturer_part": "100SXV22M",
+    "lcsc": "",
+    "footprint": "CAP-SMD_BD10.0-L10.3-W10.3-LS11.0-FD",
+    "source_id": "869df40a279ebd94",
+    "x": 1445,
+    "y": -620,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "+48V"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C77",
+    "name": "4.7nF",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "24289ba2fe008dd6",
+    "x": 1435,
+    "y": -430,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N584"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N585"
+      }
+    }
+  },
+  {
+    "designator": "C78",
+    "name": "68pF",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "a483e4c84a8f3788",
+    "x": 1470,
+    "y": -410,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N584"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N556"
+      }
+    }
+  },
+  {
+    "designator": "C86",
+    "name": "10pF",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "ab29071bead2531b",
+    "x": 1710,
+    "y": -325,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N553"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "U17",
+    "name": "MK9218",
+    "manufacturer_part": "MK9218",
+    "lcsc": "C9900058707",
+    "footprint": "VQFN-20_L4.5-W3.5-P0.50-BL-EP_TI_RHL0020A",
+    "source_id": "a918ccd233855a2b",
+    "x": 1705,
+    "y": -425,
+    "pins": {
+      "1": {
+        "name": "EN",
+        "net": "$1N560"
+      },
+      "2": {
+        "name": "RT",
+        "net": "$1N583"
+      },
+      "3": {
+        "name": "SS/TRK",
+        "net": "$1N579"
+      },
+      "4": {
+        "name": "COMP",
+        "net": "$1N584"
+      },
+      "5": {
+        "name": "FB",
+        "net": "$1N556"
+      },
+      "6": {
+        "name": "AGND",
+        "net": "GND"
+      },
+      "7": {
+        "name": "SYNCO",
+        "net": ""
+      },
+      "8": {
+        "name": "SYNCI",
+        "net": "$1N551"
+      },
+      "9": {
+        "name": "NC",
+        "net": ""
+      },
+      "10": {
+        "name": "PG",
+        "net": ""
+      },
+      "11": {
+        "name": "ILIM",
+        "net": "$1N553"
+      },
+      "12": {
+        "name": "PGND",
+        "net": "GND"
+      },
+      "13": {
+        "name": "LO",
+        "net": "$1N568"
+      },
+      "14": {
+        "name": "VCC",
+        "net": "VCC"
+      },
+      "15": {
+        "name": "NC",
+        "net": ""
+      },
+      "16": {
+        "name": "NC",
+        "net": ""
+      },
+      "17": {
+        "name": "BST",
+        "net": "$1N564"
+      },
+      "18": {
+        "name": "HO",
+        "net": "$1N588"
+      },
+      "19": {
+        "name": "SW",
+        "net": "$1N565"
+      },
+      "20": {
+        "name": "VIN",
+        "net": "+48V"
+      },
+      "21": {
+        "name": "EP",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "D3",
+    "name": "B5819WS-MS",
+    "manufacturer_part": "B5819WS-MS",
+    "lcsc": "C2836390",
+    "footprint": "SOD-323_L1.7-W1.3-LS2.5-RD",
+    "source_id": "79304e0ad1c7146f",
+    "x": 1875,
+    "y": -525,
+    "pins": {
+      "1": {
+        "name": "C",
+        "net": "$1N588"
+      },
+      "2": {
+        "name": "A",
+        "net": "$1N589"
+      }
+    }
+  },
+  {
+    "designator": "D4",
+    "name": "B5819WS-MS",
+    "manufacturer_part": "B5819WS-MS",
+    "lcsc": "C2836390",
+    "footprint": "SOD-323_L1.7-W1.3-LS2.5-RD",
+    "source_id": "566ee229fd6a8f3b",
+    "x": 1875,
+    "y": -400,
+    "pins": {
+      "1": {
+        "name": "C",
+        "net": "$1N568"
+      },
+      "2": {
+        "name": "A",
+        "net": "$1N587"
+      }
+    }
+  },
+  {
+    "designator": "D1",
+    "name": "SMAJ36CA",
+    "manufacturer_part": "SMAJ36CA",
+    "lcsc": "C908830",
+    "footprint": "SMA_L4.2-W2.7-LS5.0-BI",
+    "source_id": "4911eb7c40423a2a",
+    "x": 2210,
+    "y": -440,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "+32V"
+      }
+    }
+  },
+  {
+    "designator": "U15",
+    "name": "VH3.96-4P ZZ",
+    "manufacturer_part": "VH3.96-4P ZZ",
+    "lcsc": "C5379870",
+    "footprint": "CONN-TH_4P-P3.96_HX-VH3.96-4P-ZZ",
+    "source_id": "6d20a1165e043ad1",
+    "x": 1285,
+    "y": -615,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      },
+      "3": {
+        "name": "3",
+        "net": "+48V"
+      },
+      "4": {
+        "name": "4",
+        "net": "+48V"
+      }
+    }
+  },
+  {
+    "designator": "C71",
+    "name": "220uF",
+    "manufacturer_part": "PH35V220M8X11",
+    "lcsc": "",
+    "footprint": "CAP-TH_BD8.0-P3.50-D0.6-FD",
+    "source_id": "6eeffe7811417e55",
+    "x": 2015,
+    "y": -440,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "+32V"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "D2",
+    "name": "SMAJ36CA",
+    "manufacturer_part": "SMAJ36CA",
+    "lcsc": "C908830",
+    "footprint": "SMA_L4.2-W2.7-LS5.0-BI",
+    "source_id": "977a17d50900c1fb",
+    "x": 2245,
+    "y": -440,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "+32V"
+      }
+    }
+  },
+  {
+    "designator": "C81",
+    "name": "330uF",
+    "manufacturer_part": "PH35V220M8X11",
+    "lcsc": "",
+    "footprint": "CAP-TH_BD8.0-P3.50-D0.6-FD",
+    "source_id": "7a9bbf3480245790",
+    "x": 2055,
+    "y": -440,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "+32V"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C82",
+    "name": "470uF",
+    "manufacturer_part": "PH35V220M8X11",
+    "lcsc": "",
+    "footprint": "CAP-TH_BD8.0-P3.50-D0.6-FD",
+    "source_id": "3b20f2513d9a253f",
+    "x": 2095,
+    "y": -440,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "+32V"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "FPC1",
+    "name": "HC-FPC-05-09-6RLTAG",
+    "manufacturer_part": "HC-FPC-05-09-6RLTAG",
+    "lcsc": "C5213748",
+    "footprint": "FPC-SMD_6P-P0.50_HC-FPC-05-09-6RLTAG",
+    "source_id": "0e2d66467407c9fd",
+    "x": 1980,
+    "y": -1490,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "+5V"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      },
+      "3": {
+        "name": "3",
+        "net": "LCD_DC"
+      },
+      "4": {
+        "name": "4",
+        "net": "LCD_RES"
+      },
+      "5": {
+        "name": "5",
+        "net": "LCD_SCL"
+      },
+      "6": {
+        "name": "6",
+        "net": "LCD_SDA"
+      },
+      "7": {
+        "name": "7",
+        "net": "GND"
+      },
+      "8": {
+        "name": "8",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "R47",
+    "name": "0.005R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R1206",
+    "source_id": "88b118cd0bd837e2",
+    "x": 670,
+    "y": -1435,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "VBUS1"
+      },
+      "2": {
+        "name": "2",
+        "net": "CSP1_1"
+      }
+    }
+  },
+  {
+    "designator": "U18",
+    "name": "INA180A3IDBVR",
+    "manufacturer_part": "INA180A3IDBVR",
+    "lcsc": "C122882",
+    "footprint": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+    "source_id": "6d0cce161bc41c62",
+    "x": 675,
+    "y": -1325,
+    "pins": {
+      "1": {
+        "name": "OUT",
+        "net": "$1N743"
+      },
+      "2": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "3": {
+        "name": "IN+",
+        "net": "VBUS1"
+      },
+      "4": {
+        "name": "IN-",
+        "net": "CSP1_1"
+      },
+      "5": {
+        "name": "V+",
+        "net": "+3.3V_2"
+      }
+    }
+  },
+  {
+    "designator": "C72",
+    "name": "0.1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "8a08ad2cfe7aa480",
+    "x": 735,
+    "y": -1315,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "+3.3V_2"
+      }
+    }
+  },
+  {
+    "designator": "R51",
+    "name": "0.005R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R1206",
+    "source_id": "5553e6e0416eb605",
+    "x": 670,
+    "y": -1095,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "VBUS2"
+      },
+      "2": {
+        "name": "2",
+        "net": "CSP1_2"
+      }
+    }
+  },
+  {
+    "designator": "U16",
+    "name": "INA180A3IDBVR",
+    "manufacturer_part": "INA180A3IDBVR",
+    "lcsc": "C122882",
+    "footprint": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+    "source_id": "c0a501be97f8cb18",
+    "x": 670,
+    "y": -990,
+    "pins": {
+      "1": {
+        "name": "OUT",
+        "net": "$1N746"
+      },
+      "2": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "3": {
+        "name": "IN+",
+        "net": "VBUS2"
+      },
+      "4": {
+        "name": "IN-",
+        "net": "CSP1_2"
+      },
+      "5": {
+        "name": "V+",
+        "net": "+3.3V_2"
+      }
+    }
+  },
+  {
+    "designator": "C88",
+    "name": "0.1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "df547571dc432a57",
+    "x": 730,
+    "y": -980,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "+3.3V_2"
+      }
+    }
+  },
+  {
+    "designator": "U19",
+    "name": "INA180A3IDBVR",
+    "manufacturer_part": "INA180A3IDBVR",
+    "lcsc": "C122882",
+    "footprint": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+    "source_id": "9eb8b94fbeb7af8d",
+    "x": 680,
+    "y": -645,
+    "pins": {
+      "1": {
+        "name": "OUT",
+        "net": "$1N748"
+      },
+      "2": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "3": {
+        "name": "IN+",
+        "net": "VBUS3"
+      },
+      "4": {
+        "name": "IN-",
+        "net": "CSP1_3"
+      },
+      "5": {
+        "name": "V+",
+        "net": "+3.3V_2"
+      }
+    }
+  },
+  {
+    "designator": "C90",
+    "name": "0.1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "c67a162e0d4b901e",
+    "x": 740,
+    "y": -635,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "+3.3V_2"
+      }
+    }
+  },
+  {
+    "designator": "R52",
+    "name": "0.005R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R1206",
+    "source_id": "65eb46966f423c62",
+    "x": 670,
+    "y": -750,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "VBUS3"
+      },
+      "2": {
+        "name": "2",
+        "net": "CSP1_3"
+      }
+    }
+  },
+  {
+    "designator": "R53",
+    "name": "0.005R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R1206",
+    "source_id": "2665a137f147325b",
+    "x": 670,
+    "y": -405,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "VBUS4"
+      },
+      "2": {
+        "name": "2",
+        "net": "CSP1_4"
+      }
+    }
+  },
+  {
+    "designator": "U20",
+    "name": "INA180A3IDBVR",
+    "manufacturer_part": "INA180A3IDBVR",
+    "lcsc": "C122882",
+    "footprint": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+    "source_id": "e40aa72707564261",
+    "x": 675,
+    "y": -300,
+    "pins": {
+      "1": {
+        "name": "OUT",
+        "net": "$1N750"
+      },
+      "2": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "3": {
+        "name": "IN+",
+        "net": "VBUS4"
+      },
+      "4": {
+        "name": "IN-",
+        "net": "CSP1_4"
+      },
+      "5": {
+        "name": "V+",
+        "net": "+3.3V_2"
+      }
+    }
+  },
+  {
+    "designator": "C91",
+    "name": "0.1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "7415e44ff5a08f87",
+    "x": 735,
+    "y": -290,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "+3.3V_2"
+      }
+    }
+  },
+  {
+    "designator": "C92",
+    "name": "10u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "f974a7b25c7e1b56",
+    "x": 1945,
+    "y": -940,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "+5V"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C93",
+    "name": "10u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S",
+    "source_id": "60be94d1127eb4dc",
+    "x": 2160,
+    "y": -940,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "+3.3V"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "U21",
+    "name": "ME6211C33M5G-N",
+    "manufacturer_part": "ME6211C33M5G-N",
+    "lcsc": "C82942",
+    "footprint": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+    "source_id": "de07cea5ddff6951",
+    "x": 2065,
+    "y": -950,
+    "pins": {
+      "1": {
+        "name": "VIN",
+        "net": "+5V"
+      },
+      "2": {
+        "name": "VSS",
+        "net": "GND"
+      },
+      "3": {
+        "name": "CE",
+        "net": "+5V"
+      },
+      "4": {
+        "name": "NC",
+        "net": ""
+      },
+      "5": {
+        "name": "VOUT",
+        "net": "+3.3V"
+      }
+    }
+  },
+  {
+    "designator": "C95",
+    "name": "10U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "ff1d44f8dad668cf",
+    "x": 1980,
+    "y": -765,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "+5V"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C94",
+    "name": "10U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "849c4fe6d049dc25",
+    "x": 2165,
+    "y": -765,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "+3.3V_2"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "U22",
+    "name": "LP5912-3.3DRVR",
+    "manufacturer_part": "LP5912-3.3DRVR",
+    "lcsc": "C524780",
+    "footprint": "WSON-6_L2.0-W2.0-P0.65-TL-EP",
+    "source_id": "1b3c1ef31a43eb4d",
+    "x": 2070,
+    "y": -780,
+    "pins": {
+      "1": {
+        "name": "OUT",
+        "net": "+3.3V_2"
+      },
+      "2": {
+        "name": "NC",
+        "net": ""
+      },
+      "3": {
+        "name": "PG",
+        "net": ""
+      },
+      "4": {
+        "name": "EN",
+        "net": "+5V"
+      },
+      "5": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "6": {
+        "name": "IN",
+        "net": "+5V"
+      },
+      "7": {
+        "name": "EP",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C96",
+    "name": "0.1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "5958417440aa8700",
+    "x": 1445,
+    "y": -950,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N702"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N700"
+      }
+    }
+  },
+  {
+    "designator": "R11",
+    "name": "150K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "091638b1fe5472fc",
+    "x": 1760,
+    "y": -900,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "+5V"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N705"
+      }
+    }
+  },
+  {
+    "designator": "R12",
+    "name": "27K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "d78e751fb0f5dca4",
+    "x": 1760,
+    "y": -860,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N705"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "R54",
+    "name": "200K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "7fd3499e237f1717",
+    "x": 1380,
+    "y": -855,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N704"
+      }
+    }
+  },
+  {
+    "designator": "R55",
+    "name": "100K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "2e46860db1da2e4a",
+    "x": 1805,
+    "y": -895,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "+5V"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N706"
+      }
+    }
+  },
+  {
+    "designator": "R56",
+    "name": "100K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "fac449c96708d1de",
+    "x": 1340,
+    "y": -885,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N693"
+      },
+      "2": {
+        "name": "2",
+        "net": "+32V"
+      }
+    }
+  },
+  {
+    "designator": "R57",
+    "name": "10K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "439f8f7df6aab107",
+    "x": 1340,
+    "y": -845,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N693"
+      }
+    }
+  },
+  {
+    "designator": "LED1",
+    "name": "",
+    "manufacturer_part": null,
+    "lcsc": null,
+    "footprint": "LED_0603",
+    "source_id": "dbed7ca3890b9a3a",
+    "x": 1805,
+    "y": -855,
+    "pins": {
+      "1": {
+        "name": "C",
+        "net": "GND"
+      },
+      "2": {
+        "name": "A",
+        "net": "$1N706"
+      }
+    }
+  },
+  {
+    "designator": "U23",
+    "name": "LMR16020PDDA",
+    "manufacturer_part": "LMR16020PDDA",
+    "lcsc": "C544837",
+    "footprint": "SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL-EP",
+    "source_id": "2efc53c0b8bcfaf6",
+    "x": 1445,
+    "y": -900,
+    "pins": {
+      "1": {
+        "name": "BOOT",
+        "net": "$1N702"
+      },
+      "2": {
+        "name": "VIN",
+        "net": "+32V"
+      },
+      "3": {
+        "name": "EN",
+        "net": "$1N693"
+      },
+      "4": {
+        "name": "RT/SYNC",
+        "net": "$1N704"
+      },
+      "5": {
+        "name": "FB",
+        "net": "$1N705"
+      },
+      "6": {
+        "name": "PGOOD",
+        "net": ""
+      },
+      "7": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "8": {
+        "name": "SW",
+        "net": "$1N700"
+      },
+      "9": {
+        "name": "EP",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "C101",
+    "name": "100uF",
+    "manufacturer_part": "JVJ25V100M6x5",
+    "lcsc": "C46550402",
+    "footprint": "CAP-SMD_BD6.3-L6.6-W6.6-FD-1",
+    "source_id": "7436d07f59319bb5",
+    "x": 1695,
+    "y": -900,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "+5V"
+      },
+      "2": {
+        "name": "2",
+        "net": "GND"
+      }
+    }
+  },
+  {
+    "designator": "D5",
+    "name": "B5819W",
+    "manufacturer_part": "B5819W",
+    "lcsc": "C7420330",
+    "footprint": "SOD-123_L2.7-W1.6-LS3.7-FD",
+    "source_id": "1c91da9ebdd32a60",
+    "x": 1555,
+    "y": -900,
+    "pins": {
+      "1": {
+        "name": "A",
+        "net": "GND"
+      },
+      "2": {
+        "name": "K",
+        "net": "$1N700"
+      }
+    }
+  },
+  {
+    "designator": "L3",
+    "name": "22uH",
+    "manufacturer_part": "XRTC322512S100MBCA",
+    "lcsc": "",
+    "footprint": "IND-SMD_L3.2-W2.5_CKST322512-2.2UH",
+    "source_id": "a518957e655530ff",
+    "x": 1595,
+    "y": -920,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "$1N700"
+      },
+      "2": {
+        "name": "2",
+        "net": "+5V"
+      }
+    }
+  },
+  {
+    "designator": "C98",
+    "name": "22U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1210_1",
+    "source_id": "4cfd101cbfc7964c",
+    "x": 1275,
+    "y": -885,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "+32V"
+      }
+    }
+  },
+  {
+    "designator": "C97",
+    "name": "22U",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C1210_1",
+    "source_id": "71d5fdd1ecf1d59f",
+    "x": 1640,
+    "y": -900,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "+5V"
+      }
+    }
+  },
+  {
+    "designator": "C18",
+    "name": "0.1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "26bdf54a70b597b4",
+    "x": 1845,
+    "y": -1165,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "ADC_VOL_1"
+      }
+    }
+  },
+  {
+    "designator": "R8",
+    "name": "10K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "b35418552b19bd2b",
+    "x": 1810,
+    "y": -1205,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "ADC_VOL_1"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS1"
+      }
+    }
+  },
+  {
+    "designator": "R9",
+    "name": "1.1K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "65f355f168a45884",
+    "x": 1810,
+    "y": -1165,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "ADC_VOL_1"
+      }
+    }
+  },
+  {
+    "designator": "C22",
+    "name": "0.1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "e611e5d5808708df",
+    "x": 1990,
+    "y": -1165,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "ADC_VOL_2"
+      }
+    }
+  },
+  {
+    "designator": "R58",
+    "name": "10K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "7ebe1cafb5bf086f",
+    "x": 1955,
+    "y": -1205,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "ADC_VOL_2"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS2"
+      }
+    }
+  },
+  {
+    "designator": "R59",
+    "name": "1.1K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "16c98f28fc8922e5",
+    "x": 1955,
+    "y": -1165,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "ADC_VOL_2"
+      }
+    }
+  },
+  {
+    "designator": "C99",
+    "name": "0.1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "6d9f7fcfac21cd62",
+    "x": 2120,
+    "y": -1170,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "ADC_VOL_3"
+      }
+    }
+  },
+  {
+    "designator": "C100",
+    "name": "0.1u",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "C0603-S_1",
+    "source_id": "ae8620321d6a6e2c",
+    "x": 2265,
+    "y": -1170,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "ADC_VOL_4"
+      }
+    }
+  },
+  {
+    "designator": "R60",
+    "name": "10K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "12f074c36f7d8011",
+    "x": 2085,
+    "y": -1210,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "ADC_VOL_3"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS3"
+      }
+    }
+  },
+  {
+    "designator": "R61",
+    "name": "1.1K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "3b328d96bda5794e",
+    "x": 2085,
+    "y": -1170,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "ADC_VOL_3"
+      }
+    }
+  },
+  {
+    "designator": "R62",
+    "name": "10K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "aa959fe5c6dacaaf",
+    "x": 2230,
+    "y": -1210,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "ADC_VOL_4"
+      },
+      "2": {
+        "name": "2",
+        "net": "VBUS4"
+      }
+    }
+  },
+  {
+    "designator": "R63",
+    "name": "1.1K",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S_1",
+    "source_id": "38da9438e752d832",
+    "x": 2230,
+    "y": -1170,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "GND"
+      },
+      "2": {
+        "name": "2",
+        "net": "ADC_VOL_4"
+      }
+    }
+  },
+  {
+    "designator": "R64",
+    "name": "100R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "d4292c7b5a2bcd50",
+    "x": 580,
+    "y": -1315,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "ADC_AMP_1"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N743"
+      }
+    }
+  },
+  {
+    "designator": "R65",
+    "name": "100R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "b15578a979d62828",
+    "x": 570,
+    "y": -980,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "ADC_AMP_2"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N746"
+      }
+    }
+  },
+  {
+    "designator": "R66",
+    "name": "100R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "fc28204fbc91eeeb",
+    "x": 580,
+    "y": -635,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "ADC_AMP_3"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N748"
+      }
+    }
+  },
+  {
+    "designator": "R67",
+    "name": "100R",
+    "manufacturer_part": "",
+    "lcsc": "",
+    "footprint": "R0603-S",
+    "source_id": "3bcc070fc8e5da17",
+    "x": 555,
+    "y": -290,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "ADC_AMP_4"
+      },
+      "2": {
+        "name": "2",
+        "net": "$1N750"
+      }
+    }
+  },
+  {
+    "designator": "C102",
+    "name": "10u",
+    "manufacturer_part": "0402CG470J500NT",
+    "lcsc": "",
+    "footprint": "C0402",
+    "source_id": "183b15d1850b94ff",
+    "x": 710,
+    "y": -1125,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "CSP1_2"
+      },
+      "2": {
+        "name": "2",
+        "net": "CSN1_2"
+      }
+    }
+  },
+  {
+    "designator": "C29",
+    "name": "10u",
+    "manufacturer_part": "0402CG470J500NT",
+    "lcsc": "",
+    "footprint": "C0402",
+    "source_id": "0cd55f5a699a4b1a",
+    "x": 710,
+    "y": -1215,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "CSP1_2"
+      },
+      "2": {
+        "name": "2",
+        "net": "CSN2_2"
+      }
+    }
+  },
+  {
+    "designator": "C23",
+    "name": "10u",
+    "manufacturer_part": "0402CG470J500NT",
+    "lcsc": "",
+    "footprint": "C0402",
+    "source_id": "93d36bab811c3d3d",
+    "x": 710,
+    "y": -1555,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "CSP1_1"
+      },
+      "2": {
+        "name": "2",
+        "net": "CSN2_1"
+      }
+    }
+  },
+  {
+    "designator": "C5",
+    "name": "10u",
+    "manufacturer_part": "0402CG470J500NT",
+    "lcsc": "",
+    "footprint": "C0402",
+    "source_id": "c6e55cdc5b5f83af",
+    "x": 710,
+    "y": -1465,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "CSP1_1"
+      },
+      "2": {
+        "name": "2",
+        "net": "CSN1_1"
+      }
+    }
+  },
+  {
+    "designator": "C38",
+    "name": "10u",
+    "manufacturer_part": "0402CG470J500NT",
+    "lcsc": "",
+    "footprint": "C0402",
+    "source_id": "8175adf6b59202b2",
+    "x": 710,
+    "y": -870,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "CSP1_3"
+      },
+      "2": {
+        "name": "2",
+        "net": "CSN2_3"
+      }
+    }
+  },
+  {
+    "designator": "C44",
+    "name": "10u",
+    "manufacturer_part": "0402CG470J500NT",
+    "lcsc": "",
+    "footprint": "C0402",
+    "source_id": "1b1c1d931430d771",
+    "x": 710,
+    "y": -780,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "CSP1_3"
+      },
+      "2": {
+        "name": "2",
+        "net": "CSN1_3"
+      }
+    }
+  },
+  {
+    "designator": "C53",
+    "name": "10u",
+    "manufacturer_part": "0402CG470J500NT",
+    "lcsc": "",
+    "footprint": "C0402",
+    "source_id": "57a4ec61e4bb11a6",
+    "x": 710,
+    "y": -525,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "CSP1_4"
+      },
+      "2": {
+        "name": "2",
+        "net": "CSN2_4"
+      }
+    }
+  },
+  {
+    "designator": "C59",
+    "name": "10u",
+    "manufacturer_part": "0402CG470J500NT",
+    "lcsc": "",
+    "footprint": "C0402",
+    "source_id": "2103cd786127120e",
+    "x": 710,
+    "y": -435,
+    "pins": {
+      "1": {
+        "name": "1",
+        "net": "CSP1_4"
+      },
+      "2": {
+        "name": "2",
+        "net": "CSN1_4"
+      }
+    }
+  }
+]

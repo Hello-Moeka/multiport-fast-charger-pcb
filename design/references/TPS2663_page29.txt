@@ -1,0 +1,25 @@
+9 Application and Implementation
+Note
+Information in the following applications sections is not part of the TI component specification, 
+and TI does not warrant its accuracy or completeness. TI’s customers are responsible for 
+determining suitability of components for their purposes, as well as validating and testing their design 
+implementation to confirm system functionality.
+9.1 Application Information
+The TPS2663x is an industrial eFuse, typically used for hot-swap and power rail protection applications. The 
+device operates from 4.5 V to 60 V with adjustable current limit, output power limit, overvoltage, undervoltage 
+and reverse polarity protections. The device aids in controlling inrush current and provides robust protection 
+against reverse current and filed miss-wiring conditions for systems such as PLCs, Industrial PCs, Control and 
+Automation and Sensors. The device also provides robust protection for multiple faults on the system rail
+The Detailed Design Procedure  section can be used to select component values for the device. Additionally, a 
+spreadsheet design tool, TPS2663 Design Calculator, is available in the web product folder.
+9.2 Typical Application: Power Path Protection in a PLC System
+Figure 9-1. A Typical CPU (PLC Controller) System Block Diagram
+The PLC system is usually connected to an external 24-V DC power supply to provide power to the controller 
+unit, backplane, and I/O modules. Input protection circuits are required to protect the PLC from faults such as 
+overvoltage, undervoltage, and overload. Because input supply connectors are screw type, there can always 
+be a possibility of reverse supply connections. Protection circuits must block the reverse polarity to protect 
+www.ti.com
+TPS2663
+SLVSE94G – SEPTEMBER 2018 – REVISED JUNE 2024
+Copyright © 2024 Texas Instruments Incorporated Submit Document Feedback 29
+Product Folder Links: TPS2663

@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "result": {
+    "violations": [
+      {
+        "type": "warn",
+        "count": 5
+      }
+    ],
+    "bounds": {
+      "left": -379.621450407609,
+      "right": 1635.0394191576086,
+      "bottom": -2.5,
+      "top": 862.0000000000001
+    }
+  },
+  "windowId": "26ef6ea4-248f-4c65-b56e-5228ec124409"
+}

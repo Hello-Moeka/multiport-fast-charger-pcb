@@ -1,0 +1,12 @@
+
+* Sim3 SR Drain RC Snubber (Realistic LLC ZVS 40ns edge, 25nH sandwich sec Llk): v2_1_baseline_100kHz
+V_sec sec_in 0 PULSE(0 63 0 40n 40n 4.8000000e-06 1.0000000e-05)
+L_lk sec_in drain 25n
+R_lk sec_in drain 80
+C_oss drain 0 1.6n
+V_is drain snub_in 0
+R_snub snub_in snub_m 10.00
+C_snub snub_m 0 2.200000e-09
+.options method=gear
+.tran 1n 5.0000000e-05 2.0000000e-05 uic
+.end

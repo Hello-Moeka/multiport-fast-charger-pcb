@@ -1,0 +1,1 @@
+const result=[];for(const q of ['XGL1010-223MED','XAL8080-223MED','FXL1050-220-M','FXC1040-220M','FCH1365-220M']) result.push({query:q,matches:await eda.lib_Device.search(q,undefined,undefined,undefined,8,1)});return result;

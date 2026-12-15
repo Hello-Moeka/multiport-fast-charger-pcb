@@ -1,0 +1,20 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"project_id\": \"c8f62e331c9741eca0f22495b865afb5\",\n  \"total_layers\": 2,\n  \"layers\": [],\n  \"data_source\": \"copper_layer_count_only\",\n  \"not_available\": true,\n  \"error\": \"Physical PCB stackup details are unavailable; only the copper-layer count was verified.\"\n}"
+      }
+    ],
+    "structuredContent": {
+      "project_id": "c8f62e331c9741eca0f22495b865afb5",
+      "total_layers": 2,
+      "layers": [],
+      "data_source": "copper_layer_count_only",
+      "not_available": true,
+      "error": "Physical PCB stackup details are unavailable; only the copper-layer count was verified."
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

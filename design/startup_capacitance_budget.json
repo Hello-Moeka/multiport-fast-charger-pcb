@@ -1,0 +1,156 @@
+{
+  "status": "capacitance_only_estimate_not_SOA_signoff",
+  "installed_CdVdt_nF": 22,
+  "cases": [
+    {
+      "CdVdt_nF": 22,
+      "installed": true,
+      "VIN_V": 30.4,
+      "cap_condition": "nominal",
+      "branch_input_uF": 562.3000000000001,
+      "ramp_ms": 13.911040000000002,
+      "capacitive_inrush_A": 1.2288024475524475,
+      "six_branch_capacitive_A": 7.372814685314685,
+      "average_efuse_power_W": 18.6777972027972,
+      "efuse_charge_energy_J": 0.259827584
+    },
+    {
+      "CdVdt_nF": 22,
+      "installed": true,
+      "VIN_V": 30.4,
+      "cap_condition": "conservative_plus20percent",
+      "branch_input_uF": 674.7600000000001,
+      "ramp_ms": 13.911040000000002,
+      "capacitive_inrush_A": 1.474562937062937,
+      "six_branch_capacitive_A": 8.847377622377621,
+      "average_efuse_power_W": 22.41335664335664,
+      "efuse_charge_energy_J": 0.3117931008
+    },
+    {
+      "CdVdt_nF": 22,
+      "installed": true,
+      "VIN_V": 32,
+      "cap_condition": "nominal",
+      "branch_input_uF": 562.3000000000001,
+      "ramp_ms": 14.6432,
+      "capacitive_inrush_A": 1.2288024475524477,
+      "six_branch_capacitive_A": 7.372814685314687,
+      "average_efuse_power_W": 19.660839160839163,
+      "efuse_charge_energy_J": 0.28789760000000003
+    },
+    {
+      "CdVdt_nF": 22,
+      "installed": true,
+      "VIN_V": 32,
+      "cap_condition": "conservative_plus20percent",
+      "branch_input_uF": 674.7600000000001,
+      "ramp_ms": 14.6432,
+      "capacitive_inrush_A": 1.4745629370629372,
+      "six_branch_capacitive_A": 8.847377622377623,
+      "average_efuse_power_W": 23.593006993006995,
+      "efuse_charge_energy_J": 0.34547712
+    },
+    {
+      "CdVdt_nF": 22,
+      "installed": true,
+      "VIN_V": 33.6,
+      "cap_condition": "nominal",
+      "branch_input_uF": 562.3000000000001,
+      "ramp_ms": 15.37536,
+      "capacitive_inrush_A": 1.2288024475524475,
+      "six_branch_capacitive_A": 7.372814685314685,
+      "average_efuse_power_W": 20.64388111888112,
+      "efuse_charge_energy_J": 0.31740710400000005
+    },
+    {
+      "CdVdt_nF": 22,
+      "installed": true,
+      "VIN_V": 33.6,
+      "cap_condition": "conservative_plus20percent",
+      "branch_input_uF": 674.7600000000001,
+      "ramp_ms": 15.37536,
+      "capacitive_inrush_A": 1.4745629370629372,
+      "six_branch_capacitive_A": 8.847377622377623,
+      "average_efuse_power_W": 24.772657342657347,
+      "efuse_charge_energy_J": 0.3808885248
+    },
+    {
+      "CdVdt_nF": 100,
+      "installed": false,
+      "VIN_V": 30.4,
+      "cap_condition": "nominal",
+      "branch_input_uF": 562.3000000000001,
+      "ramp_ms": 63.23200000000001,
+      "capacitive_inrush_A": 0.27033653846153843,
+      "six_branch_capacitive_A": 1.6220192307692307,
+      "average_efuse_power_W": 4.109115384615384,
+      "efuse_charge_energy_J": 0.259827584
+    },
+    {
+      "CdVdt_nF": 100,
+      "installed": false,
+      "VIN_V": 30.4,
+      "cap_condition": "conservative_plus20percent",
+      "branch_input_uF": 674.7600000000001,
+      "ramp_ms": 63.23200000000001,
+      "capacitive_inrush_A": 0.3244038461538461,
+      "six_branch_capacitive_A": 1.9464230769230766,
+      "average_efuse_power_W": 4.93093846153846,
+      "efuse_charge_energy_J": 0.3117931008
+    },
+    {
+      "CdVdt_nF": 100,
+      "installed": false,
+      "VIN_V": 32,
+      "cap_condition": "nominal",
+      "branch_input_uF": 562.3000000000001,
+      "ramp_ms": 66.56,
+      "capacitive_inrush_A": 0.27033653846153843,
+      "six_branch_capacitive_A": 1.6220192307692307,
+      "average_efuse_power_W": 4.325384615384615,
+      "efuse_charge_energy_J": 0.28789760000000003
+    },
+    {
+      "CdVdt_nF": 100,
+      "installed": false,
+      "VIN_V": 32,
+      "cap_condition": "conservative_plus20percent",
+      "branch_input_uF": 674.7600000000001,
+      "ramp_ms": 66.56,
+      "capacitive_inrush_A": 0.32440384615384615,
+      "six_branch_capacitive_A": 1.946423076923077,
+      "average_efuse_power_W": 5.1904615384615385,
+      "efuse_charge_energy_J": 0.34547712
+    },
+    {
+      "CdVdt_nF": 100,
+      "installed": false,
+      "VIN_V": 33.6,
+      "cap_condition": "nominal",
+      "branch_input_uF": 562.3000000000001,
+      "ramp_ms": 69.888,
+      "capacitive_inrush_A": 0.2703365384615385,
+      "six_branch_capacitive_A": 1.622019230769231,
+      "average_efuse_power_W": 4.541653846153847,
+      "efuse_charge_energy_J": 0.31740710400000005
+    },
+    {
+      "CdVdt_nF": 100,
+      "installed": false,
+      "VIN_V": 33.6,
+      "cap_condition": "conservative_plus20percent",
+      "branch_input_uF": 674.7600000000001,
+      "ramp_ms": 69.888,
+      "capacitive_inrush_A": 0.32440384615384615,
+      "six_branch_capacitive_A": 1.946423076923077,
+      "average_efuse_power_W": 5.449984615384616,
+      "efuse_charge_energy_J": 0.3808885248
+    }
+  ],
+  "limitations": [
+    "Output capacitors charged through active converters are omitted",
+    "Attached load/default output can start before the input ramp ends",
+    "Slower 100nF ramp is comparison only and is not installed",
+    "Power/time thermal regulation, current limiting, supply loop and cable inductance require further analysis and tests"
+  ]
+}

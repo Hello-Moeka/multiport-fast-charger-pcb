@@ -1,0 +1,52 @@
+8.3.13 Low Current Shutdown Control (SHDN)
+The internal, external FET and hence the load current can be switched off by pulling the SHDN pin below 0.8-V 
+threshold with a micro-controller GPIO pin or can be controlled remotely with an opto-isolator device. The device 
+quiescent current reduces to 21 μA (typical) in SHUTDOWN state. To assert SHDN low, the pulldown must 
+have sinking capability of at least 10 µA. To enable the device, SHDN must be pulled up to at least 2 V. After 
+the device is enabled, the internal FET turns on with dVdT mode. Figure 8-22  and Figure 8-15  illustrate the 
+performance of SHDN control.
+PGOOD
+IIN
+VOUT
+SHDN
+VIN = 24 V C(dVdT) = 22 nF RLOAD = 24 Ω
+Figure 8-22. Turn-on Control with SHDN 
+PGOOD
+IIN
+VOUT
+SHDN
+VIN = 24 V C(dVdT) = 22 nF RLOAD = 24 Ω
+Figure 8-23. Turn-off Control with SHDN 
+8.4 Device Functional Modes
+The TPS2663x devices respond differently to overload with MODE pin configurations. Table 8-1 explains the 
+operational differences.
+Table 8-1. Device Operational Differences Under Different MODE Configurations
+MODE PIN CONFIGURATION OVERLOAD PROTECTION OPERATION DEVICE
+Open
+Active current limiting at 1x for a maximum duration of tCL_PLIM(dly). 
+There after Latches OFF. Latch reset by toggling SHDN low to high 
+or UVLO low to high or power cycling IN_SYS.
+TPS26630, TPS26632, 
+TPS26636
+Active current limiting at 2x for tCB(dly) duration followed with 1x 
+current limiting for a maximum duration of tCL_PLIM(dly). There after 
+Latches OFF. Latch reset by toggling SHDN low to high or UVLO low 
+to high or power cycling IN_SYS.
+TPS26631, TPS26633, 
+TPS26635,TPS26637
+Shorted to GND
+Active current limiting at 1x for a maximum duration of tCL_PLIM(dly). 
+There after auto-retries after a delay of t(TSD_retry).
+TPS26630, TPS26632, 
+TPS26636
+Active current limiting at 2x for tCB(dly) duration followed with 1x 
+current limiting for a maximum duration of tCL_PLIM(dly). There after 
+auto-retries after a delay of t(TSD_retry).
+TPS26631, TPS26633, 
+TPS26635,TPS26637
+Refer to Figure 7-2 for more information on tCB(dly) and tCL_PLIM(dly) parameter measurement information.
+TPS2663
+SLVSE94G – SEPTEMBER 2018 – REVISED JUNE 2024
+ www.ti.com
+28 Submit Document Feedback Copyright © 2024 Texas Instruments Incorporated
+Product Folder Links: TPS2663

@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "result": {
+    "caps": [
+      "C513",
+      "C613"
+    ],
+    "filters": [
+      {
+        "id": "28d7890d7e5304a4",
+        "net": "A1_CSNA",
+        "des": "C513"
+      },
+      {
+        "id": "ee98c84694f3665d",
+        "net": "A1_VOUT",
+        "des": "C513"
+      },
+      {
+        "id": "f1db354fb0fc9c54",
+        "net": "A2_CSNA",
+        "des": "C613"
+      },
+      {
+        "id": "4b26d8bc17909959",
+        "net": "A2_VOUT",
+        "des": "C613"
+      }
+    ]
+  },
+  "windowId": "54fa4a25-77b5-4dc1-bc24-1b4595e8a5a9"
+}

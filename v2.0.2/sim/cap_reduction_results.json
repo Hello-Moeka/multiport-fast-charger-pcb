@@ -1,0 +1,317 @@
+[
+  {
+    "config": {
+      "id": "A_baseline",
+      "label": "A: 2x470u + C:2x220u + A:1x220u (3140uF)",
+      "n_main": 2,
+      "n_c": 2,
+      "n_a": 1
+    },
+    "t1_0p5uH": {
+      "L_cable_uH": 0.5,
+      "v_bus_peak_V": 32.399,
+      "v_c_vin_peak_V": 32.389,
+      "i_inrush_peak_A": 1086.1,
+      "main_fuse_I2t_A2s": 83.1,
+      "main_fuse_I2t_pct": 43.5,
+      "c_branch_fuse_I2t_A2s": 1.66,
+      "tvs_peak_A": 0.0,
+      "tvs_energy_mJ": 0.0
+    },
+    "t1_1p5uH": {
+      "L_cable_uH": 1.5,
+      "v_bus_peak_V": 38.039,
+      "v_c_vin_peak_V": 37.998,
+      "i_inrush_peak_A": 839.9,
+      "main_fuse_I2t_A2s": 83.05,
+      "main_fuse_I2t_pct": 43.5,
+      "c_branch_fuse_I2t_A2s": 1.651,
+      "tvs_peak_A": 2.43,
+      "tvs_energy_mJ": 5.82
+    },
+    "t2_16v5a": {
+      "vout_V": 16.0,
+      "duty": 0.5,
+      "v_c1_vin_pp_mV": 76.33,
+      "i_solid_bank_rms_A": 2.487,
+      "i_per_solid_cap_rms_A": 1.243,
+      "solid_cap_rating_A": 3.5,
+      "i_mlcc_2x10u_rms_A": 0.659,
+      "i_f801_rms_A": 3.519
+    },
+    "t2_28v5a": {
+      "vout_V": 28.0,
+      "duty": 0.889,
+      "v_c1_vin_pp_mV": 59.22,
+      "i_solid_bank_rms_A": 1.506,
+      "i_per_solid_cap_rms_A": 0.753,
+      "solid_cap_rating_A": 3.5,
+      "i_mlcc_2x10u_rms_A": 0.579,
+      "i_f801_rms_A": 4.682
+    },
+    "t3_coupling": {
+      "step_4A_v_bus_min_V": 31.213,
+      "step_4A_dip_mV": 286.7,
+      "sync_4C_bus_ripple_mVpp": 44.89,
+      "sync_4C_c_vin_ripple_mVpp": 77.84,
+      "sync_4C_i_per_main470u_rms_A": 0.494
+    },
+    "t4_short": {
+      "v_bus_min_before_melt_V": 1.624,
+      "f801_peak_A": 1140.2,
+      "f801_est_melt_time_ms": 0.023
+    }
+  },
+  {
+    "config": {
+      "id": "B_main1x470",
+      "label": "B: 1x470u + C:2x220u + A:1x220u (2670uF)",
+      "n_main": 1,
+      "n_c": 2,
+      "n_a": 1
+    },
+    "t1_0p5uH": {
+      "L_cable_uH": 0.5,
+      "v_bus_peak_V": 32.789,
+      "v_c_vin_peak_V": 32.767,
+      "i_inrush_peak_A": 1043.4,
+      "main_fuse_I2t_A2s": 70.07,
+      "main_fuse_I2t_pct": 36.7,
+      "c_branch_fuse_I2t_A2s": 1.901,
+      "tvs_peak_A": 0.0,
+      "tvs_energy_mJ": 0.0
+    },
+    "t1_1p5uH": {
+      "L_cable_uH": 1.5,
+      "v_bus_peak_V": 38.836,
+      "v_c_vin_peak_V": 38.783,
+      "i_inrush_peak_A": 799.2,
+      "main_fuse_I2t_A2s": 69.98,
+      "main_fuse_I2t_pct": 36.6,
+      "c_branch_fuse_I2t_A2s": 1.894,
+      "tvs_peak_A": 3.88,
+      "tvs_energy_mJ": 10.44
+    },
+    "t2_16v5a": {
+      "vout_V": 16.0,
+      "duty": 0.5,
+      "v_c1_vin_pp_mV": 76.23,
+      "i_solid_bank_rms_A": 2.479,
+      "i_per_solid_cap_rms_A": 1.239,
+      "solid_cap_rating_A": 3.5,
+      "i_mlcc_2x10u_rms_A": 0.659,
+      "i_f801_rms_A": 3.513
+    },
+    "t2_28v5a": {
+      "vout_V": 28.0,
+      "duty": 0.889,
+      "v_c1_vin_pp_mV": 59.19,
+      "i_solid_bank_rms_A": 1.503,
+      "i_per_solid_cap_rms_A": 0.752,
+      "solid_cap_rating_A": 3.5,
+      "i_mlcc_2x10u_rms_A": 0.579,
+      "i_f801_rms_A": 4.682
+    },
+    "t3_coupling": {
+      "step_4A_v_bus_min_V": 31.211,
+      "step_4A_dip_mV": 288.7,
+      "sync_4C_bus_ripple_mVpp": 52.3,
+      "sync_4C_c_vin_ripple_mVpp": 79.42,
+      "sync_4C_i_per_main470u_rms_A": 0.59
+    },
+    "t4_short": {
+      "v_bus_min_before_melt_V": 1.624,
+      "f801_peak_A": 1104.6,
+      "f801_est_melt_time_ms": 0.025
+    }
+  },
+  {
+    "config": {
+      "id": "C_cport1x220_main2x470",
+      "label": "C: 2x470u + C:1x220u + A:1x220u (2260uF)",
+      "n_main": 2,
+      "n_c": 1,
+      "n_a": 1
+    },
+    "t1_0p5uH": {
+      "L_cable_uH": 0.5,
+      "v_bus_peak_V": 33.221,
+      "v_c_vin_peak_V": 33.205,
+      "i_inrush_peak_A": 997.1,
+      "main_fuse_I2t_A2s": 58.42,
+      "main_fuse_I2t_pct": 30.6,
+      "c_branch_fuse_I2t_A2s": 0.608,
+      "tvs_peak_A": 0.0,
+      "tvs_energy_mJ": 0.0
+    },
+    "t1_1p5uH": {
+      "L_cable_uH": 1.5,
+      "v_bus_peak_V": 39.559,
+      "v_c_vin_peak_V": 39.53,
+      "i_inrush_peak_A": 756.5,
+      "main_fuse_I2t_A2s": 58.27,
+      "main_fuse_I2t_pct": 30.5,
+      "c_branch_fuse_I2t_A2s": 0.595,
+      "tvs_peak_A": 5.2,
+      "tvs_energy_mJ": 14.46
+    },
+    "t2_16v5a": {
+      "vout_V": 16.0,
+      "duty": 0.5,
+      "v_c1_vin_pp_mV": 137.93,
+      "i_solid_bank_rms_A": 2.189,
+      "i_per_solid_cap_rms_A": 2.189,
+      "solid_cap_rating_A": 3.5,
+      "i_mlcc_2x10u_rms_A": 0.967,
+      "i_f801_rms_A": 5.038
+    },
+    "t2_28v5a": {
+      "vout_V": 28.0,
+      "duty": 0.889,
+      "v_c1_vin_pp_mV": 104.76,
+      "i_solid_bank_rms_A": 1.334,
+      "i_per_solid_cap_rms_A": 1.334,
+      "solid_cap_rating_A": 3.5,
+      "i_mlcc_2x10u_rms_A": 0.859,
+      "i_f801_rms_A": 5.179
+    },
+    "t3_coupling": {
+      "step_4A_v_bus_min_V": 31.209,
+      "step_4A_dip_mV": 290.7,
+      "sync_4C_bus_ripple_mVpp": 75.7,
+      "sync_4C_c_vin_ripple_mVpp": 131.67,
+      "sync_4C_i_per_main470u_rms_A": 0.862
+    },
+    "t4_short": {
+      "v_bus_min_before_melt_V": 1.624,
+      "f801_peak_A": 1147.4,
+      "f801_est_melt_time_ms": 0.026
+    }
+  },
+  {
+    "config": {
+      "id": "D_cport1x220_main1x470",
+      "label": "D: 1x470u + C:1x220u + A:1x220u (1790uF)",
+      "n_main": 1,
+      "n_c": 1,
+      "n_a": 1
+    },
+    "t1_0p5uH": {
+      "L_cable_uH": 0.5,
+      "v_bus_peak_V": 34.065,
+      "v_c_vin_peak_V": 34.031,
+      "i_inrush_peak_A": 939.7,
+      "main_fuse_I2t_A2s": 45.96,
+      "main_fuse_I2t_pct": 24.1,
+      "c_branch_fuse_I2t_A2s": 0.736,
+      "tvs_peak_A": 0.0,
+      "tvs_energy_mJ": 0.0
+    },
+    "t1_1p5uH": {
+      "L_cable_uH": 1.5,
+      "v_bus_peak_V": 40.699,
+      "v_c_vin_peak_V": 40.658,
+      "i_inrush_peak_A": 703.3,
+      "main_fuse_I2t_A2s": 45.75,
+      "main_fuse_I2t_pct": 24.0,
+      "c_branch_fuse_I2t_A2s": 0.722,
+      "tvs_peak_A": 7.27,
+      "tvs_energy_mJ": 20.54
+    },
+    "t2_16v5a": {
+      "vout_V": 16.0,
+      "duty": 0.5,
+      "v_c1_vin_pp_mV": 137.45,
+      "i_solid_bank_rms_A": 2.172,
+      "i_per_solid_cap_rms_A": 2.172,
+      "solid_cap_rating_A": 3.5,
+      "i_mlcc_2x10u_rms_A": 0.965,
+      "i_f801_rms_A": 5.016
+    },
+    "t2_28v5a": {
+      "vout_V": 28.0,
+      "duty": 0.889,
+      "v_c1_vin_pp_mV": 104.61,
+      "i_solid_bank_rms_A": 1.328,
+      "i_per_solid_cap_rms_A": 1.328,
+      "solid_cap_rating_A": 3.5,
+      "i_mlcc_2x10u_rms_A": 0.858,
+      "i_f801_rms_A": 5.178
+    },
+    "t3_coupling": {
+      "step_4A_v_bus_min_V": 31.206,
+      "step_4A_dip_mV": 294.0,
+      "sync_4C_bus_ripple_mVpp": 88.75,
+      "sync_4C_c_vin_ripple_mVpp": 132.86,
+      "sync_4C_i_per_main470u_rms_A": 1.028
+    },
+    "t4_short": {
+      "v_bus_min_before_melt_V": 1.624,
+      "f801_peak_A": 1108.2,
+      "f801_est_melt_time_ms": 0.034
+    }
+  },
+  {
+    "config": {
+      "id": "E_cport1x220_main0",
+      "label": "E: 0x470u + C:1x220u + A:1x220u (1320uF)",
+      "n_main": 0,
+      "n_c": 1,
+      "n_a": 1
+    },
+    "t1_0p5uH": {
+      "L_cable_uH": 0.5,
+      "v_bus_peak_V": 35.441,
+      "v_c_vin_peak_V": 35.367,
+      "i_inrush_peak_A": 871.4,
+      "main_fuse_I2t_A2s": 34.14,
+      "main_fuse_I2t_pct": 17.9,
+      "c_branch_fuse_I2t_A2s": 0.939,
+      "tvs_peak_A": 0.0,
+      "tvs_energy_mJ": 0.0
+    },
+    "t1_1p5uH": {
+      "L_cable_uH": 1.5,
+      "v_bus_peak_V": 42.262,
+      "v_c_vin_peak_V": 42.198,
+      "i_inrush_peak_A": 640.7,
+      "main_fuse_I2t_A2s": 33.87,
+      "main_fuse_I2t_pct": 17.7,
+      "c_branch_fuse_I2t_A2s": 0.929,
+      "tvs_peak_A": 10.11,
+      "tvs_energy_mJ": 27.93
+    },
+    "t2_16v5a": {
+      "vout_V": 16.0,
+      "duty": 0.5,
+      "v_c1_vin_pp_mV": 136.83,
+      "i_solid_bank_rms_A": 2.148,
+      "i_per_solid_cap_rms_A": 2.148,
+      "solid_cap_rating_A": 3.5,
+      "i_mlcc_2x10u_rms_A": 0.962,
+      "i_f801_rms_A": 4.994
+    },
+    "t2_28v5a": {
+      "vout_V": 28.0,
+      "duty": 0.889,
+      "v_c1_vin_pp_mV": 104.45,
+      "i_solid_bank_rms_A": 1.321,
+      "i_per_solid_cap_rms_A": 1.321,
+      "solid_cap_rating_A": 3.5,
+      "i_mlcc_2x10u_rms_A": 0.858,
+      "i_f801_rms_A": 5.179
+    },
+    "t3_coupling": {
+      "step_4A_v_bus_min_V": 31.202,
+      "step_4A_dip_mV": 298.0,
+      "sync_4C_bus_ripple_mVpp": 106.85,
+      "sync_4C_c_vin_ripple_mVpp": 140.09,
+      "sync_4C_i_per_main470u_rms_A": 0.0
+    },
+    "t4_short": {
+      "v_bus_min_before_melt_V": 1.624,
+      "f801_peak_A": 1068.1,
+      "f801_est_melt_time_ms": 0.427
+    }
+  }
+]

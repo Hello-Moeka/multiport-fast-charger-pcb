@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "result": {
+    "created": [
+      {
+        "net": "C4_VIN",
+        "kind": "VIN",
+        "id": "c311b556d5d7edbf",
+        "width": 0.2
+      },
+      {
+        "net": "GND",
+        "kind": "GND",
+        "id": "53d94bf7ec24ea9b",
+        "width": 0.2
+      }
+    ]
+  },
+  "windowId": "def9a17e-45a5-4c1c-884b-450009cb46a2"
+}

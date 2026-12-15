@@ -1,0 +1,388 @@
+{
+  "epcb_sha256": "bf0c9bb4bf4cc1fb248ccfafe56f255d6dbbf16ff0b8f81c502fe25a547523eb",
+  "gerber_sha256": "13e783e04e27d259bbcbf2a22420248653edf974299b29485e924828843c1fdf",
+  "drill_reduced_small_vias_to_mm": 0.2,
+  "minimum_mask_gap_mm": 0.35,
+  "planning_margin_mm": 0.015,
+  "minimum_copper_gap_mm": 0.12,
+  "moves": [
+    {
+      "id": "c48fb155ea2ab6f2",
+      "net": "AUX_SEC_12V",
+      "x_mm": 135.24306199999998,
+      "y_mm": 36.506912,
+      "drill_mm": 0.2,
+      "mask_gap_before_mm": 0.364274,
+      "dx_mm": 0.0254,
+      "dy_mm": 0.0,
+      "move_mm": 0.0254,
+      "mask_gap_after_mm": 0.389674,
+      "via_copper_gap_after_mm": 0.232176,
+      "bridge_copper_gap_after_mm": 0.566753,
+      "bridge_layer": 15,
+      "bridge_width_mm": 0.169926,
+      "status": "CANDIDATE",
+      "adjacent_tracks": [
+        "ee7cb0ab7546b396",
+        "316e6b8c5338cb01"
+      ]
+    },
+    {
+      "id": "01e878391faf7469",
+      "net": "AUX_SEC_12V",
+      "x_mm": 135.11910999999998,
+      "y_mm": 35.205923999999996,
+      "drill_mm": 0.2,
+      "mask_gap_before_mm": 0.34437,
+      "dx_mm": 0.0254,
+      "dy_mm": -0.0254,
+      "move_mm": 0.035921,
+      "mask_gap_after_mm": 0.380165,
+      "via_copper_gap_after_mm": 0.221191,
+      "bridge_copper_gap_after_mm": 0.475358,
+      "bridge_layer": 15,
+      "bridge_width_mm": 0.16611599999999999,
+      "status": "CANDIDATE",
+      "adjacent_tracks": [
+        "434f40c9d2b0f530",
+        "5a37da02c3a01d8c"
+      ]
+    },
+    {
+      "id": "ce6db5e04f73768d",
+      "net": "AUX_SEC_12V",
+      "x_mm": 119.81891199999998,
+      "y_mm": 49.045876,
+      "drill_mm": 0.2,
+      "mask_gap_before_mm": 0.34717,
+      "dx_mm": 0.0,
+      "dy_mm": -0.0254,
+      "move_mm": 0.0254,
+      "mask_gap_after_mm": 0.3697,
+      "via_copper_gap_after_mm": 0.216916,
+      "bridge_copper_gap_after_mm": 0.481137,
+      "bridge_layer": 2,
+      "bridge_width_mm": 0.169926,
+      "status": "CANDIDATE",
+      "adjacent_tracks": [
+        "70d723505904aff0",
+        "404b7cc4ed6b2a3c"
+      ]
+    },
+    {
+      "id": "fcc2133fd79773b0",
+      "net": "FAN_BUCK_EN",
+      "x_mm": 126.576074,
+      "y_mm": 83.100926,
+      "drill_mm": 0.2,
+      "mask_gap_before_mm": 0.351125,
+      "dx_mm": -0.0254,
+      "dy_mm": 0.0,
+      "move_mm": 0.0254,
+      "mask_gap_after_mm": 0.375951,
+      "via_copper_gap_after_mm": 0.175006,
+      "bridge_copper_gap_after_mm": 0.519604,
+      "bridge_layer": 1,
+      "bridge_width_mm": 0.16611599999999999,
+      "status": "CANDIDATE",
+      "adjacent_tracks": [
+        "1a650db44390446c",
+        "c6a05e527c40c4a0"
+      ]
+    },
+    {
+      "id": "288aaad54879c3db",
+      "net": "FAN_FAILSAFE_PULL",
+      "x_mm": 126.78994199999998,
+      "y_mm": 76.94295,
+      "drill_mm": 0.2,
+      "mask_gap_before_mm": 0.350016,
+      "dx_mm": 0.0,
+      "dy_mm": -0.0254,
+      "move_mm": 0.0254,
+      "mask_gap_after_mm": 0.371726,
+      "via_copper_gap_after_mm": 0.23201,
+      "bridge_copper_gap_after_mm": 0.478177,
+      "bridge_layer": 2,
+      "bridge_width_mm": 0.169926,
+      "status": "CANDIDATE",
+      "adjacent_tracks": [
+        "e2a0e49e7c177519",
+        "c1addf339b80f2a8"
+      ]
+    },
+    {
+      "id": "0d1a12405eaa5a1a",
+      "net": "FAN_OPEN_TH",
+      "x_mm": 140.704062,
+      "y_mm": 83.11007000000001,
+      "drill_mm": 0.2,
+      "mask_gap_before_mm": 0.364757,
+      "dx_mm": 0.0254,
+      "dy_mm": 0.0,
+      "move_mm": 0.0254,
+      "mask_gap_after_mm": 0.390157,
+      "via_copper_gap_after_mm": 0.231808,
+      "bridge_copper_gap_after_mm": 0.468957,
+      "bridge_layer": 1,
+      "bridge_width_mm": 0.169926,
+      "status": "CANDIDATE",
+      "adjacent_tracks": [
+        "6fd842351a9fbd4f",
+        "ead2f29d757fe332"
+      ]
+    },
+    {
+      "id": "1e24693bdfd36940",
+      "net": "FAULT_LATCH_SEC",
+      "x_mm": 120.22607400000001,
+      "y_mm": 65.153032,
+      "drill_mm": 0.2,
+      "mask_gap_before_mm": 0.353072,
+      "dx_mm": -0.0254,
+      "dy_mm": 0.0,
+      "move_mm": 0.0254,
+      "mask_gap_after_mm": 0.370175,
+      "via_copper_gap_after_mm": 0.232674,
+      "bridge_copper_gap_after_mm": 0.469568,
+      "bridge_layer": 1,
+      "bridge_width_mm": 0.169926,
+      "status": "CANDIDATE",
+      "adjacent_tracks": [
+        "0a4f0be0b4ea244d",
+        "54d91ee9ca3d116b",
+        "771bb12b1e33fa25"
+      ]
+    },
+    {
+      "id": "2c2fa8a8712cdb8b",
+      "net": "FAULT_TRIG_B",
+      "x_mm": 121.3231,
+      "y_mm": 58.70397199999999,
+      "drill_mm": 0.2,
+      "mask_gap_before_mm": 0.360286,
+      "dx_mm": 0.0,
+      "dy_mm": -0.0254,
+      "move_mm": 0.0254,
+      "mask_gap_after_mm": 0.385686,
+      "via_copper_gap_after_mm": 0.149606,
+      "bridge_copper_gap_after_mm": 0.44958,
+      "bridge_layer": 2,
+      "bridge_width_mm": 0.16611599999999999,
+      "status": "CANDIDATE",
+      "adjacent_tracks": [
+        "b79376f7d0901724",
+        "66f0aca99a61af80"
+      ]
+    },
+    {
+      "id": "41cd5a40b30036ac",
+      "net": "LLC_LN_M1",
+      "x_mm": 52.77307199999999,
+      "y_mm": 50.651918,
+      "drill_mm": 0.2,
+      "mask_gap_before_mm": 0.364744,
+      "dx_mm": 0.0,
+      "dy_mm": -0.0254,
+      "move_mm": 0.0254,
+      "mask_gap_after_mm": 0.390144,
+      "via_copper_gap_after_mm": 0.202342,
+      "bridge_copper_gap_after_mm": 0.478279,
+      "bridge_layer": 15,
+      "bridge_width_mm": 0.16611599999999999,
+      "status": "CANDIDATE",
+      "adjacent_tracks": [
+        "b707089e16c9599e",
+        "2004a8e79b287fb5"
+      ]
+    },
+    {
+      "id": "dbe5b3115f70b0a9",
+      "net": "LLC_PFC_STOP",
+      "x_mm": 71.832978,
+      "y_mm": 13.5001,
+      "drill_mm": 0.2,
+      "mask_gap_before_mm": 0.353098,
+      "dx_mm": 0.0,
+      "dy_mm": -0.0254,
+      "move_mm": 0.0254,
+      "mask_gap_after_mm": 0.378498,
+      "via_copper_gap_after_mm": 0.178952,
+      "bridge_copper_gap_after_mm": 0.540631,
+      "bridge_layer": 15,
+      "bridge_width_mm": 0.16611599999999999,
+      "status": "CANDIDATE",
+      "adjacent_tracks": [
+        "28450c3b679512da",
+        "92e5ae2fbe57df12"
+      ]
+    },
+    {
+      "id": "76837a32426cc229",
+      "net": "OCP_OUT_SEC",
+      "x_mm": 115.72494,
+      "y_mm": 11.171935999999999,
+      "drill_mm": 0.2,
+      "mask_gap_before_mm": 0.3546,
+      "dx_mm": -0.0254,
+      "dy_mm": 0.0,
+      "move_mm": 0.0254,
+      "mask_gap_after_mm": 0.378906,
+      "via_copper_gap_after_mm": 0.202946,
+      "bridge_copper_gap_after_mm": 0.48966,
+      "bridge_layer": 15,
+      "bridge_width_mm": 0.16611599999999999,
+      "status": "CANDIDATE",
+      "adjacent_tracks": [
+        "76c3f09166f5c5c1",
+        "4bbaf14cd55e43a4"
+      ]
+    },
+    {
+      "id": "107e73906ce8d9dc",
+      "net": "OVP_K_SEC",
+      "x_mm": 114.531902,
+      "y_mm": 39.85488599999999,
+      "drill_mm": 0.2,
+      "mask_gap_before_mm": 0.354005,
+      "dx_mm": 0.0254,
+      "dy_mm": 0.0,
+      "move_mm": 0.0254,
+      "mask_gap_after_mm": 0.377336,
+      "via_copper_gap_after_mm": 0.23298,
+      "bridge_copper_gap_after_mm": 0.564437,
+      "bridge_layer": 15,
+      "bridge_width_mm": 0.169926,
+      "status": "CANDIDATE",
+      "adjacent_tracks": [
+        "8e681b4368ee4223",
+        "0ebb607699fe04c0",
+        "76a93bf0db3426f2"
+      ]
+    },
+    {
+      "id": "39960a63e8a8ed9e",
+      "net": "PGND",
+      "x_mm": 75.952096,
+      "y_mm": 19.951954,
+      "drill_mm": 0.2,
+      "mask_gap_before_mm": 0.334923,
+      "dx_mm": -0.0254,
+      "dy_mm": -0.0254,
+      "move_mm": 0.035921,
+      "mask_gap_after_mm": 0.370805,
+      "via_copper_gap_after_mm": 0.216262,
+      "bridge_copper_gap_after_mm": 0.506253,
+      "bridge_layer": 2,
+      "bridge_width_mm": 0.16611599999999999,
+      "status": "CANDIDATE",
+      "adjacent_tracks": [
+        "ff44411ff0030ee0"
+      ]
+    },
+    {
+      "id": "6b33a9feedfa2d82",
+      "net": "SGND",
+      "x_mm": 129.771902,
+      "y_mm": 93.96399799999999,
+      "drill_mm": 0.2,
+      "mask_gap_before_mm": 0.363499,
+      "dx_mm": 0.0,
+      "dy_mm": 0.0254,
+      "move_mm": 0.0254,
+      "mask_gap_after_mm": 0.388899,
+      "via_copper_gap_after_mm": 0.232512,
+      "bridge_copper_gap_after_mm": 0.560883,
+      "bridge_layer": 2,
+      "bridge_width_mm": 0.16611599999999999,
+      "status": "CANDIDATE",
+      "adjacent_tracks": [
+        "42f540e83d0f1a08"
+      ]
+    },
+    {
+      "id": "ed0eef8dbe9cdf0c",
+      "net": "SR_GATE_B",
+      "x_mm": 112.72088199999999,
+      "y_mm": 70.97903,
+      "drill_mm": 0.2,
+      "mask_gap_before_mm": 0.35225,
+      "dx_mm": 0.0254,
+      "dy_mm": 0.0,
+      "move_mm": 0.0254,
+      "mask_gap_after_mm": 0.372386,
+      "via_copper_gap_after_mm": 0.232465,
+      "bridge_copper_gap_after_mm": 0.516013,
+      "bridge_layer": 15,
+      "bridge_width_mm": 0.169926,
+      "status": "CANDIDATE",
+      "adjacent_tracks": [
+        "3ca011c475639e3f",
+        "0f36da2e96a94274"
+      ]
+    },
+    {
+      "id": "6249fec0ba9908e5",
+      "net": "VCC_PRI_15V",
+      "x_mm": 61.11494,
+      "y_mm": 52.79999599999999,
+      "drill_mm": 0.2,
+      "mask_gap_before_mm": 0.354127,
+      "dx_mm": 0.0254,
+      "dy_mm": 0.0,
+      "move_mm": 0.0254,
+      "mask_gap_after_mm": 0.374742,
+      "via_copper_gap_after_mm": 0.245631,
+      "bridge_copper_gap_after_mm": 0.510138,
+      "bridge_layer": 15,
+      "bridge_width_mm": 0.169926,
+      "status": "CANDIDATE",
+      "adjacent_tracks": [
+        "07f3da4e4b3268f7",
+        "06238769bd4b1da6"
+      ]
+    },
+    {
+      "id": "ffac0c4887ce8b01",
+      "net": "LLC_DIS_LAT",
+      "x_mm": 66.470022,
+      "y_mm": 35.250119999999995,
+      "drill_mm": 0.2,
+      "mask_gap_before_mm": 0.349326,
+      "dx_mm": 0.0,
+      "dy_mm": 0.0254,
+      "move_mm": 0.0254,
+      "mask_gap_after_mm": 0.374726,
+      "via_copper_gap_after_mm": 0.236777,
+      "bridge_copper_gap_after_mm": 1.611004,
+      "bridge_layer": 1,
+      "bridge_width_mm": 0.169926,
+      "status": "CANDIDATE",
+      "adjacent_tracks": [
+        "7d428dccdc35e3a2",
+        "9cd822130e221c17"
+      ]
+    },
+    {
+      "id": "80b9206e88d86c95",
+      "net": "PRI_OTP_DIV",
+      "x_mm": 69.827902,
+      "y_mm": 30.571947999999995,
+      "drill_mm": 0.2,
+      "mask_gap_before_mm": 0.35796,
+      "dx_mm": 0.0508,
+      "dy_mm": 0.0,
+      "move_mm": 0.0508,
+      "mask_gap_after_mm": 0.368652,
+      "via_copper_gap_after_mm": 0.221945,
+      "bridge_copper_gap_after_mm": 2.078473,
+      "bridge_layer": 15,
+      "bridge_width_mm": 0.169926,
+      "status": "CANDIDATE",
+      "adjacent_tracks": [
+        "f05f03c134190a35",
+        "e1d3c9f010967cd4"
+      ]
+    }
+  ]
+}

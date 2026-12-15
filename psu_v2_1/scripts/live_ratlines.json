@@ -1,0 +1,66 @@
+[
+  {
+    "primitiveId": "ratfb229ce285a7bfa4e16dda457b629142b2ce44",
+    "net": "LLC_BOOT",
+    "startId": "fb229ce285a7bfa4e16",
+    "endId": "dda457b629142b2ce44",
+    "start": {
+      "x": 1958.6609999999998,
+      "y": 1013.78
+    },
+    "end": {
+      "x": 2715.968,
+      "y": 710.827
+    },
+    "length": 815.6558173997166,
+    "locked": false
+  },
+  {
+    "primitiveId": "ratfb229ce285a7bfa4e16ea83d2d0bac50c5ae5",
+    "net": "LLC_BOOT",
+    "startId": "fb229ce285a7bfa4e16",
+    "endId": "ea83d2d0bac50c5ae5",
+    "start": {
+      "x": 1958.6609999999998,
+      "y": 1013.78
+    },
+    "end": {
+      "x": 2331.26,
+      "y": 1840.551
+    },
+    "length": 906.8518628982355,
+    "locked": false
+  },
+  {
+    "primitiveId": "rat3cc85eb268de63c0e16d240cf1e6a1089b8e9",
+    "net": "PE",
+    "startId": "3cc85eb268de63c0e16",
+    "endId": "d240cf1e6a1089b8e9",
+    "start": {
+      "x": 2923.2290000000003,
+      "y": 2387.792
+    },
+    "end": {
+      "x": 165.35399999999998,
+      "y": 2661.4170000000004
+    },
+    "length": 2771.415731399748,
+    "locked": false
+  },
+  {
+    "primitiveId": "ratcdf58adcd5e5b707e1113bc8e7d273af149e9",
+    "net": "HV_RECT_RET",
+    "startId": "cdf58adcd5e5b707e11",
+    "endId": "13bc8e7d273af149e9",
+    "start": {
+      "x": 1446.85,
+      "y": 3257.874
+    },
+    "end": {
+      "x": 2352.3630000000003,
+      "y": 2293.307
+    },
+    "length": 1323.00540084234,
+    "locked": false
+  }
+]
