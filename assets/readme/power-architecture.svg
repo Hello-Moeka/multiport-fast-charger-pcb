@@ -1,0 +1,123 @@
+<svg viewBox="0 0 888 422" width="888" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L8,4 L0,8 L2,4 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrow-blue" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L8,4 L0,8 L2,4 z" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrow-orange" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L8,4 L0,8 L2,4 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L8,4 L0,8 L2,4 z" fill="#22c55e"/>
+    </marker>
+    <marker id="arrow-purple" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L8,4 L0,8 L2,4 z" fill="#a855f7"/>
+    </marker>
+  </defs>
+
+  <!-- White canvas for dark-mode legibility -->
+  <rect x="0" y="0" width="888" height="422" fill="#ffffff"/>
+
+  <!-- Title: content left=24, right=864, center=444; y = 24 + 12 = 36 -->
+  <text x="444" y="36" font-size="16" fill="#1e293b" text-anchor="middle">620 W 六口独立快充双板供电与功率分配架构</text>
+
+  <!-- 1. Bottom layer: dashed grouping boxes -->
+  <!-- Group 1: x=24, y=64, w=204, h=312, right=228, bottom=376 -->
+  <rect x="24" y="64" width="204" height="312" rx="10" stroke="#94a3b8" stroke-dasharray="6,4" fill="#f8fafc"/>
+  <text x="34" y="78" font-size="11" fill="#64748b">前级供电与直流一次保护</text>
+
+  <!-- Group 2: x=260, y=64, w=604, h=312, right=864, bottom=376 -->
+  <rect x="260" y="64" width="604" height="312" rx="10" stroke="#94a3b8" stroke-dasharray="6,4" fill="#f8fafc"/>
+  <text x="270" y="78" font-size="11" fill="#64748b">v2.0.2 六路独立功率级、协议控制与输出分配（100×100 mm 6 层板）</text>
+
+  <!-- 2. Middle layer: connectors -->
+  <!-- PSU (bottom=168) -> Primary Protection (top=196) -->
+  <path d="M126,173 L 126,185" fill="none" stroke="#3b82f6" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+  <!-- Primary Protection (bottom=272) -> 12V Aux Buck (top=300) -->
+  <path d="M126,277 L 126,289" fill="none" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#arrow-orange)"/>
+
+  <!-- Primary Protection (right=212, y=226/242) -> C1-C4 Power Stage (x=276, y=156) & A1-A2 Power Stage (x=276, y=276) -->
+  <path d="M217,226 C 242,226 241,156 265,156" fill="none" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#arrow-orange)"/>
+  <path d="M217,242 C 242,242 241,276 265,276" fill="none" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#arrow-orange)"/>
+
+  <!-- Row 1: Power Stage (right=456) -> Protocol (left=484, right=656) -> Output (left=684) -->
+  <path d="M461,156 L 473,156" fill="none" stroke="#a855f7" stroke-width="1.5" marker-end="url(#arrow-purple)"/>
+  <path d="M661,156 L 673,156" fill="none" stroke="#22c55e" stroke-width="1.5" marker-end="url(#arrow-green)"/>
+
+  <!-- Row 2: Power Stage (right=456) -> Protocol (left=484, right=656) -> Output (left=684) -->
+  <path d="M461,276 L 473,276" fill="none" stroke="#a855f7" stroke-width="1.5" marker-end="url(#arrow-purple)"/>
+  <path d="M661,276 L 673,276" fill="none" stroke="#22c55e" stroke-width="1.5" marker-end="url(#arrow-green)"/>
+
+  <!-- 3. Top layer: solid content boxes and text -->
+  <!-- Box 1A: PSU Board (x=40, y=94, w=172, h=74, right=212, bottom=168, center=(126,131)) -->
+  <rect x="40" y="94" width="172" height="74" rx="6" fill="#dbeafe" stroke="#3b82f6"/>
+  <text x="126" y="117" font-size="12" fill="#1e40af" text-anchor="middle">配套功率板 psu_v2_2_1</text>
+  <text x="126" y="135" font-size="12" fill="#1e40af" text-anchor="middle">UCC28180 + L6599AD</text>
+  <text x="126" y="153" font-size="12" fill="#1e40af" text-anchor="middle">31.5V DC / 27A (850W)</text>
+
+  <!-- Box 1B: DC Input & Primary Protection (x=40, y=196, w=172, h=76, right=212, bottom=272, center=(126,234)) -->
+  <rect x="40" y="196" width="172" height="76" rx="6" fill="#fce7f3" stroke="#ec4899"/>
+  <text x="126" y="220" font-size="12" fill="#9d174d" text-anchor="middle">J1401 XT60 (无防反接)</text>
+  <text x="126" y="238" font-size="12" fill="#9d174d" text-anchor="middle">F1401 60A + 5kW TVS</text>
+  <text x="126" y="256" font-size="12" fill="#9d174d" text-anchor="middle">2×470µF · BUS_32V</text>
+
+  <!-- Box 1C: 12V Aux Fan Buck (x=40, y=300, w=172, h=58, right=212, bottom=358, center=(126,329)) -->
+  <rect x="40" y="300" width="172" height="58" rx="6" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="126" y="324" font-size="12" fill="#b45309" text-anchor="middle">U701 LM5163DDAR</text>
+  <text x="126" y="342" font-size="12" fill="#b45309" text-anchor="middle">J701 12V 风扇 (≤0.3A)</text>
+
+  <!-- Row 1: C1-C4 (y=110, h=92, bottom=202, centerY=156) -->
+  <!-- C1-C4 Power Stage: x=276, w=180, right=456, centerX=366 -->
+  <rect x="276" y="110" width="180" height="92" rx="6" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="366" y="133" font-size="12" fill="#b45309" text-anchor="middle">F801..F1101 (10A 保险)</text>
+  <text x="366" y="151" font-size="12" fill="#b45309" text-anchor="middle">BSC0702LS-MS + 10µH</text>
+  <text x="366" y="169" font-size="12" fill="#b45309" text-anchor="middle">3mΩ 采样 + Qx03 隔离</text>
+  <text x="366" y="187" font-size="12" fill="#b45309" text-anchor="middle">220µF/50V 固态滤波</text>
+
+  <!-- C1-C4 Protocol: x=484, w=172, right=656, centerX=570 -->
+  <rect x="484" y="110" width="172" height="92" rx="6" fill="#f3e8ff" stroke="#a855f7"/>
+  <text x="570" y="133" font-size="12" fill="#6b21a8" text-anchor="middle">4× SW3566H (U101..401)</text>
+  <text x="570" y="151" font-size="12" fill="#6b21a8" text-anchor="middle">PD3.1 EPR 28V / 5A</text>
+  <text x="570" y="169" font-size="12" fill="#6b21a8" text-anchor="middle">PPS / UFCS / DPDM</text>
+  <text x="570" y="187" font-size="12" fill="#6b21a8" text-anchor="middle">100kΩ NTC (RT101..401)</text>
+
+  <!-- C1-C4 Output: x=684, w=164, right=848, centerX=766 -->
+  <rect x="684" y="110" width="164" height="92" rx="6" fill="#d1fae5" stroke="#22c55e"/>
+  <text x="766" y="133" font-size="12" fill="#166534" text-anchor="middle">J101..J401 USB-C</text>
+  <text x="766" y="151" font-size="12" fill="#166534" text-anchor="middle">USB4145-03-0070-C</text>
+  <text x="766" y="169" font-size="12" fill="#166534" text-anchor="middle">USBLC6 + PESD36VS</text>
+  <text x="766" y="187" font-size="12" fill="#166534" text-anchor="middle">140W × 4 = 560 W</text>
+
+  <!-- Row 2: A1-A2 (y=230, h=92, bottom=322, centerY=276) -->
+  <!-- A1-A2 Power Stage: x=276, w=180, right=456, centerX=366 -->
+  <rect x="276" y="230" width="180" height="92" rx="6" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="366" y="253" font-size="12" fill="#b45309" text-anchor="middle">F1201/F1301 (8A 保险)</text>
+  <text x="366" y="271" font-size="12" fill="#b45309" text-anchor="middle">BSC0702LS-MS + 22µH</text>
+  <text x="366" y="289" font-size="12" fill="#b45309" text-anchor="middle">5mΩ 采样 + Q504/604</text>
+  <text x="366" y="307" font-size="12" fill="#b45309" text-anchor="middle">220µF/50V 固态滤波</text>
+
+  <!-- A1-A2 Protocol: x=484, w=172, right=656, centerX=570 -->
+  <rect x="484" y="230" width="172" height="92" rx="6" fill="#f3e8ff" stroke="#a855f7"/>
+  <text x="570" y="253" font-size="12" fill="#6b21a8" text-anchor="middle">2× SW3516H (U501/601)</text>
+  <text x="570" y="271" font-size="12" fill="#6b21a8" text-anchor="middle">QC / SCP / FCP / AFC</text>
+  <text x="570" y="289" font-size="12" fill="#6b21a8" text-anchor="middle">PE1.1 / PE2.0 / SFCP</text>
+  <text x="570" y="307" font-size="12" fill="#6b21a8" text-anchor="middle">10kΩ NTC (RT501/601)</text>
+
+  <!-- A1-A2 Output: x=684, w=164, right=848, centerX=766 -->
+  <rect x="684" y="230" width="164" height="92" rx="6" fill="#d1fae5" stroke="#22c55e"/>
+  <text x="766" y="253" font-size="12" fill="#166534" text-anchor="middle">J501..J601 USB-A</text>
+  <text x="766" y="271" font-size="12" fill="#166534" text-anchor="middle">USB-125-W-CU-5A</text>
+  <text x="766" y="289" font-size="12" fill="#166534" text-anchor="middle">USBLC6-2SC6 ESD</text>
+  <text x="766" y="307" font-size="12" fill="#166534" text-anchor="middle">30W × 2 = 60 W</text>
+
+  <!-- Group 2 footer note -->
+  <text x="562" y="352" font-size="10" fill="#64748b" text-anchor="middle">六口完全独立电源与协议链路，无跨口动态降功率互锁（F1401/支路熔断选择性比 10.67×）</text>
+
+  <!-- Bottom caption -->
+  <text x="444" y="398" font-size="10" fill="#64748b" text-anchor="middle">联合满载 620 W（4×140 W USB-C + 2×30 W USB-A）· 620 W 连续运行需 12 V 强制风冷</text>
+</svg>
